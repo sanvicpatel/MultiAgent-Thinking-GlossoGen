@@ -51,7 +51,7 @@ to `glossogen-baseline-auth` for authenticated download limits. The runner gets
 the same bearer secret automatically; no local `.env` or manual endpoint wiring.
 
 SaveVeyru needs an action judge independently of the two Qwen agents. This setup
-uses **DeepSeek-V4-Pro-0813 on Sail** via GlossoGen's `openai` (Responses)
+uses **DeepSeek-V4.1-Flash-1017 on Sail** via GlossoGen's `openai` (Responses)
 provider and Sail's base URL. No OpenAI or Anthropic account is required. The
 Secret field is called `OPENAI_API_KEY` solely for API compatibility. Judge
 tokens consume Sail credits; Qwen GPU inference consumes Modal credits.
@@ -149,16 +149,17 @@ seconds once inference was ready; the complete simulation took about 50 seconds.
 The separate cold start took several minutes. The GPU deployment was stopped
 after the test. Redeploy before the next run.
 
-That run predates the seeds/owner/timeout changes and used the Flash judge, so it
-verifies integration only — not judge quality, not the current settings, and not
-the two tight-budget conditions. On a six-example diagnostic, Flash matched 4/6
-gold labels and Pro matched 5/6; neither passed the provisional gate, and Pro's
-single error was a false positive, the direction that inflates success rates. We
-now use Pro everywhere, for both gameplay and validation, because measuring one
-model's accuracy while grading games with another is not interpretable. Validate
-on the full released label set before making any claim about success rates. The
-paper's Haiku 4.5 judge scored 95.7% on a balanced 500-example set but needs
-Anthropic access we do not have. No full baseline experiment has been collected.
+That run predates the seeds/owner/timeout changes, so it verifies integration
+only — not judge quality, not the current settings, and not the two tight-budget
+conditions. On a six-example diagnostic Flash matched 4/6 gold labels. An older
+report in `results/` records 5/6 for a `DeepSeek-V4-Pro-0813` identifier, but Sail
+serves no DeepSeek Pro model and that name now returns `ModelNotFoundError`, so
+treat the figure as unreproducible and do not cite it. Flash is used for both
+gameplay and validation: one judge everywhere is what makes conditions
+comparable. A 4/6-vs-5/6 gap on six examples is noise, so validate on the full
+released label set before making any claim about success rates. The paper's
+Haiku 4.5 judge scored 95.7% on a balanced 500-example set but needs Anthropic
+access we do not have. No full baseline experiment has been collected.
 GlossoGen's zero-dollar cost display does not account for Modal or this Sail model.
 
 ## Fixed settings and pilot choices

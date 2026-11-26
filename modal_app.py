@@ -347,8 +347,12 @@ def main(condition: str = "all", seeds: str = "42,43", rounds: int = 15, owner: 
     if judge_only:
         report = judge_check.remote(judge_samples, judge_model)
         import json
+        from datetime import datetime, timezone
+
         name = report["model"].replace("/", "--")
-        output = ROOT / "results" / f"judge-validation-{name}-{judge_samples}.json"
+        # Timestamped so a later probe never overwrites an earlier report.
+        stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
+        output = ROOT / "results" / f"judge-validation-{name}-{judge_samples}-{stamp}.json"
         output.parent.mkdir(exist_ok=True)
         output.write_text(json.dumps(report, indent=2))
         print(f"Saved judge validation: {output}")
