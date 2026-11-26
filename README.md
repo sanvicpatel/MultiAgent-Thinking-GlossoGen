@@ -131,8 +131,11 @@ commit interval. A clean CLI exit must include `simulation_ended` to be marked
 complete. Inspect all round outcomes and inference/judge errors before accepting
 data: completion does not imply game success or error-free model calls.
 
-GPU inference scales to zero after 15 idle minutes and is limited to one
-two-H100 replica. Stop explicitly when finished; Volumes survive a stop. Configure
+GPU inference keeps no warm replica (`min_containers=0`), scales to zero 120
+seconds after the last request (`scaledown_window`), and is limited to one
+two-H100 replica. A deployed app with no running container costs nothing, so
+leaving it deployed between runs is not billed; only Volume storage accrues.
+Stopping is still good hygiene when finished, and Volumes survive a stop. Configure
 workspace usage budgets and net spend limits in Modal Usage & Billing. Two H100s
 are approximately $7.90/hour GPU-only at the researched list price; CPU/RAM,
 cold starts, and CPU runner add cost. Measure pilots before a seed sweep.
