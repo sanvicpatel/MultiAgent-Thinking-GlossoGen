@@ -1,0 +1,24 @@
+{
+  "condition": "generous_on",
+  "seed": 42,
+  "rounds": 1,
+  "successes": 1,
+  "by_round": {
+    "1": {
+      "thinking_chars": 17883,
+      "link_chars": 1093,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    }
+  },
+  "totals": {
+    "input_tokens": 253244,
+    "output_tokens": 7243,
+    "thinking_chars": 17883,
+    "max_call_thinking_chars": 1522,
+    "link_chars": 1093,
+    "postmortem_chars": 913,
+    "llm_calls": 46
+  }
+}
