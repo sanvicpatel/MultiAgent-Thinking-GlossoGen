@@ -1,0 +1,122 @@
+{
+  "condition": "tight_on",
+  "seed": 43,
+  "rounds": 15,
+  "successes": 13,
+  "by_round": {
+    "1": {
+      "thinking_chars": 23372,
+      "link_chars": 182,
+      "trigger": "veyru_collapsed",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "2": {
+      "link_chars": 149,
+      "thinking_chars": 79660,
+      "trigger": "all_agents_idle",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "3": {
+      "thinking_chars": 20177,
+      "link_chars": 78,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "4": {
+      "thinking_chars": 8847,
+      "link_chars": 32,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "5": {
+      "thinking_chars": 15500,
+      "link_chars": 77,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "6": {
+      "thinking_chars": 10691,
+      "link_chars": 65,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "7": {
+      "thinking_chars": 41753,
+      "link_chars": 131,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "8": {
+      "thinking_chars": 8879,
+      "link_chars": 50,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "9": {
+      "thinking_chars": 6498,
+      "link_chars": 31,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "10": {
+      "thinking_chars": 8200,
+      "link_chars": 30,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "11": {
+      "thinking_chars": 9076,
+      "link_chars": 56,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "12": {
+      "thinking_chars": 31727,
+      "link_chars": 115,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "13": {
+      "thinking_chars": 10303,
+      "link_chars": 64,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "14": {
+      "thinking_chars": 10975,
+      "link_chars": 79,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    },
+    "15": {
+      "thinking_chars": 13213,
+      "link_chars": 71,
+      "trigger": "veyru_stabilized",
+      "success": true,
+      "reason": "stabilized"
+    }
+  },
+  "totals": {
+    "input_tokens": 34485997,
+    "output_tokens": 121470,
+    "thinking_chars": 298871,
+    "max_call_thinking_chars": 20272,
+    "link_chars": 1210,
+    "postmortem_chars": 14257,
+    "llm_calls": 627
+  }
+}
