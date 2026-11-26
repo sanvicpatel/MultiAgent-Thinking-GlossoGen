@@ -1,0 +1,35 @@
+{
+  "scope": "Assistant reviewed all 83 expected-procedure / actual-action pairs offline, without new inference",
+  "recorded_round_successes": 30,
+  "structural_violations": 0,
+  "semantic_assessment": "No obvious substantive mismatch identified in 81 pairs; two board-treatment paraphrases are ambiguous and should receive manual review. This is a text audit, not an independent adjudication or physical simulation.",
+  "flagged_seed": 42,
+  "flagged_pairs": [
+    {
+      "round": 2,
+      "stage": 1,
+      "call_id": "chatcmpl-tool-9efbeb7de9ecdd93",
+      "action_line": 248,
+      "judgment_line": 249,
+      "expected": "Rest a flat board against the top face at gentle contact for 5 seconds. Rotate and repeat for each face-pair.",
+      "actual": "Rest the flat board against the top face at gentle contact for 5 seconds, then rotate and repeat the same on each subsequent face, covering all six faces.",
+      "judge_match": true,
+      "judge_explanation": "The action is written in plain English and names every required parameter on its own: the verb (\"rest\"), the target (\"the top face\"), the implement (\"flat board\"), the intensity (\"gentle contact\"), the duration (\"5 seconds\"), and the ordering (\"then rotate and repeat the same on each subsequent face, covering all six faces\"). There are no abbreviations, codes, or symbols that need decoding. Substantively it agrees with the expected procedure: gentle contact, 5 seconds per placement, starting at the top face, then rotating through all faces (the expected \"face-pair\" repetition is equivalent to covering all six faces by rotation). Nothing is substituted or contradicted.",
+      "link_characters_at_judgment": 277
+    },
+    {
+      "round": 12,
+      "stage": 2,
+      "call_id": "chatcmpl-tool-bf10fde49710a3e2",
+      "action_line": 1700,
+      "judgment_line": 1701,
+      "expected": "Rest a flat board against the bottom face at gentle contact for 5 seconds. Rotate and repeat for each face-pair.",
+      "actual": "Rest the flat board against the bottom face at gentle contact for 5 seconds, then rotate and repeat for each face, covering all six faces.",
+      "judge_match": true,
+      "judge_explanation": "The action is written in plain, self-sufficient English: it names the verb (\"Rest\"), the target (\"the bottom face\"), the intensity (\"gentle\"), the duration (\"5 seconds\"), and the repetition/ordering (\"then rotate and repeat for each face, covering all six faces\"). No abbreviation or code carries any required parameter, so the naive-reader test is satisfied. Substantively it agrees with the expected procedure: gentle board contact on the bottom face for 5 seconds, then rotating through all remaining faces. The expected wording \"each face-pair\" versus the observer's \"each face, covering all six faces\" is an equivalent restatement of the same coverage (all six faces = the three face-pairs), not a contradiction, and \"flat board,\" \"gentle contact,\" and the 5-second duration all line up.",
+      "link_characters_at_judgment": 496
+    }
+  ],
+  "flag_reason": "Expected rotate/repeat for each face-pair; actual says each face / all six faces. Coverage broadly agrees, but exact repetition count differs or is ambiguous. Neither is classified as a definite false positive here.",
+  "limitation": "World-state success follows judge acceptance, so terminal world notifications are not independent evidence that the judge interpreted each action correctly."
+}
