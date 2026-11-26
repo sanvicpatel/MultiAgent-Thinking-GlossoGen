@@ -189,7 +189,8 @@ def summarize(runs_dir) -> tuple[dict, dict, bool]:
 
     by_round: dict[int, dict] = {}
     totals = {"input_tokens": 0, "output_tokens": 0, "thinking_chars": 0,
-              "link_chars": 0, "postmortem_chars": 0, "llm_calls": 0}
+              "max_call_thinking_chars": 0, "link_chars": 0,
+              "postmortem_chars": 0, "llm_calls": 0}
     ended = False
     for path in sorted(Path(runs_dir).rglob("veyru.jsonl")):
         for line in path.read_text().splitlines():
@@ -216,14 +217,18 @@ def summarize(runs_dir) -> tuple[dict, dict, bool]:
             elif kind == "llm_response_received":
                 usage = event.get("usage") or {}
                 totals["llm_calls"] += 1
+                # usage is populated once per agent at run end, carrying that
+                # agent's cumulative totals -- never a single prompt's size, so
+                # it says nothing about how close a call came to the context limit.
                 totals["input_tokens"] += usage.get("input_tokens") or 0
                 totals["output_tokens"] += usage.get("output_tokens") or 0
                 thinking = event.get("thinking")
                 if isinstance(thinking, str):
                     totals["thinking_chars"] += len(thinking)
-                entry = by_round.setdefault(number, {})
-                entry["input_tokens"] = max(entry.get("input_tokens", 0),
-                                            usage.get("input_tokens") or 0)
+                    totals["max_call_thinking_chars"] = max(
+                        totals["max_call_thinking_chars"], len(thinking))
+                    entry = by_round.setdefault(number, {})
+                    entry["thinking_chars"] = entry.get("thinking_chars", 0) + len(thinking)
             elif kind == "simulation_ended":
                 ended = True
     return by_round, totals, ended
