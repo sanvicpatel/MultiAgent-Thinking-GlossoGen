@@ -1,1 +1,183 @@
-# MultiAgent-Thinking-GlossoGen
+# SaveVeyru baselines on Modal
+
+Qwen3.8-27B plays both roles using pinned GlossoGen. Both the GPU endpoint and
+CPU runner live on Modal; your laptop can disconnect after a detached submission.
+No preparation, scratchpads, swaps, or Experiment 2 interventions are included.
+
+| Condition | Shared characters / round | Postmortem |
+| --- | ---: | --- |
+| `generous_on` | 2,000 | on |
+| `tight_off` | 150 | off |
+| `tight_on` | 150 | on |
+
+Each invocation defaults to one seed and 15 rounds per condition. `all` runs the
+three sequentially with fresh histories, matched environment seeds, and separate
+outputs. This is not the full 12-seed study.
+
+## One-time setup
+
+Run in this directory in WSL Bash. With uv installed:
+
+```sh
+uv venv --python 3.14
+source .venv/bin/activate
+uv pip install --python .venv/bin/python -r requirements.txt
+uv run --no-project modal setup
+uv run --no-project modal token info
+```
+
+Select the workspace containing your credits. In that workspace's Modal dashboard
+create these named Secrets. Never commit keys or send them in chat.
+
+| Secret name | Required entries |
+| --- | --- |
+| `glossogen-baseline-auth` | `VLLM_API_KEY`: a long random bearer token |
+| `glossogen-judge` | `OPENAI_API_KEY`: your **Sail** API key (compatibility field name) |
+
+Alternatively, after activating the project environment, use the helper. It
+generates the bearer token or prompts privately for the judge key; neither value
+is printed or placed in shell arguments. Existing Secrets are never overwritten.
+
+```sh
+python setup_secrets.py endpoint
+python setup_secrets.py judge
+```
+
+Qwen's public checkpoint needs no Hugging Face token. Optionally add `HF_TOKEN`
+to `glossogen-baseline-auth` for authenticated download limits. The runner gets
+the same bearer secret automatically; no local `.env` or manual endpoint wiring.
+
+SaveVeyru needs an action judge independently of the two Qwen agents. This setup
+uses **DeepSeek-V4.1-Flash-1017 on Sail** via GlossoGen's `openai` (Responses)
+provider and Sail's base URL. No OpenAI or Anthropic account is required. The
+Secret field is called `OPENAI_API_KEY` solely for API compatibility. Judge
+tokens consume Sail credits; Qwen GPU inference consumes Modal credits.
+
+This is a deliberate departure from upstream's Haiku judge, so validate it before
+games. Keep this judge identical in every condition. Unknown-model pricing and
+weight classification in GlossoGen may not reflect Sail: use Sail billing and
+the manifest for actual provider/model identity.
+
+## Deploy, check, run
+
+```sh
+uv run --no-project modal run modal_app.py --judge-only --judge-samples 6
+uv run --no-project modal deploy modal_app.py
+uv run --no-project modal run modal_app.py --smoke-only
+```
+
+`--judge-only` runs the real GlossoGen treatment judge on a fixed, balanced
+subset of upstream's golden labels (40 by default; six for a quick diagnostic),
+saves a model/sample-specific JSON report in `results/`, and rejects accuracy
+below a provisional 90% pilot gate. Calls run at most four at a time with an
+aggregate 120-second timeout per example. It uses CPU and Sail;
+it does not launch the Qwen GPU. Review disagreements and timeout/error behavior;
+this small check is not evidence that the replacement matches the paper's judge.
+Validate against the full released set before making strong replication claims.
+
+The first endpoint request downloads/loads the pinned model and can take many
+minutes. Smoke checks authenticated model identity and structured tool arguments.
+It does not establish task competence or validate all experimental assumptions.
+
+Start with one round in each condition:
+
+```sh
+uv run --no-project modal run --detach modal_app.py --condition all --seed 9001 --rounds 1
+```
+
+Inspect logs and results before proceeding to all three full baselines:
+
+```sh
+uv run --no-project modal run --detach modal_app.py --condition all --seed 42 --rounds 15
+```
+
+Or run one condition:
+
+```sh
+uv run --no-project modal run --detach modal_app.py --condition tight_off --seed 42
+```
+
+Always redeploy after changing source/settings, and never redeploy mid-run.
+Submit one batch at a time. The CPU runner permits one active container and queues
+additional batches. No automatic simulation retries are configured.
+
+## Results and shutdown
+
+```sh
+uv run --no-project modal volume ls glossogen-baseline-results
+python download_results.py <BATCH_ID>
+uv run --no-project modal app stop glossogen-baselines
+```
+
+The runner prints a unique batch ID. Every batch has a manifest of settings and
+pins; each condition has `config.json`, `status.json`, `stdout.log`, and original
+GlossoGen `runs/veyru/<timestamp>/` files. Partial files are committed every 30
+seconds and again at completion/failure. Abrupt termination may lose the last
+commit interval. A clean CLI exit must include `simulation_ended` to be marked
+complete. Inspect all round outcomes and inference/judge errors before accepting
+data: completion does not imply game success or error-free model calls.
+
+GPU inference scales to zero after 15 idle minutes and is limited to one
+two-H100 replica. Stop explicitly when finished; Volumes survive a stop. Configure
+workspace usage budgets and net spend limits in Modal Usage & Billing. Two H100s
+are approximately $7.90/hour GPU-only at the researched list price; CPU/RAM,
+cold starts, and CPU runner add cost. Measure pilots before a seed sweep.
+A detached batch may run up to 12 hours. Preserve failed attempts separately.
+
+## Verified integration smoke test
+
+On November 25, 2026, `generous_on`, seed 9001, one round completed successfully
+using Qwen on two H100s and the provisional Sail Flash judge. Batch:
+`20261126T002010Z-e4bd9e49`. The agents stabilized the Veyru, used 202 of 2,000
+gameplay characters, and completed the postmortem. There were no recorded error
+events, tool error results, or output-limit finishes. Gameplay took about 21
+seconds once inference was ready; the complete simulation took about 50 seconds.
+The separate cold start took several minutes. The GPU deployment was stopped
+after the test. Redeploy before the next run.
+
+This verifies the integration, not judge quality or the two tight-budget
+conditions. On a six-example diagnostic, the Sail Flash judge matched 4/6 gold
+labels and Pro matched 5/6. Neither passed the provisional accuracy gate. The
+original Haiku judge requires separate Anthropic access and is preferable for
+matching upstream. No full baseline experiment has been collected. GlossoGen's
+zero-dollar cost display does not account for Modal or this Sail model.
+
+## Fixed settings and pilot choices
+
+`study_settings.py` pins GlossoGen, model revision, vLLM, BF16, H100:2, and 262,144
+context tokens. `baselines.py` defines all three configurations. Linux runner
+dependencies are pinned in `runner-requirements.txt`.
+
+Reasoning effort, thinking mode, and sampling are left at upstream/model defaults.
+No separate thinking-token budget is imposed. Qwen3.8's native default is thinking
+enabled with effort `xhigh`; leaving it unset does not select a lower effort.
+The overall output cap is GlossoGen's default 16,384 tokens, including reasoning.
+Check truncations in pilots. All settings are identical across conditions.
+
+`preserve_thinking=false` follows upstream's deployment: older reasoning is not
+retained across user turns; ordinary role histories remain. Compaction is off.
+No extra private planning phase or reasoning intervention is added.
+
+Gameplay wall-clock limit is upstream's 300 seconds; postmortem limit is 300 seconds, separate
+from the simulated character allowance. Inspect timeout rates and context usage
+in pilots. MTP speculation follows upstream's example (three draft tokens).
+
+Print a resolved config without Modal, credentials, or inference:
+
+```sh
+python baselines.py tight_off --seed 42
+```
+
+## References
+
+- [GlossoGen](https://github.com/agencyenterprise/GlossoGen)
+- [Pinned deployment example](https://github.com/agencyenterprise/GlossoGen/blob/1eac4fa51f65eb42ac7d5d1ffb0d199d6574e803/modal/serve_qwen3_8.py)
+- [Self-hosting](https://agencyenterprise.github.io/GlossoGen/latest/local-inference-vllm-mlx/)
+- [vLLM reasoning](https://docs.vllm.ai/en/v0.31.0/features/reasoning_outputs/)
+- [Modal setup](https://modal.com/docs/guide/getting-started)
+- [Modal pricing](https://modal.com/pricing)
+- [Sail model catalog](https://docs.sailresearch.com/models)
+- [Sail Responses/tool support](https://docs.sailresearch.com/support)
+
+The optional GlossoGen UI can inspect downloaded runs from a separate Python 3.14
+environment with the pinned dependency. It is not required to execute baselines.

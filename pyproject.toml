@@ -1,0 +1,3 @@
+[tool.glossogen]
+# Use the installed built-in scenarios; do not recursively scan caches/venvs.
+scenarios = []
