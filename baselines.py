@@ -6,10 +6,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 from study_settings import SETTINGS
+# Durations track upstream's shipped presets: knobs_default.json for the 150s
+# budgets, knobs_baseline_budget_2000.json for the 2000s budget.
+#              budget, postmortem, round_seconds, postmortem_seconds
 CONDITIONS = {
-    "generous_on": (2000, True),
-    "tight_off": (150, False),
-    "tight_on": (150, True),
+    "generous_on": (2000, True, 600, 240),
+    "tight_off": (150, False, 300, 300),
+    "tight_on": (150, True, 300, 300),
 }
 
 
@@ -18,7 +21,7 @@ def config(condition: str, seed: int, rounds: int = 15) -> dict:
         raise ValueError(f"Unknown condition: {condition}")
     if not 1 <= rounds <= 15:
         raise ValueError("rounds must be in 1..15 for these baselines")
-    budget, postmortem = CONDITIONS[condition]
+    budget, postmortem, round_seconds, postmortem_seconds = CONDITIONS[condition]
     return {
         "announce_swap": False,
         "channel_noise_level": 0.0,
@@ -29,11 +32,11 @@ def config(condition: str, seed: int, rounds: int = 15) -> dict:
         "judge_model": SETTINGS["judge_model"],
         "judge_provider": "openai",
         "judge_model_settings": {"max_tokens": 8192, "timeout": 120},
-        "max_round_duration_seconds": 300,
+        "max_round_duration_seconds": round_seconds,
         "model_overrides": {},
         "postmortem_after_swap": False,
         "postmortem_disabled_at_start": False,
-        "postmortem_duration_seconds": 300,
+        "postmortem_duration_seconds": postmortem_seconds,
         "postmortem_enabled": postmortem,
         "round_count": rounds,
         "round_time_budget_seconds": budget,

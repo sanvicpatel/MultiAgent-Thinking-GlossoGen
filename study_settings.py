@@ -7,6 +7,9 @@ SETTINGS = {
     "gpu": "H100:2",
     "context_length": 262144,
     "max_output_tokens": 16384,
-    "judge_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "judge_model": "deepseek-ai/DeepSeek-V4-Pro-0813",
     "judge_base_url": "https://api.sailresearch.com/v1",
+    # True so baselines and the planned pre-game/reflection ablations share one
+    # history policy; the paper does not specify this either way.
+    "preserve_thinking": True,
 }

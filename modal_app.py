@@ -46,7 +46,7 @@ def server_command(api_key: str) -> list[str]:
         "--gpu-memory-utilization", "0.92",
         "--reasoning-parser", "qwen3",
         "--default-chat-template-kwargs", json.dumps({
-            "preserve_thinking": False,
+            "preserve_thinking": SETTINGS["preserve_thinking"],
         }),
         "--enable-auto-tool-choice", "--tool-call-parser", "qwen3_coder",
         "--speculative-config", json.dumps({"method": "mtp", "num_speculative_tokens": 3}),
@@ -56,7 +56,7 @@ def server_command(api_key: str) -> list[str]:
 @app.function(
     image=inference_image, gpu=SETTINGS["gpu"], secrets=[auth],
     volumes={"/root/.cache/huggingface": weights, "/root/.cache/vllm": compilation},
-    min_containers=0, max_containers=1, scaledown_window=900, timeout=3600,
+    min_containers=0, max_containers=1, scaledown_window=120, timeout=3600,
 )
 @modal.concurrent(max_inputs=16)
 @modal.web_server(port=8000, startup_timeout=1800)
@@ -178,14 +178,67 @@ def judge_check(samples: int = 40, candidate_model: str = ""):
     return report
 
 
+def summarize(runs_dir) -> tuple[dict, dict, bool]:
+    """Per-round outcomes plus the cost/compression figures the study reports on.
+
+    reasoning_tokens is always 0 from vLLM here, so thinking is measured by
+    counting the logged thinking text instead.
+    """
+    import json
+    from pathlib import Path
+
+    by_round: dict[int, dict] = {}
+    totals = {"input_tokens": 0, "output_tokens": 0, "thinking_chars": 0,
+              "link_chars": 0, "postmortem_chars": 0, "llm_calls": 0}
+    ended = False
+    for path in sorted(Path(runs_dir).rglob("veyru.jsonl")):
+        for line in path.read_text().splitlines():
+            try:
+                event = json.loads(line)
+            except json.JSONDecodeError:
+                continue
+            kind = event.get("event_type")
+            number = event.get("round_number")
+            if kind == "round_result_recorded":
+                by_round.setdefault(number, {}).update(
+                    success=event.get("success"), reason=event.get("reason"))
+            elif kind == "round_ended":
+                by_round.setdefault(number, {})["trigger"] = event.get("trigger")
+            elif kind == "message_sent":
+                message = event.get("message") or {}
+                length = len(message.get("text") or "")
+                if message.get("channel_id") == "link":
+                    totals["link_chars"] += length
+                    entry = by_round.setdefault(number, {})
+                    entry["link_chars"] = entry.get("link_chars", 0) + length
+                else:
+                    totals["postmortem_chars"] += length
+            elif kind == "llm_response_received":
+                usage = event.get("usage") or {}
+                totals["llm_calls"] += 1
+                totals["input_tokens"] += usage.get("input_tokens") or 0
+                totals["output_tokens"] += usage.get("output_tokens") or 0
+                thinking = event.get("thinking")
+                if isinstance(thinking, str):
+                    totals["thinking_chars"] += len(thinking)
+                entry = by_round.setdefault(number, {})
+                entry["input_tokens"] = max(entry.get("input_tokens", 0),
+                                            usage.get("input_tokens") or 0)
+            elif kind == "simulation_ended":
+                ended = True
+    return by_round, totals, ended
+
+
 @app.function(
     image=runner_image, secrets=[auth, judge_auth],
     volumes={"/results": results}, cpu=2, memory=4096,
     timeout=43200, max_containers=1,
 )
-def run_baselines(base_url: str, condition: str = "all", seed: int = 42, rounds: int = 15):
+def run_baselines(base_url: str, condition: str, seeds: list[int], rounds: int,
+                  owner: str, code_version: str):
     import json
     import os
+    import re
     import subprocess
     import sys
     import uuid
@@ -196,7 +249,9 @@ def run_baselines(base_url: str, condition: str = "all", seed: int = 42, rounds:
     from baselines import config, command
 
     selected = list(CONDITIONS) if condition == "all" else [condition]
-    configs = {name: config(name, seed, rounds) for name in selected}
+    for name in selected:
+        for seed in seeds:
+            config(name, seed, rounds)
     if not os.environ.get("OPENAI_API_KEY"):
         raise RuntimeError("glossogen-judge must contain the Sail key as OPENAI_API_KEY")
     os.environ["OPENAI_BASE_URL"] = SETTINGS["judge_base_url"]
@@ -206,70 +261,89 @@ def run_baselines(base_url: str, condition: str = "all", seed: int = 42, rounds:
     os.environ["LANGFUSE_SECRET_KEY"] = ""
     os.environ.pop("DATABASE_URL", None)
     check_endpoint(base_url)
-    batch = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ") + "-" + uuid.uuid4().hex[:8]
+    slug = re.sub(r"[^A-Za-z0-9]+", "", owner).lower() or "unknown"
+    batch = "-".join([
+        datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"),
+        slug, condition, f"r{rounds}", uuid.uuid4().hex[:8],
+    ])
     batch_dir = Path("/results") / batch
     batch_dir.mkdir()
     (batch_dir / "manifest.json").write_text(json.dumps({
-        "settings": SETTINGS, "conditions": selected, "seed": seed, "rounds": rounds,
+        "settings": SETTINGS, "owner": owner, "code_version": code_version,
+        "conditions": selected, "seeds": seeds, "rounds": rounds,
         "base_url": base_url, "started_utc": datetime.now(timezone.utc).isoformat(),
     }, indent=2))
     results.commit()
     print(f"Results batch: {batch}", flush=True)
-    for name, knobs in configs.items():
-        directory = batch_dir / name
-        directory.mkdir()
-        config_path = directory / "config.json"
-        config_path.write_text(json.dumps(knobs, indent=2))
-        status = {"state": "running", "condition": name}
-        status_path = directory / "status.json"
-        status_path.write_text(json.dumps(status))
-        results.commit()
-        try:
-            with (directory / "stdout.log").open("w") as log:
-                process = subprocess.Popen(command(config_path, directory / "runs"), cwd="/study", stdout=log, stderr=subprocess.STDOUT)
-                # Commit partial event logs while the simulation runs, not just at completion.
-                while True:
-                    try:
-                        returncode = process.wait(timeout=30)
-                        break
-                    except subprocess.TimeoutExpired:
-                        results.commit()
-            events = []
-            outcomes = {}
-            for path in (directory / "runs").rglob("veyru.jsonl"):
-                for line in path.read_text().splitlines():
-                    try:
-                        event = json.loads(line)
-                    except json.JSONDecodeError:
-                        continue
-                    if event.get("event_type") == "simulation_ended":
-                        events.append(event)
-                    if event.get("event_type") == "round_result_recorded":
-                        outcomes[event["round_number"]] = event["success"]
-            if returncode or not events or set(outcomes) != set(range(1, rounds + 1)):
-                raise RuntimeError(f"{name} did not finish cleanly; inspect {batch}/{name}/stdout.log")
-            (directory / "summary.json").write_text(json.dumps({
-                "rounds": rounds, "successes": sum(outcomes.values()),
-                "success_by_round": outcomes,
-            }, indent=2))
-            status["state"] = "complete"
-        except BaseException:
-            status["state"] = "failed"
-            raise
-        finally:
-            status_path.write_text(json.dumps(status, indent=2))
+    for name in selected:
+        for seed in seeds:
+            label = f"{name}/seed{seed}"
+            directory = batch_dir / name / f"seed{seed}"
+            directory.mkdir(parents=True)
+            config_path = directory / "config.json"
+            config_path.write_text(json.dumps(config(name, seed, rounds), indent=2))
+            status = {"state": "running", "condition": name, "seed": seed}
+            status_path = directory / "status.json"
+            status_path.write_text(json.dumps(status))
             results.commit()
-        print(f"Completed {name}; logs in {batch}/{name}", flush=True)
+            try:
+                with (directory / "stdout.log").open("w") as log:
+                    process = subprocess.Popen(command(config_path, directory / "runs"), cwd="/study", stdout=log, stderr=subprocess.STDOUT)
+                    # Commit partial event logs while the simulation runs, not just at completion.
+                    while True:
+                        try:
+                            returncode = process.wait(timeout=30)
+                            break
+                        except subprocess.TimeoutExpired:
+                            results.commit()
+                by_round, totals, ended = summarize(directory / "runs")
+                if returncode or not ended or set(by_round) != set(range(1, rounds + 1)):
+                    raise RuntimeError(f"{label} did not finish cleanly; inspect {batch}/{label}/stdout.log")
+                (directory / "summary.json").write_text(json.dumps({
+                    "condition": name, "seed": seed, "rounds": rounds,
+                    "successes": sum(1 for r in by_round.values() if r.get("success")),
+                    "by_round": {str(k): by_round[k] for k in sorted(by_round)},
+                    "totals": totals,
+                }, indent=2))
+                status["state"] = "complete"
+            except BaseException:
+                status["state"] = "failed"
+                raise
+            finally:
+                status_path.write_text(json.dumps(status, indent=2))
+                results.commit()
+            print(f"Completed {label}; logs in {batch}/{label}", flush=True)
     return batch
 
 
+def code_version() -> str:
+    """Record which commit produced a batch, since three people run separately."""
+    import subprocess
+
+    try:
+        revision = subprocess.run(["git", "rev-parse", "HEAD"], cwd=ROOT,
+                                  capture_output=True, text=True, check=True).stdout.strip()
+        dirty = subprocess.run(["git", "status", "--porcelain"], cwd=ROOT,
+                               capture_output=True, text=True, check=True).stdout.strip()
+        return revision + ("-dirty" if dirty else "")
+    except (OSError, subprocess.CalledProcessError):
+        return "unknown"
+
+
 @app.local_entrypoint()
-def main(condition: str = "all", seed: int = 42, rounds: int = 15, smoke_only: bool = False, judge_only: bool = False, judge_samples: int = 40, judge_model: str = ""):
-    """Run with modal run --detach modal_app.py --condition all --seed 42."""
+def main(condition: str = "all", seeds: str = "42,43", rounds: int = 15, owner: str = "", smoke_only: bool = False, judge_only: bool = False, judge_samples: int = 40, judge_model: str = ""):
+    """Run with modal run --detach modal_app.py --condition tight_on --seeds 42,43 --owner siyani."""
     from baselines import config
 
+    chosen = [int(value) for value in seeds.split(",") if value.strip()]
+    if not judge_only and not smoke_only:
+        if not owner:
+            raise RuntimeError("Pass --owner <name> so pooled batches stay attributable")
+        if len(set(chosen)) != len(chosen):
+            raise RuntimeError("Seeds must be distinct; repeating one re-runs the same cases")
     for name in CONDITIONS if condition == "all" else [condition]:
-        config(name, seed, rounds)
+        for seed in chosen:
+            config(name, seed, rounds)
     if judge_only:
         report = judge_check.remote(judge_samples, judge_model)
         import json
@@ -289,4 +363,5 @@ def main(condition: str = "all", seed: int = 42, rounds: int = 15, smoke_only: b
     if smoke_only:
         smoke.remote(base_url)
     else:
-        print("Saved batch:", run_baselines.remote(base_url, condition, seed, rounds))
+        print("Saved batch:", run_baselines.remote(
+            base_url, condition, chosen, rounds, owner, code_version()))

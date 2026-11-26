@@ -10,9 +10,12 @@ No preparation, scratchpads, swaps, or Experiment 2 interventions are included.
 | `tight_off` | 150 | off |
 | `tight_on` | 150 | on |
 
-Each invocation defaults to one seed and 15 rounds per condition. `all` runs the
-three sequentially with fresh histories, matched environment seeds, and separate
-outputs. This is not the full 12-seed study.
+Each invocation defaults to seeds 42 and 43 and 15 rounds, running every
+condition/seed pair sequentially with fresh histories and separate outputs. The
+paper runs 4 seeds per condition for open-weight models; two is our scaled-down
+version, so every condition must use the same pair to stay comparable. One owner
+runs each condition in their own Modal workspace, so `--owner` is required and is
+recorded in the batch name and manifest.
 
 ## One-time setup
 
@@ -48,7 +51,7 @@ to `glossogen-baseline-auth` for authenticated download limits. The runner gets
 the same bearer secret automatically; no local `.env` or manual endpoint wiring.
 
 SaveVeyru needs an action judge independently of the two Qwen agents. This setup
-uses **DeepSeek-V4.1-Flash-1017 on Sail** via GlossoGen's `openai` (Responses)
+uses **DeepSeek-V4-Pro-0813 on Sail** via GlossoGen's `openai` (Responses)
 provider and Sail's base URL. No OpenAI or Anthropic account is required. The
 Secret field is called `OPENAI_API_KEY` solely for API compatibility. Judge
 tokens consume Sail credits; Qwen GPU inference consumes Modal credits.
@@ -79,23 +82,20 @@ The first endpoint request downloads/loads the pinned model and can take many
 minutes. Smoke checks authenticated model identity and structured tool arguments.
 It does not establish task competence or validate all experimental assumptions.
 
-Start with one round in each condition:
+Start with one round, both seeds, to confirm wiring and layout:
 
 ```sh
-uv run --no-project modal run --detach modal_app.py --condition all --seed 9001 --rounds 1
+uv run --no-project modal run --detach modal_app.py --condition tight_on --seeds 42,43 --rounds 1 --owner siyani
 ```
 
-Inspect logs and results before proceeding to all three full baselines:
+Inspect logs and results, then run the full baseline you own:
 
 ```sh
-uv run --no-project modal run --detach modal_app.py --condition all --seed 42 --rounds 15
+uv run --no-project modal run --detach modal_app.py --condition tight_on --seeds 42,43 --rounds 15 --owner siyani
 ```
 
-Or run one condition:
-
-```sh
-uv run --no-project modal run --detach modal_app.py --condition tight_off --seed 42
-```
+Condition owners: `generous_on` Sanvi, `tight_off` Vedika, `tight_on` Siyani.
+Pass `--condition all` only to run all three in one workspace.
 
 Always redeploy after changing source/settings, and never redeploy mid-run.
 Submit one batch at a time. The CPU runner permits one active container and queues
@@ -109,9 +109,23 @@ python download_results.py <BATCH_ID>
 uv run --no-project modal app stop glossogen-baselines
 ```
 
-The runner prints a unique batch ID. Every batch has a manifest of settings and
-pins; each condition has `config.json`, `status.json`, `stdout.log`, and original
-GlossoGen `runs/veyru/<timestamp>/` files. Partial files are committed every 30
+The runner prints a batch ID of the form
+`<utc>-<owner>-<condition>-r<rounds>-<short-uuid>`, so pooled batches are readable
+and re-runs never collide. Layout:
+
+```
+results/20261126T0020Z-siyani-tight_on-r15-a1b2c3d4/
+  manifest.json              settings, pins, owner, code_version, seeds
+  tight_on/seed42/           config.json status.json summary.json stdout.log runs/
+  tight_on/seed43/           same, independent run
+```
+
+`manifest.json` records `code_version` (the repo commit, suffixed `-dirty` if the
+tree was modified) so results stay attributable to the code that produced them.
+`summary.json` holds per-round `success`, `reason`, `round_ended` `trigger`, link
+characters used, and peak input tokens, plus batch totals for tokens, thinking
+characters, and link/postmortem characters. Results are committed to git, so pull
+before running and push afterwards. Partial files are committed every 30
 seconds and again at completion/failure. Abrupt termination may lose the last
 commit interval. A clean CLI exit must include `simulation_ended` to be marked
 complete. Inspect all round outcomes and inference/judge errors before accepting
@@ -135,17 +149,23 @@ seconds once inference was ready; the complete simulation took about 50 seconds.
 The separate cold start took several minutes. The GPU deployment was stopped
 after the test. Redeploy before the next run.
 
-This verifies the integration, not judge quality or the two tight-budget
-conditions. On a six-example diagnostic, the Sail Flash judge matched 4/6 gold
-labels and Pro matched 5/6. Neither passed the provisional accuracy gate. The
-original Haiku judge requires separate Anthropic access and is preferable for
-matching upstream. No full baseline experiment has been collected. GlossoGen's
-zero-dollar cost display does not account for Modal or this Sail model.
+That run predates the seeds/owner/timeout changes and used the Flash judge, so it
+verifies integration only — not judge quality, not the current settings, and not
+the two tight-budget conditions. On a six-example diagnostic, Flash matched 4/6
+gold labels and Pro matched 5/6; neither passed the provisional gate, and Pro's
+single error was a false positive, the direction that inflates success rates. We
+now use Pro everywhere, for both gameplay and validation, because measuring one
+model's accuracy while grading games with another is not interpretable. Validate
+on the full released label set before making any claim about success rates. The
+paper's Haiku 4.5 judge scored 95.7% on a balanced 500-example set but needs
+Anthropic access we do not have. No full baseline experiment has been collected.
+GlossoGen's zero-dollar cost display does not account for Modal or this Sail model.
 
 ## Fixed settings and pilot choices
 
-`study_settings.py` pins GlossoGen, model revision, vLLM, BF16, H100:2, and 262,144
-context tokens. `baselines.py` defines all three configurations. Linux runner
+`study_settings.py` pins GlossoGen, model revision, vLLM, BF16, H100:2, 262,144
+context tokens, the judge model, and `preserve_thinking`. `baselines.py` defines
+all three configurations, including each one's wall-clock limits. Linux runner
 dependencies are pinned in `runner-requirements.txt`.
 
 Reasoning effort, thinking mode, and sampling are left at upstream/model defaults.
@@ -154,13 +174,20 @@ enabled with effort `xhigh`; leaving it unset does not select a lower effort.
 The overall output cap is GlossoGen's default 16,384 tokens, including reasoning.
 Check truncations in pilots. All settings are identical across conditions.
 
-`preserve_thinking=false` follows upstream's deployment: older reasoning is not
-retained across user turns; ordinary role histories remain. Compaction is off.
-No extra private planning phase or reasoning intervention is added.
+`preserve_thinking=true` keeps older reasoning in history across user turns. The
+paper does **not** specify this setting either way, and it is not inherited from
+upstream's experiments — upstream's vLLM serving example happens to disable it.
+We enable it so the baselines share one history policy with the planned pre-game
+and per-round-reflection ablations, which depend on reasoning persisting. Do not
+describe this as matching the paper. Compaction is off, so watch context growth:
+one smoke-test round alone peaked at 94,387 input tokens against a 262,144 limit.
 
-Gameplay wall-clock limit is upstream's 300 seconds; postmortem limit is 300 seconds, separate
-from the simulated character allowance. Inspect timeout rates and context usage
-in pilots. MTP speculation follows upstream's example (three draft tokens).
+Wall-clock limits track upstream's shipped presets rather than one global value:
+`generous_on` gets 600 seconds per round and 240 for postmortem (upstream's
+`knobs_baseline_budget_2000.json`), while both tight conditions get 300/300
+(`knobs_default.json`). A 2,000-character budget takes far longer to spend than
+150, so a uniform 300-second cap would end generous rounds by wall clock instead
+of by communication budget. Inspect `trigger` values and context usage in pilots. MTP speculation follows upstream's example (three draft tokens).
 
 Print a resolved config without Modal, credentials, or inference:
 
