@@ -221,7 +221,7 @@ TIER1_METRICS = ",".join([
 
 @app.function(
     image=metrics_image, secrets=[judge_auth], volumes={"/results": results},
-    cpu=4, memory=16384, timeout=43200, max_containers=1,
+    cpu=4, memory=16384, timeout=43200, max_containers=6,
 )
 def evaluate_runs(targets: list[str], metrics: str = TIER1_METRICS,
                   judge_model: str = "", list_only: bool = False):
@@ -455,8 +455,16 @@ def main(condition: str = "all", seeds: str = "42,43", rounds: int = 15, owner: 
         return
     if evaluate:
         targets = [t.strip() for t in evaluate.split(",") if t.strip()]
-        print(json.dumps(evaluate_runs.remote(
-            targets, metrics or TIER1_METRICS, judge_model), indent=2))
+        chosen_metrics = metrics or TIER1_METRICS
+        # One container per run: the judged metrics send a whole transcript per
+        # call, so scoring sequentially is far slower than it needs to be.
+        merged: dict[str, str] = {}
+        for outcome in evaluate_runs.map(
+            [[t] for t in targets],
+            kwargs={"metrics": chosen_metrics, "judge_model": judge_model},
+        ):
+            merged.update(outcome)
+        print(json.dumps(merged, indent=2))
         return
     chosen = [int(value) for value in seeds.split(",") if value.strip()]
     if not judge_only and not smoke_only:
