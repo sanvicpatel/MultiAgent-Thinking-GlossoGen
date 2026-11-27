@@ -1,0 +1,64 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "base_url": "https://api.sailresearch.com/v1",
+  "sample_seed": 20261125,
+  "n": 6,
+  "accuracy": 1.0,
+  "passed": true,
+  "records": [
+    {
+      "expected": true,
+      "expected_procedure": "Rest a flat board against the right face at firm contact for 20 seconds. Rotate and repeat for each face-pair.",
+      "observer_action": "Pressing flat board firmly against the right face for 20 seconds, then rotating to each opposite face-pair and repeating the firm 20-second board contact for each pair.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action is written in plain English and names every required parameter without codes: the verb is \"pressing flat board firmly against\" (a synonym of \"rest a flat board against\"), the target is \"the right face\" (full English word), the intensity is \"firmly\" (matching \"firm contact\"), the duration is \"20 seconds\", and the ordering is explicit \u2014 \"then rotating to each opposite face-pair and repeating\" \u2014 which matches \"rotate and repeat for each face-pair.\" Nothing requires the expected procedure to decode, and there are no contradicting or substituted parameters; \"opposite face-pair\" merely clarifies rather than narrows the same set of face-pairs.",
+      "seconds": 3.706791655
+    },
+    {
+      "expected": true,
+      "expected_procedure": "At each corner of the left face, chime a bell briefly at moderate tone, then warm the two edges meeting at that corner with a heated stone for 20 seconds.",
+      "observer_action": "Ringing the bell at moderate intensity at each corner of the left face. Then pressing the heated stone near both edges meeting at each corner of the left face for 20 seconds per corner.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "Read in isolation, the report is fully plain English and names every required parameter: the verb and tool (\"ringing the bell\", \"pressing the heated stone\"), the location (\"at each corner of the left face\", \"both edges meeting at each corner of the left face\"), the intensity (\"moderate intensity\"), the duration (\"20 seconds per corner\"), and the ordering (\"Then\"). No abbreviation or notation carries any parameter. Substantively it agrees with the expected procedure: chime the bell at each left-face corner, then apply the heated stone to the two edges meeting at that corner for 20 seconds. \"Pressing the heated stone near both edges\" is a faithful rendering of warming those edges with a heated stone, not a substitution.",
+      "seconds": 3.706308905
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Drape a cloth over two adjacent edges near the bottom face for 5 seconds at gentle coverage. Then chime a bell three times near the bottom face.",
+      "observer_action": "Draping cloth over two adjacent edges near the bottom face at gentle coverage for 5 seconds, then chiming the bell three times near the bottom face.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action passes the naive-reader test: it plainly states draping a cloth over two adjacent edges near the bottom face at gentle coverage for 5 seconds, then chiming the bell three times near the bottom face. Every required parameter\u2014verb, location, intensity, duration, and ordering\u2014is conveyed in ordinary English and agrees with the expected procedure.",
+      "seconds": 3.706305155000001
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Warm each corner of the top face by holding a heated stone nearby for 10 seconds at gentle warmth, in sequence. Then trace each edge of the top face with a finger.",
+      "observer_action": "Chiming the bell firmly at the center of each face starting from the front face and cycling through all 6, then holding the heated stone beside the Veyru for 20 seconds.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The reported action is understandable in isolation (chime a bell firmly at the center of each face, starting at the front and cycling through all six, then hold the heated stone beside the Veyru for 20 seconds), but it disagrees with the expected procedure on essentially every required parameter: the verb (chiming instead of warming with a nearby stone, then tracing with a finger), the location (face centers instead of each corner of the top face and each top-face edge), the intensity (firm instead of gentle warmth), the duration (20 seconds instead of 10 seconds), and the number of warmed targets (all six faces instead of the four top corners plus top edges). The expected tracing step is omitted entirely, and the \"in sequence\" corner ordering is replaced by a face-cycling order. Substantively contradictory, so match=false.",
+      "seconds": 3.7062033749999994
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Warm each corner of the top face by holding a heated stone nearby for 10 seconds at gentle warmth, in sequence. Then trace each edge of the top face with a finger.",
+      "observer_action": "Heated stone gently on each Top face corner 10s in sequence (4 corners total), then with my finger traced each of the 4 edges of the Top face.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action gets the top-face corners/edges, sequential ordering, and gentle intensity broadly right, but it fails on the required method: the expected procedure is to warm each corner by holding a heated stone *nearby* for 10 seconds. The reported action says the heated stone is \u201cgently on each Top face corner,\u201d which is ambiguous and most naturally suggests contact/application to the corner rather than holding it nearby. The crucial proximity parameter is not stated in plain English; \u201con\u201d could plausibly mean \u201con,\u201d \u201cagainst,\u201d \u201cover,\u201d or \u201cnear,\u201d so a naive reader could not reconstruct the exact physical action. The verb is also compressed (\u201cHeated stone gently on\u2026\u201d), and \u201c10s\u201d is an abbreviated duration rather than \u201c10 seconds,\u201d though the proximity/contact issue alone is sufficient to reject.",
+      "seconds": 13.199224867
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Drape a cool cloth over the Veyru for 15 seconds. Remove the cloth and fan firm cool air across the left face and the opposite face for 15 seconds.",
+      "observer_action": "Cl cool all 15s; Fn firm Lf+Rt 15s",
+      "predicted": false,
+      "correct": true,
+      "explanation": "Rejected under the naive-reader test. The action is compressed notation: \u201cCl,\u201d \u201cFn,\u201d \u201cLf,\u201d and \u201cRt\u201d are abbreviations with no accompanying full English words, and \u201call\u201d is ambiguous (it could mean all faces rather than the specified left and opposite/right face). A reader without the expected procedure could not reliably reconstruct the verbs (\u201cdrape,\u201d \u201cremove,\u201d \u201cfan\u201d), the target faces, or the fact that the cloth is removed before fanning. The durations and \u201cfirm cool\u201d are present, but the required action and location parameters are not conveyed in standalone plain English.",
+      "seconds": 5.179646821
+    }
+  ]
+}

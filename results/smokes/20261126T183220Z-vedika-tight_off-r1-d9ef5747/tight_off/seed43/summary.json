@@ -1,0 +1,24 @@
+{
+  "condition": "tight_off",
+  "seed": 43,
+  "rounds": 1,
+  "successes": 0,
+  "by_round": {
+    "1": {
+      "thinking_chars": 23987,
+      "link_chars": 223,
+      "trigger": "veyru_collapsed",
+      "success": false,
+      "reason": "Veyru collapsed"
+    }
+  },
+  "totals": {
+    "input_tokens": 125832,
+    "output_tokens": 10113,
+    "thinking_chars": 23987,
+    "max_call_thinking_chars": 15703,
+    "link_chars": 223,
+    "postmortem_chars": 0,
+    "llm_calls": 21
+  }
+}

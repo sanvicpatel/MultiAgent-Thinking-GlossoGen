@@ -1,0 +1,32 @@
+{
+  "condition": "tight_off",
+  "seed": 42,
+  "rounds": 2,
+  "successes": 0,
+  "by_round": {
+    "1": {
+      "thinking_chars": 10706,
+      "link_chars": 224,
+      "trigger": "veyru_collapsed",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "2": {
+      "thinking_chars": 111736,
+      "link_chars": 156,
+      "trigger": "veyru_collapsed",
+      "success": false,
+      "reason": "Veyru collapsed"
+    }
+  },
+  "totals": {
+    "input_tokens": 492870,
+    "output_tokens": 38861,
+    "thinking_chars": 122442,
+    "max_call_thinking_chars": 31721,
+    "link_chars": 380,
+    "postmortem_chars": 0,
+    "llm_calls": 46
+  },
+  "invalid_private_handoffs": 0
+}

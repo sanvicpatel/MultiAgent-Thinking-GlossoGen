@@ -1,0 +1,25 @@
+{
+  "condition": "tight_off",
+  "seed": 42,
+  "rounds": 1,
+  "successes": 0,
+  "by_round": {
+    "1": {
+      "thinking_chars": 101103,
+      "link_chars": 150,
+      "trigger": "all_agents_idle",
+      "success": false,
+      "reason": "Veyru collapsed"
+    }
+  },
+  "totals": {
+    "input_tokens": 288174,
+    "output_tokens": 30375,
+    "thinking_chars": 101103,
+    "max_call_thinking_chars": 27559,
+    "link_chars": 150,
+    "postmortem_chars": 0,
+    "llm_calls": 34
+  },
+  "invalid_private_handoffs": 0
+}

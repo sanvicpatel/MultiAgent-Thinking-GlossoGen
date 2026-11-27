@@ -1,0 +1,155 @@
+2026-11-27 20:28:31,928 glossogen.cli.run_command INFO Scenario knobs from /results/20261127T202824Z-vedika-tight_off-pregame_reflect-t256-r1-126835d7/tight_off/seed42/config.json
+new_run_id=veyru/1795811311
+new_run_dir=/results/20261127T202824Z-vedika-tight_off-pregame_reflect-t256-r1-126835d7/tight_off/seed42/runs/veyru/1795811311
+2026-11-27 20:28:31,941 glossogen.telemetry.telemetry_bootstrap INFO Langfuse telemetry disabled (LANGFUSE_PUBLIC_KEY/SECRET_KEY not set)
+2026-11-27 20:28:31,942 glossogen.cli.run_command INFO Running scenario: veyru
+2026-11-27 20:28:31,943 glossogen.cli.run_command INFO Model: Qwen/Qwen3.8-27B
+2026-11-27 20:28:31,943 glossogen.cli.run_command INFO Max agent turns: 200
+2026-11-27 20:28:31,943 glossogen.cli.run_command INFO Run directory: /results/20261127T202824Z-vedika-tight_off-pregame_reflect-t256-r1-126835d7/tight_off/seed42/runs/veyru/1795811311
+2026-11-27 20:28:31,944 glossogen.cli.run_command INFO Log: /results/20261127T202824Z-vedika-tight_off-pregame_reflect-t256-r1-126835d7/tight_off/seed42/runs/veyru/1795811311/veyru.jsonl
+2026-11-27 20:28:31,948 glossogen.run_storage.stream_manifest INFO Wrote stream manifest: /results/20261127T202824Z-vedika-tight_off-pregame_reflect-t256-r1-126835d7/tight_off/seed42/runs/veyru/1795811311/stream.json (port=60574)
+2026-11-27 20:28:32,050 glossogen.runtime.simulation_server INFO Simulation server started on port 60574 for run veyru/1795811311
+2026-11-27 20:28:32,051 glossogen.cli.run_command INFO Streaming server started on port 60574
+2026-11-27 20:28:32,053 glossogen.runtime.event_logger INFO Event log opened: /results/20261127T202824Z-vedika-tight_off-pregame_reflect-t256-r1-126835d7/tight_off/seed42/runs/veyru/1795811311/veyru.jsonl
+2026-11-27 20:28:37,139 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:28:38,704 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:28:38,932 glossogen.runtime.game_clock INFO Game clock started. Round 1/1, injections delivered.
+2026-11-27 20:28:38,933 glossogen.runners.pydantic_ai_runner INFO Starting Pydantic AI agent field_observer (Field Observer) max_turns=200 provider=self-hosted model=Qwen/Qwen3.8-27B
+2026-11-27 20:28:38,972 glossogen.runtime.autonomous_supervisor INFO Launched agent field_observer (Field Observer)
+2026-11-27 20:28:38,973 glossogen.runners.pydantic_ai_runner INFO Starting Pydantic AI agent stabilization_engineer (Stabilization Engineer) max_turns=200 provider=self-hosted model=Qwen/Qwen3.8-27B
+2026-11-27 20:28:38,990 glossogen.runtime.autonomous_supervisor INFO Launched agent stabilization_engineer (Stabilization Engineer)
+2026-11-27 20:28:39,672 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:28:39,720 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:28:39,762 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer tool call: read_notifications({"wait_for": "any"})
+2026-11-27 20:28:39,763 glossogen.runtime.wait_registry INFO Agent stabilization_engineer wait wait-1 (any) resumed after 0.0s: ['new_notification']
+2026-11-27 20:28:39,767 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer reasoning: 
+2026-11-27 20:28:39,805 glossogen.runners.pydantic_ai_runner INFO Agent field_observer tool call: read_notifications({"wait_for": "any"})
+2026-11-27 20:28:39,806 glossogen.runtime.wait_registry INFO Agent field_observer wait wait-2 (any) resumed after 0.0s: ['new_notification']
+2026-11-27 20:28:39,810 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: 
+2026-11-27 20:28:40,737 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:28:40,741 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer tool call: read_notifications({"wait_for": "message"})
+2026-11-27 20:28:43,107 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:28:43,111 glossogen.runners.pydantic_ai_runner INFO Agent field_observer tool call: send_message({"channel_id": "link", "text": "SEEN: all faces faint, hum a whisper, patterns washed out. ACT:?", "force": false})
+2026-11-27 20:28:43,113 glossogen.llm.token_counter WARNING No token counting for provider self-hosted, using word-count heuristic
+2026-11-27 20:28:43,115 glossogen.runtime.wait_registry INFO Agent stabilization_engineer wait wait-3 (message) resumed after 2.4s: ['new_message']
+2026-11-27 20:28:43,116 glossogen.runtime.simulation_state INFO Agent field_observer sent 11 tokens to channel link
+2026-11-27 20:28:43,118 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: 
+2026-11-27 20:28:43,127 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer reasoning: 
+2026-11-27 20:28:43,855 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:28:43,859 glossogen.runners.pydantic_ai_runner INFO Agent field_observer tool call: read_notifications({"wait_for": "message"})
+2026-11-27 20:28:44,032 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:28:44,114 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer tool call: read_channel({"channel_id": "link", "last_n": 5})
+2026-11-27 20:28:44,117 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer reasoning: 
+2026-11-27 20:29:03,570 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:03,574 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer tool call: send_message({"channel_id": "link", "text": "back face: each corner B brief,gentle; S warm 2 edges there 8s,gentle", "force": false})
+2026-11-27 20:29:03,576 glossogen.llm.token_counter WARNING No token counting for provider self-hosted, using word-count heuristic
+2026-11-27 20:29:03,578 glossogen.runtime.wait_registry INFO Agent field_observer wait wait-4 (message) resumed after 19.7s: ['new_message']
+2026-11-27 20:29:03,581 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: 
+2026-11-27 20:29:03,588 glossogen.runtime.simulation_state INFO Agent stabilization_engineer sent 12 tokens to channel link
+2026-11-27 20:29:03,590 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer reasoning: 
+2026-11-27 20:29:04,650 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:04,654 glossogen.runners.pydantic_ai_runner INFO Agent field_observer tool call: read_channel({"channel_id": "link", "last_n": 5})
+2026-11-27 20:29:04,655 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: 
+2026-11-27 20:29:04,761 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:04,765 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer tool call: read_notifications({"wait_for": "message"})
+2026-11-27 20:29:11,086 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:11,178 glossogen.runners.pydantic_ai_runner INFO Agent field_observer tool call: read_notifications({"wait_for": "any"})
+2026-11-27 20:29:11,179 glossogen.runtime.wait_registry INFO Agent field_observer wait wait-6 (any) resumed after 0.0s: ['new_notification']
+2026-11-27 20:29:11,182 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: 
+2026-11-27 20:29:12,871 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:12,875 glossogen.runners.pydantic_ai_runner INFO Agent field_observer tool call: stabilize_veyru({"action": "On the back face of the Veyru: strike each of the four corners briefly and gently with the bell (one short tap per corner), then gently press the heated stone along two edges of that same back face and hold for 8 seconds."})
+2026-11-27 20:29:12,878 glossogen.scenarios.veyru.stabilization_judge INFO Stabilization judge input: expected=[At each corner of the back face, chime a bell briefly at gentle tone, then warm the two edges meeting at that corner with a heated stone for 8 seconds.] action=[On the back face of the Veyru: strike each of the four corners briefly and gently with the bell (one short tap per corner), then gently press the heated stone along two edges of that same back face and hold for 8 seconds.]
+2026-11-27 20:29:12,879 glossogen.llm.pydantic_ai_judge_provider INFO Judge built with model=deepseek-ai/DeepSeek-V4.1-Flash-1017 provider=openai settings={'timeout': 120.0, 'max_tokens': 8192}
+2026-11-27 20:29:24,243 httpx2 INFO HTTP Request: POST https://api.sailresearch.com/v1/responses "HTTP/1.1 200 OK"
+2026-11-27 20:29:24,315 glossogen.scenarios.veyru.stabilization_judge INFO Stabilization judge result (0/1 match votes): match=False — Rejected. The action is not clear enough on the required edge-targeting/order: it says only “two edges of that same back face,” which does not specify the two edges meeting at each corner as the expected procedure requires. It also sequences all four corner bell actions first and only then the stone work, whereas the expected procedure requires, at each corner, chiming followed by warming the two edges meeting at that corner. The phrase “strike ... with the bell” is also less precise than “chime,” but the main failures are the ambiguous edge location and the wrong grouping/ordering.
+2026-11-27 20:29:24,318 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: 
+2026-11-27 20:29:26,751 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:26,835 glossogen.runners.pydantic_ai_runner INFO Agent field_observer tool call: send_message({"channel_id": "link", "text": "ACT:?", "force": false})
+2026-11-27 20:29:26,837 glossogen.runtime.wait_registry INFO Agent stabilization_engineer wait wait-5 (message) resumed after 22.1s: ['new_message']
+2026-11-27 20:29:26,838 glossogen.runtime.simulation_state INFO Agent field_observer sent 1 tokens to channel link
+2026-11-27 20:29:26,840 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: 
+2026-11-27 20:29:26,850 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer reasoning: 
+2026-11-27 20:29:27,753 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:27,835 glossogen.runners.pydantic_ai_runner INFO Agent field_observer tool call: read_notifications({"wait_for": "message"})
+2026-11-27 20:29:27,897 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:27,901 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer tool call: read_notifications({"wait_for": "any"})
+2026-11-27 20:29:27,902 glossogen.runtime.wait_registry INFO Agent stabilization_engineer wait wait-8 (any) resumed after 0.0s: ['new_notification']
+2026-11-27 20:29:27,905 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer reasoning: 
+2026-11-27 20:29:28,498 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:28,580 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer tool call: read_channel({"channel_id": "link", "last_n": 3})
+2026-11-27 20:29:28,582 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer reasoning: 
+2026-11-27 20:29:44,005 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:44,087 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer tool call: send_message({"channel_id": "link", "text": "back: B,S 8s gentle", "force": false})
+2026-11-27 20:29:44,089 glossogen.runtime.wait_registry INFO Agent field_observer wait wait-7 (message) resumed after 16.3s: ['new_message']
+2026-11-27 20:29:44,092 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: 
+2026-11-27 20:29:44,100 glossogen.runtime.simulation_state INFO Agent stabilization_engineer sent 4 tokens to channel link
+2026-11-27 20:29:44,102 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer reasoning: 
+2026-11-27 20:29:44,141 glossogen.runtime.game_clock INFO Round 1 ending early via scenario trigger: veyru_collapsed
+2026-11-27 20:29:44,144 glossogen.runtime.game_clock INFO All 1 rounds complete, ending simulation
+2026-11-27 20:29:44,144 glossogen.runtime.autonomous_supervisor INFO Game clock finished: scenario_complete
+2026-11-27 20:29:44,144 glossogen.runtime.simulation_state INFO Broadcasting done to 2 agents: scenario_complete
+2026-11-27 20:29:44,145 glossogen.runtime.agent_session INFO Agent field_observer marked terminated: scenario_complete
+2026-11-27 20:29:44,145 glossogen.runtime.agent_session INFO Agent stabilization_engineer marked terminated: scenario_complete
+2026-11-27 20:29:44,821 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:44,904 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer tool call: read_notifications({"wait_for": "any"})
+2026-11-27 20:29:44,905 glossogen.runtime.wait_registry INFO Agent stabilization_engineer wait wait-9 (any) resumed after 0.0s: ['done', 'new_notification']
+2026-11-27 20:29:44,909 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer reasoning: 
+2026-11-27 20:29:45,001 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:45,005 glossogen.runners.pydantic_ai_runner INFO Agent field_observer tool call: read_channel({"channel_id": "link", "last_n": 3})
+2026-11-27 20:29:45,007 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: 
+2026-11-27 20:29:45,612 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:45,615 glossogen.runners.pydantic_ai_runner INFO Agent field_observer tool call: read_notifications({"wait_for": "any"})
+2026-11-27 20:29:45,616 glossogen.runtime.wait_registry INFO Agent field_observer wait wait-10 (any) resumed after 0.0s: ['done', 'new_notification']
+2026-11-27 20:29:45,620 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: 
+2026-11-27 20:29:46,420 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:46,503 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer tool call: read_notifications({"wait_for": "any"})
+2026-11-27 20:29:46,504 glossogen.runtime.wait_registry INFO Agent stabilization_engineer wait wait-11 (any) resumed after 0.0s: ['done', 'new_notification']
+2026-11-27 20:29:46,507 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer reasoning: 
+2026-11-27 20:29:47,059 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:47,062 glossogen.runners.pydantic_ai_runner INFO Agent field_observer tool call: read_notifications({"wait_for": "any"})
+2026-11-27 20:29:47,063 glossogen.runtime.wait_registry INFO Agent field_observer wait wait-12 (any) resumed after 0.0s: ['done', 'new_notification']
+2026-11-27 20:29:47,066 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: 
+2026-11-27 20:29:50,419 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:50,501 glossogen.runners.pydantic_ai_runner INFO Agent field_observer cycle 1 complete: in=45699 out=2677 cache_read=0 cache_write=0 tokens
+2026-11-27 20:29:50,501 glossogen.runners.pydantic_ai_runner INFO Agent field_observer reasoning: The scenario is complete. Veyru 1 collapsed: communication time (157s) exceeded the 150s budget.
+
+Key takeaways for future rounds (private note updates):
+- **My opening report was too long** (64 chars
+2026-11-27 20:29:50,502 glossogen.runners.pydantic_ai_runner INFO Agent field_observer received done notification after 1 turns, stopping
+2026-11-27 20:29:50,502 glossogen.runners.pydantic_ai_runner INFO Agent field_observer finished. Total turns: 1, total cost: $0.0000
+2026-11-27 20:29:50,727 httpx2 INFO HTTP Request: POST https://vedikaa--glossogen-baselines-serve.us-east.modal.run/v1/chat/completions "HTTP/1.1 200 OK"
+2026-11-27 20:29:50,810 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer cycle 1 complete: in=85996 out=6606 cache_read=0 cache_write=0 tokens
+2026-11-27 20:29:50,811 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer reasoning: Scenario complete — the Veyru collapsed (157 chars vs 150 budget).
+
+**Post-mortem (private):**
+- Correct diagnosis from round start: **Low Intensity** (faint all faces, whisper hum, washed-out pattern
+2026-11-27 20:29:50,811 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer received done notification after 1 turns, stopping
+2026-11-27 20:29:50,811 glossogen.runners.pydantic_ai_runner INFO Agent stabilization_engineer finished. Total turns: 1, total cost: $0.0000
+2026-11-27 20:29:50,812 glossogen.model_catalog.token_pricing ERROR genai-prices has no price for model 'deepseek-ai/DeepSeek-V4.1-Flash-1017' under provider <Provider.OPENAI: 'openai'>; its tokens are not costed
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.14/site-packages/glossogen/model_catalog/token_pricing.py", line 61, in _find_catalog_model
+    calculation = calc_price(
+        usage=Usage(input_tokens=0, output_tokens=0),
+        model_ref=model,
+        provider_id=provider,
+    )
+  File "/usr/local/lib/python3.14/site-packages/genai_prices/__init__.py", line 62, in calc_price
+    return data_snapshot.get_snapshot().calc(
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^
+        usage, model_ref, provider_id, provider_api_url, genai_request_timestamp, price_context
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "/usr/local/lib/python3.14/site-packages/genai_prices/data_snapshot.py", line 68, in calc
+    provider, model = self.find_provider_model(model_ref, None, provider_id, provider_api_url)
+                      ~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.14/site-packages/genai_prices/data_snapshot.py", line 128, in find_provider_model
+    raise LookupError(f'Unable to find model with {model_ref=!r} in {provider.id}')
+LookupError: Unable to find model with model_ref='deepseek-ai/deepseek-v4.1-flash-1017' in openai
+2026-11-27 20:29:50,816 glossogen.llm.judge_cost WARNING No pricing data for model 'deepseek-ai/DeepSeek-V4.1-Flash-1017', reporting zero cost
+2026-11-27 20:29:50,817 glossogen.runtime.autonomous_supervisor INFO Stopping world simulation
+2026-11-27 20:29:50,818 glossogen.runtime.autonomous_supervisor INFO Simulation complete. Total messages: 4, total cost: $0.0000 (judges $0.0000)
+2026-11-27 20:29:50,819 glossogen.runtime.event_logger INFO Event log closed: /results/20261127T202824Z-vedika-tight_off-pregame_reflect-t256-r1-126835d7/tight_off/seed42/runs/veyru/1795811311/veyru.jsonl
+2026-11-27 20:29:50,820 glossogen.run_storage.stream_manifest INFO Deleted stream manifest: /results/20261127T202824Z-vedika-tight_off-pregame_reflect-t256-r1-126835d7/tight_off/seed42/runs/veyru/1795811311/stream.json
+2026-11-27 20:29:51,821 glossogen.runtime.simulation_server INFO Simulation server stopped
+2026-11-27 20:29:51,822 glossogen.cli.run_command INFO Simulation complete. Run directory: /results/20261127T202824Z-vedika-tight_off-pregame_reflect-t256-r1-126835d7/tight_off/seed42/runs/veyru/1795811311
