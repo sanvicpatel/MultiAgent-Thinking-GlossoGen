@@ -89,7 +89,7 @@ the other arms. Run one batch at a time.
 
 ```sh
 uv run --no-project --with-requirements requirements.txt modal run --env main --detach \
-  modal_app.py --condition tight_off --seeds 42,43, 44, 45 --rounds 15 --owner vedika \
+  modal_app.py --condition tight_off --seeds 42,43,44,45 --rounds 15 --owner vedika \
   --private-phases pregame --thinking-tokens 256
 ```
 
