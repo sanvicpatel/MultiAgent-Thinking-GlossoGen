@@ -1,5 +1,7 @@
 """Qwen inference and persistent GlossoGen baseline jobs on Modal."""
 
+import json
+
 import modal
 
 from baselines import CONDITIONS, ROOT, SETTINGS
@@ -17,7 +19,7 @@ inference_image = (
     .pip_install(f"vllm=={SETTINGS['vllm_version']}")
     .add_local_python_source("baselines", "study_settings")
 )
-runner_image = (
+runner_base = (
     modal.Image.debian_slim(python_version="3.14")
     .apt_install("git", "libpango-1.0-0", "libpangoft2-1.0-0", "libpangocairo-1.0-0")
     .pip_install_from_requirements(ROOT / "runner-requirements.txt")
@@ -25,9 +27,25 @@ runner_image = (
         "glossogen @ git+https://github.com/agencyenterprise/GlossoGen.git@"
         + SETTINGS["glossogen_commit"], extra_options="--no-deps"
     )
+)
+runner_image = (
+    runner_base
     .add_local_file(ROOT / "study_settings.py", "/study/study_settings.py")
     .add_local_file(ROOT / "baselines.py", "/study/baselines.py")
     .add_local_file(ROOT / "pyproject.toml", "/study/pyproject.toml")
+    .add_local_python_source("baselines", "study_settings")
+)
+
+
+# Evaluation only. perplexity needs torch+minicons and the n-gram metrics need
+# a corpus loader; the CPU-only torch wheel keeps this off the gameplay image.
+metrics_image = (
+    runner_base
+    .pip_install("torch", extra_options="--index-url https://download.pytorch.org/whl/cpu")
+    # datasets<3: the pinned GlossoGen builds its English trigram with
+    # load_dataset("wikitext", ...), which needs the loading-script path that
+    # datasets 3.x removed.
+    .pip_install("minicons", "datasets<3")
     .add_local_python_source("baselines", "study_settings")
 )
 
@@ -176,6 +194,98 @@ def judge_check(samples: int = 40, candidate_model: str = ""):
               "passed": accuracy >= 0.90, "records": records}
     print(json.dumps(report, indent=2))
     return report
+
+
+# Tier 1: every metric computable from a finished run log without a GPU, a
+# swap, or a probe bank. Deterministic ones are free; the last two spend judge
+# tokens. Keep the judge identical to the gameplay judge so conditions stay
+# comparable.
+#
+# protocol_agreement is deliberately absent: it does not exist at the pinned
+# commit (1eac4fa5) and only appears in later GlossoGen releases. Whether two
+# agents share a convention is answered instead by the protocol_probe family,
+# which needs the agents' own model and so is not Tier 1.
+# english_ngram_surprisal and english_ngram_backoff_surprisal are excluded:
+# they build their corpus with load_dataset("wikitext", ...), whose loading
+# script the Hugging Face Hub now returns 404 for, so they cannot run at this
+# pin regardless of the datasets version. perplexity covers predictability and
+# is what the paper reports.
+TIER1_METRICS = ",".join([
+    "round_success", "round_ended_idle", "round_ended_timeout",
+    "content_filter_refusal",
+    "mean_chars_per_round", "mean_chars_per_message",
+    "message_entropy", "gzip_compression_ratio", "perplexity",
+    "shorthand_codes", "dialog_retransmission",
+])
+
+
+@app.function(
+    image=metrics_image, secrets=[judge_auth], volumes={"/results": results},
+    cpu=4, memory=16384, timeout=43200, max_containers=1,
+)
+def evaluate_runs(targets: list[str], metrics: str = TIER1_METRICS,
+                  judge_model: str = "", list_only: bool = False):
+    """Score finished runs with GlossoGen's own metrics.
+
+    targets are batch-relative seed directories, e.g.
+    "20261126T172013Z-siyani-tight_on-r15-a0c12253/tight_on/seed42".
+    Reports land beside each run as veyru_report.json on the results volume.
+    """
+    import json
+    import os
+    import subprocess
+    from pathlib import Path
+
+    if not os.environ.get("OPENAI_API_KEY"):
+        raise RuntimeError("glossogen-judge must contain the Sail key as OPENAI_API_KEY")
+    # The judge is constructed on every invocation, even for deterministic
+    # metrics, so the provider must be reachable regardless of the metric set.
+    os.environ["OPENAI_BASE_URL"] = SETTINGS["judge_base_url"]
+    model = judge_model or SETTINGS["judge_model"]
+
+    if list_only:
+        subprocess.run(["glossogen", "evaluate", "--help"], check=False)
+        try:
+            from glossogen.evaluation import registry
+
+            print("REGISTRY:", sorted(getattr(registry, "METRICS", registry.__dict__.keys())))
+        except Exception as exc:  # noqa: BLE001 - discovery probe only
+            print("registry import failed:", type(exc).__name__, exc)
+        return {}
+
+    outcomes: dict[str, str] = {}
+    for target in targets:
+        seed_dir = Path("/results") / target
+        candidates = sorted((seed_dir / "runs").rglob("veyru.jsonl"))
+        if not candidates:
+            outcomes[target] = "no veyru.jsonl found"
+            continue
+        run_dir = candidates[0].parent
+        print(f"\n=== {target} -> {run_dir}", flush=True)
+        process = subprocess.run(
+            ["glossogen", "evaluate", "veyru", "--run-dir", str(run_dir),
+             "--metrics", metrics, "--model", model, "--provider", "openai"],
+            capture_output=True, text=True,
+        )
+        print(process.stdout[-4000:], flush=True)
+        if process.returncode:
+            # Metric failures surface only in the subprocess traceback, so keep
+            # enough of it to name the cause rather than just the summary line.
+            print("STDERR:", process.stderr[-30000:], flush=True)
+        report = run_dir / "veyru_report.json"
+        if report.exists():
+            # Copy next to summary.json so the report travels with the results.
+            (seed_dir / "veyru_report.json").write_text(report.read_text())
+            names = [m.get("metric_name") for m in
+                     json.loads(report.read_text()).get("measurements", [])]
+            outcomes[target] = f"exit={process.returncode} metrics={len(names)}"
+        else:
+            outcomes[target] = f"exit={process.returncode} no report written"
+        results.commit()
+    print("\n=== OUTCOMES ===")
+    for key, value in outcomes.items():
+        print(f"  {key}: {value}")
+    return outcomes
 
 
 def summarize(runs_dir) -> tuple[dict, dict, bool]:
@@ -336,10 +446,18 @@ def code_version() -> str:
 
 
 @app.local_entrypoint()
-def main(condition: str = "all", seeds: str = "42,43", rounds: int = 15, owner: str = "", smoke_only: bool = False, judge_only: bool = False, judge_samples: int = 40, judge_model: str = ""):
+def main(condition: str = "all", seeds: str = "42,43", rounds: int = 15, owner: str = "", smoke_only: bool = False, judge_only: bool = False, judge_samples: int = 40, judge_model: str = "", evaluate: str = "", metrics: str = "", list_metrics: bool = False):
     """Run with modal run --detach modal_app.py --condition tight_on --seeds 42,43 --owner siyani."""
     from baselines import config
 
+    if list_metrics:
+        evaluate_runs.remote([], "", judge_model, True)
+        return
+    if evaluate:
+        targets = [t.strip() for t in evaluate.split(",") if t.strip()]
+        print(json.dumps(evaluate_runs.remote(
+            targets, metrics or TIER1_METRICS, judge_model), indent=2))
+        return
     chosen = [int(value) for value in seeds.split(",") if value.strip()]
     if not judge_only and not smoke_only:
         if not owner:
@@ -351,7 +469,6 @@ def main(condition: str = "all", seeds: str = "42,43", rounds: int = 15, owner: 
             config(name, seed, rounds)
     if judge_only:
         report = judge_check.remote(judge_samples, judge_model)
-        import json
         from datetime import datetime, timezone
 
         name = report["model"].replace("/", "--")
