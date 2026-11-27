@@ -1,14 +1,25 @@
 # SaveVeyru baselines on Modal
 
-Qwen3.8-27B plays both roles using pinned GlossoGen. Both the GPU endpoint and
-CPU runner live on Modal; your laptop can disconnect after a detached submission.
-No preparation, scratchpads, swaps, or Experiment 2 interventions are included.
+We build on GlossoGen's SaveVeyru task to test whether agents can independently
+anticipate the same communication convention before they interact. Qwen3.8-27B
+plays both roles using pinned GlossoGen. The GPU endpoint and CPU runner live on
+Modal, so your laptop can disconnect after a detached submission.
+
+## Experiment plan
+
+Run these baselines without pregame planning:
 
 | Condition | Shared characters / round | Postmortem |
 | --- | ---: | --- |
 | `generous_on` | 2,000 | on |
-| `tight_off` | 150 | off |
 | `tight_on` | 150 | on |
+| `tight_off` | 150 | off |
+
+Then use `tight_off` as the control for a planned ablation. Give each agent a
+private pregame planning turn to reason about which convention its partner is
+likely to adopt, and vary pregame reasoning effort or thinking-token budget.
+The communication limit stays at 150 shared characters per round. The current
+runner implements the baselines.
 
 Each invocation defaults to seeds 42 and 43 and 15 rounds, running every
 condition/seed pair sequentially with fresh histories and separate outputs. The
@@ -51,7 +62,7 @@ to `glossogen-baseline-auth` for authenticated download limits. The runner gets
 the same bearer secret automatically; no local `.env` or manual endpoint wiring.
 
 SaveVeyru needs an action judge independently of the two Qwen agents. This setup
-uses **DeepSeek-V4.1-Flash-1017 on Sail** via GlossoGen's `openai` (Responses)
+uses **`deepseek-ai/DeepSeek-V4.1-Flash-1017` on Sail** via GlossoGen's `openai` (Responses)
 provider and Sail's base URL. No OpenAI or Anthropic account is required. The
 Secret field is called `OPENAI_API_KEY` solely for API compatibility. Judge
 tokens consume Sail credits; Qwen GPU inference consumes Modal credits.
@@ -91,13 +102,15 @@ uv run --no-project modal run --detach modal_app.py --condition tight_on --seeds
 Inspect logs and results, then run the full baseline you own:
 
 ```sh
-uv run --no-project modal run --detach modal_app.py --condition tight_on --seeds 42,43 --rounds 15 --owner siyani
+uv run --no-project modal run --detach modal_app.py --condition tight_off --seeds 42,43 --rounds 15 --owner vedika
 ```
 
 Condition owners: `generous_on` Sanvi, `tight_off` Vedika, `tight_on` Siyani.
 Pass `--condition all` only to run all three in one workspace.
 
-Always redeploy after changing source/settings, and never redeploy mid-run.
+Run `modal deploy modal_app.py` before submitting a batch. Enabling
+`preserve_thinking` changes the deployed vLLM server command. Redeploy between
+batches after changing source or settings.
 Submit one batch at a time. The CPU runner permits one active container and queues
 additional batches. No automatic simulation retries are configured.
 
@@ -122,10 +135,8 @@ results/20261126T0020Z-siyani-tight_on-r15-a1b2c3d4/
 
 `manifest.json` records `code_version` (the repo commit, suffixed `-dirty` if the
 tree was modified) so results stay attributable to the code that produced them.
-`summary.json` holds per-round `success`, `reason`, `round_ended` `trigger`, link
-characters used, and peak input tokens, plus batch totals for tokens, thinking
-characters, and link/postmortem characters. Results are committed to git, so pull
-before running and push afterwards. Partial files are committed every 30
+Results are committed to the Modal Volume and can be downloaded for pooling.
+Pull before running and push your downloaded results afterwards. Partial files are committed every 30
 seconds and again at completion/failure. Abrupt termination may lose the last
 commit interval. A clean CLI exit must include `simulation_ended` to be marked
 complete. Inspect all round outcomes and inference/judge errors before accepting
@@ -141,29 +152,30 @@ are approximately $7.90/hour GPU-only at the researched list price; CPU/RAM,
 cold starts, and CPU runner add cost. Measure pilots before a seed sweep.
 A detached batch may run up to 12 hours. Preserve failed attempts separately.
 
-## Verified integration smoke test
+## What the run evaluates
 
-On November 25, 2026, `generous_on`, seed 9001, one round completed successfully
-using Qwen on two H100s and the provisional Sail Flash judge. Batch:
-`20261126T002010Z-e4bd9e49`. The agents stabilized the Veyru, used 202 of 2,000
-gameplay characters, and completed the postmortem. There were no recorded error
-events, tool error results, or output-limit finishes. Gameplay took about 21
-seconds once inference was ready; the complete simulation took about 50 seconds.
-The separate cold start took several minutes. The GPU deployment was stopped
-after the test. Redeploy before the next run.
+The in-game judge checks whether the Field Observer's submitted stabilization
+action conveys the required procedure in plain language, including details such
+as location, intensity, duration, and order when applicable. The event log records
+the expected procedure, match verdict, and explanation as
+`veyru_stabilization_judged` when the judge is called. A round can end without a
+judge verdict, as in the recorded tight-budget pilot collapses.
 
-That run predates the seeds/owner/timeout changes, so it verifies integration
-only — not judge quality, not the current settings, and not the two tight-budget
-conditions. On a six-example diagnostic Flash matched 4/6 gold labels. An older
-report in `results/` records 5/6 for a `DeepSeek-V4-Pro-0813` identifier, but Sail
-serves no DeepSeek Pro model and that name now returns `ModelNotFoundError`, so
-treat the figure as unreproducible and do not cite it. Flash is used for both
-gameplay and validation: one judge everywhere is what makes conditions
-comparable. A 4/6-vs-5/6 gap on six examples is noise, so validate on the full
-released label set before making any claim about success rates. The paper's
-Haiku 4.5 judge scored 95.7% on a balanced 500-example set but needs Anthropic
-access we do not have. No full baseline experiment has been collected.
-GlossoGen's zero-dollar cost display does not account for Modal or this Sail model.
+- `summary.json` gives the success count and round count for each seed, plus
+  each round's success flag, outcome reason, end trigger, and logged link and
+  thinking character counts when present.
+- Its run totals cover input and output tokens, logged LLM responses, thinking
+  characters, maximum thinking characters in one response, and link and
+  postmortem characters. Token totals reflect cumulative agent usage.
+- `runs/` contains the event and debug logs for inspecting messages, actions,
+  judge verdicts, and failures. `status.json` tracks execution and
+  `stdout.log` captures CLI output.
+
+The runner reports task success and communication use. Assessing whether a
+convention emerged or whether private plans aligned requires analysis of the
+messages and reasoning traces. The separate `--judge-only` check reports
+agreement with golden labels. The checked-in six-example Flash report scored
+6/6. A larger validation is still needed for judge accuracy claims.
 
 ## Fixed settings and pilot choices
 
@@ -178,13 +190,9 @@ enabled with effort `xhigh`; leaving it unset does not select a lower effort.
 The overall output cap is GlossoGen's default 16,384 tokens, including reasoning.
 Check truncations in pilots. All settings are identical across conditions.
 
-`preserve_thinking=true` keeps older reasoning in history across user turns. The
-paper does **not** specify this setting either way, and it is not inherited from
-upstream's experiments — upstream's vLLM serving example happens to disable it.
-We enable it so the baselines share one history policy with the planned pre-game
-and per-round-reflection ablations, which depend on reasoning persisting. Do not
-describe this as matching the paper. Compaction is off, so watch context growth:
-one smoke-test round alone peaked at 94,387 input tokens against a 262,144 limit.
+`preserve_thinking=true` retains earlier reasoning across turns. Keep it enabled
+for the baselines and the planned ablation so both use the same history policy.
+Compaction is off.
 
 Wall-clock limits track upstream's shipped presets rather than one global value:
 `generous_on` gets 600 seconds per round and 240 for postmortem (upstream's

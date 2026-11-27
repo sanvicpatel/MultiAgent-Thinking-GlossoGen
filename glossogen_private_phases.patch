@@ -1,0 +1,92 @@
+--- a/glossogen/runtime/autonomous_supervisor.py
++++ b/glossogen/runtime/autonomous_supervisor.py
+@@ -396,6 +396,9 @@
+         # scheduled events are configured, so the per-round overhead is a
+         # single None check.
+         round_boundary_hook = self._make_round_boundary_hook(runtime=runtime)
++        from private_phases import PrivatePhases
++
++        runtime.private_phases = PrivatePhases.from_environment(self._agent_configs)
+         game_clock = GameClock(
+             scenario=self._scenario,
+             agent_sessions=agent_sessions,
+--- a/glossogen/runtime/game_clock.py
++++ b/glossogen/runtime/game_clock.py
+@@ -181,7 +181,12 @@
+ 
+     async def _advance_round(self, trigger: str) -> None:
+         """Increment the round counter, update world state, and deliver injections."""
+-        self._runtime.set_current_round(round_number=self._runtime.current_round + 1)
++        phases = getattr(self._runtime, "private_phases", None)
++        next_round = self._runtime.current_round + 1
++        if phases is not None and phases.spec["mode"] == "pregame_reflect":
++            phases.ready.clear()
++            await phases.run(next_round)
++        self._runtime.set_current_round(round_number=next_round)
+         self._round_start_time = time.monotonic()
+         self._last_message_time = time.monotonic()
+ 
+@@ -208,6 +213,8 @@
+         self._world_context.signal_round_advanced(round_number=self._runtime.current_round)
+ 
+         await self._runtime.deliver_round_injections(round_number=self._runtime.current_round)
++        if phases is not None:
++            phases.ready.set()
+ 
+     async def start_initial_round(self) -> None:
+         """Log the first round and deliver injections before agents start.
+@@ -215,6 +222,9 @@
+         Must be called before launching agent tasks so that no events are
+         logged with round_number=0.
+         """
++        phases = getattr(self._runtime, "private_phases", None)
++        if phases is not None:
++            await phases.run(self._start_round)
+         self._runtime.set_current_round(round_number=self._start_round)
+         self._round_start_time = time.monotonic()
+         self._last_message_time = time.monotonic()
+--- a/glossogen/runners/pydantic_ai_runner.py
++++ b/glossogen/runners/pydantic_ai_runner.py
+@@ -385,7 +385,7 @@
+     non_streaming_model_requests: bool,
+     state: _StreamingState,
+     flush_inter_call_response: Callable[[], None],
+-    before_model_request: Callable[[], None],
++    before_model_request: Callable[[list[ModelMessage], ModelRequest], Awaitable[None]],
+     gate_model_response: Callable[[ModelResponse], Awaitable[None]],
+ ) -> PydanticAIAgentRunResult[str]:
+     """Drive ``agent.iter`` so cumulative usage is captured even on cancellation.
+@@ -438,9 +438,10 @@
+                 if Agent.is_model_request_node(node):
+                     if state.accumulated_tool_calls:
+                         flush_inter_call_response()
+-                    before_model_request()
++                    history = agent_run.all_messages()
++                    await before_model_request(history, node.request)
+                     checkpoint.save_pending_request(
+-                        history=agent_run.all_messages(),
++                        history=history,
+                         request=node.request,
+                     )
+                 if Agent.is_model_request_node(node) and non_streaming_model_requests:
+@@ -601,10 +602,19 @@
+                 continuation=runner_prompts.continuation,
+             )
+ 
+-            def _before_model_request() -> None:
++            phases = getattr(runtime, "private_phases", None)
++
++            async def _before_model_request(
++                history: list[ModelMessage], request: ModelRequest
++            ) -> None:
++                if phases is not None:
++                    await phases.ready.wait()
++                    phases.note_for_request(agent_id, history, request)
+                 runtime.scenario.on_model_request_started(agent_id=agent_id)
+ 
+             async def _gate_model_response(response: ModelResponse) -> None:
++                if phases is not None:
++                    await phases.ready.wait()
+                 await runtime.scenario.gate_model_response(
+                     agent_id=agent_id,
+                     input_tokens=response.usage.input_tokens,

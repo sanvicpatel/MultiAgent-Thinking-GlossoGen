@@ -30,6 +30,14 @@ runner_base = (
 )
 runner_image = (
     runner_base
+    .add_local_file(
+        ROOT / "glossogen_private_phases.patch", "/opt/glossogen_private_phases.patch", copy=True
+    )
+    .run_commands(
+        "cd \"$(python -c 'import sysconfig; print(sysconfig.get_path(\"purelib\"))')\" "
+        "&& git apply --no-index /opt/glossogen_private_phases.patch"
+    )
+    .add_local_file(ROOT / "private_phases.py", "/study/private_phases.py")
     .add_local_file(ROOT / "study_settings.py", "/study/study_settings.py")
     .add_local_file(ROOT / "baselines.py", "/study/baselines.py")
     .add_local_file(ROOT / "pyproject.toml", "/study/pyproject.toml")
@@ -350,7 +358,7 @@ def summarize(runs_dir) -> tuple[dict, dict, bool]:
     timeout=43200, max_containers=1,
 )
 def run_baselines(base_url: str, condition: str, seeds: list[int], rounds: int,
-                  owner: str, code_version: str):
+                  owner: str, code_version: str, private_spec: dict | None = None):
     import json
     import os
     import re
@@ -379,13 +387,16 @@ def run_baselines(base_url: str, condition: str, seeds: list[int], rounds: int,
     slug = re.sub(r"[^A-Za-z0-9]+", "", owner).lower() or "unknown"
     batch = "-".join([
         datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ"),
-        slug, condition, f"r{rounds}", uuid.uuid4().hex[:8],
+        slug, condition,
+        *([private_spec["mode"], f"t{private_spec['thinking_tokens']}"] if private_spec else []),
+        f"r{rounds}", uuid.uuid4().hex[:8],
     ])
     batch_dir = Path("/results") / batch
     batch_dir.mkdir()
     (batch_dir / "manifest.json").write_text(json.dumps({
         "settings": SETTINGS, "owner": owner, "code_version": code_version,
         "conditions": selected, "seeds": seeds, "rounds": rounds,
+        "private_phases": private_spec,
         "base_url": base_url, "started_utc": datetime.now(timezone.utc).isoformat(),
     }, indent=2))
     results.commit()
@@ -402,8 +413,18 @@ def run_baselines(base_url: str, condition: str, seeds: list[int], rounds: int,
             status_path.write_text(json.dumps(status))
             results.commit()
             try:
+                env = dict(os.environ)
+                env.pop("GLOSSOGEN_PRIVATE_PHASES", None)
+                private_log = directory / "private_phases.jsonl"
+                if private_spec:
+                    env["GLOSSOGEN_PRIVATE_PHASES"] = json.dumps({
+                        **private_spec, "seed": seed, "log_path": str(private_log),
+                    })
                 with (directory / "stdout.log").open("w") as log:
-                    process = subprocess.Popen(command(config_path, directory / "runs"), cwd="/study", stdout=log, stderr=subprocess.STDOUT)
+                    process = subprocess.Popen(
+                        command(config_path, directory / "runs"), cwd="/study",
+                        stdout=log, stderr=subprocess.STDOUT, env=env,
+                    )
                     # Commit partial event logs while the simulation runs, not just at completion.
                     while True:
                         try:
@@ -414,11 +435,20 @@ def run_baselines(base_url: str, condition: str, seeds: list[int], rounds: int,
                 by_round, totals, ended = summarize(directory / "runs")
                 if returncode or not ended or set(by_round) != set(range(1, rounds + 1)):
                     raise RuntimeError(f"{label} did not finish cleanly; inspect {batch}/{label}/stdout.log")
+                private_summary = {}
+                if private_spec:
+                    from private_phases import verify_calls
+
+                    invalid = verify_calls(private_log, private_spec, rounds)
+                    private_summary["invalid_private_handoffs"] = invalid
+                    if invalid:
+                        print(f"{label}: {invalid} invalid private handoff(s); see {private_log}", flush=True)
                 (directory / "summary.json").write_text(json.dumps({
                     "condition": name, "seed": seed, "rounds": rounds,
                     "successes": sum(1 for r in by_round.values() if r.get("success")),
                     "by_round": {str(k): by_round[k] for k in sorted(by_round)},
                     "totals": totals,
+                    **private_summary,
                 }, indent=2))
                 status["state"] = "complete"
             except BaseException:
@@ -446,10 +476,28 @@ def code_version() -> str:
 
 
 @app.local_entrypoint()
-def main(condition: str = "all", seeds: str = "42,43", rounds: int = 15, owner: str = "", smoke_only: bool = False, judge_only: bool = False, judge_samples: int = 40, judge_model: str = "", evaluate: str = "", metrics: str = "", list_metrics: bool = False):
+def main(
+    condition: str = "all",
+    seeds: str = "42,43",
+    rounds: int = 15,
+    owner: str = "",
+    smoke_only: bool = False,
+    judge_only: bool = False,
+    judge_samples: int = 40,
+    judge_model: str = "",
+    evaluate: str = "",
+    metrics: str = "",
+    list_metrics: bool = False,
+    private_phases: str = "off",
+    thinking_tokens: int = 0,
+):
     """Run with modal run --detach modal_app.py --condition tight_on --seeds 42,43 --owner siyani."""
     from baselines import config
+    from private_phases import resolve_private_phases
 
+    private_spec = resolve_private_phases(condition, private_phases, thinking_tokens)
+    if private_spec and (judge_only or smoke_only or evaluate or list_metrics):
+        raise ValueError("Use --rounds 1 for a private-phase smoke run")
     if list_metrics:
         evaluate_runs.remote([], "", judge_model, True)
         return
@@ -468,6 +516,8 @@ def main(condition: str = "all", seeds: str = "42,43", rounds: int = 15, owner: 
         return
     chosen = [int(value) for value in seeds.split(",") if value.strip()]
     if not judge_only and not smoke_only:
+        if not chosen:
+            raise ValueError("Pass at least one seed")
         if not owner:
             raise RuntimeError("Pass --owner <name> so pooled batches stay attributable")
         if len(set(chosen)) != len(chosen):
@@ -498,4 +548,4 @@ def main(condition: str = "all", seeds: str = "42,43", rounds: int = 15, owner: 
         smoke.remote(base_url)
     else:
         print("Saved batch:", run_baselines.remote(
-            base_url, condition, chosen, rounds, owner, code_version()))
+            base_url, condition, chosen, rounds, owner, code_version(), private_spec))
