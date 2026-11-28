@@ -28,7 +28,11 @@ are shared by both agents each round. A dash indicates an unreported value.
 | --- | --- | ---: | ---: | ---: | ---: | --- |
 | Sanvi | `pregame_reflect` | 2,048 | — | — | — | — |
 | Siddhi | `pregame_reflect` | 256 | — | — | — | — |
-| Siyani | `pregame` | 2,048 | — | — | — | — |
+| Siyani | `pregame` | 2,048 | 42 | 1/15 | 135.6 | [6f931c44](results/pregame_only/20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44) |
+| Siyani | `pregame` | 2,048 | 43 | 0/15 | 148.3 | [6f931c44](results/pregame_only/20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44) |
+| Siyani | `pregame` | 2,048 | 44 | 0/15 | 137.9 | [6f931c44](results/pregame_only/20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44) |
+| Siyani | `pregame` | 2,048 | 45 | 3/15 | 145.1 | [6f931c44](results/pregame_only/20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44) |
+| Siyani | `pregame` | 2,048 | **Total** | **4/60** | 141.8 | — |
 | Vedika | `pregame` | 256 | 42 | 3/15 | 138.4 | [a9411d6c](results/pregame_only/20261127T234746Z-vedika-tight_off-pregame-t256-r15-a9411d6c) |
 | Vedika | `pregame` | 256 | 43 | 0/15 | 145.0 | [468183fb](results/pregame_only/20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb) |
 | Vedika | `pregame` | 256 | 44 | 0/15 | 155.4 | [468183fb](results/pregame_only/20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb) |
@@ -39,13 +43,18 @@ are shared by both agents each round. A dash indicates an unreported value.
 
 Token pairs are shown in observer / engineer order. Note tokens count text
 carried into gameplay. Vedika had one invalid handoff in eight calls (seed 44,
-observer).
+observer). Siyani had none in eight. The 256 cap bound on every call; the 2,048
+cap bound on two of eight, so the two arms differ in thinking used, not only in
+thinking offered.
 
 | Owner | Mode | Thinking cap per call | Seed | Pregame agreement | Round-1 use | Later reuse | Actual thinking tokens | Note tokens |
 | --- | --- | ---: | ---: | --- | --- | --- | ---: | ---: |
 | Sanvi | `pregame_reflect` | 2,048 | — | — | — | — | — | — |
 | Siddhi | `pregame_reflect` | 256 | — | — | — | — | — | — |
-| Siyani | `pregame` | 2,048 | — | — | — | — | — | — |
+| Siyani | `pregame` | 2,048 | 42 | — | — | — | 411 / 1,196 | 32 / 73 |
+| Siyani | `pregame` | 2,048 | 43 | — | — | — | 390 / 2,047 | 36 / 109 |
+| Siyani | `pregame` | 2,048 | 44 | — | — | — | 1,305 / 587 | 59 / 27 |
+| Siyani | `pregame` | 2,048 | 45 | — | — | — | 402 / 2,047 | 54 / 86 |
 | Vedika | `pregame` | 256 | 42 | — | — | — | 255 / 255 | 65 / 80 |
 | Vedika | `pregame` | 256 | 43 | — | — | — | 255 / 255 | 34 / 72 |
 | Vedika | `pregame` | 256 | 44 | Unavailable (invalid handoff) | — | — | 255 / 255 | 0 / 70 |
@@ -57,6 +66,6 @@ observer).
 | --- | --- | ---: | --- | ---: | ---: |
 | Sanvi | `pregame_reflect` | 2,048 | — | — | — |
 | Siddhi | `pregame_reflect` | 256 | — | — | — |
-| Siyani | `pregame` | 2,048 | — | — | — |
+| Siyani | `pregame` | 2,048 | [6f931c44](results/pregame_only/20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44) | — | — |
 | Vedika | `pregame` | 256 | [a9411d6c](results/pregame_only/20261127T234746Z-vedika-tight_off-pregame-t256-r15-a9411d6c) | — | — |
 | Vedika | `pregame` | 256 | [468183fb](results/pregame_only/20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb) | — | — |
