@@ -1,0 +1,6 @@
+{
+  "state": "complete",
+  "condition": "tight_off",
+  "seed": 42,
+  "recovered_from": "runner cancellation after simulation completed"
+}

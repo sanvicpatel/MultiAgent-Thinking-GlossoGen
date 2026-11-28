@@ -490,11 +490,14 @@ def main(
     list_metrics: bool = False,
     private_phases: str = "off",
     thinking_tokens: int = 0,
+    background: bool = False,
 ):
     """Run with modal run --detach modal_app.py --condition tight_on --seeds 42,43 --owner siyani."""
     from baselines import config
     from private_phases import resolve_private_phases
 
+    if background and (judge_only or smoke_only or evaluate or list_metrics):
+        raise ValueError("--background is for experiment batches")
     private_spec = resolve_private_phases(condition, private_phases, thinking_tokens)
     if private_spec and (judge_only or smoke_only or evaluate or list_metrics):
         raise ValueError("Use --rounds 1 for a private-phase smoke run")
@@ -546,6 +549,12 @@ def main(
     base_url = url.rstrip("/") + "/v1"
     if smoke_only:
         smoke.remote(base_url)
+        return
+
+    args = (base_url, condition, chosen, rounds, owner, code_version(), private_spec)
+    if background:
+        runner = modal.Function.from_name("glossogen-baselines", "run_baselines")
+        call = runner.spawn(*args)
+        print(f"Submitted Modal function call: {call.object_id}", flush=True)
     else:
-        print("Saved batch:", run_baselines.remote(
-            base_url, condition, chosen, rounds, owner, code_version(), private_spec))
+        print("Saved batch:", run_baselines.remote(*args))

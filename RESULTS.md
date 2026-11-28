@@ -29,16 +29,27 @@ are shared by both agents each round. A dash indicates an unreported value.
 | Sanvi | `pregame_reflect` | 2,048 | — | — | — | — |
 | Siddhi | `pregame_reflect` | 256 | — | — | — | — |
 | Siyani | `pregame` | 2,048 | — | — | — | — |
-| Vedika | `pregame` | 256 | — | — | — | — |
+| Vedika | `pregame` | 256 | 42 | 3/15 | 138.4 | [a9411d6c](results/pregame_only/20261127T234746Z-vedika-tight_off-pregame-t256-r15-a9411d6c) |
+| Vedika | `pregame` | 256 | 43 | 0/15 | 145.0 | [468183fb](results/pregame_only/20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb) |
+| Vedika | `pregame` | 256 | 44 | 0/15 | 155.4 | [468183fb](results/pregame_only/20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb) |
+| Vedika | `pregame` | 256 | 45 | 2/15 | 139.7 | [468183fb](results/pregame_only/20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb) |
+| Vedika | `pregame` | 256 | **Total** | **5/60** | 144.6 | — |
 
 ### Convention and thinking measures
+
+Token pairs are shown in observer / engineer order. Note tokens count text
+carried into gameplay. Vedika had one invalid handoff in eight calls (seed 44,
+observer).
 
 | Owner | Mode | Thinking cap per call | Seed | Pregame agreement | Round-1 use | Later reuse | Actual thinking tokens | Note tokens |
 | --- | --- | ---: | ---: | --- | --- | --- | ---: | ---: |
 | Sanvi | `pregame_reflect` | 2,048 | — | — | — | — | — | — |
 | Siddhi | `pregame_reflect` | 256 | — | — | — | — | — | — |
 | Siyani | `pregame` | 2,048 | — | — | — | — | — | — |
-| Vedika | `pregame` | 256 | — | — | — | — | — | — |
+| Vedika | `pregame` | 256 | 42 | — | — | — | 255 / 255 | 65 / 80 |
+| Vedika | `pregame` | 256 | 43 | — | — | — | 255 / 255 | 34 / 72 |
+| Vedika | `pregame` | 256 | 44 | Unavailable (invalid handoff) | — | — | 255 / 255 | 0 / 70 |
+| Vedika | `pregame` | 256 | 45 | — | — | — | 255 / 255 | 64 / 46 |
 
 ### Batch costs
 
@@ -47,4 +58,5 @@ are shared by both agents each round. A dash indicates an unreported value.
 | Sanvi | `pregame_reflect` | 2,048 | — | — | — |
 | Siddhi | `pregame_reflect` | 256 | — | — | — |
 | Siyani | `pregame` | 2,048 | — | — | — |
-| Vedika | `pregame` | 256 | — | — | — |
+| Vedika | `pregame` | 256 | [a9411d6c](results/pregame_only/20261127T234746Z-vedika-tight_off-pregame-t256-r15-a9411d6c) | — | — |
+| Vedika | `pregame` | 256 | [468183fb](results/pregame_only/20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb) | — | — |

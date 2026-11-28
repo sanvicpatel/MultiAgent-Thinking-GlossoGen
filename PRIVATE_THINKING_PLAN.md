@@ -88,9 +88,18 @@ inspect the carried notes before scaling.
 the other arms. Run one batch at a time.
 
 ```sh
-uv run --no-project --with-requirements requirements.txt modal run --env main --detach \
+uv run --no-project --with-requirements requirements.txt modal run --env main \
   modal_app.py --condition tight_off --seeds 42,43,44,45 --rounds 15 --owner vedika \
-  --private-phases pregame --thinking-tokens 256
+  --private-phases pregame --thinking-tokens 256 --background
+```
+
+Deploy the current runner before using `--background`. The command submits
+to the deployed app, prints a function-call ID, and exits. Follow that call's
+logs on the deployed app to find the result batch ID:
+
+```sh
+uv run --no-project --with-requirements requirements.txt modal app logs \
+  --env main --follow --function-call fc-YOUR_CALL_ID glossogen-baselines
 ```
 
 ### Download artifacts
