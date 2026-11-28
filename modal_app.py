@@ -204,21 +204,21 @@ def judge_check(samples: int = 40, candidate_model: str = ""):
     return report
 
 
-# Tier 1: every metric computable from a finished run log without a GPU, a
-# swap, or a probe bank. Deterministic ones are free; the last two spend judge
-# tokens. Keep the judge identical to the gameplay judge so conditions stay
-# comparable.
+# Every metric computable from a finished run log without a GPU, a swap, or a
+# probe bank. Deterministic ones are free; the last two spend judge tokens.
+# Keep the judge identical to the gameplay judge so conditions stay comparable.
+# See docs/metrics.md for what each one measured and why it is included.
 #
 # protocol_agreement is deliberately absent: it does not exist at the pinned
 # commit (1eac4fa5) and only appears in later GlossoGen releases. Whether two
 # agents share a convention is answered instead by the protocol_probe family,
-# which needs the agents' own model and so is not Tier 1.
+# which needs the agents' own model served.
 # english_ngram_surprisal and english_ngram_backoff_surprisal are excluded:
 # they build their corpus with load_dataset("wikitext", ...), whose loading
 # script the Hugging Face Hub now returns 404 for, so they cannot run at this
 # pin regardless of the datasets version. perplexity covers predictability and
 # is what the paper reports.
-TIER1_METRICS = ",".join([
+METRICS = ",".join([
     "round_success", "round_ended_idle", "round_ended_timeout",
     "content_filter_refusal",
     "mean_chars_per_round", "mean_chars_per_message",
@@ -231,7 +231,7 @@ TIER1_METRICS = ",".join([
     image=metrics_image, secrets=[judge_auth], volumes={"/results": results},
     cpu=4, memory=16384, timeout=43200, max_containers=6,
 )
-def evaluate_runs(targets: list[str], metrics: str = TIER1_METRICS,
+def evaluate_runs(targets: list[str], metrics: str = METRICS,
                   judge_model: str = "", list_only: bool = False):
     """Score finished runs with GlossoGen's own metrics.
 
@@ -503,7 +503,7 @@ def main(
         return
     if evaluate:
         targets = [t.strip() for t in evaluate.split(",") if t.strip()]
-        chosen_metrics = metrics or TIER1_METRICS
+        chosen_metrics = metrics or METRICS
         # One container per run: the judged metrics send a whole transcript per
         # call, so scoring sequentially is far slower than it needs to be.
         merged: dict[str, str] = {}
