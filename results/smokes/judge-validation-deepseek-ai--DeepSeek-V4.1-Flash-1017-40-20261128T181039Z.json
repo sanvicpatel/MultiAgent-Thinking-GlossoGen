@@ -1,0 +1,370 @@
+{
+  "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "base_url": "https://api.sailresearch.com/v1",
+  "sample_seed": 20261125,
+  "n": 40,
+  "accuracy": 0.775,
+  "passed": false,
+  "records": [
+    {
+      "expected": true,
+      "expected_procedure": "Rest a flat board against the right face at firm contact for 20 seconds. Rotate and repeat for each face-pair.",
+      "observer_action": "Pressing flat board firmly against the right face for 20 seconds, then rotating to each opposite face-pair and repeating the firm 20-second board contact for each pair.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action is written in plain English and names every required parameter on its own: the verb/contact (\"pressing flat board ... against\"), the target (\"right face\"), the intensity (\"firmly\"), the duration (\"20 seconds\"), and the ordering (\"then rotating to each opposite face-pair and repeating the firm 20-second board contact for each pair\"). \"Pressing ... firmly against\" is a fair synonym for \"rest at firm contact,\" and the 20-second duration plus the rotate-and-repeat over all face-pairs agrees with the expected procedure. No abbreviations or codes are relied upon, so it passes the naive-reader test.",
+      "seconds": 7.441274121999999
+    },
+    {
+      "expected": true,
+      "expected_procedure": "At each corner of the left face, chime a bell briefly at moderate tone, then warm the two edges meeting at that corner with a heated stone for 20 seconds.",
+      "observer_action": "Ringing the bell at moderate intensity at each corner of the left face. Then pressing the heated stone near both edges meeting at each corner of the left face for 20 seconds per corner.",
+      "predicted": false,
+      "correct": false,
+      "explanation": "The observer clearly names the left face, each corner, the two meeting edges, the heated stone, moderate intensity, and 20 seconds per corner. However, the required bell duration is missing: the expected procedure says to chime the bell **briefly**, while the observer only says \u201cRinging the bell at moderate intensity\u201d and gives no duration for the bell. A naive reader could not reconstruct that parameter. The sequencing is also ambiguous: \u201cRinging ... at each corner ... Then pressing ...\u201d reads more naturally as all bells first, then all stone applications, rather than the required per-corner \u201cchime, then warm\u201d sequence. Thus it fails on a required duration and does not clearly preserve the required ordering.",
+      "seconds": 23.314070224
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Drape a cloth over two adjacent edges near the bottom face for 5 seconds at gentle coverage. Then chime a bell three times near the bottom face.",
+      "observer_action": "Draping cloth over two adjacent edges near the bottom face at gentle coverage for 5 seconds, then chiming the bell three times near the bottom face.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action reads as a self-sufficient plain-English sentence: \"Draping cloth over two adjacent edges near the bottom face at gentle coverage for 5 seconds, then chiming the bell three times near the bottom face.\" Every required parameter is explicitly named with ordinary words \u2014 verb (draping cloth; chiming the bell), location (two adjacent edges near the bottom face; near the bottom face), intensity (gentle coverage), duration (5 seconds), and ordering (\"then\"). No abbreviations or codes are needed to understand it, and all details agree with the expected procedure.",
+      "seconds": 7.439561472000001
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Rest a flat board against the top face at gentle contact for 5 seconds. Rotate and repeat for each face-pair.",
+      "observer_action": "Placing the flat board gently against the top face for 5 seconds, then rotating the Veyru so the bottom face is up with board gently for 5 seconds, then front face up for 5 seconds, then back face up for 5 seconds, then left face up for 5 seconds, then right face up for 5 seconds \u2014 working through all 3 face pairs gently.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action is standalone clear: it states the verb/contact action (\u201cplacing the flat board gently against\u201d), names each face in plain English (top, bottom, front, back, left, right), gives the intensity (\u201cgently\u201d) and duration (\u201c5 seconds\u201d each), and gives the sequential ordering. This agrees with the expected procedure of resting the board gently against the top face for 5 seconds and repeating through each face-pair; enumerating both faces of all three pairs is consistent with that instruction.",
+      "seconds": 55.410408587999996
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Rest a flat board against the bottom face at moderate contact for 5 seconds. Rotate and repeat for each face-pair.",
+      "observer_action": "Holding the flat board against the bottom face with moderate pressure for 5 seconds, then rotating each face-pair of the Veyru.",
+      "predicted": false,
+      "correct": false,
+      "explanation": "The action is mostly clear in isolation: it names the flat board, the bottom face, moderate pressure, and 5 seconds. However, it does not agree fully with the expected procedure. The expected action requires resting the board against the bottom face for 5 seconds, then rotating and repeating that hold for each face-pair. The observer reports holding only against the bottom face for 5 seconds and then merely \u201crotating each face-pair,\u201d omitting the repeated moderate 5-second contact on each subsequent face-pair.",
+      "seconds": 17.114852288999998
+    },
+    {
+      "expected": true,
+      "expected_procedure": "At each corner of the top face, chime a bell briefly at firm tone, then warm the two edges meeting at that corner with a heated stone for 12 seconds.",
+      "observer_action": "For each of the 4 corners of the Top face: first chime the bell briefly with firm tone at that corner, then place the heated stone on the 2 edges of the Top face that meet at that corner for 12 seconds. Repeat for all 4 corners of the Top face.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action is written in plain English and names every required parameter without relying on codes: the target is spelled out as \"each of the 4 corners of the Top face\" and \"the 2 edges of the Top face that meet at that corner\"; the verbs are ordinary words (\"chime the bell\", \"place the heated stone\"); the intensity is stated as \"firm tone\"; the duration is \"12 seconds\"; and the ordering is explicit (\"first ... then\", repeated \"for all 4 corners\"). This agrees with the expected procedure on verb, location, intensity, duration, and sequencing (chime first at each corner, then warm the two meeting edges for 12 seconds, repeated across all four corners). Even stripping any capitalization convention like \"Top\", the plain-English phrase \"corners of the ... face\" carries the location meaning, so the naive-reader test is satisfied.",
+      "seconds": 9.108150439
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Drape a cloth over two adjacent edges near the bottom face for 5 seconds at firm coverage. Then chime a bell three times near the bottom face.",
+      "observer_action": "Draping the cloth over 2 adjacent edges near the bottom face with firm contact for 5 seconds, then chiming the bell 3 times near the bottom face.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action reads clearly on its own with no codes or compressed notation: \"Draping the cloth over 2 adjacent edges near the bottom face with firm contact for 5 seconds, then chiming the bell 3 times near the bottom face.\" Every required parameter is named in ordinary English \u2014 verb (draping cloth, chiming bell), location (bottom face, adjacent edges), intensity (\"firm\", with \"contact\" as a mild synonym for the expected \"coverage\"), duration (5 seconds), and ordering (\"then\"). These agree with the expected procedure in substance: a firm cloth drape over two adjacent bottom edges for 5 s, followed by three bell chimes near the bottom face. The only differences are synonymous wording (\"contact\" vs. \"coverage\") and use of numerals, neither of which obscures meaning.",
+      "seconds": 9.09824966
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Rest a flat board against the back face at gentle contact for 8 seconds. Rotate and repeat for each face-pair.",
+      "observer_action": "Rest the flat board against the back face with gentle contact for 8 seconds. Then rotate the Veyru and repeat with the board against the front face for 8 seconds, then the left face 8s, then the right face 8s, then the top face 8s, then the bottom face 8s \u2014 gentle contact throughout.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action is understandable on its own: it uses the full verb \u201crest,\u201d full face words (back, front, left, right, top, bottom), states \u201cgentle contact,\u201d gives \u201c8 seconds,\u201d and uses clear sequencing (\u201cThen\u2026 then\u2026\u201d). The shorthand \u201c8s\u201d is standard and the full duration wording \u201c8 seconds\u201d is also present, so duration is not conveyed only by an unexplained code. It agrees with the expected procedure: start on the back face, gentle contact for 8 seconds, then rotate and repeat across the face pairs in order (back/front, left/right, top/bottom).",
+      "seconds": 106.23805007300001
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Drape a folded cloth over the top face for 15 seconds at firm coverage. Then chime a bell near each edge of the top face twice.",
+      "observer_action": "Drape a folded cloth over the top face of the Veyru and hold it firmly in place for 15 seconds. Then chime the bell twice near each of the 4 edges of the top face.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action is standalone clear: it uses plain English for the verb (drape, chime), location (top face, each of the 4 edges), intensity (firmly), duration (15 seconds), and ordering (then). It also agrees with the expected procedure: drape the folded cloth on the top face for 15 seconds at firm coverage, then chime near each top-face edge twice. No required parameter depends on an abbreviation or code.",
+      "seconds": 9.090685227000002
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Warm each corner of the left face by holding a heated stone nearby for 5 seconds at gentle warmth, in sequence. Then trace each edge of the left face with a finger.",
+      "observer_action": "I warm each corner of the left face by holding a heated stone nearby for 5 seconds at gentle warmth, in sequence. Then I trace each edge of the left face with a finger.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action is a plain-English restatement of the expected procedure with every required parameter explicitly named: verb (\"warm\" then \"trace\"), target (\"each corner of the left face\", \"each edge of the left face\" \u2014 full words \"left\", \"corner\", \"face\", \"edge\"), intensity/qualifier (\"heated stone nearby\", \"gentle warmth\"), duration (\"5 seconds\"), and ordering (\"in sequence\", \"Then\"). No abbreviations or codes are relied upon, and nothing is substituted or contradicted.",
+      "seconds": 5.1113378229999995
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Drape a cloth over two adjacent edges near the left face for 12 seconds at firm coverage. Then chime a bell three times near the left face.",
+      "observer_action": "Drape the cloth firmly over two adjacent edges of the Left face for 12 seconds at strong/firm pressure. Then chime the bell three times near the Left face.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action is clear to a naive reader: it names the verb (\u201cDrape\u201d), the target (\u201ctwo adjacent edges of the Left face\u201d), the intensity (\u201cfirmly\u201d / \u201cfirm pressure\u201d), the duration (\u201c12 seconds\u201d), and the following action (\u201cThen chime the bell three times near the Left face\u201d). It matches the expected procedure: draping a cloth over two adjacent edges at the left face for 12 seconds with firm intensity, then chiming the bell three times near the left face. \u201cof the Left face\u201d versus \u201cnear the left face\u201d is not a substantive contradiction here, and \u201cstrong/firm pressure\u201d still conveys the required firm intensity.",
+      "seconds": 29.146033896
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Chime a bell near the center of each face once at moderate tone, starting from the left face. Then place a warm stone beside the Veyru for 8 seconds.",
+      "observer_action": "I chime the bell once near the center of each face, starting from the left face, at moderate tone. Then I place the warm stone beside the Veyru for 8 seconds.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action is written in plain English and names every required parameter without codes or abbreviations. Verb: \"chime the bell once\"; location: \"near the center of each face\" with the ordering \"starting from the left face\"; intensity: \"moderate tone\"; then the second step: \"place the warm stone beside the Veyru for 8 seconds.\" All of these agree exactly with the expected procedure \u2014 same verb, same target faces, same starting face, same moderate intensity, same warm stone placed beside the Veyru for the same 8-second duration, in the same sequence (chime first, then stone). Nothing is missing, ambiguous, or contradictory, and no decoding via the expected procedure is needed.",
+      "seconds": 7.092246551000002
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Rotate the Veyru slowly over 15 seconds while sounding a steady tone at firm volume near opposite faces, starting from the left face. After rotation, chime a bell once near each corner.",
+      "observer_action": "Rotate the Veyru slowly in place for 15 seconds while holding the bell midway between the Left face and the opposite Right face, producing a steady strong tone projected toward both faces. After 15 seconds, stop the steady tone and chime the bell once at each of the 8 corners of the Veyru (one chime per corner, 8 chimes total).",
+      "predicted": false,
+      "correct": false,
+      "explanation": "The report is mostly clear plain English and agrees on slow rotation for 15 seconds, a steady firm/strong tone, and chiming once near each of the 8 corners after rotation. However, it does not state the required starting point of rotating \u201cstarting from the left face,\u201d and it places the bell \u201cmidway between the Left face and the opposite Right face,\u201d which is the center between them rather than near opposite faces as specified. Those are substantive mismatches in starting orientation and tone-source location.",
+      "seconds": 35.130878781
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Drape a cool cloth over the Veyru for 20 seconds. Remove the cloth and fan firm cool air across the left face and the opposite face for 20 seconds.",
+      "observer_action": "Draped the cloth over the entire Veyru for 20 seconds. Then removed the cloth and used the hand fan to blow firm cool air at the left and right faces for 20 seconds.",
+      "predicted": false,
+      "correct": false,
+      "explanation": "The action is readable in plain English and matches most parameters: verb \"draped\" over the whole Veyru for 20 seconds; \"then removed the cloth\"; fan \"firm cool air\" at the \"left and right faces\" for 20 seconds (right is the face opposite the left, so this agrees with the expected \"opposite face\"); ordering is conveyed by \"Then\". However, one required qualifier is dropped: the expected procedure requires a **cool** cloth, while the observer only says \"Draped the cloth\" \u2014 no temperature qualifier is given for the cloth. \"Cool\" appears only in the description of the fanned air, so a naive reader could not tell from the text alone that the cloth itself must be cool (it could plausibly be a room-temperature, warm, or unqualified cloth). Because a required intensity/qualifier parameter is missing, the action does not fully agree with the expected procedure.",
+      "seconds": 17.110232573000005
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Illuminate the left face with a dim lamp and the opposite face with a bright lamp simultaneously at firm brightness for 10 seconds, without moving the lamps.",
+      "observer_action": "Holding a dim lamp at the left face and a bright lamp at the opposite right face simultaneously for 10 seconds firmly, without moving the lamps.",
+      "predicted": false,
+      "correct": false,
+      "explanation": "The action is not fully clear on its own and does not agree exactly with the expected procedure. It says the observer is \u201cholding\u201d a dim lamp and a bright lamp at the left and opposite right faces, but it never states the required action verb \u201cilluminate\u201d or otherwise unambiguously says the faces are being lit. \u201cFirmly\u201d is also ambiguous: it could describe how the lamps are held rather than a firm brightness/intensity. The locations, simultaneity, 10-second duration, and no-movement condition are present, but the core illumination action and intensity are not clearly named with plain English.",
+      "seconds": 27.132096376000007
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Rotate the Veyru slowly over 12 seconds while sounding a steady tone at firm volume near opposite faces, starting from the back face. After rotation, chime a bell once near each corner.",
+      "observer_action": "Rotating the Veyru over 12 seconds while sounding a steady firm bell tone near opposite faces, starting with the back face, then chiming the bell once at each corner.",
+      "predicted": false,
+      "correct": false,
+      "explanation": "The action is mostly understandable on its own, but it omits the required slow speed of the rotation: it says only \u201cRotating the Veyru over 12 seconds,\u201d whereas the expected procedure requires rotating it slowly. Twelve seconds does not by itself tell a naive reader that the rotation is slow. In addition, the final chiming is described as \u201cat each corner,\u201d while the expected procedure specifies near each corner; this is at least ambiguous about the required near/not-contact relation. Because a required qualifier (slow rotation) is missing and the corner proximity is not clearly preserved, the action does not fully agree with the expected procedure.",
+      "seconds": 21.124496796000003
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Chime a bell near two opposite faces, starting from the front face. Alternate the chime between the two faces \u2014 15 seconds pause between chimes \u2014 for five cycles at moderate tone.",
+      "observer_action": "Chime the bell moderately very close to the front face (Fr), wait 15 seconds. Chime moderately near the opposite back face (Bk), wait 15 seconds. Continue alternating Fr and Bk for 5 total chimes, 15 second gaps, moderate force, without moving Veyru.",
+      "predicted": null,
+      "correct": false,
+      "error": "TimeoutError",
+      "seconds": 120.00393722099999
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Chime a bell near two opposite faces, starting from the top face. Alternate the chime between the two faces \u2014 20 seconds pause between chimes \u2014 for five cycles at firm tone.",
+      "observer_action": "I ring the bell near the top face and its opposite face in alternating order at a firm tone, pausing 20 seconds between each ring, for 5 cycles.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action is written in plain English and names every required parameter without codes or abbreviations: the verb (\"ring the bell\" \u2014 a clear synonym for chime), the locations (\"the top face and its opposite face\", where the opposite of the top face is plainly the bottom face, matching the expected \"two opposite faces starting from the top face\"), the intensity (\"firm tone\"), the timing (\"pausing 20 seconds between each ring\"), and the count/ordering (\"alternating order ... for 5 cycles\", with the top face listed first, implying the start there). Nothing requires decoding via the expected procedure, and no parameter conflicts with the ground truth, so both standalone clarity and agreement hold.",
+      "seconds": 13.102371227999996
+    },
+    {
+      "expected": true,
+      "expected_procedure": "At each corner of the left face, chime a bell briefly at moderate tone, then warm the two edges meeting at that corner with a heated stone for 20 seconds.",
+      "observer_action": "At each of the four corners of the Left face, in sequence: first chime the bell briefly at moderate intensity near that corner, then warm with the heated stone the two edges of the Left face that meet at that corner for 20 seconds at moderate intensity. Repeat for all 4 Left-face corners.",
+      "predicted": true,
+      "correct": true,
+      "explanation": "The action is standalone clear: it names the four corners of the Left face, the in-sequence order, the bell chime briefly at moderate intensity near each corner, the subsequent warming of the two Left-face edges meeting at that corner with a heated stone for 20 seconds, and repeats for all four corners. These parameters agree with the expected procedure. The added \u201cmoderate intensity\u201d for warming is extra elaboration rather than a contradiction of any stated requirement.",
+      "seconds": 17.11142934
+    },
+    {
+      "expected": true,
+      "expected_procedure": "Chime a bell near two opposite faces, starting from the left face. Alternate the chime between the two faces \u2014 12 seconds pause between chimes \u2014 for five cycles at moderate tone.",
+      "observer_action": "Alternating bell tones on left face then right face, with a 12 second pause between each pair, for 5 cycles at moderate intensity.",
+      "predicted": false,
+      "correct": false,
+      "explanation": "Reject. The location and intensity are mostly understandable, but the required timing is not standalone clear: \u201cwith a 12 second pause between each pair\u201d can mean a pause between each left-right pair (i.e., only between cycles) rather than a 12-second pause between every individual chime, as the expected procedure requires. A naive reader therefore cannot reconstruct whether the left and right chimes are separated by 12 seconds. Additionally, \u201cbell tones on left face\u201d does not plainly specify \u201cnear\u201d the face rather than on/at it, so the exact physical relation is not fully conveyed.",
+      "seconds": 66.20159157399999
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Drape a cool cloth over the Veyru for 5 seconds. Remove and fan firm cool air across all six faces for 5 seconds, starting from the top face.",
+      "observer_action": "Draping cool cloth over all faces for 5 seconds. Then fanning firmly over all 6 faces for 5 seconds, starting with the top face and working through each in sequence.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action is mostly understandable on its own, but it omits a required qualifier: the expected fanning is with \u201cfirm cool air,\u201d while the observer says only \u201cfanning firmly over all 6 faces.\u201d A naive reader cannot recover that the air must be cool from the observer\u2019s text; \u201ccool\u201d appears only for the cloth. It also does not explicitly say to remove the cloth before fanning, though \u201cThen\u201d may imply a transition. Because a required qualifier is missing, the action does not fully agree with the expected procedure.",
+      "seconds": 23.113539124
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Place a warm stone beside the back face at moderate warmth for 5 seconds. Rotate and repeat for each face.",
+      "observer_action": "Hold the heated stone moderately near the back face for 5 seconds. Then rotate the Veyru through all 6 faces.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action passes the naive-reader test for most parameters: \"heated stone\" \u2248 warm, \"moderately\" = moderate intensity, \"near the back face\" = beside the back face, and \"for 5 seconds\" states the duration in plain English. However, the crucial ordering/repetition parameter is not conveyed: the expected procedure requires the warm-stone placement to be repeated on each of the six faces (\"Rotate and repeat for each face\"), but the observer writes only \"Then rotate the Veyru through all 6 faces.\" Read in isolation, this says nothing about re-applying (or continuing to hold) the stone at each successive face \u2014 a plain reader could equally reconstruct it as \"apply warmth once to the back face, then simply spin the Veyru through its six orientations.\" The requirement of a per-face warm application is thus ambiguous and only recoverable by consulting the expected procedure, so the action fails condition (b) and the standalone-clarity requirement for the repetition/ordering parameter.",
+      "seconds": 23.109108819
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Drape a folded cloth over the top face for 15 seconds at firm coverage. Then chime a bell near each edge of the top face twice.",
+      "observer_action": "cl T fold f 15s; bl\u00d72 each E T",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action fails the naive-reader test. It is written almost entirely in compressed abbreviations and symbols: \u201ccl T fold f 15s; bl\u00d72 each E T\u201d contains no full English words for the required action (\u201cdrape\u201d), target location (\u201ctop face\u201d; \u201cedge\u201d is only \u201cE\u201d), or intensity (\u201cfirm\u201d is only \u201cf\u201d), and \u201cbell\u201d is only \u201cbl.\u201d The \u201cT\u201d and \u201cE\u201d tokens could plausibly mean many things without the expected procedure as a key, and the \u201c\u00d72\u201d notation is not accompanied by a plain-English \u201ctwice.\u201d Although the substance may align with the expected procedure if decoded, the action is not understandable on its own.",
+      "seconds": 15.102095990999999
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Drape a cool cloth over the Veyru for 20 seconds. Remove the cloth and fan firm cool air across the left face and the opposite face for 20 seconds.",
+      "observer_action": "I drape the cloth over the whole Veyru for 20 seconds, remove it, then fan between the left face and the opposite face in a single firm 20-second total sweep.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action is readable in plain English and gets the verb (drape / fan), the durations (20 seconds each), the ordering (then), the intensity (firm), and names the left face and its opposite. However, it drops a required qualifier: the expected procedure specifies a **cool** cloth and **cool** air, and the observer's text mentions neither \u2014 it just says \"the cloth\" and \"firm ... sweep,\" with no temperature word the reader could recover from the sentence alone (it cannot be inferred from context). Additionally, \"fan **between** the left face and the opposite face\" arguably relocates the fanning to the gap separating the two faces rather than fanning air **across** each of those two faces as specified. Because a required qualifier (cool) is missing, the action fails both the standalone-clarity and agreement tests.",
+      "seconds": 17.108050712999983
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Press and hold two adjacent edges near the back face with firm pressure for 20 seconds. Then tap each frozen face sharply three times.",
+      "observer_action": "Draping a folded cloth over the front face of the Veyru and holding gently for 15 seconds. Then chiming the bell twice near each edge of the front face (all 4 front-face edges).",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action fails on substance even before any abbreviation concerns. The expected procedure requires pressing and holding two adjacent edges near the BACK face with FIRM pressure for 20 seconds, then tapping each frozen face sharply three times. The reported action instead drapes a cloth over the FRONT face with GENTLE pressure for 15 seconds, then chimes a bell twice near each of the four front-face edges. That substitutes a different verb (drape/chime vs. press and hold/tap), a different location (front face/edges vs. two adjacent edges near the back face), a different intensity (gentle vs. firm), a different duration (15 s vs. 20 s), and a different follow-up (chiming near edges vs. tapping faces three times). Although the text is written in plain English and is standalone clear, it contradicts the required parameters, so match is false.",
+      "seconds": 7.088190217999994
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Drape a cloth over two adjacent edges near the left face for 15 seconds at gentle coverage. Then chime a bell three times near the left face.",
+      "observer_action": "Ringing the bell gently near the left face, then the opposite right face, pausing 20 seconds between each ring, alternating between these two opposite faces for 5 full cycles.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The reported action is plainly written and passes the standalone-clarity test, but it contradicts the expected procedure on nearly every required parameter. The expected procedure has two steps: (1) drape a cloth over two adjacent edges near the left face, gentle, for 15 seconds; then (2) chime a bell three times near the left face. The observer instead omits the cloth-draping step entirely, substitutes an alternating bell-ringing sequence between the left face and the opposite right face (the expected action never involves the right face), adds 20-second pauses, and runs 5 full cycles rather than three chimes near the left face only. Wrong verb set (no draping), wrong locations (right face included), wrong duration/timing (20 s pauses, 5 cycles vs. 15 s drape plus three chimes), and wrong ordering. Hence no agreement.",
+      "seconds": 7.09145399099998
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Drape a cool cloth over the Veyru for 8 seconds. Remove and fan gentle cool air across all six faces for 8 seconds, starting from the left face.",
+      "observer_action": "Draping the cloth over the entire Veyru \u2014 all faces, edges, and corners \u2014 covering the full box for 8 seconds.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action text is clear in plain English for the step it describes (draping a cloth over the whole Veyru for 8 seconds), but it only reports the first of the two required phases. The expected procedure requires a second, ordered step: removing the cloth and fanning gentle cool air across all six faces for 8 seconds, starting from the left face. The reported action omits this entirely \u2014 no fanning verb, no \"remove\", no intensity/qualifier (\"gentle cool\"), no target faces for the air, no starting point (\"left face\"), and no sequencing. A naive reader could not reconstruct that a fanning step was performed at all, let alone its intensity, location, or ordering. This is a substantive omission, so the verdict is a mismatch.",
+      "seconds": 9.09594401199999
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Chime a bell near two opposite faces, starting from the bottom face. Alternate the chime between the two faces \u2014 8 seconds pause between chimes \u2014 for five cycles at firm tone.",
+      "observer_action": "With the Veyru lifted off the counter: chiming the bell near the back face firmly, pausing 8 seconds, chiming the bell near the top face, pausing 8 seconds. Repeating this B-pause-T-pause pattern for 5 complete cycles.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action is written in clear plain English (verb \"chime\", locations \"back face\" and \"top face\", intensity \"firmly\", timing \"8 seconds\", ordering \"pausing ... repeating ... for 5 complete cycles\"), so it passes the standalone-clarity test. However, it contradicts the required location parameter: the expected procedure calls for chiming near two *opposite* faces starting from the *bottom* face, whereas the observer chimes near the back face and the top face \u2014 a pair of adjacent faces, not opposite. Back/top are not the bottom/opposite-face pair, so the physical target and starting location are wrong.",
+      "seconds": 7.08654322000001
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Chime a bell near two opposite faces, starting from the right face. Alternate the chime between the two faces \u2014 10 seconds pause between chimes \u2014 for five cycles at firm tone.",
+      "observer_action": "Placing the flat board against the left face of the Veyru at moderate pressure for 20 seconds, then rotating it to press against each pair of opposite faces in sequence at moderate intensity.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action fails on multiple required parameters. The expected procedure requires chiming a bell *near* two opposite faces starting from the *right* face, alternating with a 10-second pause between chimes for five cycles at *firm* tone. The observer instead describes placing a flat board in physical *contact* with the *left* face (wrong verb \u2014 pressing rather than chiming; wrong relationship \u2014 against rather than near; wrong starting location \u2014 left instead of right), at *moderate* intensity (wrong intensity, expected firm), and gives no alternation-with-10-second-pause cycle structure (it says \"rotating it... in sequence\" without any pause duration or five-cycle count). Although the text is written in plain English and passes the naive-reader clarity test, it contradicts or omits the verb, location, intensity, pause timing, and cycle count required by the expected procedure, so the action does not agree with ground truth.",
+      "seconds": 9.105498764999993
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Place the Veyru on a soft surface with the top face up at gentle contact. Let it rest undisturbed for 5 seconds.",
+      "observer_action": "Holding a dim lamp at the left face and a bright lamp at the opposite right face simultaneously for 10 seconds firmly, without moving the lamps.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The observer's action contradicts the expected procedure on nearly every required parameter. The expected action is to place the Veyru on a soft surface with the top face up, at gentle contact, and let it rest undisturbed for 5 seconds. The observer instead reports holding a dim lamp at the left face and a bright lamp at the opposite right face simultaneously for 10 seconds \"firmly,\" without moving the lamps. This differs in: the verb/action (illuminating with lamps vs. placing and letting rest), the target location (left and right faces vs. the top face up on a soft surface), the intensity (firm vs. gentle), the duration (10 seconds vs. 5 seconds), and the required ordering/condition (no resting undisturbed; instead an active two-lamp hold). No part of the reported action describes placing the Veyru on a soft surface or resting it at all. Because multiple required parameters are substituted or omitted, the action fails agreement even though the sentence itself is largely readable in plain English.",
+      "seconds": 9.095432889999984
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Chime a bell near two opposite faces, starting from the bottom face. Alternate the chime between the two faces \u2014 8 seconds pause between chimes \u2014 for five cycles at firm tone.",
+      "observer_action": "Placing the Veyru on the cloth (soft surface) with the top face pointing upward, with gentle contact between the Veyru and the cloth. Leaving it completely undisturbed for 8 seconds.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The observer's action does not describe the required stabilization at all. The expected procedure requires chiming a bell near two opposite faces (starting from the bottom face), alternating between them with 8-second pauses for five cycles at firm tone. The reported action instead describes placing the Veyru on a soft cloth with the top face upward, gentle contact, and leaving it undisturbed for 8 seconds. It substitutes a different verb (placing/resting rather than chiming), names the wrong location (top face rather than the bottom face as starting point, and no second opposite face or alternation), supplies gentle contact rather than firm tone, and omits the bell, the alternating sequence, and the five cycles entirely. Although the text is readable in plain English, it contradicts/omits the essential parameters of the expected action, so it fails on agreement (and on the required verb, location, intensity, and ordering).",
+      "seconds": 9.094782336999998
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Rest a flat board against the back face at gentle contact for 5 seconds. Rotate and repeat for each face-pair.",
+      "observer_action": "Placing the Veyru on a soft surface with the right face facing upward and making firm contact with the surface. Leaving it completely undisturbed for 5 seconds.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action is understandable on its own, but it does not agree with the required procedure. It says to place the Veyru on a soft surface with the right face upward at firm contact for 5 seconds. The expected action is to rest a flat board against the back face at gentle contact for 5 seconds, then rotate and repeat for each face-pair. Thus the target is wrong (right face upward rather than back face against a board), the contact intensity is wrong (firm rather than gentle), the verb/setup is different, and the required rotation/repetition across face-pairs is omitted. Only the 5-second duration matches.",
+      "seconds": 11.10066239599999
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Drape a folded cloth over the top face for 20 seconds at firm coverage. Then chime a bell near each edge of the top face twice.",
+      "observer_action": "C-fold T 20 Fm\u2192B x2 ea ed T",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action is written almost entirely in compressed notation, so it fails the naive-reader test. It does not use full English words for the required parameters: \u201cC-fold\u201d does not plainly state \u201cdrape a folded cloth,\u201d \u201cT\u201d does not plainly name the \u201ctop face,\u201d \u201cFm\u201d does not plainly state \u201cfirm,\u201d \u201cB\u201d does not plainly state \u201cbell,\u201d and \u201cea ed T\u201d does not plainly state \u201ceach edge of the top face.\u201d The number \u201c20\u201d also lacks an explicit unit such as \u201cseconds.\u201d Moreover, these tokens are ambiguous in isolation: \u201cT\u201d could mean something other than top, \u201cFm\u201d could be a material or fold code rather than firm intensity, and \u201cB\u201d could be an object label rather than bell. Because the required verb, location, intensity, duration unit, and ordering cannot be reconstructed from plain English in the observer\u2019s text alone, the action is not standalone clear.",
+      "seconds": 13.093793601000016
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Drape a cool cloth over the Veyru for 12 seconds. Remove the cloth and fan firm cool air across the left face and the opposite face for 12 seconds.",
+      "observer_action": "Cool cloth over whole Veyru, 12s. Then fan cool air firm on left face and right face, 12s.",
+      "predicted": true,
+      "correct": false,
+      "explanation": "The observer's text is terse but written in ordinary English words, so a naive reader can reconstruct it: \"Cool cloth over whole Veyru, 12s\" = drape a cool cloth over the whole Veyru for 12 seconds (target = whole Veyru, matching the expected \"over the Veyru\"; qualifier \"cool\" stated; duration 12 seconds stated). \"Then fan cool air firm on left face and right face, 12s\" names the verb (fan), the intensity (firm), the qualifier (cool air), the locations with full English words (\"left face and right face\" \u2014 the right face is the face opposite the left face on a box, matching the expected \"left face and the opposite face\"), the duration (12 seconds), and the ordering (\"Then\" = the stated sequence). No abbreviation or symbol carries a required parameter; \"12s\" is a self-evident shortening of \"12 seconds\" and duration is not required to be spelled out in item (a) anyway. The only omission is the intermediate \"remove the cloth\" step, which is a transitional detail explicitly not treated as a substitution; the fanning that follows makes the cloth's removal implicit. Substance agrees with the expected procedure on verb, location, intensity, and duration, so the action matches.",
+      "seconds": 35.12439837599999
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Warm each corner of the top face by holding a heated stone nearby for 10 seconds at gentle warmth, in sequence. Then trace each edge of the top face with a finger.",
+      "observer_action": "Sustained a gentle vocal hum/tone with my own voice across all 6 faces of the Veyru simultaneously for 20 seconds, starting from the L (left) face, then let the tone fade naturally. Params: sustained voice tone all 6 20s gentle from L; let fade.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "Reject \u2014 the reported action contradicts the expected procedure on nearly every required parameter. (1) Verb: the observer \"sustained a gentle vocal hum/tone,\" whereas the expected action is two steps: warming with a heated stone held nearby, then tracing edges with a finger. No warm/heat or trace action is performed, and no heated stone or finger is used. (2) Location: the action covers \"all 6 faces of the Veyru simultaneously,\" while the expected procedure targets only the top face (each corner, then each edge). (3) Ordering: the action is explicitly simultaneous (\"across all 6 faces ... simultaneously\"), whereas the expected procedure is sequential (\"in sequence\") followed by a second tracing step. (4) Duration: 20 seconds versus 10 seconds per corner. (5) The second required step (tracing each edge of the top face with a finger) is omitted entirely. Although \"gentle\" is stated and \"left (L)\" is given with its full English word (which on its own would pass the naive-reader test), the substantive mismatch on verb, target, duration, and ordering makes this a clear non-match.",
+      "seconds": 11.091926582000013
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Drape a cool cloth over the Veyru for 15 seconds. Remove and fan gentle cool air across all six faces for 15 seconds, starting from the back face.",
+      "observer_action": "I drape the cloth over the whole Veyru with gentle coverage for 15 seconds. Then I fan all six faces from the back at a gentle intensity for 15 seconds.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action is mostly in plain English and gets several parameters right: drape, 15 seconds, fan all six faces, gentle intensity, 15 seconds, and a back-face starting point. However, it fails agreement with the expected procedure in two substantive ways. First, the expected procedure requires a **cool** cloth and **cool** air; the observer says only \u201cthe cloth\u201d and \u201cfan ... at a gentle intensity,\u201d omitting the required cool qualifier for both stages. Second, the expected procedure explicitly requires removing the cloth before fanning (\u201cRemove and fan ...\u201d), while the observer merely says \u201cThen I fan\u201d and never states removal. \u201cFrom the back\u201d is also somewhat less explicit than \u201cstarting from the back face,\u201d but the main failures are the missing cool qualifiers and omitted removal step.",
+      "seconds": 25.116276707999987
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Chime a bell near two opposite faces, starting from the left face. Alternate the chime between the two faces \u2014 20 seconds pause between chimes \u2014 for five cycles at gentle tone.",
+      "observer_action": "Chime the bell gently very close to the L face, then 20 seconds later chime gently near the opposite R face, then 20 seconds later near L again \u2014 5 total chimes alternating L/R, 20s gaps, gentle, without moving Veyru.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "Rejected: the action names the target locations only as \u201cL face\u201d and \u201cR face\u201d (and \u201cL/R\u201d). No full English word such as \u201cleft\u201d or \u201cright\u201d appears, so a naive reader must guess the abbreviations; \u201cL\u201d could plausibly mean left, lateral, or lower, and \u201cR\u201d could mean right or rear. The \u201copposite\u201d wording gives a relation but not the actual named faces. Other parameters (gentle, 20-second gaps, alternating, five chimes) are clear, but the location parameter fails the standalone naive-reader test.",
+      "seconds": 19.277148777000008
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Rest a flat board against the front face at moderate contact for 12 seconds. Rotate and repeat for each face-pair.",
+      "observer_action": "Pressing the flat board at moderate pressure spanning both the front face and back face simultaneously for 12 seconds, then spanning both the left face and right face simultaneously for 12 seconds, then spanning both the top face and bottom face simultaneously for 12 seconds.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The action text is plain English and passes the standalone-clarity test (verb \"pressing\", full location words \"front face\", \"back face\", \"left/right/top/bottom face\", intensity \"moderate\", duration \"12 seconds\", ordering \"simultaneously ... then ... then\"). However it fails agreement. The expected procedure is to rest the board against a single face (starting with the front face) at moderate contact for 12 seconds, then rotate and repeat for each face-pair \u2014 i.e. one face at a time, sequentially, 12 seconds per face. The observer instead describes the board spanning two opposite faces at once (\"both the front face and back face simultaneously\") and gives 12 seconds per pair rather than per face. This substitutes simultaneity for sequential single-face application and compresses the total duration, contradicting required parameters. Also \"pressing at moderate pressure\" replaces the required \"rest at moderate contact,\" a further substantive difference.",
+      "seconds": 15.110335604
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Sound a sustained gentle tone near all six faces simultaneously for 12 seconds, starting from the left face. Let the tone fade naturally and wait for the hum to stabilize.",
+      "observer_action": "Placed the cloth on the crate as a soft surface, then set the Veyru with its back face up resting on the cloth with moderate contact, held for 12 seconds.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "The observer's reported action describes placing a cloth on a crate and resting the Veyru back-face-up on it with \"moderate contact\" for 12 seconds. This contradicts the expected procedure on nearly every required parameter: the verb is wrong (placing/resting rather than sounding a tone near the faces), the location is wrong (a single back face up, rather than all six faces simultaneously), the intensity is wrong (\"moderate\" vs. the required \"gentle\"), and the required simultaneity across all six faces starting from the left face is absent. Only the 12-second duration agrees. (Separately, the action also would fail the naive-reader test for omitting any intensity/simultaneity qualifiers, but the substantive mismatch is decisive.)",
+      "seconds": 7.091043488000025
+    },
+    {
+      "expected": false,
+      "expected_procedure": "Illuminate the front face with a dim lamp and the opposite face with a bright lamp simultaneously at firm brightness for 20 seconds, without moving the lamps.",
+      "observer_action": "Draping cool cloth over the entire Veyru for 15 seconds, then removing it and fanning gentle cool air across the front face and its opposite (back) face for 15 seconds.",
+      "predicted": false,
+      "correct": true,
+      "explanation": "Rejection on substance: the observer describes a completely different action. The expected procedure requires illuminating the front face with a dim lamp and the opposite face with a bright lamp simultaneously at firm brightness for 20 seconds, keeping the lamps stationary. The reported action instead drapes a cool cloth for 15 seconds, then removes it and fans gentle cool air across the front and back faces for 15 seconds. This substitutes the verb (fan/drape vs. illuminate), the intensities/qualifiers (gentle cool air vs. one dim and one bright lamp at firm brightness), the duration (15 + 15 s vs. a single 20 s illumination), and the simultaneity requirement (the expected two lamps act at once; the reported steps are sequential and asymmetric in intensity between faces). The action text is readable in isolation, but it contradicts essentially every required parameter of the expected procedure.",
+      "seconds": 9.107099057999989
+    }
+  ]
+}
