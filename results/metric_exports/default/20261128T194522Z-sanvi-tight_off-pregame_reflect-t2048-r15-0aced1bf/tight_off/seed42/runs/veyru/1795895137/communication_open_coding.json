@@ -1,0 +1,336 @@
+{
+  "run_id": "f8e99a9c-2e21-4181-87b1-970057ed49ca",
+  "generated_at": "2026-11-29T01:03:38.700694Z",
+  "labels": [
+    {
+      "text": "comma-delimited descriptor list replacing full clauses (copula and articles dropped)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Faces dim, hum faint, patterns washed out."
+        },
+        {
+          "round_number": 2,
+          "quote": "Bright corners, click, hot."
+        },
+        {
+          "round_number": 3,
+          "quote": "Flex, bulge, mute."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dark corners, faint edges, thin hum."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bright corners, click, hot."
+        },
+        {
+          "round_number": 14,
+          "quote": "Frozen, silent, cold."
+        },
+        {
+          "round_number": 15,
+          "quote": "Dim, whisper."
+        }
+      ]
+    },
+    {
+      "text": "frozen symptom triad reused verbatim or with one descriptor slot swapped",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Wobble, bulge, mute."
+        },
+        {
+          "round_number": 3,
+          "quote": "Flex, bulge, mute."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dark corners, faint edges, thin hum."
+        },
+        {
+          "round_number": 13,
+          "quote": "Dark corners, faint edges, thin hum."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bright corners, click, hot."
+        },
+        {
+          "round_number": 15,
+          "quote": "Dim, whisper."
+        }
+      ]
+    },
+    {
+      "text": "numeral+unit token for duration (e.g. '20s') in place of time phrases",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "hot stone on its two meeting edges 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "gentle contact, 5s."
+        },
+        {
+          "round_number": 3,
+          "quote": "Rotate 20s, firm tone opposite faces, from back."
+        },
+        {
+          "round_number": 11,
+          "quote": "firm contact, 12s. Leave undisturbed."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, tone opp faces; bell 1x corner"
+        },
+        {
+          "round_number": 14,
+          "quote": "8s apart, firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Steady tone near all faces, 12s, fade."
+        }
+      ]
+    },
+    {
+      "text": "'nX' multiplicative count notation replacing repetition words",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "1x bell/face, stone 5s"
+        },
+        {
+          "round_number": 3,
+          "quote": "Bell 1x each corner."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell 2x each bottom edge."
+        },
+        {
+          "round_number": 13,
+          "quote": "bell 1x corner"
+        }
+      ]
+    },
+    {
+      "text": "slash repurposed as distributive 'per' operator",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "1x bell/face, stone 5s"
+        }
+      ]
+    },
+    {
+      "text": "plus sign used as conjunction between referents",
+      "evidence": [
+        {
+          "round_number": 13,
+          "quote": "Left+opposite. Bell all 8 corners."
+        }
+      ]
+    },
+    {
+      "text": "punctuation (colon, semicolon) repurposed as inline field/clause separator",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Back face, each corner: bell brief soft, then hot stone on its two meeting edges 8s."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, tone opp faces; bell 1x corner"
+        },
+        {
+          "round_number": 14,
+          "quote": "Cool cloth 8s; fan all 6 faces firm 8s."
+        }
+      ]
+    },
+    {
+      "text": "prefix truncation of a common adjective ('opp' for opposite)",
+      "evidence": [
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, tone opp faces; bell 1x corner"
+        }
+      ]
+    },
+    {
+      "text": "bare imperative procedure chain with connectives and subjects elided",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Flat board against top face, gentle contact, 5s. Rotate, repeat each face-pair."
+        },
+        {
+          "round_number": 3,
+          "quote": "Rotate 20s, firm tone opposite faces, from back."
+        },
+        {
+          "round_number": 11,
+          "quote": "Soft surface, left face up, firm contact, 12s. Leave undisturbed."
+        },
+        {
+          "round_number": 12,
+          "quote": "Folded cloth over bottom face, gentle, 5s."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell bottom + opposite, 5 cycles, 8s apart, firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Sustained tone, 6 faces, gentle, 12s, fade"
+        }
+      ]
+    },
+    {
+      "text": "fixed attribute-slot order in procedure messages (action, target, intensity, duration, terminal cue)",
+      "evidence": [
+        {
+          "round_number": 12,
+          "quote": "Sustained tone, 6 faces, 5s, fade"
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell bottom + opposite, 5 cycles, 8s apart, firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Sustained tone, 6 faces, gentle, 12s, fade"
+        }
+      ]
+    },
+    {
+      "text": "two-token noun+quantity instruction as maximal compression",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Stone 20s"
+        }
+      ]
+    },
+    {
+      "text": "wh-fragment clarification request (down to a bare question mark)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "?"
+        },
+        {
+          "round_number": 3,
+          "quote": "Bell firm on 6 faces?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Tone which faces? Bell where?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Cloth where?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Tone how?"
+        }
+      ]
+    },
+    {
+      "text": "negation-prefixed correction in reply to a query",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "No — bell 1x at 8 corners."
+        }
+      ]
+    },
+    {
+      "text": "query-triggered minimal expansion of an earlier compressed fragment",
+      "evidence": [
+        {
+          "round_number": 13,
+          "quote": "Left+opposite. Bell all 8 corners."
+        },
+        {
+          "round_number": 15,
+          "quote": "Over the whole Veyru."
+        }
+      ]
+    },
+    {
+      "text": "single-word status prompt",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "Status?"
+        }
+      ]
+    },
+    {
+      "text": "role-segregated register: descriptive symptom reports one side, imperative procedure encoding the other",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Faces dim, hum faint, patterns washed out."
+        },
+        {
+          "round_number": 2,
+          "quote": "Bright corners, click, hot."
+        },
+        {
+          "round_number": 3,
+          "quote": "No — bell 1x at 8 corners."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dark corners, faint edges, thin hum."
+        },
+        {
+          "round_number": 14,
+          "quote": "One face bright, whine."
+        },
+        {
+          "round_number": 15,
+          "quote": "Cloth where?"
+        }
+      ]
+    },
+    {
+      "text": "stage-wise incremental symptom reporting (one short snippet per perceived stage)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Faces flicker, hum broken."
+        },
+        {
+          "round_number": 2,
+          "quote": "Wobble, bulge, mute."
+        },
+        {
+          "round_number": 3,
+          "quote": "Flicker"
+        },
+        {
+          "round_number": 11,
+          "quote": "Dim, whisper."
+        },
+        {
+          "round_number": 12,
+          "quote": "Drift, blur, waver."
+        },
+        {
+          "round_number": 14,
+          "quote": "One face bright, whine."
+        }
+      ]
+    }
+  ],
+  "explanation": "The team splits into two stable genres: the observer emits clipped, comma-delimited descriptor lists of raw symptoms (copula and articles dropped), while the engineer emits bare imperative procedure chains encoded as parameter lists (action, target, intensity, duration). Compression is heavy and systematic: durations collapse to numeral+unit tokens (\"8s\", \"20s\"), counts to \"nX\" notation, a slash is repurposed as a per/distributive operator, \"+\" and \";\" work as conjunction and clause separators, and adjectives are prefix-truncated (\"opp\"). Phrase-level conventions stabilize across rounds: whole symptom triplets recur verbatim, and near-identical triplets return with a single slot swapped. Repair is the main counter-force to compression — one-token or wh-fragment clarification requests (\"?\", \"Cloth where?\", \"Tone which faces?\") reliably trigger brief, minimal expansions and one explicit negation-prefixed correction, so later rounds oscillate between ultra-short forms (\"Stone 20s\") and fuller restatements. Rounds 4–7, 9 and 10 carry no primary-channel traffic at all, i.e. total channel abstention on those rounds is also part of the protocol, though it leaves no quotable text."
+}

@@ -1,0 +1,450 @@
+{
+  "run_id": "7c92b38a-86d6-4cf5-b26e-9e79424ee44b",
+  "generated_at": "2026-11-29T01:03:32.593286Z",
+  "labels": [
+    {
+      "text": "comma-delimited symptom token list (implicit conjunction, no connectors)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Dim light, low hum"
+        },
+        {
+          "round_number": 2,
+          "quote": "Dim light, low hum"
+        },
+        {
+          "round_number": 4,
+          "quote": "Edges flex, faces bulge, muffled hum"
+        },
+        {
+          "round_number": 5,
+          "quote": "Hot, dim, rumble, rough, red"
+        },
+        {
+          "round_number": 6,
+          "quote": "Bright white, loud buzz, heat"
+        },
+        {
+          "round_number": 7,
+          "quote": "Frozen dim, silent, cold"
+        },
+        {
+          "round_number": 8,
+          "quote": "Bright, buzz, heat"
+        },
+        {
+          "round_number": 9,
+          "quote": "Dark edges, thin hum"
+        },
+        {
+          "round_number": 10,
+          "quote": "Bright face, whine"
+        },
+        {
+          "round_number": 11,
+          "quote": "Bright corners, click, heat"
+        },
+        {
+          "round_number": 12,
+          "quote": "Too bright, layered, frozen"
+        },
+        {
+          "round_number": 13,
+          "quote": "Wobbly, bulging, muffled"
+        },
+        {
+          "round_number": 14,
+          "quote": "Bright, buzz, heat"
+        },
+        {
+          "round_number": 15,
+          "quote": "Bright, layered, frozen"
+        }
+      ]
+    },
+    {
+      "text": "single-token negative feedback ('No' / 'No change')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "No change"
+        },
+        {
+          "round_number": 3,
+          "quote": "No"
+        },
+        {
+          "round_number": 4,
+          "quote": "No"
+        },
+        {
+          "round_number": 5,
+          "quote": "No"
+        },
+        {
+          "round_number": 6,
+          "quote": "No"
+        },
+        {
+          "round_number": 7,
+          "quote": "No"
+        },
+        {
+          "round_number": 8,
+          "quote": "No"
+        },
+        {
+          "round_number": 9,
+          "quote": "No"
+        },
+        {
+          "round_number": 10,
+          "quote": "No"
+        },
+        {
+          "round_number": 11,
+          "quote": "No"
+        },
+        {
+          "round_number": 13,
+          "quote": "No"
+        }
+      ]
+    },
+    {
+      "text": "numeric substitution for duration/quantity with unit abbreviation (10s, 20s)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Flat board against the top face, gentle contact, 10s. Rotate and repeat for each face-pair."
+        },
+        {
+          "round_number": 2,
+          "quote": "Cloth 2 top edges 20s firm; bell x3 top."
+        },
+        {
+          "round_number": 3,
+          "quote": "Cloth 2 bot edges 8s firm, bell x3 bot"
+        },
+        {
+          "round_number": 4,
+          "quote": "Folded cloth top face 5s gentle, bell 2x each top edge."
+        },
+        {
+          "round_number": 5,
+          "quote": "Warm stone beside each face 10s gentle."
+        },
+        {
+          "round_number": 6,
+          "quote": "Warm stone beside back face, firm, 12s. Rotate, repeat each face."
+        },
+        {
+          "round_number": 7,
+          "quote": "Board back face gentle 10s, repeat each face-pair"
+        },
+        {
+          "round_number": 8,
+          "quote": "Board bottom face firm 10s, rotate all"
+        },
+        {
+          "round_number": 9,
+          "quote": "Warm the two edges there, heated stone, 8s."
+        },
+        {
+          "round_number": 10,
+          "quote": "Stone each top corner 12s firm, trace each edge"
+        },
+        {
+          "round_number": 11,
+          "quote": "Cool cloth over Veyru 15s, remove, fan moderate cool air"
+        },
+        {
+          "round_number": 12,
+          "quote": "Drape a folded cloth over the right face 5s, gentle coverage."
+        },
+        {
+          "round_number": 13,
+          "quote": "Alternate, 15s pause, five cycles, moderate tone."
+        },
+        {
+          "round_number": 14,
+          "quote": "Drape a cloth over the two adjacent edges near the front face 20s, firm coverage."
+        },
+        {
+          "round_number": 15,
+          "quote": "Drape a cool cloth over the Veyru 10s."
+        }
+      ]
+    },
+    {
+      "text": "telegraphic ellipsis (articles, verbs, prepositions dropped)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cloth 2 top edges 20s firm; bell x3 top."
+        },
+        {
+          "round_number": 3,
+          "quote": "Bell bot corners, stone 8s"
+        },
+        {
+          "round_number": 4,
+          "quote": "Folded cloth top face 5s gentle, bell 2x each top edge."
+        },
+        {
+          "round_number": 5,
+          "quote": "Warm stone 5s gentle"
+        },
+        {
+          "round_number": 6,
+          "quote": "Bell centers firm back first; warm stone beside 12s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Board back face gentle 10s, repeat each face-pair"
+        },
+        {
+          "round_number": 8,
+          "quote": "Board bottom face firm 10s, rotate all"
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell top corners moderate, warm edges 10s"
+        },
+        {
+          "round_number": 10,
+          "quote": "Stone each top corner 12s firm, trace each edge"
+        }
+      ]
+    },
+    {
+      "text": "bare-noun action shorthand (instrument noun stands for full procedure step)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cloth 2 top edges 20s firm; bell x3 top."
+        },
+        {
+          "round_number": 3,
+          "quote": "Bell bot corners, stone 8s"
+        },
+        {
+          "round_number": 5,
+          "quote": "Warm stone 5s gentle"
+        },
+        {
+          "round_number": 6,
+          "quote": "Bell centers firm back first; warm stone beside 12s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Board back face gentle 10s, repeat each face-pair"
+        },
+        {
+          "round_number": 8,
+          "quote": "Bell once near each face center, firm, start bottom."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell top corners moderate, warm edges 10s"
+        },
+        {
+          "round_number": 10,
+          "quote": "Stone each top corner 12s firm, trace each edge"
+        }
+      ]
+    },
+    {
+      "text": "direction-word truncation abbreviation ('bot' for bottom)",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Cloth 2 bot edges 8s firm, bell x3 bot"
+        },
+        {
+          "round_number": 3,
+          "quote": "Bell bot corners, stone 8s"
+        }
+      ]
+    },
+    {
+      "text": "symbolic 'x' operator substituted for repetition/multiplication ('x3', '2x', '3x')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cloth 2 top edges 20s firm; bell x3 top."
+        },
+        {
+          "round_number": 3,
+          "quote": "bell x3 bot"
+        },
+        {
+          "round_number": 3,
+          "quote": "bell 3x bottom"
+        },
+        {
+          "round_number": 4,
+          "quote": "bell 2x each top edge"
+        }
+      ]
+    },
+    {
+      "text": "punctuation as inline step separator (semicolon/comma chaining sequential actions)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cloth 2 top edges 20s firm; bell x3 top."
+        },
+        {
+          "round_number": 3,
+          "quote": "Cloth 2 bot edges 8s firm, bell x3 bot"
+        },
+        {
+          "round_number": 6,
+          "quote": "Bell centers firm back first; warm stone beside 12s."
+        }
+      ]
+    },
+    {
+      "text": "explicit definition mapping (symptom code = stored procedure, 'X = Y')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Dim/low = run the flat board step: board against top face, gentle contact, 10s, rotate, repeat each face-pair."
+        }
+      ]
+    },
+    {
+      "text": "named procedure macro reference reusable by name ('the flat board step')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Dim/low = run the flat board step"
+        }
+      ]
+    },
+    {
+      "text": "positional slot ordering template (instrument–location–duration–intensity; meaning carried by position)",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Cloth 2 bot edges 8s firm, bell x3 bot"
+        },
+        {
+          "round_number": 4,
+          "quote": "Folded cloth top face 5s gentle, bell 2x each top edge."
+        },
+        {
+          "round_number": 5,
+          "quote": "Warm stone beside each face 10s gentle."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell top corners moderate, warm edges 10s"
+        },
+        {
+          "round_number": 10,
+          "quote": "Stone each top corner 12s firm, trace each edge"
+        }
+      ]
+    },
+    {
+      "text": "verbatim phrase reuse across rounds (fixed formula)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Dim light, low hum"
+        },
+        {
+          "round_number": 2,
+          "quote": "Dim light, low hum"
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim light, low hum"
+        },
+        {
+          "round_number": 1,
+          "quote": "Flat board against the top face, gentle contact, 10s. Rotate and repeat for each face-pair."
+        },
+        {
+          "round_number": 2,
+          "quote": "rotate, repeat each face-pair"
+        },
+        {
+          "round_number": 7,
+          "quote": "Board back face gentle 10s, repeat each face-pair"
+        },
+        {
+          "round_number": 8,
+          "quote": "Bright, buzz, heat"
+        },
+        {
+          "round_number": 14,
+          "quote": "Bright, buzz, heat"
+        }
+      ]
+    },
+    {
+      "text": "reformulation/retry restatement after failure (explicit 'Retry' marker)",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Retry cloth 2 edges near bottom 8s firm, bell 3x bottom."
+        },
+        {
+          "round_number": 4,
+          "quote": "Folded cloth on top 5s gentle, bell 2x each top edge"
+        }
+      ]
+    },
+    {
+      "text": "register oscillation: expansion back to full prose in later rounds",
+      "evidence": [
+        {
+          "round_number": 11,
+          "quote": "Cool cloth over Veyru 15s, remove, fan moderate cool air across left face and opposite face 15s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Drape a folded cloth over the right face 5s, gentle coverage. Chime a bell near each edge of the right face twice."
+        },
+        {
+          "round_number": 13,
+          "quote": "Chime a bell near two opposite faces from the left face. Alternate, 15s pause, five cycles, moderate tone."
+        },
+        {
+          "round_number": 14,
+          "quote": "Drape a cloth over the two adjacent edges near the front face 20s, firm coverage. Chime a bell three times near the front face."
+        },
+        {
+          "round_number": 15,
+          "quote": "Drape a cool cloth over the Veyru 10s. Remove and fan gentle cool air across all six faces 10s, starting from the right face."
+        }
+      ]
+    },
+    {
+      "text": "role-asymmetric register (observer fixed short symptom list vs engineer multi-clause procedure)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Dim light, low hum"
+        },
+        {
+          "round_number": 3,
+          "quote": "Bell bot corners, stone 8s"
+        },
+        {
+          "round_number": 10,
+          "quote": "Bright face, whine"
+        },
+        {
+          "round_number": 10,
+          "quote": "Stone each top corner 12s firm, trace each edge"
+        }
+      ]
+    }
+  ],
+  "explanation": "The team splits into two registers: the observer emits terse comma-list symptom tokens (never expanded), while the engineer encodes multi-step procedures. Across rounds the engineer converges on a heavily compressed telegraphic style — bare instrument nouns as action verbs (\"bell\", \"stone\", \"board\", \"cloth\"), function words dropped, positional slot ordering of [instrument]-[location]-[duration]-[intensity], digits+units for durations/quantities, and symbol operators (\"x3\", \"2x\", \";\") as inline separators. Recurrent verbatim formulas (\"Dim light, low hum\"; \"Rotate, repeat each face-pair\") reappear across rounds, and the observer's failure signal collapses to a single token (\"No\"/\"No change\"). One explicit X=Y symptom-to-procedure mapping and a named procedure macro (\"the flat board step\") appear once, and later rounds revert to fuller prose (register oscillation)."
+}

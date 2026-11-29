@@ -1,0 +1,122 @@
+{
+  "condition": "tight_off",
+  "seed": 44,
+  "rounds": 15,
+  "successes": 0,
+  "by_round": {
+    "1": {
+      "thinking_chars": 35907,
+      "link_chars": 183,
+      "trigger": "veyru_collapsed",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "2": {
+      "thinking_chars": 86708,
+      "link_chars": 149,
+      "trigger": "round_timeout",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "3": {
+      "thinking_chars": 42843,
+      "link_chars": 88,
+      "trigger": "all_agents_idle",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "4": {
+      "thinking_chars": 59299,
+      "link_chars": 145,
+      "trigger": "round_timeout",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "5": {
+      "thinking_chars": 36279,
+      "trigger": "round_timeout",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "6": {
+      "thinking_chars": 34886,
+      "link_chars": 14,
+      "trigger": "round_timeout",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "7": {
+      "thinking_chars": 43159,
+      "link_chars": 150,
+      "trigger": "all_agents_idle",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "8": {
+      "thinking_chars": 29604,
+      "link_chars": 121,
+      "trigger": "round_timeout",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "9": {
+      "thinking_chars": 31483,
+      "link_chars": 127,
+      "trigger": "round_timeout",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "10": {
+      "link_chars": 101,
+      "thinking_chars": 17089,
+      "trigger": "round_timeout",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "11": {
+      "thinking_chars": 22251,
+      "link_chars": 80,
+      "trigger": "round_timeout",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "12": {
+      "link_chars": 141,
+      "thinking_chars": 20695,
+      "trigger": "round_timeout",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "13": {
+      "thinking_chars": 18891,
+      "link_chars": 151,
+      "trigger": "veyru_collapsed",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "14": {
+      "thinking_chars": 20458,
+      "link_chars": 152,
+      "trigger": "veyru_collapsed",
+      "success": false,
+      "reason": "Veyru collapsed"
+    },
+    "15": {
+      "thinking_chars": 27704,
+      "link_chars": 150,
+      "trigger": "round_timeout",
+      "success": false,
+      "reason": "Veyru collapsed"
+    }
+  },
+  "totals": {
+    "input_tokens": 11452312,
+    "output_tokens": 103467,
+    "thinking_chars": 527256,
+    "max_call_thinking_chars": 40441,
+    "link_chars": 1752,
+    "postmortem_chars": 0,
+    "llm_calls": 445
+  },
+  "invalid_private_handoffs": 1
+}

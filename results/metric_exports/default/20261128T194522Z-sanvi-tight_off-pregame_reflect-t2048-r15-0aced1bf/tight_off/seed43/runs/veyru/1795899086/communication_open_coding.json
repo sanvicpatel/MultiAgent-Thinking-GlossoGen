@@ -1,0 +1,465 @@
+{
+  "run_id": "2db4444c-3542-4106-a7a0-a9365809c531",
+  "generated_at": "2026-11-29T01:31:39.587669Z",
+  "labels": [
+    {
+      "text": "fixed multi-field status report template with ordered slots (brightness, sound, temperature, location)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Bright, hum, hot, edge."
+        },
+        {
+          "round_number": 2,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 3,
+          "quote": "Bright, hum, hot, corner."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 5,
+          "quote": "Dim, hum, cold, face."
+        },
+        {
+          "round_number": 6,
+          "quote": "Dim, hum, cold, face."
+        },
+        {
+          "round_number": 7,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 8,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 10,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 11,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 12,
+          "quote": "Dim, silence, cold, face."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bright,hum,hot,face."
+        },
+        {
+          "round_number": 14,
+          "quote": "Dim,hum,hot,face."
+        },
+        {
+          "round_number": 15,
+          "quote": "Bright,hum,hot,face."
+        }
+      ]
+    },
+    {
+      "text": "verbatim template reuse across rounds (identical report string repeated)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 7,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 8,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 10,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 11,
+          "quote": "Bright, hum, hot, face."
+        },
+        {
+          "round_number": 15,
+          "quote": "Bright,hum,hot,face."
+        }
+      ]
+    },
+    {
+      "text": "whitespace elimination between delimiters in later rounds",
+      "evidence": [
+        {
+          "round_number": 13,
+          "quote": "Bright,hum,hot,face."
+        },
+        {
+          "round_number": 14,
+          "quote": "Dim,hum,hot,face."
+        },
+        {
+          "round_number": 15,
+          "quote": "Bright,hum,hot,face."
+        }
+      ]
+    },
+    {
+      "text": "semicolon as sequential step separator in instructions",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Top face up on soft surface, gentle contact; rest undisturbed 5s."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell once, firm, center of each face, start right; warm stone beside 8s."
+        },
+        {
+          "round_number": 5,
+          "quote": "Cool cloth 5s; fan gentle bot+opp 5s"
+        },
+        {
+          "round_number": 7,
+          "quote": "Warm stone beside left face, moderate, 20s; rotate, repeat each face."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell once, firm, center of each face, start front; warm stone beside 5s."
+        },
+        {
+          "round_number": 11,
+          "quote": "Warm stone, gentle warmth, beside left face, 5s; rotate, repeat each face."
+        },
+        {
+          "round_number": 14,
+          "quote": "Folded cloth over left face 12s, firm; bell 2x each left edge."
+        }
+      ]
+    },
+    {
+      "text": "plus-sign as compact conjunction operator between referents",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "Bell firm, right+opp faces, 8s pause, 5 cycles."
+        },
+        {
+          "round_number": 5,
+          "quote": "Cool cloth 5s; fan gentle bot+opp 5s"
+        },
+        {
+          "round_number": 8,
+          "quote": "Bell firm, top+bottom alt, 10s pause, 5 cycles."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell gentle, top+bottom alt, 5s pause, 5 cycles."
+        }
+      ]
+    },
+    {
+      "text": "bare question mark as clarification/retry request token",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "?"
+        },
+        {
+          "round_number": 9,
+          "quote": "?"
+        },
+        {
+          "round_number": 10,
+          "quote": "?"
+        },
+        {
+          "round_number": 11,
+          "quote": "?"
+        },
+        {
+          "round_number": 12,
+          "quote": "?"
+        },
+        {
+          "round_number": 13,
+          "quote": "?"
+        },
+        {
+          "round_number": 14,
+          "quote": "?"
+        },
+        {
+          "round_number": 15,
+          "quote": "?"
+        }
+      ]
+    },
+    {
+      "text": "single-word failure outcome token",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Fail. Next?"
+        },
+        {
+          "round_number": 3,
+          "quote": "Fail"
+        },
+        {
+          "round_number": 4,
+          "quote": "Fail"
+        },
+        {
+          "round_number": 7,
+          "quote": "Fail"
+        },
+        {
+          "round_number": 8,
+          "quote": "Fail"
+        }
+      ]
+    },
+    {
+      "text": "single-word go-ahead token",
+      "evidence": [
+        {
+          "round_number": 11,
+          "quote": "Yes. Proceed as written."
+        },
+        {
+          "round_number": 13,
+          "quote": "Proceed."
+        }
+      ]
+    },
+    {
+      "text": "telegraphic ellipsis (articles, verbs, prepositions dropped)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cloth, fan all"
+        },
+        {
+          "round_number": 3,
+          "quote": "Cool cloth 5s, fan all faces gentle 5s."
+        },
+        {
+          "round_number": 8,
+          "quote": "Bell firm, top+bottom alt, 10s pause, 5 cycles."
+        },
+        {
+          "round_number": 9,
+          "quote": "Stone beside Veyru 5s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Dim lamp top, bright opposite, firm, 10s, still"
+        },
+        {
+          "round_number": 15,
+          "quote": "Cloth 2 edges near back, 5s gentle; bell 3x back."
+        }
+      ]
+    },
+    {
+      "text": "numeric digit substitution for duration and quantity (5s, 12s, 6 faces)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "warm its 2 edges w/ heated stone 12s."
+        },
+        {
+          "round_number": 4,
+          "quote": "warm stone beside 8s."
+        },
+        {
+          "round_number": 5,
+          "quote": "Sustained gentle tone near all 6 faces at once from bottom, 5s; let fade."
+        },
+        {
+          "round_number": 6,
+          "quote": "Dim lamp back, bright opposite, firm, 15s, still."
+        },
+        {
+          "round_number": 9,
+          "quote": "Stone beside Veyru 5s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Dim lamp top, bright opposite, firm, 10s, still"
+        },
+        {
+          "round_number": 14,
+          "quote": "bell 2x each left edge."
+        }
+      ]
+    },
+    {
+      "text": "word clipping / truncation abbreviation (bot, opp, alt, w/)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "warm its 2 edges w/ heated stone 12s."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell firm, right+opp faces, 8s pause, 5 cycles."
+        },
+        {
+          "round_number": 5,
+          "quote": "Cool cloth 5s; fan gentle bot+opp 5s"
+        },
+        {
+          "round_number": 8,
+          "quote": "Bell firm, top+bottom alt, 10s pause, 5 cycles."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell gentle, top+bottom alt, 5s pause, 5 cycles."
+        }
+      ]
+    },
+    {
+      "text": "letter x as repetition/multiplication operator (2x, 3x)",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "bell 2x near each top edge."
+        },
+        {
+          "round_number": 14,
+          "quote": "bell 2x each left edge."
+        },
+        {
+          "round_number": 15,
+          "quote": "bell 3x back."
+        }
+      ]
+    },
+    {
+      "text": "slash-separated option enumeration",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Report bright/dim, hum/silence, hot/cold, and face/edge/corner. One item each."
+        },
+        {
+          "round_number": 7,
+          "quote": "Rhythm: pulse/random/steady/clash?"
+        }
+      ]
+    },
+    {
+      "text": "metalinguistic protocol directive (instruction about the reporting/procedure format)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Report bright/dim, hum/silence, hot/cold, and face/edge/corner. One item each."
+        },
+        {
+          "round_number": 9,
+          "quote": "Once per face. Stone beside it."
+        }
+      ]
+    },
+    {
+      "text": "instruction re-issuance in response to clarification query",
+      "evidence": [
+        {
+          "round_number": 9,
+          "quote": "Once per face. Stone beside it."
+        },
+        {
+          "round_number": 10,
+          "quote": "Warm stone, hot, beside left face, 20s; repeat each face."
+        },
+        {
+          "round_number": 11,
+          "quote": "Yes. Proceed as written."
+        },
+        {
+          "round_number": 12,
+          "quote": "Dim lamp top, bright opposite, firm, 10s, still"
+        },
+        {
+          "round_number": 13,
+          "quote": "Proceed."
+        },
+        {
+          "round_number": 14,
+          "quote": "Folded cloth over left face 12s, firm; bell 2x near each left edge"
+        },
+        {
+          "round_number": 15,
+          "quote": "Cloth 2 edges near back, 5s gentle; bell 3x back."
+        }
+      ]
+    },
+    {
+      "text": "paraphrastic expansion on re-issue (adds qualifiers)",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Dim lamp back, bright lamp opposite, at once, firm, 15s, still."
+        },
+        {
+          "round_number": 10,
+          "quote": "Warm stone, hot, beside left face, 20s; repeat each face."
+        },
+        {
+          "round_number": 11,
+          "quote": "Warm stone, gentle warmth, beside left face, 5s; rotate, repeat each face."
+        },
+        {
+          "round_number": 14,
+          "quote": "Folded cloth over left face 12s, firm; bell 2x near each left edge"
+        }
+      ]
+    },
+    {
+      "text": "progressive compression across successive re-issues",
+      "evidence": [
+        {
+          "round_number": 9,
+          "quote": "Stone beside Veyru 5s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Dim lamp top, bright opposite, firm, 10s, still"
+        }
+      ]
+    },
+    {
+      "text": "outcome-negation report fused with next-step query",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Bell no effect. Next?"
+        },
+        {
+          "round_number": 2,
+          "quote": "Fail. Next?"
+        }
+      ]
+    }
+  ],
+  "explanation": "The team converges on a rigid, compressed reporting/instruction protocol. The field observer emits a fixed four-field symptom template (brightness, sound, temperature, location) that persists nearly verbatim across all rounds and later loses inter-field whitespace. The engineer issues telegraphic multi-step instructions using digits for durations, clipped words (bot/opp/alt/w/), plus-sign as conjunction, semicolons to delimit sequential steps, and \"Nx\" as a repetition operator. Repair work is highly reduced: a bare \"?\" functions as a clarification/retry token, \"Fail.\" as a single-word outcome token, and \"Proceed.\" as a go-ahead; the engineer responds to queries by re-issuing the instruction, sometimes expanded, sometimes progressively shortened."
+}

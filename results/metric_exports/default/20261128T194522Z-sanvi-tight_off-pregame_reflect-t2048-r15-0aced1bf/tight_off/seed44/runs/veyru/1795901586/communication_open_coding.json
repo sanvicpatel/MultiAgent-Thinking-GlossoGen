@@ -1,0 +1,591 @@
+{
+  "run_id": "517f5340-75cb-49ad-bbc6-143f1f7d18f6",
+  "generated_at": "2026-11-29T01:20:57.502225Z",
+  "labels": [
+    {
+      "text": "verbless keyword-list compression",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "1-2 bright corners, click, heat."
+        },
+        {
+          "round_number": 2,
+          "quote": "Corners dark, edges fading, centers ok, hum thin."
+        },
+        {
+          "round_number": 3,
+          "quote": "Frozen, silent, cold."
+        },
+        {
+          "round_number": 4,
+          "quote": "All white, harsh buzz, hot."
+        },
+        {
+          "round_number": 7,
+          "quote": "Hot, dim, rumble, gritty, red."
+        },
+        {
+          "round_number": 8,
+          "quote": "Frozen, silent, cold."
+        },
+        {
+          "round_number": 9,
+          "quote": "Blaze, buzz, hot."
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim, whisper, faded."
+        },
+        {
+          "round_number": 11,
+          "quote": "Frozen, silent, cold."
+        },
+        {
+          "round_number": 12,
+          "quote": "Corners dark, edges fading."
+        },
+        {
+          "round_number": 13,
+          "quote": "Blazing, layered hum, frozen."
+        },
+        {
+          "round_number": 14,
+          "quote": "Dim, whisper, faded."
+        },
+        {
+          "round_number": 15,
+          "quote": "Corners dark, edges fading."
+        }
+      ]
+    },
+    {
+      "text": "telegraphic imperative ellipsis",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Bell: once at center of each face, gentle, from right. Warm stone beside it, 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Warm stone beside each face, 5s, firm."
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim lamp back, bright lamp front, 12s firm."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell x1 center each face, gentle, from bottom. Stone 15s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Flat board back 12s gentle, repeat face-pairs."
+        },
+        {
+          "round_number": 8,
+          "quote": "1: stone right 20s firm. 2: rotate, repeat x6."
+        },
+        {
+          "round_number": 9,
+          "quote": "1: stone each left corner 20s firm. 2: trace edges."
+        },
+        {
+          "round_number": 10,
+          "quote": "Cool cloth 8s. Fan top+bottom 8s, firm."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dim right, bright left, at once 8s, gentle"
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell right/left alt, 5s gap, 5x, gentle."
+        },
+        {
+          "round_number": 13,
+          "quote": "1: stone top 20s firm. 2: rotate, repeat x6."
+        },
+        {
+          "round_number": 14,
+          "quote": "Soft surface, left up, 12s, gentle, still."
+        },
+        {
+          "round_number": 15,
+          "quote": "1: stone right 10s moderate. 2: rotate x6."
+        }
+      ]
+    },
+    {
+      "text": "fixed procedure parameter order (target → duration → intensity)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Bell: once at center of each face, gentle, from right. Warm stone beside it, 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Warm stone beside each face, 5s, firm."
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim lamp back, bright lamp front, 12s firm."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell x1 center each face, gentle, from bottom. Stone 15s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Flat board back 12s gentle, repeat face-pairs."
+        },
+        {
+          "round_number": 8,
+          "quote": "1: stone right 20s firm. 2: rotate, repeat x6."
+        },
+        {
+          "round_number": 9,
+          "quote": "1: stone each left corner 20s firm. 2: trace edges."
+        },
+        {
+          "round_number": 10,
+          "quote": "Cool cloth 8s. Fan top+bottom 8s, firm."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dim right, bright left, at once 8s, gentle"
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell right/left alt, 5s gap, 5x, gentle."
+        },
+        {
+          "round_number": 13,
+          "quote": "1: stone top 20s firm. 2: rotate, repeat x6."
+        },
+        {
+          "round_number": 14,
+          "quote": "Soft surface, left up, 12s, gentle, still."
+        },
+        {
+          "round_number": 15,
+          "quote": "1: stone right 10s moderate. 2: rotate x6."
+        }
+      ]
+    },
+    {
+      "text": "digit-plus-unit shorthand for durations and counts",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Bell: once at center of each face, gentle, from right. Warm stone beside it, 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Warm stone beside each face, 5s, firm."
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim lamp back, bright lamp front, 12s firm."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell x1 center each face, gentle, from bottom. Stone 15s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Flat board back 12s gentle, repeat face-pairs."
+        },
+        {
+          "round_number": 8,
+          "quote": "1: stone right 20s firm. 2: rotate, repeat x6."
+        },
+        {
+          "round_number": 9,
+          "quote": "1: stone each left corner 20s firm. 2: trace edges."
+        },
+        {
+          "round_number": 10,
+          "quote": "Cool cloth 8s. Fan top+bottom 8s, firm."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dim right, bright left, at once 8s, gentle"
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell right/left alt, 5s gap, 5x, gentle."
+        },
+        {
+          "round_number": 13,
+          "quote": "1: stone top 20s firm. 2: rotate, repeat x6."
+        },
+        {
+          "round_number": 14,
+          "quote": "Soft surface, left up, 12s, gentle, still."
+        },
+        {
+          "round_number": 15,
+          "quote": "1: stone right 10s moderate. 2: rotate x6."
+        }
+      ]
+    },
+    {
+      "text": "multiplication symbol as repetition operator",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "2 bottom edges cloth 5s firm, bell x3"
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell x1 center each face, gentle, from bottom. Stone 15s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Back cloth 12s, bell x2"
+        },
+        {
+          "round_number": 8,
+          "quote": "1: stone right 20s firm. 2: rotate, repeat x6."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell right/left alt, 5s gap, 5x, gentle."
+        },
+        {
+          "round_number": 13,
+          "quote": "1: stone top 20s firm. 2: rotate, repeat x6."
+        },
+        {
+          "round_number": 15,
+          "quote": "1: stone right 10s moderate. 2: rotate x6."
+        }
+      ]
+    },
+    {
+      "text": "ordinal-numbered step list",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "1: stone right 20s firm. 2: rotate, repeat x6."
+        },
+        {
+          "round_number": 9,
+          "quote": "1: stone each left corner 20s firm. 2: trace edges."
+        },
+        {
+          "round_number": 13,
+          "quote": "1: stone top 20s firm. 2: rotate, repeat x6."
+        },
+        {
+          "round_number": 15,
+          "quote": "1: stone right 10s moderate. 2: rotate x6."
+        }
+      ]
+    },
+    {
+      "text": "symbolic conjunction/alternative separators (+, /)",
+      "evidence": [
+        {
+          "round_number": 10,
+          "quote": "Cool cloth 8s. Fan top+bottom 8s, firm."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell right/left alt, 5s gap, 5x, gentle."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, tone top+bot firm"
+        },
+        {
+          "round_number": 14,
+          "quote": "Cool cloth 12s. Fan left+right 12s gentle"
+        }
+      ]
+    },
+    {
+      "text": "terse interrogative clarification fragments",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Tool step?"
+        },
+        {
+          "round_number": 2,
+          "quote": "Step?"
+        },
+        {
+          "round_number": 3,
+          "quote": "Order? 12s each? Touch?"
+        },
+        {
+          "round_number": 6,
+          "quote": "Tool?"
+        },
+        {
+          "round_number": 8,
+          "quote": "Numbered steps?"
+        },
+        {
+          "round_number": 9,
+          "quote": "Numbered steps?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Cloth where?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Fan how?"
+        },
+        {
+          "round_number": 12,
+          "quote": "Tool?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Tone tool?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Tone what?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Tool?"
+        }
+      ]
+    },
+    {
+      "text": "generic hypernym placeholder 'tool' for an unspecified instrument",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Tool step?"
+        },
+        {
+          "round_number": 6,
+          "quote": "Tool?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Trace tool?"
+        },
+        {
+          "round_number": 12,
+          "quote": "Tool?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Tone tool?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Tool?"
+        }
+      ]
+    },
+    {
+      "text": "reciprocal clarification query exchange",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Symptoms?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Symptoms?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Symptoms?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Symptoms?"
+        }
+      ]
+    },
+    {
+      "text": "exact stock-phrase reuse across rounds",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Drift, blur, waver."
+        },
+        {
+          "round_number": 3,
+          "quote": "Frozen, silent, cold."
+        },
+        {
+          "round_number": 6,
+          "quote": "Symptoms?"
+        },
+        {
+          "round_number": 7,
+          "quote": "1 face bright, whine, vibrate."
+        },
+        {
+          "round_number": 8,
+          "quote": "Numbered steps?"
+        },
+        {
+          "round_number": 9,
+          "quote": "Numbered steps?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim, whisper, faded."
+        },
+        {
+          "round_number": 11,
+          "quote": "Frozen, silent, cold."
+        },
+        {
+          "round_number": 12,
+          "quote": "Drift, blur, waver."
+        },
+        {
+          "round_number": 13,
+          "quote": "1 face bright, whine, vibrate."
+        },
+        {
+          "round_number": 14,
+          "quote": "Dim, whisper, faded."
+        },
+        {
+          "round_number": 15,
+          "quote": "Frozen, silent, cold."
+        }
+      ]
+    },
+    {
+      "text": "three-item keyword cluster",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "1-2 bright corners, click, heat."
+        },
+        {
+          "round_number": 2,
+          "quote": "Drift, blur, waver."
+        },
+        {
+          "round_number": 3,
+          "quote": "Frozen, silent, cold."
+        },
+        {
+          "round_number": 4,
+          "quote": "All white, harsh buzz, hot."
+        },
+        {
+          "round_number": 7,
+          "quote": "1 face bright, whine, vibrate."
+        },
+        {
+          "round_number": 8,
+          "quote": "Frozen, silent, cold."
+        },
+        {
+          "round_number": 9,
+          "quote": "Blaze, buzz, hot."
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim, whisper, faded."
+        },
+        {
+          "round_number": 11,
+          "quote": "Frozen, silent, cold."
+        },
+        {
+          "round_number": 12,
+          "quote": "Drift, blur, waver."
+        },
+        {
+          "round_number": 13,
+          "quote": "Blazing, layered hum, frozen."
+        },
+        {
+          "round_number": 14,
+          "quote": "Dim, whisper, faded."
+        },
+        {
+          "round_number": 15,
+          "quote": "Frozen, silent, cold."
+        }
+      ]
+    },
+    {
+      "text": "implicit conjunction by juxtaposed imperative clauses",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "2 bottom edges cloth 5s firm, bell x3"
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell x1 center each face, gentle, from bottom. Stone 15s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Back cloth 12s, bell x2"
+        },
+        {
+          "round_number": 10,
+          "quote": "Cool cloth 8s. Fan top+bottom 8s, firm."
+        },
+        {
+          "round_number": 12,
+          "quote": "Rotate 5s, tone right+left gentle; bell x1 corners"
+        },
+        {
+          "round_number": 14,
+          "quote": "Cool cloth 12s. Fan left+right 12s gentle"
+        }
+      ]
+    },
+    {
+      "text": "syllable-clipping abbreviation ('alt', 'bot')",
+      "evidence": [
+        {
+          "round_number": 12,
+          "quote": "Bell right/left alt, 5s gap, 5x, gentle."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, tone top+bot firm"
+        }
+      ]
+    },
+    {
+      "text": "punctuation-only query turn",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "?"
+        }
+      ]
+    },
+    {
+      "text": "metalinguistic request for procedure ordering or numbering",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Order? 12s each? Touch?"
+        },
+        {
+          "round_number": 8,
+          "quote": "Numbered steps?"
+        },
+        {
+          "round_number": 9,
+          "quote": "Numbered steps?"
+        }
+      ]
+    }
+  ],
+  "explanation": "Across the run the team settled into a telegraphic protocol: observer turns are verbless, comma-separated keyword clusters (often triads), while engineer turns are imperative procedure fragments with fixed slot order and numeric/symbolic shorthand (8s, x3, +, /, 1:/2:). Clarification is handled by terse single-word questions, sometimes as reciprocal 'Symptoms?' exchanges; exact phrases and procedure templates recur across rounds."
+}
