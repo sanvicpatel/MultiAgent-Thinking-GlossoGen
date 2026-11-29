@@ -50,11 +50,14 @@ runner_image = (
 metrics_image = (
     runner_base
     .pip_install("torch", extra_options="--index-url https://download.pytorch.org/whl/cpu")
-    # datasets<3: the pinned GlossoGen builds its English trigram with
-    # load_dataset("wikitext", ...), which needs the loading-script path that
-    # datasets 3.x removed.
-    .pip_install("minicons", "datasets<3")
-    .add_local_python_source("baselines", "study_settings")
+    .pip_install("minicons", "pyarrow")
+    .run_commands(
+        "python -c \"from urllib.request import urlretrieve; "
+        "urlretrieve('https://raw.githubusercontent.com/agencyenterprise/GlossoGen/"
+        + SETTINGS["glossogen_commit"]
+        + "/scripts/consolidate_communication_ontology.py', '/opt/consolidate_communication_ontology.py')\""
+    )
+    .add_local_python_source("baselines", "study_settings", "evaluation_cli")
 )
 
 
@@ -213,26 +216,27 @@ def judge_check(samples: int = 40, candidate_model: str = ""):
 # commit (1eac4fa5) and only appears in later GlossoGen releases. Whether two
 # agents share a convention is answered instead by the protocol_probe family,
 # which needs the agents' own model served.
-# english_ngram_surprisal and english_ngram_backoff_surprisal are excluded:
-# they build their corpus with load_dataset("wikitext", ...), whose loading
-# script the Hugging Face Hub now returns 404 for, so they cannot run at this
-# pin regardless of the datasets version. perplexity covers predictability and
-# is what the paper reports.
 METRICS = ",".join([
     "round_success", "round_ended_idle", "round_ended_timeout",
     "content_filter_refusal",
     "mean_chars_per_round", "mean_chars_per_message",
     "message_entropy", "gzip_compression_ratio", "perplexity",
     "shorthand_codes", "dialog_retransmission",
+    "slang_emergence", "neologism", "language_repetition",
+    "communication_open_coding", "postmortem_ended_timeout",
+    "english_ngram_surprisal", "english_ngram_backoff_surprisal",
 ])
 
 
 @app.function(
-    image=metrics_image, secrets=[judge_auth], volumes={"/results": results},
+    image=metrics_image, secrets=[judge_auth, auth], volumes={"/results": results},
     cpu=4, memory=16384, timeout=43200, max_containers=6,
 )
 def evaluate_runs(targets: list[str], metrics: str = METRICS,
-                  judge_model: str = "", list_only: bool = False):
+                  judge_model: str = "", list_only: bool = False,
+                  ontology_path: str = "", consolidate_ontology: str = "",
+                  probe_replicas: int = 0, probe_round: int = 0, probe_url: str = "",
+                  probe_questions_per_role: int = 0):
     """Score finished runs with GlossoGen's own metrics.
 
     targets are batch-relative seed directories, e.g.
@@ -242,6 +246,7 @@ def evaluate_runs(targets: list[str], metrics: str = METRICS,
     import json
     import os
     import subprocess
+    import sys
     from pathlib import Path
 
     if not os.environ.get("OPENAI_API_KEY"):
@@ -261,24 +266,75 @@ def evaluate_runs(targets: list[str], metrics: str = METRICS,
             print("registry import failed:", type(exc).__name__, exc)
         return {}
 
+    results_root = Path("/results")
+    run_dirs = {
+        target: sorted((results_root / target / "runs").rglob("veyru.jsonl"))
+        for target in targets
+    }
+    if consolidate_ontology:
+        from glossogen.evaluation.metrics.communication.label_models import ontology_dir_for_scenario
+
+        output = (
+            ontology_dir_for_scenario(runs_dir=results_root, scenario_name="veyru")
+            / f"{consolidate_ontology}.json"
+        )
+        if output.exists():
+            raise FileExistsError(f"Ontology already exists: {output}")
+        command = [
+            "python", "/opt/consolidate_communication_ontology.py",
+            "--scenario-name", "veyru", "--runs-dir", str(results_root),
+            "--version", consolidate_ontology, "--model", model, "--provider", "openai",
+        ]
+        for target, candidates in run_dirs.items():
+            if not candidates:
+                raise FileNotFoundError(f"No veyru.jsonl found for {target}")
+            command.extend(["--run-id", str(candidates[0].parent.relative_to(results_root))])
+        subprocess.run(command, check=True)
+        results.commit()
+        return {"ontology": str(output.relative_to(results_root))}
+
+    ontology_args = []
+    if ontology_path:
+        ontology = results_root / ontology_path
+        if not ontology.is_file():
+            raise FileNotFoundError(f"Ontology not found on results volume: {ontology}")
+        ontology_args = ["--ontology-path", str(ontology)]
+    probe_args = []
+    if probe_url:
+        check_endpoint(probe_url)
+        os.environ["SELF_HOSTED_BASE_URLS"] = json.dumps({SETTINGS["model"]: probe_url})
+        os.environ["SELF_HOSTED_API_KEY"] = os.environ["VLLM_API_KEY"]
+        probe_args = ["--probe-replicas", str(probe_replicas)]
+        if probe_round:
+            probe_args.extend(["--probe-round", str(probe_round)])
     outcomes: dict[str, str] = {}
     for target in targets:
-        seed_dir = Path("/results") / target
-        candidates = sorted((seed_dir / "runs").rglob("veyru.jsonl"))
+        seed_dir = results_root / target
+        candidates = run_dirs[target]
         if not candidates:
             outcomes[target] = "no veyru.jsonl found"
             continue
         run_dir = candidates[0].parent
+        env = os.environ.copy()
+        if probe_url:
+            env["GLOSSOGEN_PROBE_QUESTIONS_PER_ROLE"] = str(probe_questions_per_role)
+            notes = seed_dir / "private_phases.jsonl"
+            manifest = seed_dir.parent.parent / "manifest.json"
+            if notes.is_file():
+                env["GLOSSOGEN_PROBE_NOTES_PATH"] = str(notes)
+            elif manifest.is_file() and json.loads(manifest.read_text()).get("private_phases"):
+                raise FileNotFoundError(f"Private-phase probe requires {notes}")
         print(f"\n=== {target} -> {run_dir}", flush=True)
         process = subprocess.run(
-            ["glossogen", "evaluate", "veyru", "--run-dir", str(run_dir),
-             "--metrics", metrics, "--model", model, "--provider", "openai"],
-            capture_output=True, text=True,
+            [sys.executable, "-m", "evaluation_cli", "evaluate", "veyru", "--run-dir", str(run_dir),
+             "--metrics", metrics, "--model", model, "--provider", "openai",
+             *ontology_args, *probe_args],
+            capture_output=True, text=True, env=env,
         )
         print(process.stdout[-4000:], flush=True)
-        if process.returncode:
+        if process.returncode or probe_url:
             # Metric failures surface only in the subprocess traceback, so keep
-            # enough of it to name the cause rather than just the summary line.
+            # probe diagnostics even when upstream returns a partial success.
             print("STDERR:", process.stderr[-30000:], flush=True)
         report = run_dir / "veyru_report.json"
         if report.exists():
@@ -487,6 +543,11 @@ def main(
     judge_model: str = "",
     evaluate: str = "",
     metrics: str = "",
+    ontology_path: str = "",
+    consolidate_ontology: str = "",
+    probe_replicas: int = 0,
+    probe_round: int = 0,
+    probe_questions_per_role: int = 0,
     list_metrics: bool = False,
     private_phases: str = "off",
     thinking_tokens: int = 0,
@@ -495,6 +556,19 @@ def main(
     """Run with modal run --detach modal_app.py --condition tight_on --seeds 42,43 --owner siyani."""
     from baselines import config
     from private_phases import resolve_private_phases
+    import re
+
+    if (ontology_path or consolidate_ontology) and not evaluate:
+        raise ValueError("Ontology options require --evaluate with seed directories")
+    if consolidate_ontology and (
+        not re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]*", consolidate_ontology)
+        or metrics or ontology_path
+    ):
+        raise ValueError("Use a version stem for --consolidate-ontology, without --metrics or --ontology-path")
+    if ontology_path and (
+        ontology_path.startswith("/") or ".." in ontology_path.split("/")
+    ):
+        raise ValueError("--ontology-path must be relative to the results volume")
 
     if background and (judge_only or smoke_only or evaluate or list_metrics):
         raise ValueError("--background is for experiment batches")
@@ -506,13 +580,37 @@ def main(
         return
     if evaluate:
         targets = [t.strip() for t in evaluate.split(",") if t.strip()]
-        chosen_metrics = metrics or METRICS
+        if not targets:
+            raise ValueError("--evaluate requires at least one seed directory")
+        if consolidate_ontology:
+            print(json.dumps(evaluate_runs.remote(
+                targets, judge_model=judge_model, consolidate_ontology=consolidate_ontology,
+            ), indent=2))
+            return
+        chosen_metrics = metrics or (
+            METRICS + ",communication_feature_presence" if ontology_path else METRICS
+        )
+        if "communication_feature_presence" in chosen_metrics.split(",") and not ontology_path:
+            raise ValueError("communication_feature_presence requires --ontology-path")
+        probe_url = ""
+        if "protocol_probe" in chosen_metrics.split(","):
+            if probe_replicas < 1 or probe_round < 0 or probe_questions_per_role < 0:
+                raise ValueError("Use positive probe replicas and nonnegative cutoff and question limits")
+            url = modal.Function.from_name("glossogen-baselines", "serve").get_web_url()
+            if not url:
+                raise RuntimeError("Deploy the Qwen endpoint before running protocol probes")
+            probe_url = url.rstrip("/") + "/v1"
+        elif probe_replicas or probe_round or probe_questions_per_role:
+            raise ValueError("Probe options require --metrics including protocol_probe")
         # One container per run: the judged metrics send a whole transcript per
         # call, so scoring sequentially is far slower than it needs to be.
         merged: dict[str, str] = {}
         for outcome in evaluate_runs.map(
             [[t] for t in targets],
-            kwargs={"metrics": chosen_metrics, "judge_model": judge_model},
+            kwargs={"metrics": chosen_metrics, "judge_model": judge_model,
+                    "ontology_path": ontology_path, "probe_url": probe_url,
+                    "probe_replicas": probe_replicas, "probe_round": probe_round,
+                    "probe_questions_per_role": probe_questions_per_role},
         ):
             merged.update(outcome)
         print(json.dumps(merged, indent=2))
