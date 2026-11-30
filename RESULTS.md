@@ -130,11 +130,9 @@ one per replica, and a dash means no trial has returned. `Range` and `Spread`
 describe the judge's disagreement on that one transcript; neither is a
 confidence interval.
 
-72 of the 84 planned judge calls have returned, covering 24 of the 28 runs.
-Of the four runs still open, `generous_on` seed 45 is reported below as
-unjudgeable, and Sanvi's `pregame_reflect` 2,048 seeds 43 to 45 are judging
-now: that arm was added to the queue only after its results were pushed, and
-its seed 42 judged cleanly, so those three are expected to land.
+81 of the 84 planned judge calls have returned, covering 27 of the 28 runs.
+Every arm is complete except `generous_on` seed 45, which is reported below as
+unjudgeable.
 
 | Owner | Condition | Thinking cap | Seed | Trials | Scores | Median | Range | Spread |
 | --- | --- | ---: | ---: | ---: | :---: | ---: | :---: | ---: |
@@ -163,13 +161,13 @@ its seed 42 judged cleanly, so those three are expected to land.
 | Siddhi | `pregame_reflect` | 256 | 44 | 3 | 9 / 8 / 10 | 9 | 8–10 | 2 |
 | Siddhi | `pregame_reflect` | 256 | 45 | 3 | 6 / 6 / 5 | 6 | 5–6 | 1 |
 | Sanvi | `pregame_reflect` | 2,048 | 42 | 3 | 5 / 11 / 5 | 5 | 5–11 | 6 |
-| Sanvi | `pregame_reflect` | 2,048 | 43 | 0 | — | — | — | — |
-| Sanvi | `pregame_reflect` | 2,048 | 44 | 0 | — | — | — | — |
-| Sanvi | `pregame_reflect` | 2,048 | 45 | 0 | — | — | — | — |
+| Sanvi | `pregame_reflect` | 2,048 | 43 | 3 | 2 / 2 / 4 | 2 | 2–4 | 2 |
+| Sanvi | `pregame_reflect` | 2,048 | 44 | 3 | 10 / 13 / 10 | 10 | 10–13 | 3 |
+| Sanvi | `pregame_reflect` | 2,048 | 45 | 3 | 3 / 3 / 0 | 3 | 0–3 | 3 |
 
-Pooled over each arm's four seeds. `Trials` is how many of the twelve calls for
-that arm have landed, so the arms are not yet backed by equal evidence and the
-means are not comparable on their face:
+Pooled over each arm's four seeds. Six of the seven arms now rest on all twelve
+of their calls, so their means are comparable with each other; `generous_on`
+rests on nine and is the exception:
 
 | Owner | Condition | Thinking cap | Trials | Mean | Median | Range |
 | --- | --- | ---: | ---: | ---: | ---: | :---: |
@@ -179,7 +177,7 @@ means are not comparable on their face:
 | Vedika | `pregame` | 256 | 12 | 5.6 | 4 | 1–19 |
 | Siyani | `pregame` | 2,048 | 12 | 6.4 | 7 | 1–11 |
 | Siddhi | `pregame_reflect` | 256 | 12 | 6.8 | 6 | 5–10 |
-| Sanvi | `pregame_reflect` | 2,048 | 3 | 7.0 | 5 | 5–11 |
+| Sanvi | `pregame_reflect` | 2,048 | 12 | 5.7 | 4.5 | 0–13 |
 
 The `Owner` column names who owns the condition, as in the tables above. The
 `generous_on` seed 45 row is judged from Siyani's re-run, not Sanvi's original,
@@ -192,28 +190,35 @@ than a missing measurement. Its transcript is 5.3 MB of events, against 1.4 to
 3.7 MB for every other run. It was judged last and alone, with the container
 pool to itself so nothing could starve it, at a request timeout of 1800
 seconds. Two of its three calls exhausted their retries with every attempt
-timing out in the transport read rather than failing; the third was still open
-after two hours and twenty minutes. The same run had already timed out on every
-attempt at the 480 second default.
+timing out in the transport read rather than failing; the third ran past its own
+job timeout without returning and was cancelled. The same run had already timed
+out on every attempt at the 480 second default.
+
+It is not a malformed run. It holds 4,246 events against 3,120 for seed 44, so
+it is the extreme end of a continuum rather than a runaway loop, and it does not
+deserve exclusion on its own merits.
 
 This does not contradict the earlier timing measurement. Across 42 clean calls,
 request duration did not track transcript size anywhere in the 1.4 to 3.7 MB
 range, and no healthy call exceeded six minutes. Seed 45 is the only transcript
 above that range, and it fails at every timeout tried. The honest reading is
 that the judge has a size ceiling somewhere past 3.7 MB, not that large
-transcripts are merely slow.
+transcripts are merely slow. More time is not the lever: nothing comes back at
+all, so the request never returns bytes rather than returning them too slowly.
 
 ### Judge noise
 
 Repeated trials on an unchanged transcript disagree sharply. `tight_off` seed 44
 returned 1, 13 and 3; `pregame` 256 seed 44 returned 11, 9 and 19; `tight_on`
-seed 44 returned 11, 14 and 5. Of the 24 runs with all three trials in, exactly
-one came back identical each time, and the median spread is 4 points, with a
-quarter of runs spreading 6 points or more.
+seed 44 returned 11, 14 and 5. Of the 27 runs with all three trials in, exactly
+one came back identical each time. The median spread is 3 points, but the mean
+is 4.0 and 7 of the 27 runs spread 6 points or more, so the tail matters more
+than the middle.
 
-That within-run spread is comparable to the differences between arms, so no arm
-ordering here should be read as a finding. The pooled means sit between 5.2 and
-11.1, and a single transcript can swing 12 points on its own.
+That within-run spread is comparable to the differences between arms. The pooled
+means fall between 5.2 and 11.1, a span of under 6 points, while a single
+transcript can swing 12 points on its own. No arm ordering here should be read
+as a finding.
 
 The spread is not uniform, which is the more useful lead. Siddhi's
 `pregame_reflect` 256 arm is consistently tight, with spreads of 2, 3, 2 and 1,
@@ -221,6 +226,12 @@ while `pregame` 256 ranges from 1 to 10 across its seeds. The judge is
 reproducible on some transcripts and erratic on others, so the next question is
 what distinguishes them. Three trials is enough to show the noise exists; it is
 not enough to average it away.
+
+Seed-level disagreement within an arm is also large enough to swamp the arm
+means. Sanvi's `pregame_reflect` 2,048 arm runs from a median of 2 on seed 43 to
+10 on seed 44, a wider span than separates most pairs of arms. Its seed 45 trial
+of 0 is the only zero in the study: the judge found no convention that every
+agent had adopted.
 
 ### Batch costs
 

@@ -35,11 +35,19 @@ def modal_cli() -> list[str]:
     return ["modal"]
 
 
-def on_volume() -> set[str]:
-    """Batch directories already present at the volume root."""
-    listed = subprocess.run(modal_cli() + ["volume", "ls", VOLUME],
-                            capture_output=True, text=True, check=True)
-    return {line.strip() for line in listed.stdout.splitlines() if line.strip()}
+def on_volume(target: str) -> bool:
+    """True when this target's own transcript tree is already on the volume.
+
+    The test is per target, not per batch. Seeds of one batch are uploaded and
+    judged a few at a time, so the batch directory can exist at the volume root
+    while the seed inside it is still missing. Testing only the batch skipped
+    those seeds as already present, and the judge then failed on an empty
+    ``rglob("veyru.jsonl")`` the moment it started, which looks like a stalled
+    queue rather than a missing upload.
+    """
+    listed = subprocess.run(modal_cli() + ["volume", "ls", VOLUME, f"{target}/runs"],
+                            capture_output=True, text=True)
+    return listed.returncode == 0 and "veyru" in listed.stdout
 
 
 def local_path(target: str) -> Path | None:
@@ -68,11 +76,9 @@ def main() -> int:
     args = parser.parse_args()
 
     targets = read_targets(Path(args.targets))
-    present = on_volume()
     todo, absent = [], []
     for target in targets:
-        batch = target.split("/", 1)[0]
-        if batch in present:
+        if on_volume(target):
             continue
         source = local_path(target)
         if source is None:
