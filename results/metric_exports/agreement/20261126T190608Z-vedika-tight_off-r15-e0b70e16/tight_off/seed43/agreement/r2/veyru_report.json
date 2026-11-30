@@ -1,0 +1,71 @@
+{
+  "simulation_id": "642ee3e7-6793-42b9-8c5c-0fc4b86ffb6c",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 13.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "13 of 13 conventions were used by every agent. From round 1 the two agents ran a link-channel protocol: the field observer posts a terse light/sound/other status line, the stabilization engineer answers with an equally terse work order, and the observer expands it into a full action and reports back. The vocabulary was pinned down as problems arose — front fixed as the nearest face in round 2, right and left as the observer's own sides in round 4, and dim/bright lamp treatments that must be applied at once and held still in round 6. New rules were added later and count from the round they appeared: all three opposite-face pairs in round 12, one brief ring per corner in round 13, and in round 14 a folded cloth pad plus two taps on each of the twelve edges, which the engineer reused verbatim in round 15. Every convention ended by being used by both agents, including the shorthand recipes and the bare '?' clarification query. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Status line before each treatment, proposed by field_observer: In round 1 the field observer opens with a compressed status line — two clashing tones, two alternating light patterns, shimmering edges — and closes with 'Action?'.\nStatus line before each treatment, understood by stabilization_engineer: The stabilization engineer never asks what the shorthand means; it answers the status line directly with a treatment, and in round 9, when the observer had stopped reporting, it twice asked for 'Symptoms?' and then turned 'Blinding, layered, frozen' into a cool-cloth-then-hard-fan prescription.\nTerse work orders that the observer expands, proposed by stabilization_engineer: In round 1 the engineer writes 'Strong sustained tone all 6 faces, from left, 12s, fade', naming only the essentials.\nTerse work orders that the observer expands, understood by field_observer: The observer turns those few words into a complete procedure: use the bell, strike and gently re-tap to sustain, sweep face by face beginning on the left, count 12 seconds, then let the tone ring down — none of which the engineer spelled out."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Intensity words: moderate, firm, gentle, proposed by stabilization_engineer: In round 2 the engineer asks for the heated stone at 'moderate', the first use of the word as a point on a scale rather than a vague descriptor.\n'?' as a clarification request, proposed by field_observer: In round 2 the observer answers the heated-stone order with nothing but '?'.\n'?' as a clarification request, understood by stabilization_engineer: The engineer treats the bare mark as a request for exactly the missing piece and replies with only that piece — 'Front = nearest face', later 'Brief.', later 'Folded cloth on left 12s, then bell. Go.' — rather than repeating the whole order, which is not something copying the observer could produce.\nFront = the nearest face, proposed by stabilization_engineer: In round 2 the engineer defines the term outright: 'Front = nearest face.'\nFront = the nearest face, understood by field_observer: The observer re-runs the whole stone treatment using 'the face nearest to me (the front face, corrected to mean the nearest face)', and in round 15 it glosses front as 'facing me' and back as 'farthest from me' on its own while executing a lamp order."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Intensity words: moderate, firm, gentle, understood by field_observer: In round 6 the observer renders the engineer's 'Firm' as pressing 'with real pressure', and in round 9 it spells out 'moderate' as 'the middle of its dim-to-bright scale' instead of merely echoing the word.\nDim and bright lamp settings, proposed by stabilization_engineer: In round 6 the engineer orders 'Dim lamp back, bright lamp opposite'.\nDim and bright lamp settings, understood by field_observer: The observer reads dim and bright as the lamp's low and high settings, and in round 10 works out that a single lamp can hold its dim back against the left face while its bright beam crosses over to the right face, so one placement delivers both states.\n'At once ... still' = both conditions together, unmoved, proposed by stabilization_engineer: In round 6 the engineer adds 'at once ... still' to the dim/bright order and repeats 'Both at once, 15s, still' when questioned.\n'At once ... still' = both conditions together, unmoved, understood by field_observer: The observer first swept the lamp from back to front, asked '?', then recast the order as one fixed lamp position producing a dim back and a bright opposite face at the same moment — an interpretation a copy of the words would not explain."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Shorthand tool and face names, proposed by stabilization_engineer: In round 3 the engineer reduces a two-step treatment to 'Cloth 5s, fan all'.\nShorthand tool and face names, understood by field_observer: The observer expands that shorthand into pressing the cloth on the bulging faces then fanning every face, later reads 'bot+top' as bottom then top, and 'L+R' as left then right, adding its own ordering and per-face timing that the shorthand did not give."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Right and left = the observer's own sides, proposed by stabilization_engineer: In round 4 the engineer answers the observer's '?' about which side is meant with 'Yes. Your right.'\nRight and left = the observer's own sides, understood by field_observer: The observer re-executes the bell-and-stone order explicitly 'starting with the face on MY right (my right side as the observer)', recasting the direction from its own viewpoint rather than the box's."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'Each pair' of opposite faces, proposed by stabilization_engineer: In round 12 the engineer writes 'Board on top, firm, 10s, each pair'.\n'Each pair' of opposite faces, understood by field_observer: The observer turns that into three separate board presses, reorienting the box so the top, then a left face, then a front face is up, thereby covering all three opposite pairs."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "'Brief' = one short strike, proposed by stabilization_engineer: In round 13, after the observer's '?' about the corner order, the engineer answers with the single word 'Brief.'\n'Brief' = one short strike, understood by field_observer: The observer redoes the corners as 'one brief, gentle ring ... short and quick, not sustained, moving corner to corner without lingering', making the one word explicit in a way copying could not."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "'Each edge 2x' = two taps on all twelve edges, proposed by stabilization_engineer: In round 14 the engineer ends the order with 'then bell each edge 2x'.\n'Each edge 2x' = two taps on all twelve edges, understood by field_observer: The observer gives two brief taps on each of the twelve edges; when it had narrowed the taps to the left face's four edges and the engineer simply said to go ahead with the bell, it restored two taps on all twelve, and it repeated the full twelve-edge pass in round 15.\n'Folded cloth' = cloth folded into a firm pad, proposed by stabilization_engineer: In round 14 the engineer answers '?' with 'Folded cloth on left 12s, then bell. Go.'\n'Folded cloth' = cloth folded into a firm pad, understood by field_observer: The observer first folds the cloth into a firm pad before pressing it, and in round 15 it keeps the folding step even though the shorthand only said 'Cloth back 5s'."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 28930,
+      "cache_read_input_tokens": 11721,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

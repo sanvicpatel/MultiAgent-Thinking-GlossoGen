@@ -1,0 +1,86 @@
+{
+  "simulation_id": "fc52db92-2334-48e2-8ecd-621d715ad392",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 14.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "14 of 16 conventions were used by every agent. The agents built a shared shorthand in round 1 and refined it through postmortem negotiation. A round 2 face-code error produced the B/DB correction, and round 3 added literal intensity words; rounds 4-5 added LAMP simultaneity and opposite-face mapping. Rounds 6-9 compressed reports to motif codes and introduced TOTAL-duration, full-verbatim first contacts, and per-pause timing, while rounds 10-15 verified those conventions and added a final verbatim-rescue rule. Some report-side conventions were used mainly by the field observer and only decoded by the engineer. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Shared symptom, location, action, and status shorthand, proposed by field_observer: In round 1 the field observer proposed a codebook on the link postmortem, replacing long symptom, location, action, intensity, and result descriptions with short tokens.\nShared symptom, location, action, and status shorthand, understood by stabilization_engineer: In the same round the stabilization engineer adopted the codebook wholesale and composed a new sample instruction using the codes while adding its own ROT, TONE, WARM/COOL, OPP, ECH, and G/M/S terms."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "K acknowledgment, proposed by field_observer: In round 2 the field observer proposed a one-character K reply to acknowledge a full instruction, then first sent that K in round 3.\nK acknowledgment, understood by stabilization_engineer: The stabilization engineer accepted the protocol and restated that the observer's K means the instruction was received and being executed.\nSingle-parameter fix per NE, proposed by field_observer: In round 2 the field observer proposed isolating one variable at a time, and the stabilization engineer accepted that rule.\nB/DB face naming and action-string expansion, proposed by stabilization_engineer: In round 2 the stabilization engineer diagnosed the failed runs as a B-versus-DB error and set the rule that DB is bottom and action strings spell out full face names.\nB/DB face naming and action-string expansion, understood by field_observer: The field observer confirmed the correction, and in round 3 executed a lamp procedure naming the front and back faces in full rather than sending the shorthand codes."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Single-parameter fix per NE, understood by stabilization_engineer: In round 3 the stabilization engineer responded to a failure by changing only the intensity from the letter M to the literal word FIRM, and the field observer executed exactly that one change.\nLiteral intensity words, proposed by stabilization_engineer: In round 3 the stabilization engineer replaced the letter M with the literal word FIRM after a failed attempt.\nLiteral intensity words, understood by field_observer: The field observer rendered the FIRM fix as firm intensity in the action, and later agreed to keep intensity words literal and verbatim on the link."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "LAMP 'at once' simultaneity, proposed by stabilization_engineer: In round 4 the stabilization engineer used AT ONCE as the corrective token after the lamp procedure failed when that word had been trimmed.\nLAMP 'at once' simultaneity, understood by field_observer: The field observer expanded it into a lamp action with both faces lit simultaneously, and the engineer then locked 'at once' into all dual-lamp instructions.\nOpposite face-pair mapping, proposed by stabilization_engineer: In round 4 the stabilization engineer listed the three opposite face pairs to prevent the bottom face being confused with the front face.\nOpposite face-pair mapping, understood by field_observer: The field observer acknowledged the mapping and in round 5 executed a lamp instruction that correctly treated L and R as opposite faces."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Fifteen-character code-only reports, proposed by stabilization_engineer: In round 5 the stabilization engineer proposed code-only reports capped at fifteen characters and banned questions from the link.\nFifteen-character code-only reports, understood by field_observer: The field observer accepted the cap and in round 6 sent a fifteen-character symptom string, which the engineer used to choose the next procedure."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "TOTAL duration for a spanning sweep, proposed by stabilization_engineer: In round 6 the stabilization engineer extracted the rule that a single sweep across two faces uses one Ns TOTAL duration rather than per-face timing."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "TOTAL duration for a spanning sweep, understood by field_observer: The field observer restated the TOTAL-versus-per-face distinction, then in round 10 rendered the cooling fan as eight seconds total; by round 14 both used explicit TOTAL forms successfully.\nNo cross-round procedure references, proposed by field_observer: In round 7 the field observer proposed banning cross-round references after a compressed prior-round bell label failed.\nNo cross-round procedure references, understood by stabilization_engineer: The stabilization engineer accepted the ban and in round 8 sent a full stone-and-rotate procedure instead of a prior-round label.\nExtended motif codebook, proposed by stabilization_engineer: In round 7 the stabilization engineer published an extended codebook of symptom, location, and motif abbreviations for very short reports."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Extended motif codebook, understood by field_observer: The field observer used the new codes in round 8, and the engineer decoded the resulting reports into correct motif diagnoses.\nFive-character motif codes, proposed by stabilization_engineer: In round 8 the stabilization engineer proposed a list of five-character-or-shorter motif reports.\nFive-character motif codes, understood by field_observer: The field observer accepted the list and in round 9 sent C,DKE, which the engineer decoded as the leak motif."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "First-contact verbatim instruction, proposed by stabilization_engineer: In round 9 the stabilization engineer proposed full verbatim natural-language instructions for first contact with the bell-alternate and cooling families.\nFirst-contact verbatim instruction, understood by field_observer: The field observer accepted the rule, and in round 10 expanded the engineer's full cooling sentence into the successful action.\nPer-pause duration, proposed by stabilization_engineer: In round 9 the stabilization engineer identified that the reading made each pause twenty seconds and proposed the explicit PAUSE EACH form.\nPer-pause duration, understood by field_observer: In round 12 the field observer expanded a five-second PAUSE EACH instruction into a five-second pause after every chime, and the engineer verified that the family worked."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Per-corner binding, proposed by field_observer: In round 11 the field observer identified that the reading binds the chime and the stone-on-meeting-edges action inside each corner cycle.\nPer-corner binding, understood by stabilization_engineer: The stabilization engineer accepted that binding and clarified that the eight seconds apply per corner, giving four complete corner cycles."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "Verbatim rescue for a verified family, proposed by stabilization_engineer: In round 15 the stabilization engineer proposed that a verified family returning NE should get an immediate full verbatim reissue.\nVerbatim rescue for a verified family, understood by field_observer: The field observer accepted that rule and distinguished it from the single-variable discipline used for first-contact families."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 26583,
+      "cache_read_input_tokens": 27724,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "target": "20261128T203551Z-siddhi-tight_off-pregame_reflect-t256-r15-fd98fe1a/tight_off/seed42",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 7.0,
+  "summary": "7 of 7 conventions were used by every agent. By round 2 the two agents had settled a compressed link protocol: the field observer sends a one-line symptom report with a one-word ask, the stabilization engineer answers with a brief tool\u2013face\u2013hold-time recipe (a shape the observer explicitly demanded after its round-1 attempt failed), and the observer expands that into a full action. Further rules were added piecemeal: pointed one-term queries answered by a single gloss from round 5, 'Either way' settling rotation sense from round 5, a duration given for several faces fixed as a total in round 8, and the alternating bell template given its 'seconds apart / cycles' reading from round 9, restored explicitly in round 14 after the ambiguous phrasing of round 10. The last shorthand, 'wait hum', meaning wait for the Veyru's own hum to return, was agreed in round 15. Every round after the second follows the same three-beat exchange, and neither agent ever wrote anything but the terse shorthand on the link channel. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 219.4,
+  "conventions": [
+    {
+      "name": "Keyword recipe shorthand (tool\u2013face\u2013time\u2013intensity)",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A short keyword string such as \"Board on top face 5s, gentle\" names the tool, the face or place to apply it, the hold time and the intensity, and must be carried out as a complete action in that order."
+    },
+    {
+      "name": "Brief tool\u2013face\u2013hold-time reply format",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A reply is meant to be a few words giving the tool, the face or place, and the hold time (plus one intensity word), usually with a single tool per instruction."
+    },
+    {
+      "name": "Naming the vague term (\"Clarify?\" / \"X = ?\")",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "A one-word follow-up question that points at the unclear detail is answered with just that detail's value, not with a restated recipe or a new status report."
+    },
+    {
+      "name": "\"Either way\" for rotation sense",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "When the observer asks about rotation sense, the answer \"Either way\" means the direction of rotation is unconstrained and any sense will do."
+    },
+    {
+      "name": "Bare duration across several faces means the total",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "A single duration given for several faces (\"all 6 faces 8s\") is the whole time budget shared across those faces, not the time spent on each face."
+    },
+    {
+      "name": "Opposite-face bell: \"N seconds apart, N cycles\"",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "\"X+opposite, alternate, N s apart, N cycles\" means strike the named face and its opposite in turn, waiting N seconds between successive strikes, for N such face-pairs."
+    },
+    {
+      "name": "\"Wait hum\" as the closing condition",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "\"fade, wait hum\" means let the agent's own tone die away and then wait until the Veyru's own hum comes back."
+    }
+  ]
+}

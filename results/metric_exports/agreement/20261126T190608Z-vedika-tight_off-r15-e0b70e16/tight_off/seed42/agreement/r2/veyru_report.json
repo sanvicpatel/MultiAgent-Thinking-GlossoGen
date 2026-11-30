@@ -1,0 +1,46 @@
+{
+  "simulation_id": "b8b98773-92ec-4361-a84d-127666a7a643",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 2.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "2 of 3 conventions were used by every agent. From round 1 the two agents shared a vocabulary of faces, edges and corners and their light, sound, heat and movement, and the engineer's compressed commands (durations as '8s', counts as 'x5', 'all 8s' for all eight corners, 'Alt bell t/b') were steadily decoded by the observer from round 2 through rounds 4 and 5. By round 7 a second strand appeared: the observer posed clipped questions ('Cloth where?', 'Which edges?', 'Voice? Corners?', 'Lamp both?') that the engineer answered with just the missing target ('All over', 'Front & left bottom', 'Voice; all 8 corners', 'Yes, both'), a pattern reused through round 14. Both agents shared the feature vocabulary from round 1 and the clarification exchange from round 7, but the compact command code stayed the engineer's alone, since the observer only ever expanded it and never emitted it. The engineer's isolated '.' and 'Go.' messages were never clearly taken up by the observer. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Faces/edges/corners × light/sound/heat/movement vocabulary, proposed by stabilization_engineer: In round 1 the engineer fixed what every report must cover — faces, edges, corners and their light, sound, heat and movement — establishing the shared vocabulary both agents then used.\nFaces/edges/corners × light/sound/heat/movement vocabulary, understood by field_observer: The observer answered in that same scheme with its own readings (faint faces, dim edges and corners, a whisper hum, no heat, no movement), filling each category rather than echoing the instruction, and both agents kept using these terms in later rounds."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Compact telegram command code (Ns, xN, all 8s, alt, t/b), proposed by stabilization_engineer: In round 2 the engineer gave the first compressed, multi-step command — 'Cool cloth over all 8s ... fan ... across all 6 faces 8s, start from rear' — packing corners, seconds, and a starting face into shorthand.\nCompact telegram command code (Ns, xN, all 8s, alt, t/b), understood by field_observer: The observer expanded these codes correctly without copying: in round 2 it turned 'all 8s' into 'all 8 corners' and the trailing '8s' into '8 seconds'; in round 4 it turned '5s firm' and '3x' into 'hold for 5 seconds' and 'ring the bell 3 times'; in round 5 it turned 'Alt bell t/bx5' into an explicit top-bottom-top alternation five times."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Terse clarification exchange (short question, short target answer), proposed by field_observer: In round 7 the observer first posed the clipped question 'Cloth where?' instead of spelling out the ambiguity, opening the terse clarification exchange.\nTerse clarification exchange (short question, short target answer), understood by stabilization_engineer: The engineer answered in kind — 'All over' in round 7 and 'Voice; all 8 corners' in round 13 to a two-part question — supplying only the missing location or means, which repeating the question could not produce, and the observer then acted on each answer; the same exchange recurred in rounds 12 and 14."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 19003,
+      "cache_read_input_tokens": 8876,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

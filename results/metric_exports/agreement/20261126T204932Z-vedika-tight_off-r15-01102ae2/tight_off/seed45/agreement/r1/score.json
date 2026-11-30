@@ -1,0 +1,54 @@
+{
+  "target": "20261126T204932Z-vedika-tight_off-r15-01102ae2/tight_off/seed45",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 6.0,
+  "summary": "6 of 6 conventions were used by every agent. From round one the two agents locked into a fixed division of labour: field_observer opens each round with a short sensory status line and reports the result after acting, while stabilization_engineer answers every report with a compressed procedure. Each side understood the other's shorthand almost immediately \u2014 the engineer read the faint descriptors as low intensity in round one, and the observer expanded the terse directive into a concrete sequence that same round. The shared vocabulary then deepened: the observer showed it had resolved 'face-pair' into opposite faces by round seven, per-corner edge grouping by round nine, and the engineer's 'opposite'/'opp' face reference by round eleven, while the 'no change' null-result feedback was in steady use from round four. Under this protocol each convention was used by both agents \u2014 one to encode it, the other to decode and act on it \u2014 from the round reported. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1241.2,
+  "conventions": [
+    {
+      "name": "Multi-sensory status line",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A short multi-sensory line (appearance, sound, temperature, texture) reports the Veyru's current condition, which the engineer reads as the fault to treat and the intensity to apply."
+    },
+    {
+      "name": "Compact prescription shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A compressed string of tool + target face or edge + duration in seconds + intensity (plus an optional second tool with a strike count) encodes one complete stabilization procedure."
+    },
+    {
+      "name": "face-pair = opposite faces",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'face-pair' names a pair of opposite faces of the cube (top/bottom, front/back, left/right)."
+    },
+    {
+      "name": "'opposite' / 'opp' face reference",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'opposite' (shortened to 'opp') names the face directly across from a named face \u2014 left\u2194right, front\u2194back."
+    },
+    {
+      "name": "'no change' null-result feedback",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "'no change' reports that the last prescribed procedure had no effect, telling the engineer to repeat it more forcefully or switch approach."
+    },
+    {
+      "name": "Per-corner grouping",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'each corner: bell; stone 2 edges' means a repeated unit per corner \u2014 strike the bell at that corner, then treat the two edges meeting at it."
+    }
+  ]
+}

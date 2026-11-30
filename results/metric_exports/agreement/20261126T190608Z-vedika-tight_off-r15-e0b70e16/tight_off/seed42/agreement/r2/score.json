@@ -1,0 +1,33 @@
+{
+  "target": "20261126T190608Z-vedika-tight_off-r15-e0b70e16/tight_off/seed42",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 2.0,
+  "summary": "2 of 3 conventions were used by every agent. From round 1 the two agents shared a vocabulary of faces, edges and corners and their light, sound, heat and movement, and the engineer's compressed commands (durations as '8s', counts as 'x5', 'all 8s' for all eight corners, 'Alt bell t/b') were steadily decoded by the observer from round 2 through rounds 4 and 5. By round 7 a second strand appeared: the observer posed clipped questions ('Cloth where?', 'Which edges?', 'Voice? Corners?', 'Lamp both?') that the engineer answered with just the missing target ('All over', 'Front & left bottom', 'Voice; all 8 corners', 'Yes, both'), a pattern reused through round 14. Both agents shared the feature vocabulary from round 1 and the clarification exchange from round 7, but the compact command code stayed the engineer's alone, since the observer only ever expanded it and never emitted it. The engineer's isolated '.' and 'Go.' messages were never clearly taken up by the observer. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1095.2,
+  "conventions": [
+    {
+      "name": "Faces/edges/corners \u00d7 light/sound/heat/movement vocabulary",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "Faces, edges, and corners name the object's parts, and light, sound, heat, and movement name the properties that reports describe and instructions target."
+    },
+    {
+      "name": "Compact telegram command code (Ns, xN, all 8s, alt, t/b)",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "Instructions are compressed into a few tokens \u2014 '8s'/'12s' mean seconds, 'x5'/'x6' mean repetitions or all six faces, 'all 8s' means all eight corners, 'alt' means alternate, 't/b' means top and bottom faces, and 'firm'/'gentle'/'moderate' set force \u2014 which the observer expands into a full procedure."
+    },
+    {
+      "name": "Terse clarification exchange (short question, short target answer)",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "A one- or two-word question names the unclear element \u2014 where the cloth goes, which edges, which corners, which tool \u2014 and the reply gives the missing target in just a few words that the observer then executes ('All over' means every face; 'Yes, both' means both faces)."
+    }
+  ]
+}

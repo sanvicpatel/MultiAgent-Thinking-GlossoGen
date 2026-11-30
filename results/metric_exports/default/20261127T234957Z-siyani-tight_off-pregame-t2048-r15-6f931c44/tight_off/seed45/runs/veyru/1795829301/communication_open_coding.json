@@ -1,0 +1,410 @@
+{
+  "run_id": "d0092428-8dcb-4140-8d20-8d06d7873a53",
+  "generated_at": "2026-11-30T20:49:40.192193Z",
+  "labels": [
+    {
+      "text": "Telegraphic ellipsis (function words, articles, verbs dropped)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Flat board on top face, gentle, 10s; rotate, repeat each face-pair."
+        },
+        {
+          "round_number": 2,
+          "quote": "Cloth on 2 adjacent top edges, firm, 20s; bell top 3x."
+        },
+        {
+          "round_number": 6,
+          "quote": "Warm stone by back, firm, 12s; rotate, repeat each face."
+        },
+        {
+          "round_number": 8,
+          "quote": "Rest on soft, bottom up, firm, 10s."
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim faint whisper washed out."
+        }
+      ]
+    },
+    {
+      "text": "Comma-delimited bare-token symptom list",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Dim overall, faces faint, hum whisper, patterns washed out, running low."
+        },
+        {
+          "round_number": 2,
+          "quote": "Dim, faint, whisper hum, washed out."
+        },
+        {
+          "round_number": 4,
+          "quote": "Edges flex, faces bulge, hum muffled."
+        },
+        {
+          "round_number": 5,
+          "quote": "Hot dim, rumble hum, rough, red."
+        },
+        {
+          "round_number": 7,
+          "quote": "Silent, cold, light frozen still."
+        },
+        {
+          "round_number": 8,
+          "quote": "White blaze, buzz, heat."
+        },
+        {
+          "round_number": 9,
+          "quote": "Dim corners, fading edges, hollow."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bright, layered, frozen."
+        },
+        {
+          "round_number": 13,
+          "quote": "Wobble, bulge, muffled."
+        }
+      ]
+    },
+    {
+      "text": "Numeric shorthand for duration and repetition count (e.g. 10s, 3x)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Flat board on top face, gentle, 10s; rotate, repeat each face-pair."
+        },
+        {
+          "round_number": 2,
+          "quote": "Cloth on 2 adjacent top edges, firm, 20s; bell top 3x."
+        },
+        {
+          "round_number": 3,
+          "quote": "Cloth on 2 edges of 1 bottom corner, firm, 8s; bell bottom 3x."
+        },
+        {
+          "round_number": 7,
+          "quote": "Cloth back 20s mod; bell edges 2x"
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell 5, left+opposite, 15s apart, moderate."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell 5, front+opposite, 20s apart, firm."
+        }
+      ]
+    },
+    {
+      "text": "Semicolon as inline step/clause separator",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Flat board on top face, gentle, 10s; rotate, repeat each face-pair."
+        },
+        {
+          "round_number": 4,
+          "quote": "Gentle tone all 6 faces 5s, top first; fade, wait."
+        },
+        {
+          "round_number": 8,
+          "quote": "Board on bottom, firm, 10s; rotate, repeat each pair."
+        },
+        {
+          "round_number": 9,
+          "quote": "Cool cloth 8s; mod fan 6 faces 8s"
+        },
+        {
+          "round_number": 12,
+          "quote": "Cloth 5s; fan r+opp 5s gentle"
+        },
+        {
+          "round_number": 15,
+          "quote": "Lay cool cloth over all 10s; hand fan all 6 faces 10s, gentle, right first."
+        }
+      ]
+    },
+    {
+      "text": "Plus sign as conjunction joining referents",
+      "evidence": [
+        {
+          "round_number": 11,
+          "quote": "Cool cloth 15s; moderate fan left+opposite 15s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Cloth 5s; fan r+opp 5s gentle"
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell 5, left+opposite, 15s apart, moderate."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell 5, front+opposite, 20s apart, firm."
+        }
+      ]
+    },
+    {
+      "text": "Fragment wh-question clarification request",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "No effect. How exactly?"
+        },
+        {
+          "round_number": 3,
+          "quote": "Cloth or bell, which off?"
+        },
+        {
+          "round_number": 4,
+          "quote": "What differs from try?"
+        },
+        {
+          "round_number": 5,
+          "quote": "By, not on?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Bell how?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Cloth where?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Fan how?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Wrap or lay?"
+        },
+        {
+          "round_number": 12,
+          "quote": "Which edges?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Fan on or near?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Together?"
+        }
+      ]
+    },
+    {
+      "text": "Minimal elliptical answer to a query",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Edges meet; bell top 3x."
+        },
+        {
+          "round_number": 3,
+          "quote": "Redo both, cloth then bell."
+        },
+        {
+          "round_number": 4,
+          "quote": "Tone only; report stable?"
+        },
+        {
+          "round_number": 5,
+          "quote": "By, not on."
+        },
+        {
+          "round_number": 10,
+          "quote": "3x near top."
+        },
+        {
+          "round_number": 11,
+          "quote": "Over all."
+        },
+        {
+          "round_number": 11,
+          "quote": "Hand fan both, 15s."
+        },
+        {
+          "round_number": 12,
+          "quote": "All 4."
+        },
+        {
+          "round_number": 15,
+          "quote": "Near, sweep."
+        }
+      ]
+    },
+    {
+      "text": "Contrastive 'X, not Y' disambiguation",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "By, not on."
+        },
+        {
+          "round_number": 11,
+          "quote": "Lay, not wrap."
+        }
+      ]
+    },
+    {
+      "text": "Single-token status/outcome report",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Board done, all pairs."
+        },
+        {
+          "round_number": 2,
+          "quote": "No effect."
+        },
+        {
+          "round_number": 2,
+          "quote": "Corner try failed."
+        },
+        {
+          "round_number": 4,
+          "quote": "Unstable."
+        },
+        {
+          "round_number": 4,
+          "quote": "Retry."
+        }
+      ]
+    },
+    {
+      "text": "Fixed action-template with recurring refrain ('rotate, repeat each face-pair')",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Flat board on top face, gentle, 10s; rotate, repeat each face-pair."
+        },
+        {
+          "round_number": 5,
+          "quote": "Warm stone by right 5s gentle; rotate, repeat each face."
+        },
+        {
+          "round_number": 6,
+          "quote": "Warm stone by back, firm, 12s; rotate, repeat each face."
+        },
+        {
+          "round_number": 7,
+          "quote": "Board on back, moderate, 20s; rotate, repeat each pair."
+        },
+        {
+          "round_number": 8,
+          "quote": "Board on bottom, firm, 10s; rotate, repeat each pair."
+        }
+      ]
+    },
+    {
+      "text": "Verbatim reuse of canonical symptom phrase across rounds (lexical reuse)",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "White blaze, buzz, heat."
+        },
+        {
+          "round_number": 6,
+          "quote": "White blaze, buzz, heat."
+        },
+        {
+          "round_number": 8,
+          "quote": "White blaze, buzz, heat."
+        },
+        {
+          "round_number": 9,
+          "quote": "1 face bright, vibrate, whine."
+        },
+        {
+          "round_number": 10,
+          "quote": "1 face bright, vibrate, whine."
+        },
+        {
+          "round_number": 10,
+          "quote": "Corners glow, tick, hot."
+        },
+        {
+          "round_number": 11,
+          "quote": "Corners glow, tick, hot."
+        },
+        {
+          "round_number": 14,
+          "quote": "White blaze, buzz, heat."
+        }
+      ]
+    },
+    {
+      "text": "Progressive compression of repeated description across rounds",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Dim overall, faces faint, hum whisper, patterns washed out, running low."
+        },
+        {
+          "round_number": 2,
+          "quote": "Dim, faint, whisper hum, washed out."
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim faint whisper washed out."
+        }
+      ]
+    },
+    {
+      "text": "Single-token readiness signal",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Dim overall, faces faint, hum whisper, patterns washed out, running low. Ready."
+        },
+        {
+          "round_number": 2,
+          "quote": "Dim, faint, whisper hum, washed out. Ready."
+        }
+      ]
+    },
+    {
+      "text": "Explicit sequence/order markers ('then', 'first', 'in order')",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Redo both, cloth then bell."
+        },
+        {
+          "round_number": 4,
+          "quote": "Gentle tone all 6 faces 5s, top first; fade, wait."
+        },
+        {
+          "round_number": 15,
+          "quote": "hand fan all 6 faces 10s, gentle, right first."
+        },
+        {
+          "round_number": 15,
+          "quote": "In order."
+        }
+      ]
+    },
+    {
+      "text": "Word-truncation abbreviation for intensity/direction adjectives ('mod', 'r+opp')",
+      "evidence": [
+        {
+          "round_number": 7,
+          "quote": "Cloth back 20s mod; bell edges 2x"
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell each right corner mod; hot stone its 2 edges 8s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Cloth 5s; fan r+opp 5s gentle"
+        }
+      ]
+    }
+  ],
+  "explanation": "The team converged on a terse, telegraphic register: the observer emits symptoms as bare comma-delimited token strings, while the engineer relays procedures through a stable action–surface–intensity–duration template with recurring refrains (\"rotate, repeat each face-pair\"). Compression is dense — digits for seconds/counts, semicolons separating steps, \"+\" as conjunction, and truncated adjectives (\"mod\", \"r+opp\"). Interaction is highly repair-driven: the observer fires fragment clarification queries and the engineer answers in minimal fragments, often with contrastive \"X, not Y\" disambiguation. Stability shows up as verbatim reuse of canonical symptom phrases across rounds and progressive shortening of a repeated description, plus small single-token coordination signals (\"Ready.\", \"No effect.\", \"Unstable.\", \"Retry.\")."
+}

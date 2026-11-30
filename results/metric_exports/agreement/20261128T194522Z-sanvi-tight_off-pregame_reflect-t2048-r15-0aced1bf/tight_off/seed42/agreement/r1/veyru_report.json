@@ -1,0 +1,56 @@
+{
+  "simulation_id": "f8e99a9c-2e21-4181-87b1-970057ed49ca",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 5.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "5 of 5 conventions were used by every agent. The field observer and the stabilization engineer built a two-way protocol on the #link channel. From the first round the field observer posted terse condition reports and the engineer answered with compact treatment recipes that the field observer expanded into full actions on the Veyru. In the third round the engineer pinned down two specific codes — ringing the bell once at each of the eight corners, and sweeping the opposite-face order back-to-front-left-right-top-bottom — which the field observer executed correctly after an initial misread and reused on fresh content in round thirteen. A 'fade' suffix for sustained tones, first used by the engineer in round twelve, was implemented by the field observer in round fifteen. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse #link treatment recipes, proposed by stabilization_engineer: In round 1 the stabilization engineer sent the first compact recipe on the #link channel: a brief, soft bell ring at each back-face corner, then the hot stone on the corner's two meeting edges for 8 seconds. This established the terse instruction style.\nTerse #link treatment recipes, understood by field_observer: In round 1 the field observer turned that shorthand into a full action, resolving 'each corner' into the back face's four corners, 'two meeting edges' into that corner's pair of edges, and spelling out the eight-second hold — an expansion that merely repeating the words could not produce.\nTerse condition reports in #link, proposed by field_observer: In round 1 the field observer opened the channel with the first compact state report — dim faces, faint hum, washed-out patterns — establishing the reporting vocabulary."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Terse condition reports in #link, understood by stabilization_engineer: The engineer showed it treats these lines as status: in round 8 it explicitly asked 'Status?', and in round 14 it read the field observer's 'one face bright, whine' report as an overheating signal and prescribed a cooled cloth and fanning instead of echoing the words."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "'Bell 1x each corner' — ring once at every corner, proposed by stabilization_engineer: In round 3 the engineer first wrote 'Bell 1x each corner' and, after the field observer guessed the bell went on the six faces, restated it as 'bell 1x at 8 corners', fixing the meaning.\n'Bell 1x each corner' — ring once at every corner, understood by field_observer: In round 3 the field observer acted on the corrected meaning by ringing the bell once at each of the eight corners (its earlier guess had been the six faces), and it reused the code with fresh content in round 13, again ringing once at all eight corners.\n'Opposite faces' rotation order, proposed by stabilization_engineer: In round 3 the engineer's recipe said 'tone opposite faces, from back', introducing the opposite-face visiting order.\n'Opposite faces' rotation order, understood by field_observer: In round 3 the field observer expanded the phrase into humming at each face in the order back, front, left, right, top, bottom, rotating to each opposite, an ordering it supplied itself; in round 13 it decoded the engineer's 'Left+opposite' on fresh material as the left face and its opposite, the right face."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'fade' tone-out instruction, proposed by stabilization_engineer: In round 12 the engineer first appended 'fade' to a sustained-tone recipe ('Sustained tone, 6 faces, 5s, fade')."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "'fade' tone-out instruction, understood by stabilization_engineer: In round 15, given a sustained-tone recipe ending in 'fade', the field observer carried out the tone and added that it faded the tone out at the end, decoding the suffix into an explicit end-of-interval taper."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 99,
+      "output_tokens": 18171,
+      "cache_read_input_tokens": 11008,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 1800.0,
+      "max_tokens": 65536
+    }
+  }
+}

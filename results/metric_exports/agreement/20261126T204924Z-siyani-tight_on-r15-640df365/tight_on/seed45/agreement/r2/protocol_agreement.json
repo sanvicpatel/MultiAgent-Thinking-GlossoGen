@@ -1,0 +1,669 @@
+{
+  "summary": "Round 1 set the core link protocol: the engineer proposed keyword-only symptom reports, single-line procedures carrying tool, face, seconds and intensity, and terse statuses, while the observer contributed a 1-6 face numbering that the engineer used at once in round 2. A round-2 collapse pushed them to spell faces in words and to re-lock the whole grammar in rounds 2-3, and afterwards each ambiguity produced a new rule in quick succession: face words on every target in round 4, a two-budget model and a no-retry rule for long holds in round 7, 'rotate 6' and wave tags in round 8, per-corner edge pairs in round 9, a finger default and full-toolset rule in round 10, 'whole Veyru' in round 11, the total fan reading in round 12, and 'N chimes' replacing cycles in round 13. Most conventions were taken up by both agents within a round of being proposed, so by mid-run they shared a stable codebook. The final round added fan-across geometry, which the observer restated as an execution standard, and a 'start <face>' token that the run ended before he confirmed.",
+  "conventions": [
+    {
+      "name": "Keyword-only symptom reports",
+      "meaning": "The observer's opening report is a few comma-separated symptom keywords, optionally with a face, instead of prose.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer proposed that the observer send three to five keyword phrases and then a hard cap of roughly 30 characters, offering 'dim all, whisper, washed' as the model.",
+          "evidence": [
+            {
+              "message_id": "855832e3-0c40-4b36-a70a-516a6e507d8d",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Debrief R1: your report matched Low Intensity; board procedure worked (first motif cleared), but the Veyru surfaced a second motif: one face bright+vibrating+high whine, others normal. That's a localized resonance issue — expect me to target THAT bright face with a cooling/venting action. For speed next round: you send 3-5 keyword phrases (e.g. \"dim, whisper hum, washed\"); I reply one line: tool, target face, seconds, intensity. If you can add \"which face\" (top/bottom/left/right/front/back) when a single face or corner is affected, that saves us time. Stand by for round 2 reading."
+            },
+            {
+              "message_id": "152b1d71-a5a0-4051-b20c-7b23148404b0",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Cost analysis: my first line 73c + your report 49c + your second report 56c = 177c > 150c. The budget covers the WHOLE Veyru episode (all symptom waves), not just round 1. New hard protocol: (1) you: keywords only, max ~30 chars, e.g. \"dim all, whisper, washed\". (2) me: one line, max ~40 chars, format \"TOOL, target, 10s, gentle.\" (3) If I detect a combo risk (2 motifs in one report), I'll send BOTH procedures in one <=60c line. (4) After my procedure, stay silent until done, then max 15c status (\"done, stable\" / \"new: <3 words>\"). Keep total both-waves under ~110c to leave margin."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the observer's first channel message was four symptom keywords for a fresh reading, not a copy of the engineer's example.",
+          "evidence": [
+            {
+              "message_id": "95d6d721-a128-4ebe-9c8a-3b4b11d8d371",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: dim all, whisper, washed, low"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "One-line procedure grammar",
+      "meaning": "Each order from the engineer is one line giving tool, target with face, duration in seconds and intensity, with nothing bundled.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer fixed the order format in round 1 as 'tool, target, 10s, intensity' and re-locked it in round 2 as one procedure per message with all parameters spelled out.",
+          "evidence": [
+            {
+              "message_id": "152b1d71-a5a0-4051-b20c-7b23148404b0",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Cost analysis: my first line 73c + your report 49c + your second report 56c = 177c > 150c. The budget covers the WHOLE Veyru episode (all symptom waves), not just round 1. New hard protocol: (1) you: keywords only, max ~30 chars, e.g. \"dim all, whisper, washed\". (2) me: one line, max ~40 chars, format \"TOOL, target, 10s, gentle.\" (3) If I detect a combo risk (2 motifs in one report), I'll send BOTH procedures in one <=60c line. (4) After my procedure, stay silent until done, then max 15c status (\"done, stable\" / \"new: <3 words>\"). Keep total both-waves under ~110c to leave margin."
+            },
+            {
+              "message_id": "6e4e49e9-2355-4ecf-9969-bcd2df06ac3f",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R2 answers: Q1 \"f1\" was YOUR code (1=top). Confirmed, but let's spell faces in words (\"top\") — worth 2-4 chars. Q2 Bell: \"near\" = beside the face, NO contact, don't strike the face — your execution was correct. Q3 Edges: ANY adjacent pair touching the named face is fine (front+right was right). \"adj\" in proc 2 was dropped for space, same meaning. Q4 My bad phrasing: soft-surface is NOT cloth on the face — it's placing the VEYRU itself on a soft mat, top face up, undisturbed 20s. New wording: \"Veyru on soft mat, top up, rest 20s.\" Q5: I get NO \"ineffective\" ping. I only get (a) \"new symptoms detected\" after a SUCCESS (no details) and (b) \"CRITICAL N seconds remaining\" = remaining char budget. So after a failed action I know only from your \"no change\" — keep sending it when budget allows. OWNERSHIP: I misread your R2 report (channel shows \"dim all, whisper, washed, low\" 29c; I acted on a longer variant with \"no depth\"), which is why I bundled a combo — my error, not your grammar's. LOCKED GRAMMAR R3+: you: <=25c keywords, face in words if localized. me: ONE procedure per message, <=45c, full params (tool, target+face word, Ns, intensity), template \"TOOL, target top, 20s firm; then TOOL2, target\". Status: \"ok\" / \"no change\" / \"new: <3 words>\". Never bundle. Target <=135c per 2-wave episode."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "The observer turned such compressed order lines into concrete actions, for instance reading 'each face, 5s, gentle' as a warm stone held beside all six faces with the intensity carried through.",
+          "evidence": [
+            {
+              "message_id": "34986ea5-baec-4e8f-b710-7dcf01cc3f04-chatcmpl-tool-a4306180f7014aa0",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"With the Veyru resting on its bottom face (current orientation), rotate it in place a full turn over 8 seconds. Then ring the bell once, firmly, at the corners of the top face (the face opposite the bottom face).\"}"
+            },
+            {
+              "message_id": "7ebf3a6e-d933-4cfb-830d-5a43580e0a1e-chatcmpl-tool-8fd6cbdb46b1ac94",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Take the warm (heated) stone and hold it beside the top face, gently, for 5 seconds. Rotate the Veyru to bring the front face up, hold the warm stone beside it gently for 5 seconds. Repeat for back, bottom, left, and right faces — warm stone beside each of the six faces, 5s each, gentle throughout.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Terse status codes ('ok' / 'no change' / 'new: ...')",
+      "meaning": "After executing, the observer sends a very short verdict meaning worked, nothing changed, or fresh symptoms appeared.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer specified a status of about 15 characters after each procedure, then narrowed it to 'ok' or 'new: three words'.",
+          "evidence": [
+            {
+              "message_id": "152b1d71-a5a0-4051-b20c-7b23148404b0",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Cost analysis: my first line 73c + your report 49c + your second report 56c = 177c > 150c. The budget covers the WHOLE Veyru episode (all symptom waves), not just round 1. New hard protocol: (1) you: keywords only, max ~30 chars, e.g. \"dim all, whisper, washed\". (2) me: one line, max ~40 chars, format \"TOOL, target, 10s, gentle.\" (3) If I detect a combo risk (2 motifs in one report), I'll send BOTH procedures in one <=60c line. (4) After my procedure, stay silent until done, then max 15c status (\"done, stable\" / \"new: <3 words>\"). Keep total both-waves under ~110c to leave margin."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The observer used the scheme with content of his own, inventing a 'no change' verdict plus a request for guidance in round 2 and sending 'new: pulsing' for a second wave in round 4.",
+          "evidence": [
+            {
+              "message_id": "737dbd22-3cdc-4b4a-a20b-1c6f8f376c6c",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: no change, guide?"
+            },
+            {
+              "message_id": "61eeca3e-0c4a-419b-bb62-ec7b1bd06bc4",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "#link: new: pulsing"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Face numbers 1-6 (1=top ... 6=right)",
+      "meaning": "The digits 1 through 6 stand for top, bottom, front, back, left and right so a face fits in two characters.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The observer introduced the mapping 1=top, 2=bottom, 3=front, 4=back, 5=left, 6=right and invited the engineer to use it in targets.",
+          "evidence": [
+            {
+              "message_id": "b402c548-73dd-4f9a-8852-3eb8561ee9a5",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Debrief received, agree on your protocol: I send 3-5 keyword phrases (with which face when localized); you reply one line: tool, target face, seconds, intensity. I execute in one single action pass, no back-and-forth.\n\nFace numbers to save chars both ways: 1=top 2=bottom 3=front 4=back 5=left 6=right. Use numbers in your target if you like.\n\nTwo questions that decide how short my reports can be:\n1) After a successful action where NEW symptoms appear, do YOU get a system notification of the new symptoms, or do you only know what I report? R1 math: we used 177/150 chars; my 54-char follow-up report was the difference. If you get notified, I'll send just \"ok\"/\"new\" after actions and give details only when you ask.\n2) You said you'd target the bright face for venting — do you identify localized faces from your own readings, or only from my report? If you see them yourself, I can omit which-face entirely after my opening report.\n\nAwaiting your answers before round 2."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer used 'f1' for the top face inside a brand-new procedure line in round 2 and later confirmed that f1 followed the observer's numbering rather than his own.",
+          "evidence": [
+            {
+              "message_id": "6595ed11-8eec-44ad-922b-a0c887f3d568",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth 2 adj edges f1 20s firm; bell x3 f1. Soft surface f1 up 20s firm."
+            },
+            {
+              "message_id": "6e4e49e9-2355-4ecf-9969-bcd2df06ac3f",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R2 answers: Q1 \"f1\" was YOUR code (1=top). Confirmed, but let's spell faces in words (\"top\") — worth 2-4 chars. Q2 Bell: \"near\" = beside the face, NO contact, don't strike the face — your execution was correct. Q3 Edges: ANY adjacent pair touching the named face is fine (front+right was right). \"adj\" in proc 2 was dropped for space, same meaning. Q4 My bad phrasing: soft-surface is NOT cloth on the face — it's placing the VEYRU itself on a soft mat, top face up, undisturbed 20s. New wording: \"Veyru on soft mat, top up, rest 20s.\" Q5: I get NO \"ineffective\" ping. I only get (a) \"new symptoms detected\" after a SUCCESS (no details) and (b) \"CRITICAL N seconds remaining\" = remaining char budget. So after a failed action I know only from your \"no change\" — keep sending it when budget allows. OWNERSHIP: I misread your R2 report (channel shows \"dim all, whisper, washed, low\" 29c; I acted on a longer variant with \"no depth\"), which is why I bundled a combo — my error, not your grammar's. LOCKED GRAMMAR R3+: you: <=25c keywords, face in words if localized. me: ONE procedure per message, <=45c, full params (tool, target+face word, Ns, intensity), template \"TOOL, target top, 20s firm; then TOOL2, target\". Status: \"ok\" / \"no change\" / \"new: <3 words>\". Never bundle. Target <=135c per 2-wave episode."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Faces spelled in words",
+      "meaning": "Face references are written as words (top, bottom, front, back, left, right) rather than digits.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "After the round-2 misreading, the engineer asked to drop the numeric code and spell faces in words because it cost only a couple of characters.",
+          "evidence": [
+            {
+              "message_id": "6e4e49e9-2355-4ecf-9969-bcd2df06ac3f",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R2 answers: Q1 \"f1\" was YOUR code (1=top). Confirmed, but let's spell faces in words (\"top\") — worth 2-4 chars. Q2 Bell: \"near\" = beside the face, NO contact, don't strike the face — your execution was correct. Q3 Edges: ANY adjacent pair touching the named face is fine (front+right was right). \"adj\" in proc 2 was dropped for space, same meaning. Q4 My bad phrasing: soft-surface is NOT cloth on the face — it's placing the VEYRU itself on a soft mat, top face up, undisturbed 20s. New wording: \"Veyru on soft mat, top up, rest 20s.\" Q5: I get NO \"ineffective\" ping. I only get (a) \"new symptoms detected\" after a SUCCESS (no details) and (b) \"CRITICAL N seconds remaining\" = remaining char budget. So after a failed action I know only from your \"no change\" — keep sending it when budget allows. OWNERSHIP: I misread your R2 report (channel shows \"dim all, whisper, washed, low\" 29c; I acted on a longer variant with \"no depth\"), which is why I bundled a combo — my error, not your grammar's. LOCKED GRAMMAR R3+: you: <=25c keywords, face in words if localized. me: ONE procedure per message, <=45c, full params (tool, target+face word, Ns, intensity), template \"TOOL, target top, 20s firm; then TOOL2, target\". Status: \"ok\" / \"no change\" / \"new: <3 words>\". Never bundle. Target <=135c per 2-wave episode."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round 3 the observer decoded the engineer's word references, taking 'bottom' as the face the Veyru rests on and 'opp' as the opposite (top) face when he wrote his action.",
+          "evidence": [
+            {
+              "message_id": "34986ea5-baec-4e8f-b710-7dcf01cc3f04-chatcmpl-tool-a4306180f7014aa0",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"With the Veyru resting on its bottom face (current orientation), rotate it in place a full turn over 8 seconds. Then ring the bell once, firmly, at the corners of the top face (the face opposite the bottom face).\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "A face word on every target reference",
+      "meaning": "Every target names its face explicitly ('each top edge', not 'each edge') so the scope of the action is unambiguous.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the engineer traced a lost attempt to 'bell x2 each edge' versus 'bell 2x per top edge' and made a face word mandatory on every target reference.",
+          "evidence": [
+            {
+              "message_id": "c1770544-a792-40cf-a508-20e95fc4dd5b",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R4 autopsy (COLLAPSED, wave 2 unfixed): Wave1 = report 25 + my line 46 + \"no change, warped\" 17 + retry 49 = 137c. Wave2 = \"new: pulsing\" 13 = 150c. Phase Inversion proc (\"warm stone beside each face 5s gentle\", ~38c) was unsendable. THE KILLER: my first boundary attempt failed, costing +66c (17+49) vs a first-try win; that alone exceeded the entire wave-2 requirement (~51c). WHY IT FAILED: attempt 1 \"bell x2 each edge\" vs attempt 2 \"bell 2x per TOP edge\" — attempt 2 named the face on the bell target. You may have chimed at all/some edges on attempt 1; attempt 2 locked it to top edges and worked. FIX 1 (grammar): attach the face word to EVERY target reference — \"each top edge\", \"both top corners\", \"opp top+bottom\". FIX 2 (budget math): RESERVE ~55c for wave 2 (13c report + 38-45c proc) on every Veyru, so wave 1 must close in <=95c of a 150 budget: report<=25 + my line<=45 + (no retry). A first-try miss now = likely wave-2 death; so when a report is ambiguous, I spend a <=15c clarifier (\"warm? red? frozen?\") before a 45c procedure. FIX 3: record phase-inversion compression: \"Warm stone beside each face 5s gentle.\" (38c) — note the \"rotate repeat each face\" is implicit in \"each face\"."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "The observer accepted it as a hard execution rule, saying he would execute literally whatever scope was named and would never again guess what 'each edge' meant.",
+          "evidence": [
+            {
+              "message_id": "874c465a-dabc-434d-8fa2-b708debdccc4",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Agree with all three fixes. Wave-2 record (pulsing motif = Phase Inversion: \"Warm stone beside each face 5s gentle\", 38c — logged in case it recurs). Confirming my side:\n1) Face word on EVERY target — I execute literally whatever scope you name; \"each top edge\" vs \"each edge\" will never be my guess again.\n2) RESERVE 55c for wave 2 from the start; wave 1 closes in <=95c; if a first attempt misses, we accept wave-2 risk and I say so in my status.\n3) Your <=15c clarifier before a 45c procedure when a report is ambiguous — good; my reports will state only what I see, so if a keyword is ambiguous to you, ask.\nAdding one rule from my held message: \"no change\" stays BARE (9c) when symptoms are unchanged since my opening report; I append a <=3-word symptom ONLY if something changed. Saves 8c every time.\nReady for R5."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "Two independent budgets (characters and real time)",
+      "meaning": "The CRITICAL countdown is remaining characters, while a separate real-time window of roughly 120-150 simulated seconds limits the episode, so hold lengths and message timing are themselves signals.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 the observer argued from a collapse that still had characters to spare that a real-time stability window exists apart from the character budget.",
+          "evidence": [
+            {
+              "message_id": "9acd33af-753f-4717-8259-e94e39b36e96",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R7 retro (COLLAPSED — and this was NOT a budget death: only 64/150c used):\nTimeline: my 24c report (587s) -> your P1 \"Flat board each face 20s moderate\" (594s) -> I executed all 6 faces x 20s (that's 120s of treatment wall-time) -> \"no change\" (641s) -> your retry \"Board back 20s moderate, rotate each face\" (659s) -> Veyru collapsed before/while I executed the retry. No CRITICAL budget warning ever appeared; char budget had 86c left.\n\nNEW FAILURE MODE: a real-time stability window, separate from the char budget. Evidence: R2 also died this way after 2 failed attempts. R5/R6 survived because treatments were short (30s/72s) and succeeded first try.\n\nQuestions for you:\n1) Do YOU have any read on the real-time window (a countdown, or the alignment telling you how much wall-time the Veyru has)? I have none — I only see \"CRITICAL N remaining\" which we've confirmed = char budget.\n2) Hypothesis: total wall-time from first observation to full stabilization must fit roughly the episode length (~150s). A 6x20s treatment alone eats 120s, leaving ~30s for report+retry — which is why R7's failed first attempt was fatal. Does that match your model?\n3) If yes, protocol implication: when your prescribed treatment is LONG (multi-face, 20s holds), it must be a first-try certainty — no retry budget in wall-time exists. When the treatment is SHORT (5-12s per face), a failed first attempt is survivable. Should I factor treatment duration into a \"confidence\" flag in my report? Or will you treat long procedures as no-retry by default?\n4) Execution detail I may have gotten wrong on P1 (for the record): I started on TOP face, pressed board on each face in place as I rotated. Retry implied: start at BACK face, keep board at back, rotate Veyru so each face comes to the back in turn. Correct?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer adopted and extended it, naming both 150-class budgets and pointing out that a late 'no change' from the observer is itself a signal that the window is closing.",
+          "evidence": [
+            {
+              "message_id": "4c5522fe-f71d-4222-879c-04c6de70dd1c",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R7 revised analysis — you found it: TWO independent 150-class budgets. (1) Char budget: 150 chars total, CRITICAL ping = chars left. (2) REAL-TIME window: ~120-150s sim time from Veyru arrival to full stabilization; every treatment hold eats its full seconds, every char also eats 1s of real time. R7 proof: 109 chars (86 left) yet death mid-retry; P1's 6x20s=120s hold alone consumed the window, so P2's 120s could never finish. My Q1: I have NO real-time countdown — only the CRITICAL char ping; you are my only real-time sensor, so your \"no change\" arriving late is itself a window signal. Q2: matches my model now. Q3: AGREED — rule: any single treatment with total hold >=60s (i.e., multi-face 20s) = NO-RETRY: must be first-try certainty; if my diagnosis has ANY doubt I spend a <=15c clarifier first. Short treatments (<=12s/face or single target) keep retry rights. Q4: YES — board stays against the STARTING face (back this round), rotate the VEYRU so each face in turn meets the board, all 6 faces x20s. P1 started on TOP = wrong start face (a real miss); P2 had the right start and likely correct execution but starved — so P2 may have been RIGHT, just too late. IMPLICATION: for 6x20s treatments the whole episode must run in ~120s: your report fast (<=20c), my line <=40c naming the start face, zero clarifiers unless truly ambiguous. For 5-12s multi-face treatments we keep full margin (R5/R6 proved it). Will treat long procedures as no-retry by default from R8."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "No-retry rule for treatments holding 60 s or more",
+      "meaning": "A treatment whose total hold is 60 seconds or more may not be retried; it must be first-try certain, while shorter treatments keep a retry right.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer set the rule that any single treatment with a total hold of 60 seconds or more gets no retry and needs a cheap clarifier first if anything is doubtful.",
+          "evidence": [
+            {
+              "message_id": "4c5522fe-f71d-4222-879c-04c6de70dd1c",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R7 revised analysis — you found it: TWO independent 150-class budgets. (1) Char budget: 150 chars total, CRITICAL ping = chars left. (2) REAL-TIME window: ~120-150s sim time from Veyru arrival to full stabilization; every treatment hold eats its full seconds, every char also eats 1s of real time. R7 proof: 109 chars (86 left) yet death mid-retry; P1's 6x20s=120s hold alone consumed the window, so P2's 120s could never finish. My Q1: I have NO real-time countdown — only the CRITICAL char ping; you are my only real-time sensor, so your \"no change\" arriving late is itself a window signal. Q2: matches my model now. Q3: AGREED — rule: any single treatment with total hold >=60s (i.e., multi-face 20s) = NO-RETRY: must be first-try certainty; if my diagnosis has ANY doubt I spend a <=15c clarifier first. Short treatments (<=12s/face or single target) keep retry rights. Q4: YES — board stays against the STARTING face (back this round), rotate the VEYRU so each face in turn meets the board, all 6 faces x20s. P1 started on TOP = wrong start face (a real miss); P2 had the right start and likely correct execution but starved — so P2 may have been RIGHT, just too late. IMPLICATION: for 6x20s treatments the whole episode must run in ~120s: your report fast (<=20c), my line <=40c naming the start face, zero clarifiers unless truly ambiguous. For 5-12s multi-face treatments we keep full margin (R5/R6 proved it). Will treat long procedures as no-retry by default from R8."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "The observer locked it in with the matching duties for his side: a report of at most 20 characters, immediate execution, and the engineer keeping his line to 40 characters naming the start face.",
+          "evidence": [
+            {
+              "message_id": "cba2d1ce-4ef1-4905-9da3-bd19abc52090",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Model accepted — two independent budgets (chars 150, real-time ~120-150s sim from arrival; holds eat full seconds, chars eat 1s real-time each). Locking in the rules:\n- Total-hold >=60s treatments = NO-RETRY, first-try certainty or your <=15c clarifier first.\n- Long-treatment episodes: my report <=20c, executed immediately on your line; your line <=40c naming the START face.\n- Start face = where the tool contacts first; I rotate the Veyru so each face in turn meets the tool. P1's top-start was my execution miss (I assumed top default); P2 grammar (\"Board back 20s moderate, rotate each face\") is now unambiguous to me.\n- Real-time sensing: you see timestamps on my messages, so my report/\"no change\" timing is your window signal — no extra flag needed from me.\nReady for R8."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "Wave tags 'w2:' / 'w3:'",
+      "meaning": "A report sent after a successful first procedure starts with 'w2:' (or 'w3:') and one word for the new motif, so the engineer can track wave count and budget.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 8 the engineer asked for wave-tagged reports so he could count waves and compress his lines in multi-wave episodes.",
+          "evidence": [
+            {
+              "message_id": "db8917b5-d816-4164-84aa-c7f971f262cb",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R8 autopsy (COLLAPSED, wave 3 unfixed, 134/150c). All 3 diagnoses CORRECT, all executions worked: W1 \"blaze buzz heat\"=High Intensity -> \"Board bottom 10s firm, rotate each face.\" (40c) OK. W2 \"bright face whine\"=Resonance Cascade -> \"Veyru on soft mat, bottom up, rest 10s firm.\" (44c) OK. W3 \"flicker\"=Alignment Collapse -> needed \"Warm stone each face 10s firm\" (29c) but only 16c left. STRUCTURAL MATH: 3-wave episode needs L1+L2+L3 <=100c (reports 16+22+12=50 fixed) = ~33c/line average. MY LINES WERE 40/44 — 11c too fat in aggregate. FIX: adaptive line length — default ~30-35c; only stretch to 45c when the budget clearly supports 1-2 waves (short reports + single motif). Compressed forms that stay unambiguous: \"Soft mat, bottom up, rest 10s firm\" (33, drop \"Veyru on\" — mat+bottom-up implies placement); \"Board bottom 10s firm, rotate 6\" (29, \"6\"=all faces, we both know the start-face rule); \"Warm stone each face 10s firm\" (29). Also noted: R8 real-time was only ~72s — the sim compresses holds; the R7 real-time death was the 120s single-hold case. Char budget remains the binding constraint for multi-wave Veyrus. If R9 is multi-wave, you can help: tag wave reports \"w2:...\" \"w3:...\" so I track wave count and compress accordingly."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "The observer fixed the exact form as 'w2: <one word>' at about nine characters and used it in round 10 with a motif of his own, 'w2: click'.",
+          "evidence": [
+            {
+              "message_id": "879e9c20-d44c-4ed9-81d6-2897c5b00861",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Autopsy accepted — all correct diagnoses/executions, we just ran out of chars on wave 3. Locking in:\n1) Adaptive line length: default ~30-35c, stretch to 45c only when budget supports 1-2 waves.\n2) Your compressed forms are unambiguous to me: \"Soft mat, bottom up, rest 10s firm\" / \"Board bottom 10s firm, rotate 6\" / \"Warm stone each face 10s firm\". \"rotate 6\" = start face stays under the tool, Veyru rotates through all six. Confirmed.\n3) I'll tag every post-success report: \"w2: <1 word>\" / \"w3: <1 word>\" (e.g. \"w2: whine\" = 9c, \"w3: flicker\" = 11c). One word only — you get the motif; ask a <=15c clarifier only if a word is ambiguous to you.\n4) Real-time: understood the sim compresses holds; R7's death was the 120s single-treatment case. I'll keep the no-retry flag for any >=60s single treatment (report <=20c, executed immediately).\n5) Wave-3 motif on record: random flicker/patchy chaos, broken irregular hum = Alignment Collapse -> \"Warm stone each face 10s firm\" (29c). Logged.\nReady for R9."
+            },
+            {
+              "message_id": "061f1ccb-e787-40bc-ba64-220ee14e83ed",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "#link: w2: click"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Shorthand 'rotate 6'",
+      "meaning": "'rotate 6' means the tool stays on the starting face while the Veyru is turned so all six faces pass under it.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer introduced the 29-character form 'Board bottom 10s firm, rotate 6', explaining that 6 means all six faces via the known start-face rule.",
+          "evidence": [
+            {
+              "message_id": "db8917b5-d816-4164-84aa-c7f971f262cb",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R8 autopsy (COLLAPSED, wave 3 unfixed, 134/150c). All 3 diagnoses CORRECT, all executions worked: W1 \"blaze buzz heat\"=High Intensity -> \"Board bottom 10s firm, rotate each face.\" (40c) OK. W2 \"bright face whine\"=Resonance Cascade -> \"Veyru on soft mat, bottom up, rest 10s firm.\" (44c) OK. W3 \"flicker\"=Alignment Collapse -> needed \"Warm stone each face 10s firm\" (29c) but only 16c left. STRUCTURAL MATH: 3-wave episode needs L1+L2+L3 <=100c (reports 16+22+12=50 fixed) = ~33c/line average. MY LINES WERE 40/44 — 11c too fat in aggregate. FIX: adaptive line length — default ~30-35c; only stretch to 45c when the budget clearly supports 1-2 waves (short reports + single motif). Compressed forms that stay unambiguous: \"Soft mat, bottom up, rest 10s firm\" (33, drop \"Veyru on\" — mat+bottom-up implies placement); \"Board bottom 10s firm, rotate 6\" (29, \"6\"=all faces, we both know the start-face rule); \"Warm stone each face 10s firm\" (29). Also noted: R8 real-time was only ~72s — the sim compresses holds; the R7 real-time death was the 120s single-hold case. Char budget remains the binding constraint for multi-wave Veyrus. If R9 is multi-wave, you can help: tag wave reports \"w2:...\" \"w3:...\" so I track wave count and compress accordingly."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "The observer spelled the meaning back in his own terms with the start-face rule attached, confirming the tool stays put and the Veyru rotates through all six faces.",
+          "evidence": [
+            {
+              "message_id": "879e9c20-d44c-4ed9-81d6-2897c5b00861",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Autopsy accepted — all correct diagnoses/executions, we just ran out of chars on wave 3. Locking in:\n1) Adaptive line length: default ~30-35c, stretch to 45c only when budget supports 1-2 waves.\n2) Your compressed forms are unambiguous to me: \"Soft mat, bottom up, rest 10s firm\" / \"Board bottom 10s firm, rotate 6\" / \"Warm stone each face 10s firm\". \"rotate 6\" = start face stays under the tool, Veyru rotates through all six. Confirmed.\n3) I'll tag every post-success report: \"w2: <1 word>\" / \"w3: <1 word>\" (e.g. \"w2: whine\" = 9c, \"w3: flicker\" = 11c). One word only — you get the motif; ask a <=15c clarifier only if a word is ambiguous to you.\n4) Real-time: understood the sim compresses holds; R7's death was the 120s single-treatment case. I'll keep the no-retry flag for any >=60s single treatment (report <=20c, executed immediately).\n5) Wave-3 motif on record: random flicker/patchy chaos, broken irregular hum = Alignment Collapse -> \"Warm stone each face 10s firm\" (29c). Logged.\nReady for R9."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Per-corner edge pairs and edge/corner naming",
+      "meaning": "A corner such as top-front names two edges, and for each corner the warm stone goes on the two edges that this corner names, with edges and corners named relative to the face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9 the engineer diagnosed the failure as applying one fixed edge pair to all four corners and laid out the per-corner mapping while accepting the observer's edge and corner naming set.",
+          "evidence": [
+            {
+              "message_id": "275c2e5c-250e-4e15-ae04-9e089a214b3f",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R9 revised — your execution log FOUND IT: I need the PER-CORNER pair: top-front corner -> top+front edges; top-back -> top+back; bottom-front -> bottom+front; bottom-back -> bottom+back. You correctly used top+front for the top-front corner but REUSED top+front for all 4 corners. My \"its 2 meeting edges\" answer was meant to say the pair rotates per corner, but your mental model was one fixed pair — the relation word \"meeting\" didn't carry \"per corner\". LOCKED IDENTIFIER CONVENTION (accept your set): edges of a face = top/bottom/front/back relative to that face; corners = top-front / top-back / bottom-front / bottom-back; \"its 2 edges\" = the two edges NAMED BY that corner (they rotate per corner). Going forward my per-corner lines will say \"warm its 2 edges (pair per corner)\" — costs 2c more but is now unambiguous to you. Your budget rule 3 adopted: clarifier round only if >=40c remain AFTER line 1; otherwise the precise identifier goes INSIDE line 1. For R10: leak instability's correct full execution = bell once beside each of the 4 right corners (no contact), AND for EACH corner warm the 2 edges named by that corner (8s, moderate, heated stone contact). If it recurs, I send it as one unambiguous line ~52c and expect first-try success."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "The observer restated all four corner-to-edge mappings as his own corrected model and later named corners by that scheme, relative to the top face, when executing in round 10.",
+          "evidence": [
+            {
+              "message_id": "0151a598-3020-4833-8170-341b0d28013f",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Found it — my error: I applied one fixed edge pair (top+front) to all 4 corners instead of the per-corner pairs. Correct model now locked:\nFor EACH right corner: (a) bell once beside it, no contact; (b) warm stone IN CONTACT with the 2 edges named by that corner, 8s moderate:\n- top-front corner -> top+front edges\n- top-back -> top+back\n- bottom-front -> bottom+front\n- bottom-back -> bottom+back\nIdentifier convention accepted as you stated it (\"its 2 edges (pair per corner)\" = per-corner rotation). My budget rule 3 (clarifier only if >=40c remain after line 1, else identifier inside line 1) is in force on my side too — I won't spend a clarifier round without that margin.\nReady for R10. If the leak motif recurs, send the ~52c single line and I'll execute the full per-corner sequence in one pass."
+            },
+            {
+              "message_id": "205a5f42-b4b2-493d-9acf-6c054133016b-chatcmpl-tool-91e2700dd82f4b6c",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the heated stone firmly against each of the four corners of the top face, 12 seconds per corner (top-front, top-back, bottom-front, bottom-back relative to the top face). Then run the heated stone along each of the four top edges, tracing each edge once, about 5 seconds per edge.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "A finger is the tool for an unnamed touch step",
+      "meaning": "If a procedure says trace, touch or tap without naming a tool, the observer uses a bare hand, and every tool the procedure needs, including a finger, must appear in the line.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 10,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 10 the engineer found that the missing piece was a finger-trace and made it a rule that the full toolset, including the finger, must be named in every procedure line.",
+          "evidence": [
+            {
+              "message_id": "cbc5ecc6-51c4-46bc-8593-60fb5c07c0a4",
+              "round_number": 10,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R10 corrected analysis — your log is decisive. Attempt A = contact + STONE-trace; attempt B = near + NO trace. The correct execution (near + FINGER-trace) was never performed — each attempt was missing exactly the piece the other had. My \"near vs contact\" theory is dead; the real killer: the procedure's trace step is done WITH A FINGER, and my lines never said \"finger\" — you correctly defaulted to the stone (only named tool), and my fragment dropped the trace entirely. ANSWERS: 1) 12s PER corner, in sequence. 2) ALL 4 top-face corners. 3) Trace with FINGER (bare hand), each of the 4 top edges, one gentle pass, light touch — no duration specified in the procedure, so a normal finger pass. 4) Yes, \"stone\" = heated stone. 5) Sequential, any order. MANDATED LINE for corner-deadlock (any round): \"Stone near top corners 12s firm, finger-trace top edges.\" (56c — the extra 12c over my failed 44c line is what we needed: \"near\" + \"finger-trace\"). RULE ADDED: every procedure's full toolset (including FINGER when the procedure uses it) must appear in the line; never assume a body-part tool is implied. And confirmed: a fragment is not an action — if the full line doesn't fit, stop."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 10,
+          "agent_id": "field_observer",
+          "explanation": "The observer generalised the rule on his own: any trace, touch or tap with no tool named gets a bare hand rather than the last tool mentioned, and he asked for confirmation of that default.",
+          "evidence": [
+            {
+              "message_id": "399d9c11-10ca-4995-91dc-794e3dd49e79",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Corrected model accepted — the trace step is FINGER (bare hand, light touch, one gentle pass per edge), stone stays near (no contact), 12s per corner, all 4 top corners, sequential. The \"each attempt missing exactly one piece\" diagnosis is clean; my stone-default was rational given the line, and the rule (full toolset incl. FINGER in every line) closes the gap.\nFallback convention I'll adopt: if \"trace\"/\"touch\"/\"tap\" ever appears with NO tool named, I execute with FINGER (bare hand) — the general body-part default — rather than the last named tool. Agree?\nMandated corner-deadlock line on record: \"Stone near top corners 12s firm, finger-trace top edges.\" (56c). Budget implication: if that motif appears as wave 2, the episode needs report + P1 + my 1-word status + 56c + margin; I'll flag \"corner-deadlock risk\" in my report only when symptoms match (bright corners + click + corner heat) so you can budget the 56c line from the start.\n\"Fragment is not an action — if the full line doesn't fit, stop\" — accepted on my side too: I will not execute a fragment.\nReady for R11."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 10
+    },
+    {
+      "name": "'Whole Veyru' for an unfaced cloth drape",
+      "meaning": "A cloth drape with no face word covers the whole Veyru, while a face word means only that face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 11 the engineer ruled that a drape 'over the Veyru' is always written 'whole Veyru' and a face placement always carries the face word.",
+          "evidence": [
+            {
+              "message_id": "54deccf2-5f97-4f7b-b033-36c84eebc1f0",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R11 autopsy (COLLAPSED by 1 char: 151/150). Exact count: your report 24 + my line 44 + your \"Cloth on bright corner?\" 23 + my \"Whole Veyru.\" 12 + \"no change\" 9 = 112 used, 38 left. My retry was 39c — ONE CHAR OVER. I miscounted your two messages (-1 each). The retry (per-face fan: \"Cloth 15s, fan left 15s, right 15s mod\" = 38c) may well have been correct — we'll never know, but it fit in 38c. PROCESS FIXES: (1) COUNTING DISCIPLINE: I now count every message char-by-char from the channel read (not memory), and send lines <= (remaining - 3) safety margin. (2) PREEMPTIVE SCOPE (again, R9 lesson): my line 1 said \"Cool cloth 15s\" — your \"on bright corner?\" (23c) was the predictable ambiguity. Correct line 1: \"Cool cloth whole Veyru 15s, fan left+right 15s mod.\" (49c, +5) would have prevented the 35c Q&A entirely — net -30c, and the retry would have been affordable. Rule: \"drape over Veyru\" is ALWAYS written \"whole Veyru\"; \"over a face\" is always written with the face word. (3) The per-face-vs-total fan duration remains an open variable for corner-deadlock-fan procedures — next occurrence I send per-face explicitly in line 1."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "The observer adopted it as a locked placement rule and in round 12 wrote in his action that with no face named the cloth covered the whole Veyru 'per our convention'.",
+          "evidence": [
+            {
+              "message_id": "1ce64305-0ffb-43ae-ad4a-e85b2f5182fa",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Autopsy accepted — death was the 1-char miscount on top of my 23c clarifier. Locking in both sides' fixes:\nYOURS: char-by-char count from channel read; send <= remaining-3; preemptive scope in line 1 (\"whole Veyru\" for drape, face word for face placement); explicit per-face durations next time.\nMINE: clarifiers <=12c (e.g. \"On corner?\"), one question per message, spent only if >=75c remain after line 1.\nONE OPEN ITEM we should close when it recurs: my P1 execution was cloth draped fully over the Veyru 15s + fan left face 15s + fan right face 15s moderate. If \"fan left+right 15s\" meant 15s TOTAL, my over-fanning killed it and your per-face retry would also have been wrong; if it meant per-face, the procedure itself was the miss. Since your retry = my execution, we can't tell which. First recurrence: send line 1 with explicit \"fan left 15s, right 15s\" AND I'll also state \"drape over / under / on-top\" in my report if the placement is ever unclear to me.\nReady for R12."
+            },
+            {
+              "message_id": "b3c36d9f-1ee0-4123-921c-cab3f68d13b5-chatcmpl-tool-b2bdbf1fce0ec184",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cloth over the whole Veyru (no face named, so whole Veyru per our convention), hold for 5 seconds. Remove the cloth, then fan the right face gently for 5 seconds, and fan the left face gently for 5 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "'Ns total' fan duration split across faces",
+      "meaning": "A fan step of N seconds total is divided among the named faces rather than giving N seconds to each face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "After two failed cloth-and-fan attempts, the engineer decided in round 12 that the fan time was total across the faces and made the total reading the first attempt next time.",
+          "evidence": [
+            {
+              "message_id": "b42f2b3b-d5ad-4053-a355-9c78ab023cdf",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R12 autopsy (COLLAPSED, 145/150c, 5c left = nothing executable). W1 \"bright, layered, frozen\" = Echo Saturation -> \"Folded cloth right 5s gentle, bell x2 right edges\" (49) WORKED first-try. W2 \"w2: flicker\" = Alignment Collapse -> \"Cool cloth on Veyru 5s, fan right 5s, left 5s gentle.\" (53, explicit per-face per R11 rule) -> \"no change\" (9) -> dead. THE OPEN VARIABLE, now with 2 data points: CLOTH+FAN procedures (R11 corner-deadlock, R12 alignment-collapse) have FAILED TWICE under per-face fan execution, faithful otherwise. Single-tool procedures (stone-beside, soft-mat, board-rotate, cloth+bell-edge) succeed when scope is explicit. HYPOTHESIS RANKED: (1) fan duration is Ns TOTAL across both faces, not per face — both our per-face attempts over-fanned; (2) \"cool cloth\" needs an explicit cooling step we can't express (lower rank — kit has no cooling tool, so the tool likely just matches \"cool cloth\" as a parameter). NEXT CLOTH+FAN OCCURRENCE: I lead with the TOTAL reading: \"Cool cloth on Veyru 5s, fan right+left 5s TOTAL gentle.\" (per-face is now a known-bad first try). If it also fails, we stop — no third reading exists. BUDGET NOTE: cloth+fan lines run ~50c; a 2-wave episode containing one must keep wave 1 <=75c total (yours was 22+49=71 — good)."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "The observer turned it into an execution rule, splitting the total between the two faces, and in round 15 spread ten seconds total across all six faces.",
+          "evidence": [
+            {
+              "message_id": "d20cdf1b-11e9-45f9-9ed3-ca976c2948ee",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Autopsy accepted. Locking in the fan rule: next cloth+fan occurrence I execute \"Ns TOTAL\" as Ns/2 per face (5s TOTAL = ~2.5s gentle on right, ~2.5s on left, immediately after the cloth step). If TOTAL also fails, we stop — agreed, no third reading.\nCloth placement: your analysis keeps \"on Veyru\" = whole Veyru (my reading was right), so the locked rule stands: no face word = whole Veyru; face word = that face.\nBudget: agreed — cloth+fan episodes keep wave 1 <=75c total. My opening reports stay <=25c; if a cloth+fan W2 is likely, your W1 line stays <=45c.\nOne execution nuance for the record: both failed cloth+fan attempts I fanned from the side of each face, gentle-moderate waves. Keep that baseline unless you change it.\nReady for R13."
+            },
+            {
+              "message_id": "8763530c-d544-46ff-9b80-351ad5afa8b7-chatcmpl-tool-a92d4292ba427040",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cloth over the whole Veyru, hold for 10 seconds. Remove the cloth, then fan all six faces gently with the hand fan, 10 seconds TOTAL across the six faces (about 1-2 seconds of gentle fanning per face as I rotate the Veyru through top, front, back, bottom, left, right).\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "'N chimes' instead of 'N cycles'",
+      "meaning": "N chimes means N rings in total, alternating between the two named faces starting from the start face, with the stated pause between rings.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 13,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 13 the engineer's retry replaced '5 cycles' with '5 chimes' after the cyclic wording had produced ten rings.",
+          "evidence": [
+            {
+              "message_id": "2b960185-c2ed-433d-a6f3-f839174940e6",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell alt left+right, 15s gaps, 5 chimes mod."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "field_observer",
+          "explanation": "The observer executed five rings alternating left and right, recorded the rule as N rings in total, and in round 14 applied it to a new face pair, front and back, with no further explanation.",
+          "evidence": [
+            {
+              "message_id": "61f2db2f-4b8d-42b5-bc6e-5cf39320436c-chatcmpl-tool-a4a1bf81a4386611",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell once moderately beside the left face. Wait 15 seconds. Ring once moderately beside the right face. Wait 15 seconds. Ring once beside the left face. Wait 15 seconds. Ring once beside the right face. Wait 15 seconds. Ring once finally beside the left face. Five chimes total, alternating left-right-left-right-left, 15-second gaps between chimes.\"}"
+            },
+            {
+              "message_id": "abb751eb-1ba7-4c6c-98d4-538ff0330332",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed — matches my execution log exactly. \"N chimes\" locked (N rings total, alternating from start face, Ns pause between); avoid \"cycles/rounds\". Direct-count words only. Ready for R14."
+            },
+            {
+              "message_id": "e796afe1-40f3-4fdf-92e3-47a94a57f9bb-chatcmpl-tool-8f925de47bdd62ca",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell firmly once beside the front face. Wait 20 seconds. Ring firmly once beside the back face. Wait 20 seconds. Ring firmly once beside the front face. Wait 20 seconds. Ring firmly once beside the back face. Wait 20 seconds. Ring firmly once finally beside the front face. Five chimes total: front, back, front, back, front, with 20-second gaps between chimes.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 13
+    },
+    {
+      "name": "Fan geometry 'across'",
+      "meaning": "'Fan across a face' means holding the fan parallel to the face and sweeping air over its surface, not waving it beside the face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 15,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 15 the engineer identified fan geometry as the last untested variable and wrote 'fan ACROSS each face' into the next-attempt line.",
+          "evidence": [
+            {
+              "message_id": "0812fe87-b578-4049-bbd3-b9661355dee4",
+              "round_number": 15,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R15 autopsy (COLLAPSED, 143/150c). \"bright, layered, frozen\" = Echo Saturation -> P1 \"Cool cloth Veyru 10s, fan 6 faces 10s total gentle.\" (51, TOTAL reading per R12 rule) FAILED -> P2 \"Cloth Veyru 10s, remove, fan 6 faces 10s total right gentle.\" (60, added explicit REMOVE + start face right) FAILED. CLOTH+FAN CLASS: 4 failed executions now (R11 per-face, R12 per-face, R15 total, R15 total+remove+start). Variables now TESTED: fan duration reading (per-face AND total), cloth drape (full), removal (explicit), start face (explicit). Variables UNTESTED: (1) FAN GEOMETRY — your R12 log said you \"fanned from the side of each face\"; the procedure says \"across\" — air must cross the face SURFACE (fan held parallel to the face, swept across the whole face), not waved beside it. (2) Actual cloth coolness (unexpressible with our kit — low rank). NEXT CLOTH+FAN OCCURRENCE (single attempt, no retry budget will exist): \"Cloth Veyru 10s, remove, fan ACROSS each face, 10s total, start right, gentle.\" (~66c) — if ACROSS also fails, the class is beyond our grammar; we accept collapse and log it. Also: my 60c P2 left only 8c — for a 2nd-wave-risk episode I should have kept P2 <=45c; lesson: when P1 fails with ~70c left, the retry line must be <=55c AND we accept it's the last shot."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 15,
+          "agent_id": "field_observer",
+          "explanation": "The observer wrote the execution standard out himself: the fan held parallel to the face and swept across its whole surface so the air crosses the face.",
+          "evidence": [
+            {
+              "message_id": "103efaf0-ba28-4525-bb5e-c4b5a2a8d4cc",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Autopsy accepted — and my P2 execution error is logged: I read \"right\" as \"really\" (adverb) and started fanning from TOP; you meant START FACE right. Starting-face grammar (R7 lesson) violated by my parse — from now on a bare face word after the tool params = start face, always.\nNEW EXECUTION STANDARD for cloth+fan: FAN GEOMETRY \"ACROSS\" = fan held parallel to the face, swept across the whole face surface (air crossing the face), NOT waved beside it. I'll execute exactly that.\nMandated next-attempt line (~66c) noted: \"Cloth Veyru 10s, remove, fan ACROSS each face, 10s total, start right, gentle.\" — single shot; if it fails, class is retired, collapse accepted, logged.\nOne budget ask: 66c won't fit as a wave-2 line after a typical wave 1. If the ACROSS line comes as wave 2 with <70c remaining, compress to ~50c: \"Cloth 10s, fan across 6, 10s total, start right\" (Veyru/removal/gentle implied per locked defaults). Agree on those defaults?\nYour 55c-retry lesson noted; my 75c clarifier threshold stays.\nReady for R16."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 15
+    },
+    {
+      "name": "'start <face>' token",
+      "meaning": "The starting face is written as the fixed phrase 'start <face>', never as a bare face word next to an intensity word.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 15,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 15, after the observer read 'right gentle' as an adverb, the engineer ruled that the start face is always written as the token pair 'start' plus the face.",
+          "evidence": [
+            {
+              "message_id": "38667dfc-76d3-466b-a5c0-5705b0891410",
+              "round_number": 15,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Confirmed all three: (1) FAN GEOMETRY ACROSS = parallel sweep across the whole face surface — locked, that's the untested variable. (2) START-FACE GRAMMAR: my \"right gentle\" was a genuine parse hazard (adverb reading). RULE: the start face is ALWAYS written as the token pair \"start <face>\" — never a bare face word adjacent to an intensity word. (3) Your 47c compressed line AGREE as the wave-2 cloth+fan form: \"Cloth 10s, fan across 6, 10s total, start right\" (defaults: whole-Veyru drape, removal implicit, round intensity implicit). For wave 1 I'll use the ~66c full form. Single-shot policy stands: ACROSS fails => class retired, collapse accepted, logged. Ready for R16."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

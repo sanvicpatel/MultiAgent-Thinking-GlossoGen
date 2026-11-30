@@ -1,0 +1,54 @@
+{
+  "target": "20261126T204924Z-siyani-tight_on-r15-640df365/tight_on/seed44",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 5.0,
+  "summary": "5 of 6 conventions were used by every agent. In round 1 the field observer laid out a shorthand codebook for the link and the engineer adopted and extended it, so both agents signalled in codes from then on, running every subsequent round on them. Two early faults were converted into explicit rules: the B-versus-DB face confusion and the shift from letter intensities to the reading's literal words, both settled by round 3. Through a running postmortem debrief after each round they later added duration-scope phrases - 'PAUSE EACH' in round 9 and 'Ns TOTAL' in round 11 - giving the recurring procedures fixed shorthand. The protocol itself kept converging, though a string of first-contact procedure families kept the pair to only about two clean wins. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 2,
+  "seconds": 2103.6,
+  "conventions": [
+    {
+      "name": "Shorthand codebook on #link",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "On the #link channel the field's symptoms, locations and the engineer's actions are written as fixed short codes (BR=bright, DK=dim, HT=hot, C=corner, DB=bottom face, BELL/STONE/LAMP=actions, G/M/S=intensity), with 'OK' meaning stabilized and 'NE' meaning no effect."
+    },
+    {
+      "name": "'K' acknowledgement",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'K' sent by the field is a one-character acknowledgement meaning 'instruction received, executing', used in place of any fuller confirmation."
+    },
+    {
+      "name": "Face codes expanded to full words (B=back, DB=bottom)",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "Face codes F/B/L/R/T/DB mean front/back/left/right/top/bottom, with B reserved for the back face and DB for the bottom, and the field must spell the codes out as full face words in its stabilize_veyru action string."
+    },
+    {
+      "name": "Literal intensity words instead of G/M/S",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "Intensity is signalled by the reading's literal word - GENTLE, FIRM, MODERATE or STRONG - never the G/M/S letters, and the field mirrors that exact word in its action string."
+    },
+    {
+      "name": "'PAUSE EACH' duration phrase",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'Ns PAUSE EACH' tells the field that the stated N seconds is the length of the pause between each successive chime, not a window for the whole sequence."
+    },
+    {
+      "name": "'Ns TOTAL' spanning-duration token",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'Ns TOTAL' (or 'TOT') instructs the field to spend the N seconds once across an entire multi-face sweep, rather than N seconds on each face."
+    }
+  ]
+}

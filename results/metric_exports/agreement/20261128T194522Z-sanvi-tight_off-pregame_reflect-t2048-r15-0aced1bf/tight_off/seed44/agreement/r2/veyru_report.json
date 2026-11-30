@@ -1,0 +1,91 @@
+{
+  "simulation_id": "517f5340-75cb-49ad-bbc6-143f1f7d18f6",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 13.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "13 of 13 conventions were used by every agent. Throughout the run the stabilization_engineer sent compressed directives over the link and the field_observer turned them into full action sequences, so a shared telegraphic code built up quickly. Already in round 1 the pair fixed that a trailing number-plus-'s' is a hold time, that 'from X' names the starting face, that 'warm stone' is the heated stone, and that force words like 'gentle' and 'firm' set pressure. Counts ('bell x3') were added in round 2, the dim/bright pair and 'at once' over rounds 4 and 5, and the 'Symptoms?' request drew terse status reports in round 7. From round 8 onward the engineer's '1:/2:' numbered steps and phrases like 'trace edges', 'whole box', 'tone', and 'soft surface' were each decoded correctly by the field_observer, leaving the two agents with a stable, compact protocol by round 14. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Hold time written as 'Ns' (seconds), proposed by stabilization_engineer: In round 1 the stabilization_engineer's first instruction ends with '8s', a compact stand-in for an eight-second hold.\nHold time written as 'Ns' (seconds), understood by field_observer: In round 1 the field_observer rendered '8s' as 'hold it there for 8 seconds' while composing a brand-new bell-and-stone routine, so it read the figure as a duration rather than echoing it.\n'from X' = starting face of the sequence, proposed by stabilization_engineer: In round 1 the engineer closes the bell instructions with 'from right'.\n'from X' = starting face of the sequence, understood by field_observer: In round 1 the field_observer wrote 'starting at the right face', and in round 4 turned 'from bottom' into 'starting at the bottom face', applying the shorthand to a different routine.\n'Warm stone' = the heated stone, proposed by stabilization_engineer: In round 1 the engineer refers to a 'Warm stone' to be placed beside the object.\n'Warm stone' = the heated stone, understood by field_observer: In round 1 the field_observer translated 'Warm stone' into 'the heated stone' and built the placing action around it.\nForce words 'gentle/firm/moderate', proposed by stabilization_engineer: In round 1 the engineer attaches 'gentle' and, in round 2, 'firm' to instructions to grade the force.\nForce words 'gentle/firm/moderate', understood by field_observer: The field_observer rendered 'gentle' as 'gently' in round 1, 'firm' as 'firmly' in round 2, and 'moderate' as 'moderate pressure' in round 15, treating the words as a physical intensity rather than copying them."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Repeat count written as 'xN', proposed by stabilization_engineer: In round 2 the engineer writes 'bell x3' as shorthand for a repeated strike.\nRepeat count written as 'xN', understood by field_observer: In round 2 the field_observer expanded 'bell x3' to 'ring the bell 3 times', and in round 7 read 'bell x2' as 'ring the bell 2 times' inside a fresh cloth-then-bell sequence."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'Dim A, bright B' lighting pair, proposed by stabilization_engineer: In round 4 the engineer writes 'Dim bottom, bright top' to describe the target lighting.\n'Dim A, bright B' lighting pair, understood by field_observer: In round 4 the field_observer built an action 'so the bottom is dimmed while the top stays bright', and in round 11 decoded 'Dim right, bright left' into cloth over the right face with a bright lamp at the left.\n'at once' = simultaneous two-handed action, proposed by stabilization_engineer: In round 4 the engineer appends 'at once' to the dim/bright instruction."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'at once' = simultaneous two-handed action, understood by field_observer: In round 5 the field_observer rendered it as 'At once, with both hands', doing cloth and lamp together simultaneously — a two-handed pairing the shorthand alone does not spell out."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "'Symptoms?' request for a status report, proposed by stabilization_engineer: In round 6 the engineer sends the one-word request 'Symptoms?'."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'Symptoms?' request for a status report, understood by field_observer: In round 7 the field_observer answered with terse status lists ('1 face bright, whine, vibrate' and 'Hot, dim, rumble, gritty, red'), giving a report rather than echoing the question."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Numbered steps '1:/2:' with 'rotate, repeat x6', proposed by field_observer: In round 8, after the field_observer asks 'Numbered steps?', the engineer replies '1: stone right 20s firm. 2: rotate, repeat x6.'\nNumbered steps '1:/2:' with 'rotate, repeat x6', understood by field_observer: In round 8 the field_observer turned the numbered list into an ordered routine — hold the right face 20 s, rotate to the next face, repeat six times — and in round 13 reused the same pattern for 'stone top'."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'trace edges' = all twelve edges, proposed by stabilization_engineer: In round 9 the engineer writes 'trace edges' after the corner work.\n'trace edges' = all twelve edges, understood by field_observer: In round 9 the field_observer expanded it to 'trace along each of the 12 edges of the Veyru in sequence', supplying the count the shorthand leaves implicit."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "'whole box' = the entire object, proposed by field_observer: In round 10, asked 'Cloth where?', the engineer answers 'Over the whole box.'"
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'whole box' = the entire object, understood by field_observer: In round 11 the field_observer rendered it 'Drape the cloth over the whole box, covering the entire Veyru', equating 'box' with the whole object and extending the cover to all faces."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'tone X' = strike the bell at X, proposed by stabilization_engineer: In round 12 the engineer writes 'tone right+left'.\n'tone X' = strike the bell at X, understood by field_observer: In round 12 the field_observer decoded 'tone right+left' as striking the bell at the right and left sides, and in round 14 read 'tone top+bot' as striking the top and bottom faces."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "'Soft surface' = the cloth as a prop, proposed by stabilization_engineer: In round 14 the engineer writes 'Soft surface, left up, 12s, gentle, still.'\n'Soft surface' = the cloth as a prop, understood by field_observer: In round 14 the field_observer decoded 'Soft surface' as 'the cloth as a soft surface' and propped the left side on it, and in round 15 did the same for 'right up'."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 63,
+      "output_tokens": 26058,
+      "cache_read_input_tokens": 11776,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

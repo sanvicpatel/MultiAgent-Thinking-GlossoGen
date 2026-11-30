@@ -1,0 +1,54 @@
+{
+  "target": "20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60/tight_off/seed45",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 5.0,
+  "summary": "5 of 6 conventions were used by every agent. From the first round the two agents settled a routine on the link channel: the field observer sent a terse list of what it perceived, and the stabilization engineer answered with a compressed treatment recipe \u2014 item, face, contact strength, duration, order \u2014 which the observer expanded into a full action and then reported back on. That recipe vocabulary was shared at once: in round 1 the observer spelled out 'repeat each face-pair' as three named face-pairs, and in round 2 it glossed a bare 'Soft 20s.' as gentle, non-firm contact applied to every tool. From round 12 the engineer began replacing the old rules \u2014 sweeping all six faces five seconds each from the right face, dosing 'Bell each; warm 5s', and, after the observer's 'No effect?' about the round 12 sweep, alternating chime between two opposite faces in round 13, a code the observer was using as its own shorthand by round 14. Only the observer ever sent symptom reports; the engineer never did. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 202.5,
+  "conventions": [
+    {
+      "name": "Compressed treatment recipe sent on the link channel",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A short link line naming the item, the face(s), the contact strength, the duration and the order of steps is a complete instruction the observer must carry out exactly in that order."
+    },
+    {
+      "name": "'Soft' as a contact-strength modifier",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Soft' means gentle, non-firm contact for the stated twenty seconds; used alone it re-applies the treatment just discussed with gentle contact."
+    },
+    {
+      "name": "Sweep all six faces, five seconds each, starting from the right",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'all 6 faces, 5s, from right face' means treat each of the six faces in turn for five seconds each, beginning with the right face, and let the effect fade and wait before the next face."
+    },
+    {
+      "name": "'Bell each' and 'warm Ns' dosing codes",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'Bell each' means ring the bell once at each of the six faces, and 'warm Ns' (or 'stone Ns') means hold the heated stone against the Veyru for that many seconds."
+    },
+    {
+      "name": "'Alt' \u2014 alternating chime between two opposite faces",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "'alt 15s; 5 cycles, moderate' means chime the bell fifteen seconds on the left face, then fifteen seconds on its opposite right face, repeating five times at moderate volume."
+    },
+    {
+      "name": "Terse symptom list reported on the link channel",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A short comma-separated list of what the observer perceives \u2014 brightness or dimness, sound, heat, surface feel \u2014 reports the Veyru's current condition and asks for a new treatment."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "summary": "From the opening round the engineer answered the observer's state reports with a compressed code, instrument plus face plus firmness plus seconds, and the observer showed already in round 2 that it could expand that code into full actions. By round 3 the pair had added one-word control signals, \"again\" for an exact rerun and \"How?\" for a plainer method, and by round 7 the engineer was explicitly asking for the observer's terse symptom list before prescribing. In round 6 the engineer introduced a named handling, the cloth pad with a nominated face turned up, which both agents kept using through rounds 14 and 15.",
+  "conventions": [
+    {
+      "name": "Compressed procedure code: instrument + face + firmness + seconds",
+      "meaning": "In the engineer's short line, the noun names the instrument, the following word names the face it goes on, the qualifier says how gently or how firmly it is applied, and the number of seconds says how long it is held there.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer's opening instruction packs an instrument, a placement, a gentleness qualifier and an eight-second hold into one shorthand line, and later the same shape recurs with the stone, an explicit face and a five-second firm hold.",
+          "evidence": [
+            {
+              "message_id": "43d6b261-de7b-4b89-ad4b-b58d76e0ff9e",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Chime gently once at each face center (start right). Warm stone beside 8s."
+            },
+            {
+              "message_id": "59bf4838-7dcb-499f-82ce-a6b5658cedd1",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Stone by bottom, firm 5s; each face."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The observer expanded the bell line into one gentle chime per face centre and the stone line into a stone pressed firmly for five seconds on each face, and in round 3 it unpacked the lamp shorthand into a dim lamp at the back plus a bright lamp at the front held firm for twelve seconds. In each case every parameter of the code reappears in new action wording rather than being echoed back.",
+          "evidence": [
+            {
+              "message_id": "2ca34ee5-a0ac-4a3a-a809-d1812e8362df-chatcmpl-tool-99fd61f26e84344a",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Chime the bell gently once at the center of the right face, then gently chime once at the center of each of the other five faces, six total, one per face.\"}"
+            },
+            {
+              "message_id": "62812eca-f1b0-44ad-9730-d04c4f54d560-chatcmpl-tool-84be714fce77f294",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the heated stone on the bottom face and press it firmly for 5 seconds. Then move to each of the other five faces in turn, pressing the stone firmly for 5 seconds on each face.\"}"
+            },
+            {
+              "message_id": "0fbc3e09-2038-4055-96e8-489e69361861-chatcmpl-tool-bded5c7b72d8e268",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the lamp dim and place it at the back of the Veyru. Then set the lamp bright and place it at the front of the Veyru. Hold the arrangement firm for 12 seconds total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "simulation_id": "b04f5ef8-7203-4df2-92a0-89918f9a6b94",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 2.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "2 of 4 conventions were used by every agent. From round 1 the two agents settled into a call-and-response on the link channel: the field observer reports the current cues and ends with a question mark to request the next step, and the stabilization engineer replies with a concrete instruction that the observer then executes. In round 2 the engineer introduced a rule to rotate and repeat a treatment across all six faces, which the observer followed in rounds 2, 7, 8 and 13, and began packing instructions into compressed shorthand (face abbreviations, second counts, ring counts) that the observer correctly expanded. The engineer's terse directives such as \"hold still\" were likewise decoded into full \"perfectly still\" procedures. The shared protocol thus existed from round 1, was enriched by the six-face rule and the shorthand from round 2, and continued through round 15. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Question-mark call-and-response protocol, proposed by field_observer: field_observer opens round 1 by reporting the bright corners, click sound and heat, then appends \"Action?\" to request the next move.\nQuestion-mark call-and-response protocol, understood by stabilization_engineer: stabilization_engineer reads that request and answers with a full, specific instruction (chime at center of each face, start right, warm stone) rather than echoing anything, showing it took \"Action?\" as \"give me the next step.\""
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Rotate-and-repeat over all six faces, proposed by stabilization_engineer: In round 2 the engineer adds \"Repeat all 6 faces\" onto the single bottom-face warm-stone instruction, introducing the rule.\nRotate-and-repeat over all six faces, understood by field_observer: The observer turns the bottom-face instruction into a loop over \"each of all 6 faces … for 5 seconds,\" applying the new rule to fresh content, and repeats the same all-six expansion in later rounds 8 and 13.\nCompressed instruction shorthand, proposed by stabilization_engineer: In round 2 the engineer compresses an entire instruction into \"Bot2e cloth 5s f bell3.\"\nCompressed instruction shorthand, understood by field_observer: The observer correctly expands it into pressing the cloth against the bottom face for 5 seconds, then ringing the bell 3 times at the bottom face — resolving the bottom-face abbreviation, the 5-second duration and the ring count, which mere echoing could not produce."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Stillness/hold directive, proposed by stabilization_engineer: In round 3 the engineer ends the two-lamp instruction with \"Hold still.\"\nStillness/hold directive, understood by field_observer: The observer renders it as \"Keep everything perfectly still,\" and in round 5 turns a bare \"Hold.\" into \"keeping the lamp perfectly still the whole time,\" showing it decodes the directive rather than copying it."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 3148,
+      "output_tokens": 12554,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

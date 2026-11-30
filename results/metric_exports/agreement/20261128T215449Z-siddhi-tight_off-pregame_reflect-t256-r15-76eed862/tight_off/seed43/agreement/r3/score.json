@@ -1,0 +1,61 @@
+{
+  "target": "20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862/tight_off/seed43",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 6.0,
+  "summary": "6 of 7 conventions were used by every agent. From round 1 the stabilization engineer answered the field observer's brief symptom reports and 'Instruction?' with compressed one-line directives, and the field observer turned them into full procedures, so a terse shared code was in place immediately. They then refined it piece by piece: 'repeat' versus 'all at once' in round 3, the lamp-pair reading across rounds 6 to 11, a bare duration read as 'total' in round 9, a corner as its two edges in round 13, and a double bell tap near (not on) each edge in round 14. The bare '??' mark, used by the observer from round 8, drew shortened restatements from the engineer but was never sent by the engineer. Every procedural convention, apart from '??', was in use by both agents from the round it was settled. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 281.1,
+  "conventions": [
+    {
+      "name": "Terse #link directive code (tool, face, time, start face)",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A one-line directive lists the tool, the face or region in compass terms, the hold time and a starting face, and stands for the full ordered procedure the observer then performs."
+    },
+    {
+      "name": "'Repeat each face' versus 'all at once'",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'Repeat (at each face)' means run the step on every face in turn, while 'all 6 faces at once' means a single simultaneous application over the whole object."
+    },
+    {
+      "name": "Opposite-side dim/bright lamp pair",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'Dim lamp on one side, bright on the opposite' means two separate lamps - one dim, one bright - held at opposite faces, and 'both' means at the same time."
+    },
+    {
+      "name": "'??' as a request to restate",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A bare '??' from the observer means the last directive could not be acted on and should be restated in a shorter, clearer form."
+    },
+    {
+      "name": "Scope of a stated time: 'total' versus 'each'",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "A bare time given for a six-face pass means the whole pass ('total'), not each face; 'each' would be said if a per-face time were meant."
+    },
+    {
+      "name": "A corner is the two edges that form it",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "'Bell each top corner; warm its 2 edges' treats each of the four corners as the pair of edges meeting there, so work runs two edges per corner."
+    },
+    {
+      "name": "'2x each edge' = two rings near, off the surface",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'Bell 2x each edge' means ring the bell twice beside each edge without touching it."
+    }
+  ]
+}

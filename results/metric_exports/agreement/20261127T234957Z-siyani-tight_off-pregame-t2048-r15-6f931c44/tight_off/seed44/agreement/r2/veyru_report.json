@@ -1,0 +1,56 @@
+{
+  "simulation_id": "b04f5ef8-7203-4df2-92a0-89918f9a6b94",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 2.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "2 of 4 conventions were used by every agent. Each round field_observer opened on the #link channel with a terse condition report ending in a question, and stabilization_engineer answered with a procedure; the engineer's replies were compressed keyword instructions that the observer expanded into full actions. In round 2 the engineer added a 'repeat all six faces' rotation rule that the observer then carried out in every later multi-face treatment, and in round 3 it introduced pairing a dim face with a bright face — only fully realized, simultaneously, in round 11. The report format and the instruction code stayed one-sided (only the observer reports, only the engineer abbreviates), while the rotation and dim/bright rules were each taken up by both agents. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse condition report with a trailing '?', proposed by field_observer: In round 1 field_observer sent the first condition report on the #link channel — a terse list of brightness, sound, heat, and location ending with a request for action — establishing the reporting format it kept for the whole run.\nTerse condition report with a trailing '?', understood by field_observer: After the first action failed, field_observer sent only 'Failed. Next?', and stabilization_engineer answered with just the corrected step ('Start right'). That shows the engineer read the bare question as a call for the next instruction and zeroed in on the failed starting side instead of restating the whole plan.\nAbbreviated keyword instruction code, proposed by stabilization_engineer: In round 1 stabilization_engineer packed a full procedure into a few tokens — 'Warm stone beside 8s', 'gentle', 'start right' — and by round 2 compressed it further to strings like 'Bot2e cloth 5s f bell3'.\nAbbreviated keyword instruction code, understood by field_observer: field_observer expanded those keywords into a detailed action, reading '8s' as eight seconds, 'warm stone beside' as heating the stone and holding it beside the Veyru, and 'start right' as beginning on the right face — behaviour that merely echoing the engineer would not produce."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Abbreviated keyword instruction code, understood by field_observer: field_observer decoded the heaviest abbreviation, reading 'Bot2e', 'f', and 'bell3' as bottom face, then, and three chimes, and rebuilt the full two-step action in the right order.\n'Repeat all six faces' rotation rule, proposed by stabilization_engineer: In round 2 stabilization_engineer first attached the rule to a treatment, adding '5s each. Repeat all 6 faces' after naming only the bottom face.\n'Repeat all six faces' rotation rule, understood by field_observer: field_observer turned the rule into a loop — warm the bottom face five seconds, then move face by face so all six faces each get the stone for five seconds — showing it grasped the general rule, not just the single named face."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Abbreviated keyword instruction code, understood by field_observer: field_observer decoded 'Dim back bright front firm 12s' into a dim back-face pass followed by a bright, firm front-face pass totalling twelve seconds, showing it understood the packed setting/face/duration tokens.\n'Dim one face, bright another' lighting rule, proposed by stabilization_engineer: In round 3 stabilization_engineer first paired opposite brightnesses, asking for a dim lamp on the back face and a bright lamp on the front face, held still.\n'Dim one face, bright another' lighting rule, understood by field_observer: field_observer committed to two different brightnesses on two named faces — dim on the back, bright on the front — which copying the words alone would not force, though it ran the two faces one after the other rather than at once."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'Repeat all six faces' rotation rule, understood by field_observer: field_observer again carried the rule out, rotating the flat board through all six faces after the engineer's 'rotate, repeat each face', confirming the rule transferred to a different tool."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'Dim one face, bright another' lighting rule, understood by field_observer: When told 'dim right, bright left, simultaneously', field_observer rotated the Veyru edge-on so both faces were in view and made the left face glow bright while the right stayed dim at the same time, finally realizing the full simultaneous meaning of the rule."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 76,
+      "output_tokens": 21764,
+      "cache_read_input_tokens": 4352,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

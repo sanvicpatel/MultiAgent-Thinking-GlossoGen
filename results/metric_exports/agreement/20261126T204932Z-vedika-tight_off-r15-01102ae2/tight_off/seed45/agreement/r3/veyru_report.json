@@ -1,0 +1,41 @@
+{
+  "simulation_id": "365b850d-b0b2-4e49-9d9d-d317f8dbabe4",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 4.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "4 of 4 conventions were used by every agent. From round 1 the two agents settled into complementary roles: the field observer reports the object's sensory state and executes treatments, while the stabilization engineer replies with a compressed care directive. By the end of round 1 they shared the core encodings — the engineer's shorthand is expanded into a full action, the 'rotate, repeat each face(-pair)' suffix is applied to every face, and the observer's adjectives are read as picking treatment intensity. When a treatment left the object unchanged, the observer began signalling 'no change' in round 4, and the engineer learned to re-issue or refine the directive in response. These conventions held consistently across all fifteen rounds. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Compressed care directive expanded into a full action, proposed by stabilization_engineer: In round 1 the stabilization engineer gave the first compressed directive, naming a flat board, gentle contact, the top face, a 10-second hold and a rotate-and-repeat rule, leaving the field observer to spell out the execution.\nCompressed care directive expanded into a full action, understood by field_observer: The field observer turned the shorthand into an executable plan and decoded later abbreviations with new content, converting 'bell 3x' into 'ring the bell 3 times' and '2 adj edges' into explicit adjacent edges, which echoing the words alone would not require.\n'Rotate, repeat each face(-pair)' scope instruction, proposed by stabilization_engineer: In round 1 the engineer first attached the scope suffix 'rotate, repeat each face-pair' to a treatment, and reused variants such as 'rotate, repeat each face' in later rounds.\n'Rotate, repeat each face(-pair)' scope instruction, understood by field_observer: The field observer applied the scope immediately by rotating through every face-pair in round 1, and in round 7 showed full grasp of 'each face-pair' by decomposing it into the three opposite pairs (back/front, left/right, top/bottom) with its own split durations rather than merely repeating the phrase.\nSensory-adjective state report selects treatment intensity, proposed by field_observer: In round 1 the field observer opened with a compact adjective report of the object's sensory state, establishing a format it repeated at the start of every round.\nSensory-adjective state report selects treatment intensity, understood by stabilization_engineer: In the same round the engineer read 'dim, all faces faint, hum a whisper' and chose 'low intensity, gentle' in its reply, and in round 6 'bright white, loud buzz, hot' drew a firmer setting, showing it decoded the adjectives into intensity rather than copying them."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'no change' feedback prompts a re-issued directive, proposed by field_observer: In round 4 the field observer first signalled 'no change' after a treatment left the object unchanged, and it kept using that signal in later rounds.\n'no change' feedback prompts a re-issued directive, understood by stabilization_engineer: The engineer answered 'no change' by re-issuing the directive with 'Again', and it repeated this re-issue-or-revise response to every later 'no change' signal in rounds 6 and 11, showing it read the message as a request to try again."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 15654,
+      "cache_read_input_tokens": 6710,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

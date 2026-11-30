@@ -1,0 +1,46 @@
+{
+  "simulation_id": "2db4444c-3542-4106-a7a0-a9365809c531",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 2.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "2 of 4 conventions were used by every agent. The agents established a working protocol rather than a solution. In round 1 stabilization_engineer defined a four-slot condition report and field_observer answered in it at once. From round 2 field_observer reported each failure and asked for the next procedure, and its bare question mark grew into a request for clarification or confirmation that stabilization_engineer answered with a simplified restatement or a 'Proceed' by round 11. The engineer's telegraphic shorthand was a code only it produced, which the observer always decoded. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Four-slot condition report, proposed by stabilization_engineer: In round 1 stabilization_engineer lays out the four-slot template and asks for one item per slot, fixing the vocabulary the pair will use.\nFour-slot condition report, understood by field_observer: field_observer answers with its own readings — bright, hum, hot, edge — placing a real observation into each slot, which shows it grasped the encoding rather than echoing the template."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'Fail'/'no effect' plus 'Next?' failure signal, proposed by field_observer: In round 2 field_observer reports that the first bell attempt had no effect and appends 'Next?', establishing the failure-and-request signal; it repeats it again later in the same round.\n'Fail'/'no effect' plus 'Next?' failure signal, understood by stabilization_engineer: stabilization_engineer, reading that report, immediately supplies a wholly different method (moderate tone on opposite faces, five cycles) instead of repeating the bell or querying the word 'Next?', which shows it decoded the failure signal and acted on it.\nTelegraphic instruction shorthand, proposed by stabilization_engineer: In round 2 stabilization_engineer compresses a two-step procedure into 'Cloth, fan all', deliberately leaving the details to the observer.\nTelegraphic instruction shorthand, understood by field_observer: field_observer expands 'Cloth, fan all' into a full procedure (lay the cloth over the Veyru, then fan every face) and later turns 'bot+opp' into 'the bottom face and its opposite face', resolving the shorthand into specifics rather than repeating it.\nBare '?' clarification/confirmation query answered by 'Proceed', proposed by field_observer: In round 2 field_observer first emits a bare question mark to flag that something is unclear or needs confirming, and it recurs in later rounds."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Bare '?' clarification/confirmation query answered by 'Proceed', understood by stabilization_engineer: From round 9 stabilization_engineer answers the bare question mark by simplifying the instruction ('Once per face. Stone beside it.'), by confirming 'Yes. Proceed as written' in round 11, and by 'Proceed' in round 13 — treating it as a request to clarify or confirm rather than a fresh command."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 3430,
+      "output_tokens": 24976,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

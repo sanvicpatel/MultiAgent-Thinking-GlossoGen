@@ -1,0 +1,387 @@
+{
+  "summary": "The engineer dictated terse protocols on the link channel while the observer carried them out, so their conventions formed as shorthand plus glosses rather than as a symmetric code. From round 1 the observer used a three-adjective status report and the engineer a 'tone / face / seconds' shorthand, and between rounds 3 and 11 further terms were fixed by question and answer: the observer asked what a term meant, the engineer gave a one-line gloss, and the observer then used that meaning on its own in later rounds. Repair habits were added as well, a yes/no check-back from round 5 and a request for a full restatement from round 8, and in round 9 'tone' was redefined from the bell to the observer's own voice. Only the three-word status report was never taken up or glossed by the engineer.",
+  "conventions": [
+    {
+      "name": "Three-adjective sensory status report",
+      "meaning": "The observer's message is a three-adjective snapshot of the artifact's current appearance, sound and temperature (e.g. dim, whisper, cool), coded in a fixed three-slot format rather than written out in prose.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 field_observer opened the link with 'dim, whisper, cool' and kept sending exactly one three-adjective snapshot of look, sound and feel in every later round, a format it invented rather than copied from anyone.",
+          "evidence": [
+            {
+              "message_id": "601c1d3c-ddd6-4d32-bdf7-1d0c9aeed1d2",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: dim, whisper, cool"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Bell 'tone' shorthand with face and seconds",
+      "meaning": "'Tone' means a bell tone sounded on the named face and held for the stated time.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 stabilization_engineer sent the compressed three-part instruction 'tone 6f 8s', using 'tone' as shorthand for a bell tone on a named face for a stated duration.",
+          "evidence": [
+            {
+              "message_id": "961412cb-995f-4a9a-a461-69d03862eee2",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: tone 6f 8s"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 field_observer expanded that shorthand into a full action: ring the bell to produce a tone on face 6 and hold it 8 seconds, which is a decoding of three compressed tokens rather than a copy of the engineer's wording.",
+          "evidence": [
+            {
+              "message_id": "c9c8a263-2e8c-4500-a726-7e627855d2db-chatcmpl-tool-be7973eb38c12cca",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"On face 6, ring the bell to produce a tone, holding it for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'Rotate 20s' = step back, one slow full turn",
+      "meaning": "'Rotate 20s' means the observer steps back from the Veyru and turns it one slow full revolution over twenty seconds.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 stabilization_engineer demanded 'rotate 20s' without saying how, and when field_observer asked, fixed the meaning as backing up and making one slow turn in twenty seconds.",
+          "evidence": [
+            {
+              "message_id": "597daf5a-9215-4edb-9cda-759c2d1eddf4",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Back: rotate 20s, firm tone opp faces; bell 1x/corner."
+            },
+            {
+              "message_id": "fc9be22c-6bb3-4500-b02e-54b727890a24",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Back up, one slow turn in 20s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round 3 field_observer wrote the whole action out — step back, one slow 360-degree turn in 20 seconds — and at the start of round 4 applied the same 'slow full turn' idea on its own to a new starting orientation without being told again.",
+          "evidence": [
+            {
+              "message_id": "41786a16-6561-4e50-a82b-565f9d05dcba-chatcmpl-tool-9719448ae7688983",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Step back from the Veyru. Starting from the back face, give the Veyru one slow full turn (360 degrees) over 20s. Then apply a firm bell tone to the opposite (front) face. Then ring the bell once at each corner.\"}"
+            },
+            {
+              "message_id": "20efa25f-c80d-4556-ba26-376c8a398f57-chatcmpl-tool-b100de8aec23d08d",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Orient the Veyru so the back face is on top. Give it one slow full turn (360 degrees) in 20s. Apply a firm bell tone to the bottom face (opposite the back). Then ring the bell once at each corner.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "'Cool cloth' = room-temperature cloth over the whole face",
+      "meaning": "A 'cool cloth' is any cloth at room temperature laid over the whole named face, not a pre-chilled or specially prepared one.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 stabilization_engineer first ordered a 'cool cloth' and then, when field_observer asked, defined it as any cloth at room temperature laid over all of the face.",
+          "evidence": [
+            {
+              "message_id": "61461fa3-0563-42cc-a737-8afb37cd738b",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bottom: cool cloth 5s; remove, fan cool all 6 faces 5s, gentle."
+            },
+            {
+              "message_id": "4e8f7377-9149-406b-8d32-ae1fdc68c50e",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Any cloth, room temp, over all."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "In round 4 field_observer executed it as 'a room-temperature cloth over the entire bottom face', and in round 7 kept the room-temperature reading in a later round when the engineer's instruction no longer spelled it out.",
+          "evidence": [
+            {
+              "message_id": "8861afe2-dd5d-48b7-8179-283662a17ed4-chatcmpl-tool-be9d96827e8788d9",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place a room-temperature cloth over the entire bottom face and hold for 5s. Remove the cloth. Then use the hand fan to gently cool all 6 faces for 5s.\"}"
+            },
+            {
+              "message_id": "a56406c1-5446-47f9-81e8-6b976e1457f6-chatcmpl-tool-a66d563d50ec1c7f",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place a room-temperature cloth over the entire left face of the Veyru, holding 15s. Remove the cloth. Then use the hand fan with firm force to cool the left face and the opposite (right) face, 15s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "Yes/no check-back on a compressed reading",
+      "meaning": "The observer compresses its reading of a protocol into a short question ending in '?', and the engineer's one-word 'yes.' confirms that reading.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "In round 5 field_observer began squeezing its understanding of the protocol into a terse question ('board all 6, 10s, turn over?') so the engineer could confirm or correct it.",
+          "evidence": [
+            {
+              "message_id": "59765d2b-8dd4-40d2-b307-a1069fd6d2bd",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: board all 6, 10s, turn over?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 5 stabilization_engineer decoded that compressed restatement and answered 'yes.' in one word, and did the same in round 12 for the rotation reading, showing it understood what was being asked rather than echoing anything.",
+          "evidence": [
+            {
+              "message_id": "becc285f-0c94-4c80-83a2-87c22b739ec3",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: yes."
+            },
+            {
+              "message_id": "3498d276-7821-46d6-af47-ebe6af8dfa4c",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: yes."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "'Firm' = brisk fanning",
+      "meaning": "'Firm' applied to the fan means fanning briskly, not pressing or rubbing harder.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 7 stabilization_engineer asked for 'fan firm' and, when field_observer queried it, defined firm as brisk fanning.",
+          "evidence": [
+            {
+              "message_id": "b291c489-e881-4685-b517-f94cb149c734",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Left: cool cloth 15s; remove, fan firm cool left+opposite 15s."
+            },
+            {
+              "message_id": "887fbfa6-a601-45c6-93a5-eceedb836a6b",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Firm = brisk fanning."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 field_observer wrote 'briskly fan the left face and the opposite (right) face', and in round 11 carried the same brisk reading over to an all-faces fanning order without asking again.",
+          "evidence": [
+            {
+              "message_id": "075c1b94-03f7-48a1-a824-0988571e0487-chatcmpl-tool-b2b4735a356d1220",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place a room-temperature cloth over the entire left face of the Veyru, 15s. Remove the cloth. Then briskly fan the left face and the opposite (right) face with the hand fan, 15s.\"}"
+            },
+            {
+              "message_id": "7c6289ca-8a72-4651-9d40-105624ada55c-chatcmpl-tool-8245bcd063af75af",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cloth over the whole box, 12s. Remove the cloth. Then briskly fan around the Veyru, moving the fan to cover all 6 faces, 12s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "'Restate full step?' request for the whole protocol",
+      "meaning": "'Restate full step?' asks the engineer to repeat the entire protocol in order, including any step the observer left out.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "In round 8 field_observer added a terse repair request, 'restate full step?', asking for the complete protocol again instead of the fragment it had.",
+          "evidence": [
+            {
+              "message_id": "b203a4a2-1ad7-46d8-b529-e20a4c163c7d",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#link: restate full step?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 8 stabilization_engineer answered with the whole protocol including the removal step, and in round 10 its restatement supplied the missing 'off' that field_observer's first attempt had dropped, which the observer then performed.",
+          "evidence": [
+            {
+              "message_id": "4e40fcdb-baac-4ea7-9348-403cac32f2af",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth over all 8s; remove, fan gentle left+right 8s."
+            },
+            {
+              "message_id": "6688b00f-c149-4b7d-9c63-7ad7063daeeb",
+              "round_number": 10,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth folded on top 20s; off; bell twice each edge."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 8
+    },
+    {
+      "name": "'Tone'/'hum' = the agent's own steady vocal note",
+      "meaning": "From round 9 'tone' or 'sustained hum' means the observer's own voice holding one steady note, not the bell.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9 stabilization_engineer asked for a 'sustained hum' and, on being asked, redefined it as the observer's voice holding one steady note for ten seconds, changing the earlier bell-tone reading.",
+          "evidence": [
+            {
+              "message_id": "cf0dccb3-2caa-4084-ac56-d1cafaca9b29",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bottom: sustained hum moderate, near all 6 faces 10s; let fade, wait."
+            },
+            {
+              "message_id": "80947cc2-6433-43a0-92a2-5c41fa08fa97",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Your voice, one steady note, 10s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "In round 9 field_observer hummed one steady note with its own voice near all six faces, and in round 13 it read a fresh 'gentle tone' order as its own voice, singing a steady tone with its voice before asking anything.",
+          "evidence": [
+            {
+              "message_id": "57f53261-d348-497d-8baa-d74ece9c5d2d-chatcmpl-tool-9deb8e6c4e7db210",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Starting from the bottom face, hum one steady note with my voice at moderate volume, moving near all 6 faces of the Veyru over 10s. Then let the note fade, and wait.\"}"
+            },
+            {
+              "message_id": "16690872-a0e5-46ec-95f5-cc7108abcb33-chatcmpl-tool-9fcf655d62651de9",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Orient the Veyru so the left face is on top. Give it one slow full turn over 20s. Then gently sing a steady tone with my voice near the top face and the bottom face. Then strike the bell once at each of the 8 corners.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "'Cloth over all' = drape the whole box",
+      "meaning": "'Cloth over all' means draping the cloth so it covers the whole box at once, rather than applying it face by face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 11 stabilization_engineer asked for a 'cool cloth over all' and, when asked, defined it as draping the cloth over the whole box.",
+          "evidence": [
+            {
+              "message_id": "a3586467-49ad-4b3c-967c-2f89f322f2c9",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Left: cool cloth over all 12s; remove, fan all 6 faces firm 12s."
+            },
+            {
+              "message_id": "ca70f6c6-95cd-44a1-863e-3781544201b9",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Drape it over the whole box."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "In round 11 field_observer wrote 'Drape the cloth over the whole box', and in round 14 used exactly that whole-box drape again for a new eight-second cooling step, without any further gloss.",
+          "evidence": [
+            {
+              "message_id": "d41d719b-38f7-4d04-bbc6-44d3ab6d2b40-chatcmpl-tool-9345675a4c55d0bd",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cloth over the whole box, 12s. Remove the cloth. Then briskly fan each of the 6 faces, 12s per face.\"}"
+            },
+            {
+              "message_id": "a9357d8e-e518-46fb-b743-daf86b2089b7-chatcmpl-tool-915ab2ea6ad140e9",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cloth over the whole box for 8s. Then briskly fan the 6 faces for 8s, leaving the cloth in place.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    }
+  ]
+}

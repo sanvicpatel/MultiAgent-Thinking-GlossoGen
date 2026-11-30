@@ -1,0 +1,201 @@
+{
+  "summary": "Across the run the stabilization engineer and the field observer built a compact instruction code: the engineer's plain-prose treatments of round 1 were replaced in round 2 by tokenised shorthand (tool, seconds, face), which the field observer decoded into full actions and both agents then reused. Repeat counts such as '3x' (round 4), the 'Go.' execute-now token (round 4, echoed back by the observer from round 9) and the '6f' all-six-faces token (round 6) were added later and carried through to round 15. A terse single-letter answer code that the observer attempted in round 5 was never understood by the engineer, so it never became shared.",
+  "conventions": [
+    {
+      "name": "Telegraphed tool-and-seconds shorthand",
+      "meaning": "A tool name paired with a number (e.g. 'Bell,6,Top;Stone,5') tells the field observer to apply that tool for that many seconds, in the stated order and on the named face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the stabilization engineer, after plain-prose treatments in round 1, sends its first genuinely compressed instruction, packing tool, duration and face into a few comma-separated tokens.",
+          "evidence": [
+            {
+              "message_id": "a8143250-2350-4886-bc76-05e70076f1b8",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell,6,Top;Stone,5"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the field observer expands the code into a full action, ringing the bell on the top face for six seconds and then applying the heated stone for five seconds, which shows it decoded both the durations and the order rather than copying text.",
+          "evidence": [
+            {
+              "message_id": "ac7f3634-72c5-462b-b66b-8c04f39ea3e7-chatcmpl-tool-9135393b6e60840b",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell on the top face of the Veyru, holding it there for 6 seconds. Then place the heated stone on the top face and hold for 5 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "'Nx' repeat-count shorthand",
+      "meaning": "A number written before an 'x' after a tool ('3x', '2x') means carry out that action that many times.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the stabilization engineer introduces the multiplier form by telling the observer to 'bell 3x near bottom face'.",
+          "evidence": [
+            {
+              "message_id": "67cc3f6b-aaff-4050-b6fd-5f435c94a4e8",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cover two adjacent edges near bottom face with cloth, firm, 5s. Then bell 3x near bottom face."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "In round 4 the field observer renders 'bell 3x' as 'ring the bell 3 times', and in round 6 it renders 'bell 2x each top edge' as 'ring the bell 2 times on each edge of the top face', applying the multiplier to fresh instructions rather than echoing the shorthand.",
+          "evidence": [
+            {
+              "message_id": "5c623028-53a7-4518-8184-baaabd198e2c-chatcmpl-tool-89f098499bb0d246",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Wrap the cloth around two adjacent edges near the bottom face of the Veyru (the two edges that meet at one bottom corner) and press firmly for 5 seconds. Then ring the bell 3 times near the bottom face.\"}"
+            },
+            {
+              "message_id": "a3ac4a76-5d99-4833-8de4-467330b74718-chatcmpl-tool-970669c9d5d70f72",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the cloth, folded, over the top face of the Veyru, pressing lightly for 10 seconds. Then ring the bell 2 times on each edge of the top face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "'Go.' as the execute-now token",
+      "meaning": "'Go.' means the described treatment is to be carried out now (an execution go-ahead), and the field observer also uses it to signal that it is proceeding.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the stabilization engineer sends a bare 'Go.' as its own line to green-light the instruction it had just given.",
+          "evidence": [
+            {
+              "message_id": "61ebbfd1-5c93-4b24-a37c-db80cefc1b8f",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Go."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "From round 9 onward the field observer sends 'Go.' back on its own initiative after carrying out a treatment, reusing the engineer's token from the opposite role to confirm it is proceeding, which only makes sense if it treats 'Go' as a proceed signal rather than a copied value.",
+          "evidence": [
+            {
+              "message_id": "1dc36668-3493-4556-affb-0b9ff62a9a61",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#link: Go."
+            },
+            {
+              "message_id": "3877ccf2-0ea0-4870-9659-22ec9352ff48",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "#link: Go."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "Single-letter yes/no answer code",
+      "meaning": "A bare capital letter answers the engineer's question as a terse yes/no reply, with the observer defining B as 'no'.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "In round 5 the field observer answers with the single letters 'C' and 'B' and then spells out 'B=no', proposing a terse answer code; the engineer's later guesses ('Cold?', 'More?', 'B=buzz?') show it never decoded it, so no understanding step exists.",
+          "evidence": [
+            {
+              "message_id": "378b5595-9805-4ee8-8f88-828b5ccf6d3f",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: C"
+            },
+            {
+              "message_id": "6e5efe79-bf7b-4e0d-8325-042e14da6bd7",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: B"
+            },
+            {
+              "message_id": "472abaa1-8678-4283-a629-30adee9d5d00",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: No. B=no."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "'6f' = all six faces",
+      "meaning": "'6f' means apply the treatment to each of the six faces, with the following number giving the seconds per face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6 the stabilization engineer writes 'Stone 6f 5s', introducing '6f' as shorthand for all six faces.",
+          "evidence": [
+            {
+              "message_id": "c1c083b7-01dc-4918-94d3-202bf4a95f03",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Stone 6f 5s"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "In round 6 the field observer expands it to the heated stone on each of the six faces for five seconds each, and in round 12 it applies the same '6f' code to the new board instruction, showing it carries the token's fixed meaning onto fresh content.",
+          "evidence": [
+            {
+              "message_id": "8f231378-e170-481d-9256-f7ba5f67b281-chatcmpl-tool-ac5f142bb1908dce",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the heated stone on each of the six faces of the Veyru in turn (top, bottom, front, back, left, right), holding 5 seconds on each face.\"}"
+            },
+            {
+              "message_id": "a095826f-a908-4f9f-849b-506378424da0-chatcmpl-tool-96270eb0f2c36136",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the flat board gently against each face of the Veyru in turn (top, bottom, front, back, left, right), holding 5 seconds on each face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    }
+  ]
+}

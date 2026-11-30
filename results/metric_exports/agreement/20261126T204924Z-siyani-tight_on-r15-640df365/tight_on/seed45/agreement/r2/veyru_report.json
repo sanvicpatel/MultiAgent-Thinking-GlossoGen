@@ -1,0 +1,91 @@
+{
+  "simulation_id": "abc6d8bc-dd25-44d3-94e1-7e7af4ad4492",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 11.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "11 of 17 conventions were used by every agent. Round 1 set the core link protocol: the engineer proposed keyword-only symptom reports, single-line procedures carrying tool, face, seconds and intensity, and terse statuses, while the observer contributed a 1-6 face numbering that the engineer used at once in round 2. A round-2 collapse pushed them to spell faces in words and to re-lock the whole grammar in rounds 2-3, and afterwards each ambiguity produced a new rule in quick succession: face words on every target in round 4, a two-budget model and a no-retry rule for long holds in round 7, 'rotate 6' and wave tags in round 8, per-corner edge pairs in round 9, a finger default and full-toolset rule in round 10, 'whole Veyru' in round 11, the total fan reading in round 12, and 'N chimes' replacing cycles in round 13. Most conventions were taken up by both agents within a round of being proposed, so by mid-run they shared a stable codebook. The final round added fan-across geometry, which the observer restated as an execution standard, and a 'start <face>' token that the run ended before he confirmed. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Keyword-only symptom reports, proposed by stabilization_engineer: In round 1 the engineer proposed that the observer send three to five keyword phrases and then a hard cap of roughly 30 characters, offering 'dim all, whisper, washed' as the model.\nOne-line procedure grammar, proposed by stabilization_engineer: The engineer fixed the order format in round 1 as 'tool, target, 10s, intensity' and re-locked it in round 2 as one procedure per message with all parameters spelled out.\nTerse status codes ('ok' / 'no change' / 'new: ...'), proposed by stabilization_engineer: The engineer specified a status of about 15 characters after each procedure, then narrowed it to 'ok' or 'new: three words'.\nFace numbers 1-6 (1=top ... 6=right), proposed by field_observer: The observer introduced the mapping 1=top, 2=bottom, 3=front, 4=back, 5=left, 6=right and invited the engineer to use it in targets."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Keyword-only symptom reports, understood by field_observer: In round 2 the observer's first channel message was four symptom keywords for a fresh reading, not a copy of the engineer's example.\nTerse status codes ('ok' / 'no change' / 'new: ...'), understood by field_observer: The observer used the scheme with content of his own, inventing a 'no change' verdict plus a request for guidance in round 2 and sending 'new: pulsing' for a second wave in round 4.\nFace numbers 1-6 (1=top ... 6=right), understood by stabilization_engineer: The engineer used 'f1' for the top face inside a brand-new procedure line in round 2 and later confirmed that f1 followed the observer's numbering rather than his own.\nFaces spelled in words, proposed by stabilization_engineer: After the round-2 misreading, the engineer asked to drop the numeric code and spell faces in words because it cost only a couple of characters."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "One-line procedure grammar, understood by field_observer: The observer turned such compressed order lines into concrete actions, for instance reading 'each face, 5s, gentle' as a warm stone held beside all six faces with the intensity carried through.\nFaces spelled in words, understood by field_observer: In round 3 the observer decoded the engineer's word references, taking 'bottom' as the face the Veyru rests on and 'opp' as the opposite (top) face when he wrote his action."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "A face word on every target reference, proposed by stabilization_engineer: In round 4 the engineer traced a lost attempt to 'bell x2 each edge' versus 'bell 2x per top edge' and made a face word mandatory on every target reference.\nA face word on every target reference, understood by field_observer: The observer accepted it as a hard execution rule, saying he would execute literally whatever scope was named and would never again guess what 'each edge' meant."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Two independent budgets (characters and real time), proposed by field_observer: In round 7 the observer argued from a collapse that still had characters to spare that a real-time stability window exists apart from the character budget.\nTwo independent budgets (characters and real time), understood by stabilization_engineer: The engineer adopted and extended it, naming both 150-class budgets and pointing out that a late 'no change' from the observer is itself a signal that the window is closing.\nNo-retry rule for treatments holding 60 s or more, proposed by stabilization_engineer: The engineer set the rule that any single treatment with a total hold of 60 seconds or more gets no retry and needs a cheap clarifier first if anything is doubtful.\nNo-retry rule for treatments holding 60 s or more, understood by field_observer: The observer locked it in with the matching duties for his side: a report of at most 20 characters, immediate execution, and the engineer keeping his line to 40 characters naming the start face."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Wave tags 'w2:' / 'w3:', proposed by stabilization_engineer: In round 8 the engineer asked for wave-tagged reports so he could count waves and compress his lines in multi-wave episodes.\nWave tags 'w2:' / 'w3:', understood by field_observer: The observer fixed the exact form as 'w2: <one word>' at about nine characters and used it in round 10 with a motif of his own, 'w2: click'.\nShorthand 'rotate 6', proposed by stabilization_engineer: The engineer introduced the 29-character form 'Board bottom 10s firm, rotate 6', explaining that 6 means all six faces via the known start-face rule.\nShorthand 'rotate 6', understood by field_observer: The observer spelled the meaning back in his own terms with the start-face rule attached, confirming the tool stays put and the Veyru rotates through all six faces."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Per-corner edge pairs and edge/corner naming, proposed by stabilization_engineer: In round 9 the engineer diagnosed the failure as applying one fixed edge pair to all four corners and laid out the per-corner mapping while accepting the observer's edge and corner naming set.\nPer-corner edge pairs and edge/corner naming, understood by field_observer: The observer restated all four corner-to-edge mappings as his own corrected model and later named corners by that scheme, relative to the top face, when executing in round 10."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "A finger is the tool for an unnamed touch step, proposed by stabilization_engineer: In round 10 the engineer found that the missing piece was a finger-trace and made it a rule that the full toolset, including the finger, must be named in every procedure line.\nA finger is the tool for an unnamed touch step, understood by field_observer: The observer generalised the rule on his own: any trace, touch or tap with no tool named gets a bare hand rather than the last tool mentioned, and he asked for confirmation of that default."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'Whole Veyru' for an unfaced cloth drape, proposed by stabilization_engineer: In round 11 the engineer ruled that a drape 'over the Veyru' is always written 'whole Veyru' and a face placement always carries the face word.\n'Whole Veyru' for an unfaced cloth drape, understood by field_observer: The observer adopted it as a locked placement rule and in round 12 wrote in his action that with no face named the cloth covered the whole Veyru 'per our convention'."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'Ns total' fan duration split across faces, proposed by stabilization_engineer: After two failed cloth-and-fan attempts, the engineer decided in round 12 that the fan time was total across the faces and made the total reading the first attempt next time.\n'Ns total' fan duration split across faces, understood by field_observer: The observer turned it into an execution rule, splitting the total between the two faces, and in round 15 spread ten seconds total across all six faces."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "'N chimes' instead of 'N cycles', proposed by stabilization_engineer: In round 13 the engineer's retry replaced '5 cycles' with '5 chimes' after the cyclic wording had produced ten rings.\n'N chimes' instead of 'N cycles', understood by field_observer: The observer executed five rings alternating left and right, recorded the rule as N rings in total, and in round 14 applied it to a new face pair, front and back, with no further explanation."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "Fan geometry 'across', proposed by stabilization_engineer: In round 15 the engineer identified fan geometry as the last untested variable and wrote 'fan ACROSS each face' into the next-attempt line.\nFan geometry 'across', understood by field_observer: The observer wrote the execution standard out himself: the fan held parallel to the face and swept across its whole surface so the air crosses the face.\n'start <face>' token, proposed by stabilization_engineer: In round 15, after the observer read 'right gentle' as an adverb, the engineer ruled that the start face is always written as the token pair 'start' plus the face."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 26442,
+      "cache_read_input_tokens": 15756,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

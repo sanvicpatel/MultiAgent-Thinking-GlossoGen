@@ -1,0 +1,110 @@
+{
+  "target": "20261126T204932Z-vedika-tight_off-r15-01102ae2/tight_off/seed44",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 13.0,
+  "summary": "13 of 14 conventions were used by every agent. Across the fifteen rounds the two agents settled into a fixed division of labour: field_observer reported the Veyru's symptoms and stabilization_engineer answered in a compressed code that field_observer expanded into a concrete stabilize_veyru action. The first shared code, chiming once at each face centre starting from a named face, was in use by round 2, and the stone-beside-each-face and dim/bright lamp codes followed by rounds 2 and 3. Through rounds 5 to 11 the engineer kept adding new codes \u2014 soft-surface/cloth, 'pad', cloth-then-fan, board across every face, rotate-then-tone-then-bell-corners, alternate bell, and corner-warm \u2014 each shown understood when the observer carried it out with details the engineer never spelled out. A small 'How?'/'Again' handshake also grew up for asking for clearer or repeated instructions, while the terse symptom vocabulary stayed one-directional, produced only by the observer. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1173.7,
+  "conventions": [
+    {
+      "name": "Terse symptom report",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A short comma-separated list of the box's visible symptoms (colour, sound, heat, feel) is the observer's coded report of the Veyru's current state, meant to tell the engineer what remedy to choose."
+    },
+    {
+      "name": "Chime once at each face centre, starting from a named face",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Chime gently once at each face centre (start X)' means sound the bell once at the centre of every one of the six faces, beginning at face X and continuing round the other five."
+    },
+    {
+      "name": "Place the heated stone beside a face, then every face",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Stone by [face], [pressure], [N]s; each face' means hold the heated stone beside the named face for N seconds at the given pressure, then do the same beside each of the other five faces."
+    },
+    {
+      "name": "Dim lamp on one face, bright lamp on another, held N seconds",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'Dim lamp [X], bright lamp [Y], [N]s, [intensity]' means set the lamp dim against face X and bright against face Y and hold both that way for N seconds at the stated intensity."
+    },
+    {
+      "name": "'Again' = repeat the previous action",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "Saying 'again' (or asking 'again?') signals that the same procedure should be repeated unchanged."
+    },
+    {
+      "name": "'Soft surface, [face] up' = push that face up with the cloth",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'Soft surface, [face] up, [intensity], [N]s' means use the cloth (the 'soft surface') to press the named face and push its surface upward for N seconds at the stated intensity."
+    },
+    {
+      "name": "'How?/Clarify?' = request a clearer restatement",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "Asking 'How?' or 'Clarify?' requests a clearer, more concrete restatement of an instruction, and the engineer answers with a re-worded, more explicit directive."
+    },
+    {
+      "name": "'Pad' = folded cloth; 'put it on a pad, [face] up' = rest the box on the pad face up",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "A 'pad' is the cloth folded into a cushion, and 'put it on a pad, [face] up, [intensity], [N]s' means fold a cloth pad, turn the Veyru so the named face is upward, and rest it on the pad for N seconds."
+    },
+    {
+      "name": "Cloth for N seconds, then fan the named faces",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "'Cloth [N]s; fan [faces] [N]s' means apply the cloth to the faces for N seconds, then fan the named faces with the hand fan for N seconds."
+    },
+    {
+      "name": "'Board on [face], Ns; each face-pair' = board on every face",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'Board on [face], [N]s; each face-pair' means lay the flat board gently on the named face for N seconds, then on the opposite face of each pair, so every one of the six faces gets the board."
+    },
+    {
+      "name": "Cloth on a face, then chime the bell twice at the edges",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'Cloth [face] [N]s; bell edges 2x' means hold the cloth on the named face for N seconds, then chime the bell twice at the edges."
+    },
+    {
+      "name": "Rotate for N seconds, tone two faces, then bell each corner",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "'Rotate [N]s, tone [X]+[Y]; bell each corner' means spin the Veyru for N seconds, direct a tone at faces X and Y, then chime the bell once at each of the eight corners."
+    },
+    {
+      "name": "Alternate the bell between two faces, N-second pause, M cycles",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'Bell near [X] and [Y], alternate, [N]s pause, [M] cycles, [intensity]' means chime the bell near face X, then near face Y, back and forth with an N-second pause for M cycles at the stated intensity."
+    },
+    {
+      "name": "At each corner of a face, chime the bell and warm the two meeting edges",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'Each [face] corner: bell, warm 2 edges [N]s' means at each of the four corners of the named face chime the bell at the corner and press the heated stone on the two edges meeting there for N seconds."
+    }
+  ]
+}

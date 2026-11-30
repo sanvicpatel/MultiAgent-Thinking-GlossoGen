@@ -1,0 +1,56 @@
+{
+  "simulation_id": "fa8d3f58-120e-4d7f-b1b9-950262dbc905",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 4.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "4 of 5 conventions were used by every agent. Across the run the stabilization engineer and the field observer built a compact instruction code: the engineer's plain-prose treatments of round 1 were replaced in round 2 by tokenised shorthand (tool, seconds, face), which the field observer decoded into full actions and both agents then reused. Repeat counts such as '3x' (round 4), the 'Go.' execute-now token (round 4, echoed back by the observer from round 9) and the '6f' all-six-faces token (round 6) were added later and carried through to round 15. A terse single-letter answer code that the observer attempted in round 5 was never understood by the engineer, so it never became shared. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Telegraphed tool-and-seconds shorthand, proposed by stabilization_engineer: In round 2 the stabilization engineer, after plain-prose treatments in round 1, sends its first genuinely compressed instruction, packing tool, duration and face into a few comma-separated tokens.\nTelegraphed tool-and-seconds shorthand, understood by field_observer: In round 2 the field observer expands the code into a full action, ringing the bell on the top face for six seconds and then applying the heated stone for five seconds, which shows it decoded both the durations and the order rather than copying text."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'Nx' repeat-count shorthand, proposed by stabilization_engineer: In round 4 the stabilization engineer introduces the multiplier form by telling the observer to 'bell 3x near bottom face'.\n'Nx' repeat-count shorthand, understood by field_observer: In round 4 the field observer renders 'bell 3x' as 'ring the bell 3 times', and in round 6 it renders 'bell 2x each top edge' as 'ring the bell 2 times on each edge of the top face', applying the multiplier to fresh instructions rather than echoing the shorthand.\n'Go.' as the execute-now token, proposed by stabilization_engineer: In round 4 the stabilization engineer sends a bare 'Go.' as its own line to green-light the instruction it had just given."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'Go.' as the execute-now token, understood by field_observer: From round 9 onward the field observer sends 'Go.' back on its own initiative after carrying out a treatment, reusing the engineer's token from the opposite role to confirm it is proceeding, which only makes sense if it treats 'Go' as a proceed signal rather than a copied value."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Single-letter yes/no answer code, proposed by field_observer: In round 5 the field observer answers with the single letters 'C' and 'B' and then spells out 'B=no', proposing a terse answer code; the engineer's later guesses ('Cold?', 'More?', 'B=buzz?') show it never decoded it, so no understanding step exists."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "'6f' = all six faces, proposed by stabilization_engineer: In round 6 the stabilization engineer writes 'Stone 6f 5s', introducing '6f' as shorthand for all six faces.\n'6f' = all six faces, understood by field_observer: In round 6 the field observer expands it to the heated stone on each of the six faces for five seconds each, and in round 12 it applies the same '6f' code to the new board instruction, showing it carries the token's fixed meaning onto fresh content."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 14151,
+      "cache_read_input_tokens": 13472,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

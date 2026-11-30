@@ -1,0 +1,82 @@
+{
+  "target": "20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed44",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 9.0,
+  "summary": "9 of 10 conventions were used by every agent. The two agents had a working protocol almost at once: from round 1 the stabilization engineer wrote each treatment as a compressed keyword recipe in the link channel, and the field observer answered by expanding it into one fully specified action and then reporting the result terse. They then grew that core with compressed terms of their own \u2014 repeating across all six faces in round 2, counting strikes at every edge and corner in round 7, turning the Veyru until the tone firms in round 8, and alternating between two opposite faces in round 9. From round 5 the field observer used a bare question mark to flag an ambiguous recipe, and the engineer's sharpened answers in rounds 10 to 12 produced three further rules: drape the cool cloth over all faces, light one face dim and its opposite bright with two lamps at once, and ring the bell in the air near a face. By round 12 every rule was in force for both agents except the question-mark signal, which only the field observer ever sent. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 98.6,
+  "conventions": [
+    {
+      "name": "Compressed #link recipe expanded into a full action",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A short keyword line in the link channel (procedure + face tag + intensity + seconds) is a complete stabilization recipe that must be carried out exactly as spelled out in the observer's tool call."
+    },
+    {
+      "name": "F=<face> face tag",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "'F=right' and the like tag the face an instruction is anchored to: the face a sequence starts at, or the face a given lamp setting is aimed at."
+    },
+    {
+      "name": "Repeat each face = all six faces",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Repeat each face' (or 'repeat faces') means the stated treatment is applied to all six faces in turn, not only the named one."
+    },
+    {
+      "name": "Bare question mark as a clarification request",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A bare '?' or '??' (or a one-word question such as 'Rotate?') from the observer signals that the current recipe is ambiguous, and the engineer's next line is a sharpened restatement of it."
+    },
+    {
+      "name": "'xN' with edges or corners = every edge or corner",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'bell x2 edges' means strike twice at every one of the twelve edges, and 'bell x1 corners' means strike once at every one of the eight corners."
+    },
+    {
+      "name": "'Rotate ... tone' = turn the Veyru itself until the tone settles",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "'Rotate 20s tone firm' means turn the Veyru itself slowly and firmly for twenty seconds and watch for the hum to steady, rather than moving a tool around it."
+    },
+    {
+      "name": "'alt 2 faces' = alternate between two opposite faces",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'Bell alt 2 faces F=left, 20s pause, x5' means start at the named face and ring alternately on it and its opposite face, with the stated pause between rings, for five rings in total."
+    },
+    {
+      "name": "Cool cloth covers all faces ('Cover all')",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "'Cool cloth all faces', later restated as 'Cover all', means the cool cloth is draped over the whole Veyru so that it covers every face at once, instead of being pressed onto one face."
+    },
+    {
+      "name": "Two lamps at once for a dim face and a bright face",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'Dim right bright left ... at once' means one lamp set dim is aimed at one face and a second lamp set bright is aimed at the opposite face, both held simultaneously for the stated time."
+    },
+    {
+      "name": "'Near faces' = ring in the air without contact",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'Near faces' means ring the bell in the air close to the face without letting it touch the face."
+    }
+  ]
+}

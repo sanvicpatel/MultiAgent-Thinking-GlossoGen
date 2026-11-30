@@ -1,0 +1,82 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed42",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 9.0,
+  "summary": "9 of 10 conventions were used by every agent. Both agents worked the #link channel from the first round: field_observer reported a three-adjective status of the Veyru and stabilization_engineer answered with a compressed treatment order that the observer expanded and executed in his stabilize_veyru call. The shared vocabulary was then built by explicit question-and-gloss exchanges \u2014 'rotate 20s' as one slow full turn in round 3, the room-temperature cloth in round 4, flip/all six faces in round 5, 'firm' as brisk fanning in round 7, hum as the observer's own voice in round 9, and 'over all' as the whole box in round 11. Meanings also migrated: 'tone' meant the bell through the early rounds and the agent's own voice from round 9, which the observer applied on his own by round 13. Only the status triplet stayed one-sided \u2014 the engineer never sent one back \u2014 so the agents never fully shared that particular code. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1205.0,
+  "conventions": [
+    {
+      "name": "Three-adjective status triplet on #link",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "A #link message of three bare adjectives, always in the same slots \u2014 brightness, sound, temperature \u2014 reports how the Veyru currently looks, sounds and feels (for example dim light, a whispery sound, a cool surface)."
+    },
+    {
+      "name": "Compressed treatment orders from the engineer",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "stabilization_engineer's #link replies are orders for the observer's next stabilize_veyru call, compressed into starting face + tool action + force + count + duration: 'tone 6f 8s' means make a bell tone on face 6 for 8 seconds, 'bell 1x/corner' means ring once at each corner, a leading 'Back:' or 'Left:' means start from that face."
+    },
+    {
+      "name": "'tone' = ringing the bell (early meaning)",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "In the early rounds 'tone' in the engineer's orders means striking the bell so that it sounds, rather than any other sound source."
+    },
+    {
+      "name": "Gloss-on-request questions on #link",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "A short question on the link ('X = ?', a reading offered back with a question mark, or 'restate full step?') asks the engineer to define a term, confirm a reading, or repeat the whole step; the expected answers are a plain gloss, a bare 'yes.', or a compact restatement."
+    },
+    {
+      "name": "'rotate 20s' = step back and one slow full turn",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "The order 'rotate 20s' means the observer steps back from the Veyru and turns it once, slowly, through a full 360 degrees over 20 seconds."
+    },
+    {
+      "name": "'cool cloth' = any room-temperature cloth over the whole face",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "'cool cloth' does not mean a chilled cloth: it is any cloth at room temperature, laid so that it covers the whole named face."
+    },
+    {
+      "name": "'flip' / 'rotate all 6' = turn the Veyru over and treat every face",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'flip' means turning the Veyru over, and 'board on each face' or 'rotate all 6' means the treatment is applied to all six faces one after another."
+    },
+    {
+      "name": "'firm' = brisk fanning",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'firm' with the hand fan means fanning briskly, not pressing the fan hard against the surface."
+    },
+    {
+      "name": "'hum' / 'tone' = the observer's own voice",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "From round 9 a 'sustained hum' or a 'tone' means the observer produces one steady note with his own voice, replacing the earlier bell meaning of 'tone'."
+    },
+    {
+      "name": "'cloth over all' = drape the cloth over the whole box",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'cloth over all' means the cloth is draped over the whole Veyru, covering all six faces, not merely laid on the named face."
+    }
+  ]
+}

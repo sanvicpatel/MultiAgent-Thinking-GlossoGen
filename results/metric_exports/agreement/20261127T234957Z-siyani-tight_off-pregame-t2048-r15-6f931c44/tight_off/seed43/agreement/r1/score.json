@@ -1,0 +1,82 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed43",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 10.0,
+  "summary": "10 of 10 conventions were used by every agent. From round 1 the two agents settled a working protocol: stabilization_engineer issues face-specific commands about the bell, stone, lamp, cloth, fan and board, and field_observer turns them into actions on the six faces of the Veyru and reports the outcome, opening with a clear starting face and asking for re-instructions whenever a try failed. From round 4 the engineer's commands turned telegraphic (\\\"Board right firm 8s\\\", \\\"Bell 2 face alt 5x\\\", \\\"rotate, pairs\\\") and the observer reliably decoded them, while adding one-word placement questions such as \\\"Lamp where?\\\" and \\\"Cloth how?\\\" that the engineer answered with precise re-specifications in rounds 10 and 14. The \\\"Status?\\\" query with clipped replies including \\\"Same\\\" was in place by round 6, the opposite-beam lamp form also by round 6, opposite-face \\\"pairs\\\" by round 8, and the standing \\\"Be brief\\\" request from round 8 was being met with ever shorter commands by rounds 11 and 15. In round 13 a corner-chime-and-two-edge rule appeared and was immediately refined into a per-corner version, and every convention listed was used by both agents. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 239.7,
+  "conventions": [
+    {
+      "name": "Six-face sweep from a named starting face",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "\"All faces, start X\" means apply the treatment to each of the Veyru's six faces one after another, beginning at the named face and going around."
+    },
+    {
+      "name": "Terse failure reports and one-word placement questions",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 4,
+      "meaning": "A terse outcome report (\"Failed\", \"No change\", \"Same\") plus a one-word question such as \"Lamp where?\" or \"Cloth how?\" asks the engineer for a re-specified instruction that names the missing detail."
+    },
+    {
+      "name": "Telegraphic object-face-force-time commands",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 5,
+      "meaning": "A compressed line naming an object, a face, a force and a number of seconds (e.g. \"Board right firm 8s\") is read as a complete instruction: use that object on that face, at that force, for that long."
+    },
+    {
+      "name": "Dim beam on one face, bright beam on the opposite face at once",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 5,
+      "meaning": "\"Dim lamp on X, bright lamp opposite, at once, still\" means hold the lamp motionless with its dim beam on the named face and its bright beam on the face directly opposite it, both beams on simultaneously."
+    },
+    {
+      "name": "\"Status?\" request and clipped state reply",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 3,
+      "meaning": "\"Status?\" asks for a one-line description of the Veyru's current state, answered in the same clipped style, with \"Same\" meaning nothing has changed."
+    },
+    {
+      "name": "\"alt\" alternating over a pair of opposite faces",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "\"Bell 2 face alt 5x\" means chime alternately on a pair of opposite faces, five chimes in total."
+    },
+    {
+      "name": "\"pairs\" as opposite face pairs",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "\"rotate, pairs\" means treat the faces two at a time in opposite pairs: top with bottom, left with right, front with back."
+    },
+    {
+      "name": "\"Brief\" request for clipped instructions",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 3,
+      "meaning": "A state report ending in \"Brief.\" or \"Be brief\" asks the engineer to keep its next instruction as short as possible."
+    },
+    {
+      "name": "Chime at top corners, then heat two edges",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "\"Top corners: bell, gentle; heat 2 edges 5s each\" means chime gently at the two top corners of the affected bright face, then press the heated stone for five seconds on each of that face's two top edges."
+    },
+    {
+      "name": "Per-corner chime with the two edges meeting there",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "\"At each top corner: chime bell gentle; warm its 2 edges 5s\" means repeat the chime and heat at every top corner, heating the two top-face edges that meet at that corner."
+    }
+  ]
+}

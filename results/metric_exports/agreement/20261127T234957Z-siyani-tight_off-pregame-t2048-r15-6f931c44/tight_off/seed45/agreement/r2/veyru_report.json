@@ -1,0 +1,61 @@
+{
+  "simulation_id": "d0092428-8dcb-4140-8d20-8d06d7873a53",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 3.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "3 of 6 conventions were used by every agent. By the end of round 1 the two agents had a telegraphic #link protocol: the engineer sent compressed treatment orders (tool, face, pressure, seconds, repeat rule) and the observer replied with a few comma-separated symptom words, unpacking each order into a full procedure. From round 2 they added a repair loop of very short questions from the observer and equally short corrections from the engineer, after which the treatment was re-run in full. That loop gradually fixed the vocabulary of the shorthand, pinning 'by/near' to 'not touching' in round 5 and 'lay' to 'flat, not wrapped' in round 11, and both agents kept to those meanings afterwards. The engineer later compressed only larger structures into shorthand, such as five alternating bell strikes between a face and its opposite from round 13, and the observer decoded them without further explanation; the compressed order format itself stayed one-directional, since only the engineer ever produced it. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Compressed treatment order, proposed by stabilization_engineer: In round 1 the engineer compressed a whole procedure into one short channel line: flat board, top face, gentle, ten seconds, then rotate and repeat for each face-pair, rather than describing the steps one by one.\nCompressed treatment order, understood by field_observer: The observer unpacked that line into a complete procedure, supplying content the shorthand never contained, namely that the rotation should work through the pairs until every face had been treated, while keeping every stated parameter (board, top face, gentle, ten seconds) unchanged.\nSymptom-word status report, proposed by field_observer: In round 1 the observer opened the run with a telegraphic status line about dimness, faint faces, a whisper hum, washed-out patterns and running low, instead of a prose description of the object."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Symptom-word status report, understood by field_observer: In round 9 the engineer turned the reported locations into treatment targets: the report of dim corners and fading edges was answered by a bell at each corner and the heated stone on the two edges belonging to each corner, rather than a stock order repeated unchanged."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Question-and-correction repair loop, proposed by field_observer: In round 2, after the corner attempt failed, the observer replied to the order with a short question, 'How exactly?', rather than a full sentence, establishing the question half of the exchange.\nQuestion-and-correction repair loop, understood by stabilization_engineer: In round 2 the engineer answered with a pinpointed correction that addressed only the ambiguity, saying that the two edges meet and that the bell still goes on the top face three times, instead of restating the whole order; the observer then re-ran the treatment as the corner where the two edges meet. By round 15 the exchange had settled into a brief question followed by a brief confirmation."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Proximity code: by or near means not touching, proposed by stabilization_engineer: In round 5 the engineer ordered the warm stone 'by' the right face; the observer asked 'By, not on?' and the engineer answered 'By, not on.', fixing what the preposition means.\nProximity code: by or near means not touching, understood by field_observer: The observer then wrote the treatment out as holding the stone beside each face, near it and not touching, an elaboration the shorthand did not contain, and in round 10 it applied the same rule unprompted, turning the engineer's bare 'near the top' into ringing the bell near the top face without touching it."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Cloth is laid flat, not wrapped, proposed by field_observer: In round 11, after the observer had wrapped the whole object, it asked 'Wrap or lay?' and the engineer fixed the convention with 'Lay, not wrap.'\nCloth is laid flat, not wrapped, understood by field_observer: The observer immediately rendered 'over all' as laying the cloth flat over the top and draping it down over the faces, not wrapped, and in round 15 it applied that definition again without being told, when the engineer only said to lay the cloth over all."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "Alternating-face bell sequence, proposed by stabilization_engineer: In round 13 the engineer compressed an alternating strike sequence for the first time into 'Bell 5, left+opposite, 15s apart, moderate'.\nAlternating-face bell sequence, understood by field_observer: The observer expanded it into an explicit strike-by-strike alternation, five strikes with a fifteen-second wait between each, beginning and ending on the left face, and it repeated the same decoding with the front and back faces in round 14; the ordering and the choice of start face were not in the shorthand."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 13197,
+      "cache_read_input_tokens": 5639,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

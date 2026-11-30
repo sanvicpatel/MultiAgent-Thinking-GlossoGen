@@ -1,0 +1,81 @@
+{
+  "simulation_id": "642ee3e7-6793-42b9-8c5c-0fc4b86ffb6c",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 10.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "10 of 13 conventions were used by every agent. The two agents settled into a terse #link protocol almost at once: the field_observer reported the Veyru's state as a short symptom list and the stabilization_engineer answered with a compressed recipe that the observer expanded into a full procedure. Whenever a term was ambiguous the observer sent a bare question mark and the engineer defined the term — 'front' as the nearest face in round 2, 'right' as the observer's own right in round 4, and 'at once' as both conditions simultaneously in round 6. From round 8 the engineer could request the readout with the single word 'Symptoms?', and later rounds added shared rules: numbered two-step recipes in round 9, 'each pair' meaning the three opposite-face pairs in round 12, 'brief' meaning one short strike in round 13, and 'each edge 2x' plus 'folded cloth' in round 14. By the final rounds both agents used the same shorthand with only occasional one-word clarification. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "'Hum' as the Veyru's own standing tone, proposed by field_observer: The field_observer opened the run with 'Hum: two clashing tones' and kept using the word for the Veyru's own sound, for instance 'two-tone hum' in round 11 and 'thin hum' in round 12.\nCompact symptom readout, requested by 'Symptoms?', proposed by field_observer: In round 1 the field_observer established the readout: position, 'Hum: two clashing tones', 'Light: two patterns alternating', edges shimmering — a format it reused almost verbatim later ('Face bright, vibrating. High whine.' in rounds 2, 7, 10, 11 and 13).\nTelegraphic recipe code, proposed by stabilization_engineer: In round 1 the stabilization_engineer gave its first compressed recipe, 'Strong sustained tone all 6 faces, from left, 12s, fade', with no procedure attached.\nTelegraphic recipe code, understood by field_observer: The field_observer expanded the round-1 line into a full bell procedure — firm strike, gentle taps to keep the tone alive, start at the left face, cover all six, stop at 12 seconds and let the tone fade — none of which the instruction spelled out; in round 3 it likewise turned 'Cloth 5s, fan all' into a press on the bulging faces followed by a fan pass over every face."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'Hum' as the Veyru's own standing tone, understood by stabilization_engineer: In round 5 the stabilization_engineer wrote 'Fade, wait for hum', turning the observer's descriptive word into the target state that marks the end of a treatment — new content rather than a copy.\nPlus sign meaning 'and / both', proposed by stabilization_engineer: In round 5 the stabilization_engineer wrote 'Cloth 5s, fan bot+top', using '+' to pair the bottom and top faces."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Compact symptom readout, requested by 'Symptoms?', understood by stabilization_engineer: In round 8 the stabilization_engineer demanded the report with the bare word 'Symptoms?' and asked again in round 9; it could compress the request to one word only because it had learned what the observer's readout contains."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'Front' = the face nearest the observer, proposed by stabilization_engineer: In round 2 the stabilization_engineer asked for work on the 'front corners' and, when questioned, defined the term: 'Front = nearest face.'\n'Front' = the face nearest the observer, understood by field_observer: The field_observer re-executed the round-2 treatment explicitly 'corrected to mean the nearest face', working the four corners of that face, and in round 9 it again read 'from front' as 'the face facing me' when fanning all six faces.\nBare question mark as a clarification request, proposed by field_observer: In round 2 the field_observer answered a recipe that mentioned 'front corners' with a bare '?' on the channel.\nBare question mark as a clarification request, understood by stabilization_engineer: The stabilization_engineer read the bare mark as a request for the missing definition and replied with 'Front = nearest face', and it did the same in round 4 ('Yes. Your right.'), round 9 ('Front = facing you. Go.') and round 13 ('Brief.'), never once mistaking the mark for a symptom report."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'Right' and 'left' = the observer's own sides, proposed by stabilization_engineer: In round 4 the stabilization_engineer asked for the bell to be chimed on each face 'right first' and, when questioned, answered 'Yes. Your right.'\n'Right' and 'left' = the observer's own sides, understood by field_observer: The field_observer re-ran the treatment 'starting with the face on MY right (my right side as the observer)' and worked around from there, and in round 7 it read 'beside left' as 'the face on my left'."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Plus sign meaning 'and / both', understood by field_observer: In round 6 the field_observer used the same notation for its own new content, reporting the state as 'Dim+whisper.', a two-part description the engineer had never written.\n'At once' = both conditions simultaneously, proposed by stabilization_engineer: In round 6 the stabilization_engineer's recipe said 'Dim lamp back, bright lamp opposite, at once' and after the observer's attempt it restated 'Both at once, 15s, still.'\n'At once' = both conditions simultaneously, understood by field_observer: The field_observer dropped its sweep-the-lamp-from-back-to-front attempt and built a single fixed setup in which the front face is lit bright while the back stays only dim in the same instant, then a dim lamp at the back making the front glow, both explicitly 'at once'; in later rounds it kept constructing such two-source simultaneous setups."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Numbered / ordered two-step recipe, proposed by stabilization_engineer: In round 9 the stabilization_engineer issued '1) Cool cloth 5s. 2) Fan firm cool air all 6 faces 5s, from front.'\nNumbered / ordered two-step recipe, understood by field_observer: The field_observer mirrored the numbering in its own procedure ('Step 1: … Step 2: …'), filling each step with details of its own, and it followed the 'then' ordering of the later two-part recipes such as the round-14 cloth-then-bell treatment."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'Each pair' = each pair of opposite faces, proposed by stabilization_engineer: In round 12 the stabilization_engineer wrote 'Board on top, firm, 10s, each pair.'\n'Each pair' = each pair of opposite faces, understood by field_observer: The field_observer turned the three-word phrase into three orientations — original top face up, then a left face up, then a front face up — pressing the board on the then-top face for ten seconds each, an expansion the instruction did not spell out."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "'Brief' = one short strike, proposed by stabilization_engineer: In round 13, answering the observer's clarification request, the stabilization_engineer replied with the single word 'Brief.'\n'Brief' = one short strike, understood by field_observer: The field_observer rendered it as 'one brief, gentle ring at each of the four top corners — short and quick, not sustained, moving corner to corner without lingering', and reused that reading in round 14 as 'two brief taps' per edge."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "'Each edge 2x' = two taps on all twelve edges, proposed by stabilization_engineer: In round 14 the stabilization_engineer closed its recipe with 'then bell each edge 2x'.\n'Each edge 2x' = two taps on all twelve edges, understood by field_observer: The field_observer worked 'two brief taps on each of the Veyru's 12 edges, working around all edges until each has been tapped twice', reading 'each edge' as the whole solid rather than one face's four edges, and applied the same reading again in round 15.\n'Folded cloth' = fold the cloth into a firm pad, proposed by stabilization_engineer: In round 14 the stabilization_engineer restated the recipe as 'Folded cloth on left 12s, then bell. Go.'\n'Folded cloth' = fold the cloth into a firm pad, understood by field_observer: The field_observer began by folding 'the cloth into a firm pad' and then pressed it on the left face for twelve seconds, and in round 15 it did the same on the back face without being reminded."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 10442,
+      "output_tokens": 24874,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed45",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 3.0,
+  "summary": "3 of 3 conventions were used by every agent. The two agents converged almost at once on a call-and-response protocol on the #link channel. From round 1 field_observer signalled the Veyru's state in short symptom phrases and stabilization_engineer decoded them into a concrete stabilization routine, with the dim/low-hum state mapped to the flat-board gentle ten-second routine, and with the engineer's compact recipes reliably expanded by the observer into full procedures. From round 2 field_observer began answering 'No change' or 'No' whenever a routine had no effect, which the engineer read as a cue to try something different. All three conventions were in use by both agents from the rounds in which they first appeared. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 239.3,
+  "conventions": [
+    {
+      "name": "Dim/low symptom code means run the flat-board routine",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A short status phrase such as 'Dim light, low hum' (and later 'frozen dim, silent, cold') signals that the Veyru is in a dim/low state, which calls for the flat-board routine: board on the top face, gentle contact, 10s, rotate and repeat for each face-pair."
+    },
+    {
+      "name": "Compact recipe shorthand expanded to a full procedure",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "An engineer's compact recipe such as 'Cloth 2 bot edges 8s firm, bell x3 bot' means press the cloth firmly on the two bottom edges for 8s, then strike the bell three times on the bottom."
+    },
+    {
+      "name": "'No change'/'No' means the routine had no effect",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "field_observer's reply 'No change' or 'No' after a routine has been run means the Veyru did not change, so the engineer must switch to a different routine."
+    }
+  ]
+}

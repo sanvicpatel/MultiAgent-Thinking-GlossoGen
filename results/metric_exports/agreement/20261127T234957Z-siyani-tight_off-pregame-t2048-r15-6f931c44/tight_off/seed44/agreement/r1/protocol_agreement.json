@@ -1,0 +1,167 @@
+{
+  "summary": "From round 1 the two agents settled into a call-and-response on the link channel: the field observer reports the current cues and ends with a question mark to request the next step, and the stabilization engineer replies with a concrete instruction that the observer then executes. In round 2 the engineer introduced a rule to rotate and repeat a treatment across all six faces, which the observer followed in rounds 2, 7, 8 and 13, and began packing instructions into compressed shorthand (face abbreviations, second counts, ring counts) that the observer correctly expanded. The engineer's terse directives such as \"hold still\" were likewise decoded into full \"perfectly still\" procedures. The shared protocol thus existed from round 1, was enriched by the six-face rule and the shorthand from round 2, and continued through round 15.",
+  "conventions": [
+    {
+      "name": "Question-mark call-and-response protocol",
+      "meaning": "A #link message ending in \"?\" or \"Action?\" means \"report received, give the next stabilization step,\" and the engineer's reply is that instruction.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "field_observer opens round 1 by reporting the bright corners, click sound and heat, then appends \"Action?\" to request the next move.",
+          "evidence": [
+            {
+              "message_id": "9462c57a-b000-4eac-b5cd-3ea2ab2657a1",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: 1-2 corners bright, click sound, heat there. Rest normal. Action?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "stabilization_engineer reads that request and answers with a full, specific instruction (chime at center of each face, start right, warm stone) rather than echoing anything, showing it took \"Action?\" as \"give me the next step.\"",
+          "evidence": [
+            {
+              "message_id": "95694092-054c-426c-b047-e11f77666521",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Chime once, center each face, gentle, start right. Warm stone beside 8s."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Rotate-and-repeat over all six faces",
+      "meaning": "When a single named face is treated, the same treatment is rotated and applied to every one of the six faces, not just the named face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer adds \"Repeat all 6 faces\" onto the single bottom-face warm-stone instruction, introducing the rule.",
+          "evidence": [
+            {
+              "message_id": "52ecfd9a-b003-491d-bb9a-73124e566c32",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone beside bottom face, firm heat, 5s each. Repeat all 6 faces."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The observer turns the bottom-face instruction into a loop over \"each of all 6 faces … for 5 seconds,\" applying the new rule to fresh content, and repeats the same all-six expansion in later rounds 8 and 13.",
+          "evidence": [
+            {
+              "message_id": "896527dc-2074-4ee1-8361-f4f6b6e00fa1-chatcmpl-tool-866ff4465e4eeef2",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Heat the stone to firm heat. Place it beside the bottom face for 5 seconds, then move it face by face so each of all 6 faces gets the warm stone beside it for 5 seconds.\"}"
+            },
+            {
+              "message_id": "2f9d8492-8696-4264-a972-350a792dd4ed-chatcmpl-tool-b1dc7593e59b143f",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Heat the stone to firm heat, hold it beside the right face for 20 seconds, then rotate the Veyru so the next face is beside the stone and repeat, 20 seconds per face, until all 6 faces have been treated.\"}"
+            },
+            {
+              "message_id": "b4765f71-d896-432e-b25c-dd3df428fbc3-chatcmpl-tool-b145fadbf25157b6",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Heat the stone to firm warmth, hold it beside the top face for 20 seconds, then rotate the Veyru so the next face is beside the stone and repeat, 20 seconds per face, until all 6 faces are treated.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Compressed instruction shorthand",
+      "meaning": "A few compressed tokens — a face name (\"Bot2e\" = bottom face), a number-plus-\"s\" for seconds, and a number after an instrument for a count (\"bell3\" = ring three times) — stand for a full instruction.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer compresses an entire instruction into \"Bot2e cloth 5s f bell3.\"",
+          "evidence": [
+            {
+              "message_id": "55704674-6a7e-43f0-81e4-a766b924d260",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bot2e cloth 5s f bell3"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The observer correctly expands it into pressing the cloth against the bottom face for 5 seconds, then ringing the bell 3 times at the bottom face — resolving the bottom-face abbreviation, the 5-second duration and the ring count, which mere echoing could not produce.",
+          "evidence": [
+            {
+              "message_id": "08f1809f-6629-43bd-a1f8-264cc552d5a3-chatcmpl-tool-ac889c06c57eeb6f",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth against the bottom face for 5 seconds, then ring the bell 3 times at the bottom face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Stillness/hold directive",
+      "meaning": "\"Hold still\" or \"Hold\" means keep the lamp and the Veyru motionless for the whole treatment.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 the engineer ends the two-lamp instruction with \"Hold still.\"",
+          "evidence": [
+            {
+              "message_id": "3273c542-d460-4262-bfb0-bf2faaf5f749",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim lamp on back face, bright lamp on front face, firm brightness, 12s. Hold still."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "The observer renders it as \"Keep everything perfectly still,\" and in round 5 turns a bare \"Hold.\" into \"keeping the lamp perfectly still the whole time,\" showing it decodes the directive rather than copying it.",
+          "evidence": [
+            {
+              "message_id": "30d81fc7-24ea-47c8-aa8b-7db1195e702f-chatcmpl-tool-9ef69f235b63c7d8",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the lamp dim and hold it against the back face for 12 seconds. Then set the lamp to firm bright and hold it against the front face for 12 seconds. Keep everything perfectly still.\"}"
+            },
+            {
+              "message_id": "c0b26404-a175-48ae-944b-fb7dff86e7cf-chatcmpl-tool-9914478feaa3841d",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the lamp dim and hold it steadily against the left face for 20 seconds, then set it bright and hold it steadily against the right face for 20 seconds, keeping the lamp perfectly still the whole time.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "target": "20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed43",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 4.0,
+  "summary": "4 of 5 conventions were used by every agent. From round 1 the two agents settled into a two-register protocol: the engineer sent compressed command lines on #link and the field agent expanded them into full actions while answering with one-line physical status reports. Round 2 added a confirm-and-repeat exchange, and from round 5, once repeats stopped helping, the field agent switched to 'No effect. Alt?' and the engineer answered with a changed plan instead of the same one. Between rounds 7 and 14 the engineer's one-word corrections ('Each face.', 'All pairs.', 'All 4.') resolved scope ambiguities raised by the field's short questions, and by round 10 the field was reusing the engineer's own 'ea' token. The engineer never wrote status reports in the field agent's register, so that report format remained one-sided. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 301.4,
+  "conventions": [
+    {
+      "name": "Compressed command code on #link",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "Each terse token in the engineer's line fixes one parameter of a full action: 'B' the bell, 'S' the warm/heated stone, 'Brd' the board, 'C' corners, 'F'/'6F' faces (all six), 'F-front' the front face, a bare digit the intensity, 'Ns' a duration, 'ea' each, 'seq' in sequence, 'from/start X' the first face, and a trailing phrase ('fade, wait hum') a second phase."
+    },
+    {
+      "name": "Field agent's one-line status report",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "The field agent's #link reply packs the object's state into a short ordered list of what the light shows, what it sounds like and what it feels like (temperature, vibration, flexing and bulging), with 'No effect' or 'Fail' reporting a null result."
+    },
+    {
+      "name": "'Alt?' - failure plus request for a changed plan",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'No effect. Alt?' (later 'Fail. Alt?') means the prescribed action produced nothing and the field wants a different remedy rather than a repeat, and it is answered with a materially different procedure."
+    },
+    {
+      "name": "Repeat request and yes/no authorisation",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Repeat?' asks whether to run the same action again, and a bare 'Yes.' on the channel authorises another identical pass."
+    },
+    {
+      "name": "Short scope question and one-word correction",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "A one-line question about a single parameter ('20s total?', 'Which edges?') is answered with a one-to-three-word qualifier ('Each face.', 'All pairs.', 'All 4.') that fixes the scope of the instruction, and the field then executes that corrected reading."
+    }
+  ]
+}

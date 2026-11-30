@@ -1,0 +1,185 @@
+{
+  "summary": "The protocol was built in round 1's postmortem: the stabilization engineer demanded a four-field symptom report, the field observer answered with a shorthand letter code list of her own, and the engineer extended that alphabet with four more codes and set an instruction-block shape of tool, place, duration and intensity. Round 2 tightened it — one line per field, face names for localized symptoms, no filler lines, and silence when a repair came back clean — with the engineer confirming silence as the resolved signal. From round 3 to round 15 every round ran the same way: the observer sends the four coded fields, the engineer replies with one short instruction block, the observer executes it verbatim (re-reading the parameters each time, since the same fault name came with different ones) and reports only changed symptoms. Neither agent altered the core format after that, and all fifteen rounds were stabilized.",
+  "conventions": [
+    {
+      "name": "Four-field symptom report (LIGHT/SOUND/HEAT/EDGES-CORNERS)",
+      "meaning": "Every symptom report has four fields in a fixed order — LIGHT, SOUND, HEAT, EDGES-CORNERS — one short line each, with '-' meaning that field is normal.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In the round 1 postmortem the stabilization engineer laid down the exact field order LIGHT:/SOUND:/HEAT:/EDGES-CORNERS: and said that shape lets him diagnose fast and saves comm-link budget.",
+          "evidence": [
+            {
+              "message_id": "fc638b3c-d27a-41de-934a-96da1395c3b4",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 1 done — Harmonic Split, fixed with sustained tone. Good read from you. For round 2, keep the symptom report tight, like: LIGHT: / SOUND: / HEAT: / EDGES-CORNERS: . That format lets me diagnose fast and saves budget on the comm link."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The field observer did more than echo the layout: she fixed how each field would be filled (short codes, '-' when normal), accepted the eight-character cap, and sent the first real report in exactly that shape in round 2, which the engineer then diagnosed from.",
+          "evidence": [
+            {
+              "message_id": "51a67a5f-57dc-4591-8096-219ee3c82f1f",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Good — I'll use your LIGHT:/SOUND:/HEAT:/EDGES-CORNERS: format, filling each field with short codes or \"-\" if normal. My code letters: A=split/clashing tones, P=pitch changed, V=volume changed, L=light alternating, C=color changed, D=dimming, F=flashing, E=edges shimmering, H=hot, W=cold, M=movement/vibration, +face letter (R/L/T/B/F/Bk) if localized. I'll always wait for your instruction before acting, even if symptoms look familiar. Ready for R2."
+            },
+            {
+              "message_id": "588f3a34-2c73-47b6-84e5-ccb88e7d651c",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed: added S, O, G, K. Fields <=8 chars, format LIGHT:/SOUND:/HEAT:/EDGES-CORNERS:. Standing by for R2."
+            },
+            {
+              "message_id": "02ecc77f-60e5-4acf-a0e9-18b80e6c584d",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: R2: LIGHT: 1 face much brighter\nSOUND: high whine, same face\nHEAT: -\nEDGES-CORNERS: strong vibration M, same face\nOther faces normal. Awaiting instructions."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Single-letter symptom code alphabet",
+      "meaning": "A single capital letter stands for one anomaly (A split tones, P pitch, V volume, L alternating light, C colour, D dimming, F flashing, E edge shimmer, H hot, W cold, M vibration, S frozen, O hollow, G gritty, K corner glow), optionally with a face letter attached.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The field observer proposed a compact alphabet with her own meanings for each letter plus a face-letter suffix, so reports could be written in a few characters.",
+          "evidence": [
+            {
+              "message_id": "51a67a5f-57dc-4591-8096-219ee3c82f1f",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Good — I'll use your LIGHT:/SOUND:/HEAT:/EDGES-CORNERS: format, filling each field with short codes or \"-\" if normal. My code letters: A=split/clashing tones, P=pitch changed, V=volume changed, L=light alternating, C=color changed, D=dimming, F=flashing, E=edges shimmering, H=hot, W=cold, M=movement/vibration, +face letter (R/L/T/B/F/Bk) if localized. I'll always wait for your instruction before acting, even if symptoms look familiar. Ready for R2."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization engineer grasped the letter-equals-anomaly scheme and extended it with four new members of his own (frozen, hollow sound, rough surface, corner glow), which copying the given list back would not explain; the observer then folded all four into her vocabulary and used them later, for example the hollow-sound code for the first Core Void fault.",
+          "evidence": [
+            {
+              "message_id": "8b3abdda-f9ad-46b2-9be9-65b6cfc47171",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Excellent. Confirmed. I'll add 4 codes you may use: S=frozen/stuck pattern, O=hollow sound, G=rough/gritty surface, K=corner glow (bright or dark) with face letter. Keep each field max ~8 chars if possible. I'll reply in one short instruction block: TOOL, WHERE, HOW LONG, HOW HARD. Standing by for R2."
+            },
+            {
+              "message_id": "588f3a34-2c73-47b6-84e5-ccb88e7d651c",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed: added S, O, G, K. Fields <=8 chars, format LIGHT:/SOUND:/HEAT:/EDGES-CORNERS:. Standing by for R2."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Instruction block format (TOOL / WHERE / HOW LONG / HOW HARD)",
+      "meaning": "An instruction block names the tool, the face or corner it is applied to, how long, and how hard, and the field observer carries out a repair only from such a block.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization engineer announced he would answer in one short block of TOOL, WHERE, HOW LONG, HOW HARD, and wrote the first such block in round 2 for the resonance cascade, then reused the shape afterwards.",
+          "evidence": [
+            {
+              "message_id": "8b3abdda-f9ad-46b2-9be9-65b6cfc47171",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Excellent. Confirmed. I'll add 4 codes you may use: S=frozen/stuck pattern, O=hollow sound, G=rough/gritty surface, K=corner glow (bright or dark) with face letter. Keep each field max ~8 chars if possible. I'll reply in one short instruction block: TOOL, WHERE, HOW LONG, HOW HARD. Standing by for R2."
+            },
+            {
+              "message_id": "be7232e3-d44f-4029-b34a-b9494f8f89b9",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Resonance Cascade. TOOL: heated stone. WHERE: each corner of the front face, in sequence, held nearby (not touching). HOW LONG: 5s per corner. HOW HARD: moderate warmth. Then trace each edge of the front face with a finger."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The field observer turned each element of the round 2 block into the action's own terms (stone held near each corner, five seconds each, moderate warmth), and in round 3 she wrote that the same fault name carried different parameters in different rounds, so she takes the parameters from the block rather than from the fault label.",
+          "evidence": [
+            {
+              "message_id": "9fd9b5da-953b-4688-8b85-ee02dfa7f75d-chatcmpl-tool-9bed1b9e85c1cf3c",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Take the heated stone. Bring it near the first corner of the front face (not touching), hold it there for 5 seconds at moderate warmth, then move to the next corner of the front face in sequence — 5 seconds per corner, all four corners, stone held nearby without touching. After all four corners, trace each of the four edges of the front face with a finger.\"}"
+            },
+            {
+              "message_id": "5861fa0f-ea78-4f08-91c0-b46b8b364890",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Noted — same routine, no changes. Keeping one caution: familiar symptoms carried different params across rounds (R2 vs R3 boundary softening), so I'll follow each block exactly. Ready for R4."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Silence means resolved (no 'clear' ping)",
+      "meaning": "No follow-up line from the field observer means the fault cleared: she reports only fields whose symptoms changed, and no 'clear' acknowledgement is needed.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In the round 2 postmortem the field observer proposed dropping the 'Awaiting instructions' filler and staying silent whenever a repair left no new symptoms, offering to send a clear ping instead if he wanted one.",
+          "evidence": [
+            {
+              "message_id": "a9e3f133-64d3-40a0-8af3-a5f73c4e5ba8",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed — I'll always name the face for localized symptoms (F/L/R/T/B/Bk) and keep re-reports to one line per field. My side: no \"Awaiting instructions\" filler; if a treatment succeeds with no new symptoms I stay silent (R2 auto-resolved that way) — flag if you want a \"clear\" ping instead. Ready for R3."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization engineer confirmed the silent channel and added his own content: he already sees resolution status on his end and asked for new or changed lines only; from round 3 he calls rounds clean without waiting for a closing report, and the observer's reports stop carrying the filler line.",
+          "evidence": [
+            {
+              "message_id": "af5463d2-7dd3-45b8-9d92-2d66fbd328c2",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Confirmed — no \"clear\" ping needed; I get resolution status on my end. Stay silent if clean, report new lines only if symptoms change. See you at R3."
+            },
+            {
+              "message_id": "21904772-cda0-4b37-9a0e-8fd66a86ec37",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R3 clean — 3 faults (corner deadlock, boundary, phase inversion), 696/2000 chars. Protocol is efficient; no changes needed. If R4 is another stack, same routine: I diagnose, you execute, you report deltas one line each. Standing by."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    }
+  ]
+}

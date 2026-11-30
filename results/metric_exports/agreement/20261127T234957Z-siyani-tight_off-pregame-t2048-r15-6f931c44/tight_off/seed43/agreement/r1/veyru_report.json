@@ -1,0 +1,91 @@
+{
+  "simulation_id": "87a7b86d-fa49-4db0-b694-65cab1862f99",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 10.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "10 of 10 conventions were used by every agent. From round 1 the two agents settled a working protocol: stabilization_engineer issues face-specific commands about the bell, stone, lamp, cloth, fan and board, and field_observer turns them into actions on the six faces of the Veyru and reports the outcome, opening with a clear starting face and asking for re-instructions whenever a try failed. From round 4 the engineer's commands turned telegraphic (\\\"Board right firm 8s\\\", \\\"Bell 2 face alt 5x\\\", \\\"rotate, pairs\\\") and the observer reliably decoded them, while adding one-word placement questions such as \\\"Lamp where?\\\" and \\\"Cloth how?\\\" that the engineer answered with precise re-specifications in rounds 10 and 14. The \\\"Status?\\\" query with clipped replies including \\\"Same\\\" was in place by round 6, the opposite-beam lamp form also by round 6, opposite-face \\\"pairs\\\" by round 8, and the standing \\\"Be brief\\\" request from round 8 was being met with ever shorter commands by rounds 11 and 15. In round 13 a corner-chime-and-two-edge rule appeared and was immediately refined into a per-corner version, and every convention listed was used by both agents. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Six-face sweep from a named starting face, proposed by stabilization_engineer: In round 1 stabilization_engineer gives its first command as a treatment plus a duration plus a starting face, with \"all faces\" naming the scope.\nSix-face sweep from a named starting face, understood by field_observer: In round 1 field_observer turns \"all faces, start left\" into a bell sweep over all six faces beginning at the left face, and in round 3 expands the compressed \"rotate, repeat all faces\" into the remaining five faces in turn; in both cases it produces the face sequence itself rather than echoing the words.\nTerse failure reports and one-word placement questions, proposed by field_observer: In round 1 field_observer reports that the ring had no effect and ends with \"Re-instruct?\", establishing the short failure-plus-request form."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Terse failure reports and one-word placement questions, understood by stabilization_engineer: In round 2 stabilization_engineer answers the round-1 request not by repeating the sustained tone but with a wholly new procedure, chiming at each face centre then warming beside it."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Terse failure reports and one-word placement questions, understood by stabilization_engineer: In round 10, after field_observer asks \"Fail. Lamp where?\", the engineer replies with exactly the missing information, naming a dim lamp on the left and a bright lamp on the right at once.\nDim beam on one face, bright beam on the opposite face at once, understood by field_observer: In round 10 field_observer resolves \"opposite\" for a named left face explicitly as the right face, showing it holds the mapping rather than the word."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "Terse failure reports and one-word placement questions, understood by stabilization_engineer: In round 14, after field_observer asks \"Cloth how?\", the engineer answers with the folding and full-face coverage that the original cloth command had left out.\nTelegraphic object-face-force-time commands, understood by field_observer: In round 14 field_observer expands \"Folded cloth on left, firm, 12s; bell 2x left edges\" into folding the cloth, pressing it on the left face for twelve seconds, then two chimes on the left vertical edges."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Telegraphic object-face-force-time commands, proposed by stabilization_engineer: In round 4 stabilization_engineer first drops verbs and articles, writing \"Board right firm 8s\".\nTelegraphic object-face-force-time commands, understood by field_observer: In round 4 field_observer expands the line into pressing the flat board firmly against the right face for eight seconds, resolving both the unheard-of noun \"board\" and the force word on its own."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Telegraphic object-face-force-time commands, understood by field_observer: In round 9 field_observer works out that \"Cool cloth 5s\" means the cloth itself must first be cooled in the cool air for five seconds before it is used."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Telegraphic object-face-force-time commands, understood by field_observer: In round 11 field_observer renders \"Cloth 5s; fan left 5\" as covering the whole Veyru with the cloth for five seconds and then fanning the left face for five seconds.\nDim beam on one face, bright beam on the opposite face at once, understood by field_observer: In round 11 field_observer carries the full convention over to a new gentle five-second variant with both beams aimed simultaneously at left and right.\n\"Brief\" request for clipped instructions, understood by stabilization_engineer: In round 11 stabilization_engineer answers with the shortest command form yet, \"Cloth 5s; fan left 5\", dropping verbs as well as articles."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Dim beam on one face, bright beam on the opposite face at once, proposed by stabilization_engineer: In round 6 stabilization_engineer first introduces the two-beam form, naming one face and using \"opposite\" for the other with \"at once\" and \"still\".\nDim beam on one face, bright beam on the opposite face at once, understood by field_observer: In round 6 field_observer resolves \"opposite\" relative to the back face and keeps the simultaneity, writing that both faces are lit at once.\n\"Status?\" request and clipped state reply, proposed by stabilization_engineer: In round 6 stabilization_engineer first sends the bare query \"Status?\".\n\"Status?\" request and clipped state reply, understood by field_observer: In round 6 field_observer answers with a fresh three-part description of the current state rather than a copy of the query.\n\"alt\" alternating over a pair of opposite faces, proposed by stabilization_engineer: In round 6 stabilization_engineer first uses \"alt\" and the \"2 face ... 5x\" count form.\n\"alt\" alternating over a pair of opposite faces, understood by field_observer: In round 6 field_observer builds the alternating left-then-right sequence for five chimes and, when that guess is not confirmed, tries the other opposite pairs (top with bottom, front with back), which is new content resolving both \"alt\" and \"2 face\" rather than copied values."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Dim beam on one face, bright beam on the opposite face at once, understood by field_observer: In round 7 field_observer decodes the much shorter \"Dim left, bright right 20s\" into a right face brightly lit while the left receives only dim light."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "\"Status?\" request and clipped state reply, understood by field_observer: In round 8 field_observer compresses \"unchanged\" into the single word \"Same\", treating the query as satisfied by a maximal abbreviation.\n\"pairs\" as opposite face pairs, proposed by stabilization_engineer: In round 8 stabilization_engineer first appends \"rotate, pairs\" to a board command.\n\"pairs\" as opposite face pairs, understood by field_observer: In round 8 field_observer expands the word into top and bottom, then left and right, then front and back, and states that all faces are done in opposite pairs.\n\"Brief\" request for clipped instructions, proposed by field_observer: In round 8 field_observer first appends the standing request \"Be brief\" to its report, and repeats it in later rounds."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "\"Brief\" request for clipped instructions, understood by stabilization_engineer: In round 15 stabilization_engineer keeps the compressed style with \"Cloth back 5s, bell 2x\", matching the brevity the observer keeps asking for."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "Chime at top corners, then heat two edges, proposed by stabilization_engineer: In round 13 stabilization_engineer first combines a corner chime with a two-edge heat, without saying which face or which edges.\nChime at top corners, then heat two edges, understood by field_observer: In round 13 field_observer supplies what the shorthand omitted, applying it to the bright face and to that face's two top edges, with two chimes and two five-second edge heats.\nPer-corner chime with the two edges meeting there, proposed by stabilization_engineer: In round 13 stabilization_engineer revises the earlier corner rule so the chime and the two edge heats are done at each corner in turn.\nPer-corner chime with the two edges meeting there, understood by field_observer: In round 13 field_observer applies the rule at all four top corners and reads \"its 2 edges\" as the two top-face edges meeting at that corner, an inference the previous version of the rule did not contain."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 6272,
+      "output_tokens": 18681,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

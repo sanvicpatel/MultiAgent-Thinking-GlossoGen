@@ -1,0 +1,71 @@
+{
+  "simulation_id": "cf7ce8bc-0fb5-4b32-a6b5-46d62b798d99",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 8.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "8 of 8 conventions were used by every agent. The stabilization_engineer drove a top-down protocol from the outset: it sent terse one-line directives in the #link channel and the field_observer expanded each into a full multi-step action, shown from rounds 1–2. Through the middle rounds the pair locked down recurring tokens—'rotate each' and the opposite-face reference by round 5, the edge and corner counts by rounds 7–8, and 'let fade' by round 10—with the observer each time computing the implied faces, counts, or actions. Two meanings were only settled after the observer asked for clarification: '5x' was redefined in round 12 as five full alternating rounds, and 'soft surface' was corrected in round 15 to mean a folded cloth rather than the hand fan. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Compressed #link directive lines, proposed by stabilization_engineer: In round 1 the stabilization_engineer sent a compact line naming the bell, six face-centers, the right face first, and an eight-second warm stone, without spelling out any procedure."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Compressed #link directive lines, understood by field_observer: In round 2 the field_observer read that compact line and produced a full procedure, inferring that 'R 1st' meant the right face's center first and that the two clauses happen in sequence; this expansion goes well beyond copying the words.\n'Rotate each' face-iteration, proposed by stabilization_engineer: In round 2 the stabilization_engineer appended 'Rotate each' to an instruction about warming the bottom face.\n'Rotate each' face-iteration, understood by field_observer: In round 2 the field_observer expanded it to rotating the Veyru so each of the other five faces is brought to the bottom in turn, showing it read the phrase as iterating the same treatment over the remaining faces."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'Opposite'/'opp' face reference, proposed by stabilization_engineer: In round 5 the stabilization_engineer wrote 'bright on opposite' without naming which face that was.\n'Opposite'/'opp' face reference, understood by field_observer: In round 5 the field_observer resolved 'opposite' of the left as the right face, and in round 6 turned 'bottom + opposite' into 'the bottom face and the opposite top face,' computing the unnamed faces rather than repeating them."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'2x edges' two taps per edge, proposed by stabilization_engineer: In round 7 the stabilization_engineer wrote 'Bell 2x edges.'\n'2x edges' two taps per edge, understood by field_observer: In round 7 the field_observer read it as tapping each edge twice, then worked out that this means all twelve edges twice each, supplying the edge count and the per-edge repetition itself."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "'each corner' eight-corner tapping, proposed by stabilization_engineer: In round 8 the stabilization_engineer wrote 'Bell each corner.'\n'each corner' eight-corner tapping, understood by field_observer: In round 8 the field_observer turned it into tapping each of the eight corners, one tap per corner, adding the count of eight that the engineer never stated."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "'Let fade' natural bell decay, proposed by stabilization_engineer: In round 10 the stabilization_engineer instructed 'Sustained firm tone all faces 8s. Let fade.'\n'Let fade' natural bell decay, understood by field_observer: In round 10 the field_observer expanded this to letting the tone fade naturally 'without stopping it' and, after the engineer's 'Ring once, fade,' struck the bell once and let it ring out—both additions beyond the wording."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'5x' = five full alternating rounds, proposed by field_observer: In round 12 the field_observer asked '5x means what?' and the stabilization_engineer answered '5 full rounds, alternate faces,' fixing a meaning that had earlier been read as five strikes.\n'5x' = five full alternating rounds, understood by field_observer: In round 12 the field_observer then spelled out 'that is one round' as right face then opposite-left face and repeated it 'for five rounds total,' converting the shorthand into round-trips of its own devising."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "'Soft surface' = folded cloth pad, proposed by field_observer: In round 15 the field_observer asked 'Soft surface = fan?' and the stabilization_engineer corrected it: 'No — folded cloth,' settling a meaning that had been used inconsistently before.\n'Soft surface' = folded cloth pad, understood by field_observer: In round 15 the field_observer folded the cloth flat as a soft surface and rested the Veyru on it, then folded it several times into a pad—using the corrected tool in its own concrete way rather than echoing the engineer's words."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 5870,
+      "output_tokens": 17170,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

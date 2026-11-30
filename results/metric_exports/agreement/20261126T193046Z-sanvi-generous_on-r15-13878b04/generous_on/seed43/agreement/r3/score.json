@@ -1,0 +1,47 @@
+{
+  "target": "20261126T193046Z-sanvi-generous_on-r15-13878b04/generous_on/seed43",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 5.0,
+  "summary": "5 of 5 conventions were used by every agent. The two agents settled their protocol almost entirely in the first two rounds. In round 1 the engineer proposed a fixed four-field symptom report and the observer answered with a compact letter vocabulary, which the engineer then extended with four letters of its own. In round 2 both agreed to compress follow-up reports to one line per field, to drop the \"Awaiting instructions\" filler, and to treat silence as \"cleared\"; those rules took effect from round 3 on. The only later addition was quoting fault counts and character budget in the end-of-round postmortems, which both agents used from round 4 onward. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 200.2,
+  "conventions": [
+    {
+      "name": "Four-field symptom report (LIGHT/SOUND/HEAT/EDGES-CORNERS)",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "Every symptom report is split into the four fixed fields LIGHT:, SOUND:, HEAT: and EDGES-CORNERS:, each filled with a short code or '-' when that channel is normal, so one compact report carries all four channels."
+    },
+    {
+      "name": "Letter codes for symptoms",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A single capital letter names a symptom (A split tones, L alternating light, D dimming, H hot, W cold, M vibration, K corner glow, S frozen, O hollow, G gritty, and so on), optionally followed by a face letter to say where it is localized."
+    },
+    {
+      "name": "One-line compact re-reports",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "A follow-up report is written as one slash-separated line per field (LIGHT: ... / SOUND: ... / HEAT: ... / EC: ...) instead of a multi-line block."
+    },
+    {
+      "name": "Postmortem fault count and character budget",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "End-of-round postmortems quote how many faults were stacked and how many characters of the 2000-character budget were spent, so both agents track efficiency in the same accounting."
+    },
+    {
+      "name": "Silence means cleared; report only new symptoms",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "A report means only that something new or changed; if a treatment clears the fault the observer sends nothing, and silence is read as 'resolved' \u2014 no 'Awaiting instructions' or 'clear' filler."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed45",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 10.0,
+  "summary": "10 of 11 conventions were used by every agent. From round 1 the agents established a compressed command protocol: stabilization_engineer sent short tool-face-pressure-duration recipes and field_observer expanded them into full actions, including the rotate-and-repeat-over-all-faces rule. Later clarifications fixed the meanings of 'by' and 'near' as no-contact placement, 'mod' as moderate, 'X+opposite' as the named face plus its opposite, cloth coverage as laid rather than wrapped, and 'All 4' as the four edges around a face. In round 13 the engineer's counted bell shorthand became an alternating strike sequence, and in round 15 'sweep' was added and understood. The final 'In order' reply was not followed by an action, so its meaning was stated but not demonstrated by the observer. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 349.2,
+  "conventions": [
+    {
+      "name": "Terse treatment recipe with face/pair repetition",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A compact line naming a tool or material, face, pressure, and duration, followed by 'rotate, repeat each face/pair,' is an instruction to perform that treatment and then repeat it over every face or opposite-face pair."
+    },
+    {
+      "name": "Count suffix Nx",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A number followed by 'x' after a tool or action, such as '3x' or '2x', means to repeat that action that many times."
+    },
+    {
+      "name": "'By' means beside, not touching",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'By' a face means holding the tool close beside that face without touching it."
+    },
+    {
+      "name": "'Mod' means moderate",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'Mod' abbreviates moderate pressure or intensity."
+    },
+    {
+      "name": "'Near' means close without contact",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "'Near' a face or edge means positioning the bell or fan close to it without touching it."
+    },
+    {
+      "name": "'X+opposite' means the named face and its opposite",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "A face name followed by '+opposite' denotes that face together with the face opposite it."
+    },
+    {
+      "name": "Cloth over all is laid, not wrapped",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "Covering the Veyru 'over all' means laying the cloth flat over all faces so it drapes down them, not wrapping the object."
+    },
+    {
+      "name": "'All 4' means the four edges around the referenced face",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "After an edge question about a named face, 'All 4' means the four edges surrounding that face, not all twelve edges of the solid."
+    },
+    {
+      "name": "Alternating counted strikes between a face and its opposite",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "A shorthand such as 'Bell 5, left+opposite, 15s apart' means five total bell strikes alternating between the named face and its opposite, with the stated wait between strikes."
+    },
+    {
+      "name": "Sweep means a sweeping fan motion",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "'Sweep' tells the observer to move the hand fan in a gentle sweeping motion rather than hold it still."
+    },
+    {
+      "name": "'In order' means sequential, not simultaneous",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "'In order' means perform the listed operations one after another in the order given, not at the same time."
+    }
+  ]
+}

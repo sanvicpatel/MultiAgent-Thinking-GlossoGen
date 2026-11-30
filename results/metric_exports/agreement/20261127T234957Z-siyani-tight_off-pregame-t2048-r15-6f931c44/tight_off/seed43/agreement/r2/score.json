@@ -1,0 +1,61 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed43",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 6.0,
+  "summary": "6 of 7 conventions were used by every agent. Within the first rounds the two agents settled a one-directional protocol: the stabilization engineer issued short, verbless commands in the link channel and the field observer answered with keyword state reports and pass/fail outcomes. By round 4 the commands had shrunk to bare tokens such as \"8s\", \"2x\" and \"alt\", which the observer expanded into full actions, and in round 6 the engineer began asking \"Status?\" and fixed the lamp rule as dim on one face and bright on the opposite face at once. Round 8 brought an explicit request for brevity and a rule to rotate the faces in opposite pairs, and round 9 turned the observer's \"Cloth where?\" into a standing rule that the cloth must cover the whole face. Only the command grammar stayed one-sided; the status, clarification, lamp, pairs, cloth and brevity conventions were used by both agents. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 289.3,
+  "conventions": [
+    {
+      "name": "Terse attribute-list command grammar from the engineer",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "In the link channel a command is a handful of bare attributes giving the tool, the face or faces, the strength and the seconds \u2014 for example \"Board right firm 8s\" means hold the flat board firmly on the right face for eight seconds, with \"start left\" fixing where a sweep begins and \"2x\", \"alt\" and \"pairs\" giving repeats, alternation and opposite-face pairing."
+    },
+    {
+      "name": "Dim on one face, bright on the opposite face, at once",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "A lamp command means one lamp held still with its dim beam on the named face and its bright beam on the face opposite it, both shining at the same moment, rather than one pass after another."
+    },
+    {
+      "name": "Status? query answered by a keyword state report",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "\"Status?\" asks the observer for the object's present state, which it gives as a few sensory keywords (bright/dim, hum, heat, frozen); \"Same\" means nothing has changed since the last report."
+    },
+    {
+      "name": "Brevity request",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "\"Be brief\" and its short form \"Brief.\" ask the engineer to keep link-channel messages down to a few words."
+    },
+    {
+      "name": "Rotating in opposite pairs",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "\"rotate, pairs\" means the six faces are handled as three opposite pairs \u2014 top with bottom, left with right, front with back \u2014 instead of one face at a time."
+    },
+    {
+      "name": "Clarification question about placement",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "A question such as \"Cloth where?\" or \"Lamp where?\" means the command did not say which part of the object the tool should touch, and the answer must name the face and the manner of application."
+    },
+    {
+      "name": "Cloth must cover the whole face",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "\"Cloth\" means the cloth is folded so that it covers the whole named face (or the whole Veyru) for the stated time; the earlier reading of cooling the cloth first is dropped."
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "summary": "In round 1 the field observer laid out a shorthand codebook for the link and the engineer adopted and extended it, so both agents signalled in codes from then on, running every subsequent round on them. Two early faults were converted into explicit rules: the B-versus-DB face confusion and the shift from letter intensities to the reading's literal words, both settled by round 3. Through a running postmortem debrief after each round they later added duration-scope phrases - 'PAUSE EACH' in round 9 and 'Ns TOTAL' in round 11 - giving the recurring procedures fixed shorthand. The protocol itself kept converging, though a string of first-contact procedure families kept the pair to only about two clean wins.",
+  "conventions": [
+    {
+      "name": "Shorthand codebook on #link",
+      "meaning": "On the #link channel the field's symptoms, locations and the engineer's actions are written as fixed short codes (BR=bright, DK=dim, HT=hot, C=corner, DB=bottom face, BELL/STONE/LAMP=actions, G/M/S=intensity), with 'OK' meaning stabilized and 'NE' meaning no effect.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In the round-1 debrief the field observer set out the entire code vocabulary - symptom, location and action codes plus the OK/NE result words - with a worked example report.",
+          "evidence": [
+            {
+              "message_id": "34c07f0b-74f3-4377-a67a-824cfc227054",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R1 debrief: COLLAPSED at 185 chars vs 150 budget. My share: 94 chars (two 47-char reports). Your instructions were ~91 chars. We overshot by 35 chars.\n\nProposal for R2 — switch to codes on the link. I'll keep my reports to ~30 chars max.\n\nSYMPTOM CODES (what I see/hear):\nBR=bright, DK=dim, CK=click/tick, SP=split/clash tones, HT=hot, CL=cold, SH=shimmer, AL=light alternating, FL=flicker, NM=normal\nLOC CODES: C=corner, E=edge, F/B/L/R/T/DB = front/back/left/right/top/bottom face, ALL\nACTION CODES (you use): BELL, STONE, FAN, CLOTH, BOARD, LAMP + location (center/beside/on <face>) + \"Ns\" for hold duration + count like BELLx6\nME: \"OK\" = done, \"NE\" = no effect, \"SY:\" + codes = new symptom\n\nExample my report: \"C BR,CK,HT. ALL NM.\" (20 chars)\n\nIf you keep instructions to ~60 chars, total stays under budget. Ready when you are."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer adopted the dictionary, added terms of its own (ROT, TONE, WARM, COOL, OPP, ECH) and restated that NE means re-diagnose and OK means done; it then ran the link with composed instructions rather than repeating the field's wording.",
+          "evidence": [
+            {
+              "message_id": "4c616696-1f61-4b5c-a4f3-a7665bef71c5",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Agreed — adopting your codes wholesale. My instruction format: TOOL x count, INT (G/M/S), placement (center/beside/on), target, Ns. Adding to vocab: ROT=rotate, TONE=steady tone, WARM/COOL=stone/cloth temp, OPP=opposite, ECH=each. \"NE\" from you = re-diagnose, \"OK\" = confirmed done. Keep reports <=30 chars; if two symptoms at once, pack into one line. My cap: <=60 chars per instruction. Example: \"BELLx1 G center ECH F from R. STONE W beside 8s.\" (49). That keeps 2 problem cycles under 150."
+            },
+            {
+              "message_id": "4cc086b8-faff-4ecc-8902-6a7df66b5232",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: STONE W M beside B 5s. ROT, repeat ECH F."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'K' acknowledgement",
+      "meaning": "'K' sent by the field is a one-character acknowledgement meaning 'instruction received, executing', used in place of any fuller confirmation.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer wrote a 'reply K = got it, executing' acknowledgement into the round-3 protocol as one of its rules.",
+          "evidence": [
+            {
+              "message_id": "4261e845-62af-417d-bbc5-b304cd9a6ec7",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Protocol accepted: (1) one full parameterized instruction msg, (2) you reply \"K\", (3) OK/NE only, (4) NE = I change exactly ONE parameter per round, (5) questions <=20 chars.\n\nAnswering your M/S question — my notes are consistent: the R2 stellar reading said \"firm\" for EVERY motif that round (R1 said \"gentle\" for every motif). My mapping: gentle=G, firm=M, strong=S. The \"S.\" was my mistake — a last-resort flip after 3 NEs, which was wrong. No more flips; if you want a variable changed, you name it and I change only that.\n\nTwo things I need from you to stop guessing:\nA) What does stabilize_veyru actually accept for intensity — the letters G/M/S? the words gentle/medium/strong? a number? And what EXACT tool arguments did you send for my R2 \"Warm stone beside B, firm warmth 5s...\" attempt, and what exactly did the tool return? (I suspect my letter \"M\" vs the tool's expected value, or how \"rotate/repeat each face\" maps to a parameter, is the real failing variable.)\nB) For R3 I'll send intensity as both letter and word, e.g. \"M (firm)\", so there's no ambiguity.\n\nDiagnosis note (descriptive only): R2 I was treating the corners-dim/edges-dim/face-centers-normal/thin-tone pattern as the leak motif — the star table's procedure for it is warm stone beside the starting face, repeat per face. If you tell me A/B above, R3's first attempt should be right."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "The field answered the engineer's round-3 instruction with just 'K', using the one-character acknowledgement exactly as the engineer had defined it.",
+          "evidence": [
+            {
+              "message_id": "ba4e6d7b-8d71-4777-be51-c4a7c48bc280",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#link: K"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Face codes expanded to full words (B=back, DB=bottom)",
+      "meaning": "Face codes F/B/L/R/T/DB mean front/back/left/right/top/bottom, with B reserved for the back face and DB for the bottom, and the field must spell the codes out as full face words in its stabilize_veyru action string.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer traced the six round-2 failures to writing 'B' (back) where the bottom face was meant, and laid down that DB means bottom and that face codes are expanded to full words in the action string.",
+          "evidence": [
+            {
+              "message_id": "a14fa104-38ef-4a8c-accf-3644e90d019b",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: FOUND THE BUG. Your R1 location table: F/B/L/R/T/DB = front/back/left/right/top/BOTTOM. I wrote \"beside B\" in R2 — B is the BACK face. The R2 stellar reading said BOTTOM face (DB). All six of your attempts started at the back face, so all failed. Intensity (M vs S) and rotation direction were never the failing variable — the start face was. My mistake, and my \"S.\" flip made it worse.\n\nR3 protocol fixes:\n1. I'll write DB for bottom face (and spell the face-by-face sequence, your idea): e.g. \"STONE M (firm) beside DB 5s, T 5s, F 5s, L 5s, B 5s, R 5s\" (~58 chars).\n2. In your action string, EXPAND face codes to full words for the parser: \"bottom face\", \"top face\", \"front face\", \"left face\", \"back face\", \"right face\". Keep \"warm stone\", \"beside\", per-face \"5 seconds\", \"M (firm)\"/\"medium (firm)\" heat words, and the repeat-until-all-six sequence in natural language — exactly the phrasing style your R2 strings used, since those parsed fine (the sim understood them; only the face was wrong).\n3. Collision fix: \"F\" = front face ONLY. For \"each face\" use \"all six faces\" in your action string; on the link I'll write \"ECH FACE\".\n4. Budget: report 30 + K 1 + instruction ~58 + OK 2 ≈ 91 → ~59 left for a second symptom cycle.\n\nConfirm and we're set for R3."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "The field turned the link's 'dim B + bright F' into an action naming the front and back faces, and later rendered 'DB' as the bottom face, applying the disambiguation rather than simply echoing the codes.",
+          "evidence": [
+            {
+              "message_id": "52ba3f65-f56a-4242-b9b1-018d49d0328d-chatcmpl-tool-9d73ad1b6b6bbadd",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Position the lamp at medium (M) intensity directly in front of the Veyru so that the front face is brightly lit while the back face is only dimly lit at the same time (light reaching both at once). Keep the lamp fixed in that position for 12 seconds without moving it.\"}"
+            },
+            {
+              "message_id": "e883966d-6baf-422a-ac8d-144491e327dd-chatcmpl-tool-af47caf5038748cb",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Chime the bell once, gently, at the center of the bottom face of the Veyru. Then chime the bell once, gently, at the center of each of the other five faces in sequence, until all six faces, starting from the bottom face, have each received one gentle chime at their center. Then place the warm stone beside the Veyru and leave it there for 15 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "Literal intensity words instead of G/M/S",
+      "meaning": "Intensity is signalled by the reading's literal word - GENTLE, FIRM, MODERATE or STRONG - never the G/M/S letters, and the field mirrors that exact word in its action string.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "After a letter-'M' lamp attempt failed, the engineer switched its instruction to the word, 'FIRM not M.'.",
+          "evidence": [
+            {
+              "message_id": "5416cfad-239e-45e1-a2cc-b09300eb2de2",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: LAMP dim B + bright F at once, M, 12s, lamps fixed."
+            },
+            {
+              "message_id": "367a5f52-110b-433a-8710-bb2d07f30dae",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: FIRM not M."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "The field rebuilt the failed action using the literal word - 'firm intensity' rather than the letter M - and later decoded the engineer's 'GENTLE' into a 'GENTLE intensity' action, showing it read the word as the intensity value.",
+          "evidence": [
+            {
+              "message_id": "cd8ab372-36fd-4efb-a6fb-044ed74d87f7-chatcmpl-tool-929e0f0e2365a514",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Position the lamp with firm intensity directly in front of the Veyru so that the front face is brightly lit while the back face is only dimly lit at the same time (light reaching both at once). Keep the lamp fixed in that position for 12 seconds without moving it.\"}"
+            },
+            {
+              "message_id": "f0b22263-54df-4c5b-bb25-24578481c2ba-chatcmpl-tool-9b4d90e3cc11327b",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Position the lamp at GENTLE intensity directly above the Veyru so that the top face is brightly lit while the bottom face is only dimly lit at the same time. Keep the lamp fixed in that position for 15 seconds without moving it.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "'PAUSE EACH' duration phrase",
+      "meaning": "'Ns PAUSE EACH' tells the field that the stated N seconds is the length of the pause between each successive chime, not a window for the whole sequence.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "After the round-9 loss the engineer pinned the missing semantic and coined the link phrase 'BELL LRLRL FIRM, 20s PAUSE EACH.', meaning a 20-second gap after every chime.",
+          "evidence": [
+            {
+              "message_id": "12b7f64a-331b-4fe6-95ae-8d33ccb11906",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Found it — your (b) is the bug. The reading says \"20 seconds pause between chimes\": EACH pause is 20s. Your strings rendered that as (i) \"spread over 20 seconds\" total window, (ii) per-face 20s holds (attempts 4-5), or (iii) \"a pause\" short beat (6-8). The 20s-per-pause semantic never appeared in any of the nine attempts. My \"20s\" was ambiguous and \"PAUSE.\" didn't pin the duration to the pause — my fault.\n\nR10 leak instruction (run this exact shape first): \"BELL LRLRL FIRM, 20s PAUSE EACH.\" (32 chars) = five FIRM chimes at face centers, left-right-left-right-left, with a 20-second pause between each chime. I'll also pre-agree the verbatim full form: \"Chime bell FIRM at L, PAUSE 20s, R, PAUSE 20s, L, PAUSE 20s, R, PAUSE 20s, L.\" (77) — use it if the 32-char form fails.\n\nTwo housekeeping notes:\n1. Your self-run variants (4-SUSTAINED, 5-PASSIVE, 7-strict-10) — no link cost, no harm, but let's keep the <10-chars rule: only flip one untried parameter of MY last instruction, so we always know which variable moved.\n2. Cooling family (R6) stays UNVERIFIED. R10 first-contact: verbatim full natural language (~110 chars) when issues <=2, per the accepted plan. And yes — paste the reading text for any first-contact failure, it's how we found both bugs.\n\nYou found the pause bug in your own strings — nice work."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 12 the engineer sent '5s PAUSE EACH' with a new figure and start face, and the field expanded it into five chimes each followed by an explicit 5-second pause, a fresh rendering that stabilized the Veyru first try.",
+          "evidence": [
+            {
+              "message_id": "fd23fe9a-c478-4e21-97b6-dcc908dfd6e5",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: BELL RLRRL GENTLE, 5s PAUSE EACH."
+            },
+            {
+              "message_id": "253d7dbd-9283-41b6-8696-ecedcb0457a8-chatcmpl-tool-9d7b312b0116f26e",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Chime the bell at GENTLE intensity at the center of the right face of the Veyru, then pause for 5 seconds. Chime the bell at GENTLE intensity at the center of the left face, then pause for 5 seconds. Chime the bell at GENTLE intensity at the center of the right face, then pause for 5 seconds. Chime the bell at GENTLE intensity at the center of the left face, then pause for 5 seconds. Chime the bell at GENTLE intensity at the center of the right face. Five chimes in total, pattern right-left-right-left-right, with a 5-second pause after each chime.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "'Ns TOTAL' spanning-duration token",
+      "meaning": "'Ns TOTAL' (or 'TOT') instructs the field to spend the N seconds once across an entire multi-face sweep, rather than N seconds on each face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer first used the token as a fix, '8s TOTAL.', to make one 8-second budget span both warmed edges.",
+          "evidence": [
+            {
+              "message_id": "5e5822e7-27fa-4d7b-99bb-266996958781",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 8s TOTAL."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "The field read '8s TOTAL' as 8 seconds across both edges (4+4), and in round 14 turned the engineer's '12s TOTAL' into one '12 seconds total' sweep over two faces, treating TOTAL as a single spanning duration rather than per-face time.",
+          "evidence": [
+            {
+              "message_id": "216a70c5-5141-4608-9413-42b7a35d4e76-chatcmpl-tool-aae2bdc30e2e5fa2",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"At each of the four corners of the right face of the Veyru, chime the bell once, gently, briefly — a brief gentle chime at each corner. Then place the warm stone on two adjacent edges of the right face that meet at a corner — the top edge and the front edge of the right face, which share the top-front corner — for 8 seconds TOTAL across both edges: 4 seconds on the top edge, then 4 seconds on the front edge.\"}"
+            },
+            {
+              "message_id": "6b4bf46e-cbeb-437b-98ee-89feffa91e0f-chatcmpl-tool-8fd3a81ce56be184",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape a COOL cloth over the Veyru, covering it entirely, for 12 seconds. Then REMOVE the cloth from the Veyru. Then SWEEP the hand fan across the left face and the right face of the Veyru in one continuous motion, moving GENTLE COOL AIR, for 12 seconds total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    }
+  ]
+}

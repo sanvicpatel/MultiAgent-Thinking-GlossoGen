@@ -1,0 +1,117 @@
+{
+  "target": "20261126T172013Z-siyani-tight_on-r15-a0c12253/tight_on/seed42",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 15.0,
+  "summary": "15 of 15 conventions were used by every agent. field_observer and stabilization_engineer built their protocol incrementally in #postmortem, beginning in round 1 with a fixed face-and-edge coordinate system and in round 2 with a compact instruction grammar. Round 4 added one-letter symptom codes and explicit stone placement, while rounds 6 through 12 refined gap notation, cloth targets, cloth and fan state, keep-sounding, and six-face face handling. Round 14 added flip and the cloth-and-fan template. The tone-source convention changed late: round 13 treated sustained tone as a voice hum, but round 15 explicitly overturned that in favor of single ringing bell strikes. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 2,
+  "seconds": 2101.2,
+  "conventions": [
+    {
+      "name": "Fixed face and edge coordinate system",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "The letters F/B/T/D/L/R name the six physical faces and the numbered edges/corners identify fixed locations on the cube even after it is rotated."
+    },
+    {
+      "name": "Compact instruction grammar",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "Short command tokens such as a face prefix, a count like 6, an Ns duration, and a semicolon encode the starting face, target set, length, and sequence of a procedure."
+    },
+    {
+      "name": "Steady tone as a single ringing bell strike",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'Steady tone' means one bell strike near a face left ringing for roughly ten seconds while the Veyru rotates, rather than repeated or continuously re-struck chiming."
+    },
+    {
+      "name": "One-letter symptom codes",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "A single letter such as L, E, I, V, or H stands for a named symptom motif and is used as a very short status report."
+    },
+    {
+      "name": "Stone placement rule: sb versus on",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "'sb' means the stone is held beside a face and 'on' means it is pressed on the two edges meeting at a named corner or edge, with no bare 's' left to guess."
+    },
+    {
+      "name": "Gap notation for alternating chimes",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "'gap Ns' after an alternating-chime instruction means an N-second pause between successive chimes, not an N-second total window."
+    },
+    {
+      "name": "Cloth must have an explicit target",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "Every cloth instruction must name its target, with forms such as whole-Veyru, named faces, or a single face, instead of relying on a default drape over the whole object."
+    },
+    {
+      "name": "Cloth and fan state plus source",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "A cloth or fan instruction must state its temperature state, such as room, cool, or chilled, and also the source of that state, so neither tool silently defaults to room temperature."
+    },
+    {
+      "name": "Soft-surface treatment shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'Veyru soft surface, [face] up, firm, Ns' means lay the cloth flat as a soft bed, flip the Veyru so the named face is up, and set it firmly on the cloth for the stated time."
+    },
+    {
+      "name": "ks means keep the bell sounding",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'ks' after a bell instruction means to keep the bell sounding continuously, by re-striking if needed, rather than leaving a cloth or other object in place."
+    },
+    {
+      "name": "6f after a named face means the other five faces",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'6f' after an already named face means the other five faces, so the named face is treated first and each face is treated exactly once."
+    },
+    {
+      "name": "Sustained tone as voice hum (Vhum)",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "In the round-13 reading, 'sustained tone' meant a continuous voice hum, later abbreviated Vhum, allowed to fade before waiting for the Veyru hum to steady."
+    },
+    {
+      "name": "flip means turn the Veyru D-up",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "A bare 'flip' in an instruction means to turn the Veyru over so the bottom face D is up and accessible before the treatment begins."
+    },
+    {
+      "name": "Six-face cloth-and-fan template",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'cool6f Ns; fcn6f Ns f' means a single cool-cloth drape over the whole Veyru for Ns total, then a cool-air fan pass across all six faces for Ns total, not Ns per face."
+    },
+    {
+      "name": "Both tone procedures use an unre-struck ringing bell",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "Both 'steady' and 'sustained' tone procedures mean a single bell strike left ringing while rotation carries it past the faces, with no re-striking and no voice source."
+    }
+  ]
+}

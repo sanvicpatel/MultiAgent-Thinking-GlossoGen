@@ -1,0 +1,419 @@
+{
+  "summary": "The pair settled on a working protocol in round 1: the observer sends a short symptom list ending in 'Instruction?', the engineer answers with one compressed command line, and the observer expands it into a full action and reports back. The command language was then refined in stages — 'repeat each face' with a per-face duration from round 3, clipped one-parameter questions and answers from round 5, 'both' for the two lamp steps from round 6, and 'total' for a whole-action duration from round 9. Rounds 10 to 12 added the engineer's stand-alone 'Go' and 'Wait' and turned the dim/bright lamp pair from two steps done in turn into two lamps held at opposite faces at once; the last change came in round 14, when 'near' was fixed as ringing the bell without touching the surface. Both agents used every one of these conventions themselves except 'Go' and 'Wait', which only the engineer sends.",
+  "conventions": [
+    {
+      "name": "Symptom report plus 'Instruction?' and 'No change.'",
+      "meaning": "The observer's clipped list of what the Veyru is doing, ending in 'Instruction?', is a request for the next command, and a follow-up 'No change.' means the last command failed so the engineer should correct a parameter or switch tool.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the observer opened with three short symptom clauses and the single word 'Instruction?', setting the report-and-request form the pair used in every later round.",
+          "evidence": [
+            {
+              "message_id": "26cc9f10-8f14-42c0-8713-b5eefcc9ae7a",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Two clashing hums, two alternating light patterns, edges shimmer. Instruction?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer answered that symptom list with one command chosen for those symptoms — a steady, firm bell — instead of asking for detail, and in round 6, offered 'Bell alone?' after a failure, it replied 'No' and supplied a different tool pairing, showing it read both the report and the question as a request for the next command.",
+          "evidence": [
+            {
+              "message_id": "16e8443e-0901-4c7b-ab65-ad1043e67d87",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Ring bell steady firm, all 6 faces at once, 12s, from left. Let fade."
+            },
+            {
+              "message_id": "95f298db-8165-48ed-94b3-6b4d80d8d69f",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "#link: Dim, weak hum. Instruction?"
+            },
+            {
+              "message_id": "9c3f6655-4e16-4926-ab5f-e828d25358f8",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: No: dim lamp back, bright lamp opposite, 15s, firm. Hold still."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Compressed command lines in the link channel",
+      "meaning": "One engineer line fixes tool, intensity, target faces or edges, a duration in seconds and a start face, with a closing modifier such as 'Let fade', 'Hold still' or 'Repeat', and every clause is meant literally.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer's first line packs the bell, its steady firm quality, all six faces at once, twelve seconds, the left face as start and 'Let fade' into a handful of words.",
+          "evidence": [
+            {
+              "message_id": "16e8443e-0901-4c7b-ab65-ad1043e67d87",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Ring bell steady firm, all 6 faces at once, 12s, from left. Let fade."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the observer turned that line into a full action that kept every parameter and added the fade; in round 2 it read 'front-face corners' as all four corners of the bright front face and 'trace its 4 edges' as a following step; in round 6 it read 'bright lamp opposite ... hold still' as a second lamp step at the face across from the back, held motionless. None of these restate the engineer's words.",
+          "evidence": [
+            {
+              "message_id": "2bddc415-6ab0-47c9-985b-979ed1fb0af0-chatcmpl-tool-b7eacad58760f20d",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the workshop bell steady and firm, all 6 faces of the Veyru at once, starting from the left face, hold 12 seconds, then let the sound fade.\"}"
+            },
+            {
+              "message_id": "bf773a08-1509-4e0d-b774-40348a037981-chatcmpl-tool-bb2a2abef0ce7eb0",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Apply the heated stone to each of the 4 corners of the bright front face, holding 5 seconds at each corner at moderate heat, then trace that face's 4 edges with my finger.\"}"
+            },
+            {
+              "message_id": "983cda8e-6b08-40f9-aee8-337b172b0037-chatcmpl-tool-9f7ca66a616f1dfc",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Dim the lamp and hold it firmly at the back of the Veyru, then brighten the lamp and hold it firmly at the opposite (front) side, holding still for 15 seconds total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'Repeat each face' with a per-face duration",
+      "meaning": "'Repeat each face' (or just 'Repeat') means run the same action at the same intensity and the same duration on each of the remaining faces, giving six faces in all.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 the engineer wrote 'Warm stone by front face 5s, moderate. Repeat at each face.', the first use of a repeat instruction.",
+          "evidence": [
+            {
+              "message_id": "ad3d12e1-9adf-4140-8b5d-b2f60a03324c",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone by front face 5s, moderate. Repeat at each face."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round 3 the observer read 'Repeat at each face' as 'each of the remaining 5 faces, 5 seconds each', inferring both that the front face already treated is not done again and that the five seconds belongs to every face; in round 8 it did the same with the board-on-top command, running the board over the other five faces at ten seconds each.",
+          "evidence": [
+            {
+              "message_id": "f90ed1ae-9901-4282-929b-16a71a38e8e7-chatcmpl-tool-9e9f8dc200c6a2c3",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the heated stone near the front face for 5 seconds at moderate heat, then repeat on each of the remaining 5 faces, 5 seconds each at moderate heat.\"}"
+            },
+            {
+              "message_id": "064eaf5b-0083-49fd-b39e-03f5cd4e8b8f-chatcmpl-tool-aa1b3f6c5196d09b",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the flat board firmly onto the top face of the Veyru for 10 seconds, then repeat on each of the other 5 faces, holding firmly 10 seconds on each.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "Clipped one-parameter questions and answers",
+      "meaning": "The observer may ask about a single missing parameter in a short question ('8s each face?', 'Cloth where?', 'Lamp how?'), and the engineer replies with only that parameter, the rest of the command standing as given.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "In round 5 the observer asked 'No change. 8s each face?', the first time it queried one parameter instead of restating the whole instruction.",
+          "evidence": [
+            {
+              "message_id": "e044c5c8-9556-42ad-8f16-bc8d3b3c34d1",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: No change. 8s each face?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 5 the engineer answered with 'No: 5s' and re-issued only the bell clause; in round 9 it answered 'Cloth where?' with the bare phrase 'All over.'; in round 13 it answered 'Which edges?' by naming the two edges that meet at each corner, and the observer then covered all four edges of the top face from that answer alone.",
+          "evidence": [
+            {
+              "message_id": "d49f3d5c-9191-41f7-bab9-30b031104eb9",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: No: 5s. Bell steady gentle, all 6 faces at once, from bottom. Let fade."
+            },
+            {
+              "message_id": "dcf9db12-2838-4dbb-a740-bfc02f4d5ed9",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: All over."
+            },
+            {
+              "message_id": "c9ccecfe-0593-453c-88b2-24e5c1ed9b50",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: The 2 forming each corner."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "'both' for the two lamp steps",
+      "meaning": "In a two-step lamp command, '15s both' answers '15s each?' by giving the full stated duration to each of the two lamp steps rather than to the pair together.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6, after the observer had run a single fifteen-second lamp sequence, the engineer answered 'Yes, 15s both.'",
+          "evidence": [
+            {
+              "message_id": "9c6b3efb-d277-4b41-a35f-1a7b3ee50a8a",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes, 15s both."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "The observer re-ran the whole action as two separate fifteen-second holds, one at the back and one at the opposite front face — an action it had not performed before, taken from the word 'both' plus the corrected duration.",
+          "evidence": [
+            {
+              "message_id": "c4200ef8-4646-41dd-9e86-72628532bb88-chatcmpl-tool-9bd2e21b99ab4e7c",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Dim the lamp, hold it firmly and still at the back of the Veyru for 15 seconds, then brighten the lamp and hold it firmly and still at the opposite (front) side for 15 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    },
+    {
+      "name": "'total' as a whole-action duration",
+      "meaning": "'N s total' makes the stated time cover the whole multi-face action, as opposed to an unmarked or 'each' duration that applies to every face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9, asked '5s each?', the engineer answered 'No, 5s total.'",
+          "evidence": [
+            {
+              "message_id": "b5de8f90-de6f-44a1-a4b4-7a8d5f2c5de3",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: No, 5s total."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "In round 9 the observer rebuilt the fanning so that all six faces were done in five seconds in all, a different action from the five-seconds-per-face version it had just tried; in round 15 it wrote '12 seconds total' for one continuous bell sweep across all six faces.",
+          "evidence": [
+            {
+              "message_id": "69cd14cb-23c1-4277-a4a1-2210dc415ec2-chatcmpl-tool-8dcc555df69c15e1",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Wipe across the Veyru's faces with the cloth for 5 seconds as a cooling motion, then fan all 6 faces firmly with the hand fan in 5 seconds total, starting from the front face.\"}"
+            },
+            {
+              "message_id": "bd0dba50-45d3-4931-a409-915611248878-chatcmpl-tool-a7fca6d85fc7743e",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Touch the bell to the surface and move it firmly across all 6 faces of the Veyru, one continuous tone, for 12 seconds total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "'Go' and 'Wait' as run and hold signals",
+      "meaning": "The engineer's 'Go' authorises the observer to carry out the current procedure now, and its 'Wait' tells the observer to stop and hold until the next instruction.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 10,
+          "agent_id": "stabilization_engineer",
+          "explanation": "Round 10 ended with a bare 'Wait.' after a failed attempt, and from round 12 the engineer began attaching 'Go.' to the end of commands and later sending it alone.",
+          "evidence": [
+            {
+              "message_id": "86bb09c4-c3a3-4bef-8ce6-a332534a0ac6",
+              "round_number": 10,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Wait."
+            },
+            {
+              "message_id": "d76512e8-703a-4445-b5f1-a72d3b60d782",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim lamp top, bright bottom, both 10s, firm, still. Go."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 13 the observer, which had been trying variants before any go-ahead, ran the procedure as soon as the stand-alone 'Go' arrived and reported the result ('Bulging') straight after; in round 14 it executed the corrected bell version immediately after the engineer's 'Go'.",
+          "evidence": [
+            {
+              "message_id": "f16e4d59-f2ad-4b06-ab22-94750e1553f9",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Go."
+            },
+            {
+              "message_id": "15f203da-02b4-42f0-996d-dea95d491777",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "#link: Bulging."
+            },
+            {
+              "message_id": "cbc1f23a-3145-433f-81eb-786ab56b606a-chatcmpl-tool-a1432d78c6dccfd7",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Fold the cloth and hold it firmly over the left face for 12 seconds, then ring the bell 2 times near each of the 4 edges of the left face, keeping the bell off the surface.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Two lamps held at opposite faces at once",
+      "meaning": "A command naming a dim lamp on one face and a bright lamp on the opposite face calls for two separate lamps held at the two faces simultaneously for the stated time.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 11 the engineer asked for a dim lamp on the left and a bright lamp on the right for five seconds, and when the observer asked 'Two lamps?' answered 'Yes' — whereas the same pair of clauses in round 10 had been carried out as two steps done in turn.",
+          "evidence": [
+            {
+              "message_id": "1995cb8b-4804-4bc2-ab5c-1fb04c337aab",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim lamp on left, bright on right, 5s both, gentle, still."
+            },
+            {
+              "message_id": "c5a26872-0b63-4b6a-9f0c-98c37238fca3",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "The observer took both lamps and held the dim one at the left and the bright one at the right at the same time for five seconds; in round 12 it did the same at top and bottom, writing 'At the same time', and in round 15 it again held the dim lamp at the back and the bright lamp at the front together.",
+          "evidence": [
+            {
+              "message_id": "3432f4ee-95c3-4042-a94a-58e1899b70b5-chatcmpl-tool-90645b7c32460d5a",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Take both lamps: hold one lamp at dim gently and still at the left of the Veyru, and the second lamp at bright gently and still at the right of the Veyru, both at once, for 5 seconds.\"}"
+            },
+            {
+              "message_id": "03d74628-835f-4789-92f1-dd67b325c0b5-chatcmpl-tool-a54cdabdb9bba815",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"At the same time: hold the dim lamp firmly and still at the top of the Veyru while holding the bright lamp firmly and still at the bottom of the Veyru, for 10 seconds.\"}"
+            },
+            {
+              "message_id": "4fa8af30-60eb-4c4a-b1e4-980ed3219f20-chatcmpl-tool-9f68cb051a8e8b47",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"At the same time: hold the dim lamp gently and still at the back of the Veyru while holding the bright lamp gently and still at the front of the Veyru, for 5 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "'near' an edge means without touching",
+      "meaning": "Ringing the bell 'near' an edge or face means sounding it close to the surface without contact, as opposed to the default of touching the bell to the surface.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 14,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 14, after the observer had touched the bell to each edge and reported no change, the engineer answered 'Bell how?' with '2x near each edge.'",
+          "evidence": [
+            {
+              "message_id": "1de2c423-63db-46c4-b2f6-14b3684ba2e6",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 2x near each edge."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "field_observer",
+          "explanation": "The observer re-ran the bell step as two rings near each of the four edges of the left face, adding of its own accord that the bell must stay off the surface; in round 15 it used the same word for a bell rung near each face 'without touching'.",
+          "evidence": [
+            {
+              "message_id": "cbc1f23a-3145-433f-81eb-786ab56b606a-chatcmpl-tool-a1432d78c6dccfd7",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Fold the cloth and hold it firmly over the left face for 12 seconds, then ring the bell 2 times near each of the 4 edges of the left face, keeping the bell off the surface.\"}"
+            },
+            {
+              "message_id": "d2f6de45-b9ad-42b0-830e-1d81ef55032c-chatcmpl-tool-8f0908d80b2f94df",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell firmly near the front face for 12 seconds without touching, then repeat near each of the other 5 faces, 12 seconds on each.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 14
+    }
+  ]
+}

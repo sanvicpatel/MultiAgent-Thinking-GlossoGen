@@ -1,0 +1,54 @@
+{
+  "target": "20261126T204735Z-sanvi-generous_on-r15-9dd098cb/generous_on/seed44",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 6.0,
+  "summary": "6 of 6 conventions were used by every agent. Round 1 set the tone: the engineer proposed a telegram-style link - keyword symptom reports from the observer and numbered 'tool | target | duration | intensity' orders - and the observer was using it from round 2. Round 3 added the standard re-observe battery for failed attempts, and round 5 added the rule that combined fixes run back-to-back with no pause. From round 6 the observer opened every round with a fixed-field state snapshot that the engineer diagnosed in one shot, and after the round-11 collapse the two added a verify-then-retry failure rule and explicit face-anchoring before face-targeted actions. All of these were in steady, mutual use from round 12 through the final round. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 272.5,
+  "conventions": [
+    {
+      "name": "Telegraphic link shorthand (keyword reports + numbered orders)",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "On the link, the observer reports new symptoms as terse keyword phrases (e.g. 'Stabilized. New: sliding light, blurred edges') and the engineer issues orders as numbered steps in the form tool | target | duration | intensity, so each message is a compressed code rather than prose."
+    },
+    {
+      "name": "Re-observe battery after an ineffective attempt",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "After a treatment fails, the engineer fires a fixed set of diagnostic questions (heat? tap solid/hollow? all faces or one? hum layered/buzz/whine/silent? frozen or moving? touch response?) and the observer answers each in one compact reply before the engineer re-diagnoses."
+    },
+    {
+      "name": "Fixed-field state snapshot as the opening report",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "Each round the observer opens with one exhaustive snapshot in fixed slots - brightness (L), vibration/motion, hum (H), heat, tap, touch, edges, shape, faces, later written as 'S6: L=...; H=...; ... faces flat' - so the engineer can diagnose from a single message."
+    },
+    {
+      "name": "Back-to-back combo orders (no pause between procedures)",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "When the engineer prescribes a combination fix, the numbered procedures must be run in sequence with no gap between them, because the pause is what made earlier half-fixes fail."
+    },
+    {
+      "name": "Verify-then-retry failure rule",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "When a treatment fails, before abandoning it the engineer asks one execution-verification question (right faces? both lamps on simultaneously? exact duration? stillness? intensity?) and has the same treatment retried once with verified execution; only after a second verified-correct failure does it switch to combination hypotheses."
+    },
+    {
+      "name": "Explicit face anchoring before face-targeted actions",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "Before any face-targeted action the observer names which physical face it means relative to its own position ('right face = the face on my right from my observation position'), so an order cannot be executed on the wrong face."
+    }
+  ]
+}

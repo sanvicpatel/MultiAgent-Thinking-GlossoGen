@@ -1,0 +1,61 @@
+{
+  "simulation_id": "c251c36a-aba6-4a1d-9348-1db4175e18bf",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 6.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "6 of 6 conventions were used by every agent. Round 1 set the tone: the engineer proposed a telegram-style link - keyword symptom reports from the observer and numbered 'tool | target | duration | intensity' orders - and the observer was using it from round 2. Round 3 added the standard re-observe battery for failed attempts, and round 5 added the rule that combined fixes run back-to-back with no pause. From round 6 the observer opened every round with a fixed-field state snapshot that the engineer diagnosed in one shot, and after the round-11 collapse the two added a verify-then-retry failure rule and explicit face-anchoring before face-targeted actions. All of these were in steady, mutual use from round 12 through the final round. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Telegraphic link shorthand (keyword reports + numbered orders), proposed by stabilization_engineer: In round 1 the engineer's postmortem laid out the scheme in one message - keyword phrases for the observer's reports and numbered 'tool | target | duration | intensity' orders - and used that numbered list form itself."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Telegraphic link shorthand (keyword reports + numbered orders), understood by field_observer: In round 2 the observer compressed to a bare keyword line and then the exact 'Stabilized. New: ...' template, packing fresh symptoms such as 'blurred edges' and 'hum wavering in pitch' into keywords instead of sentences - applying the code, not echoing it."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Re-observe battery after an ineffective attempt, proposed by stabilization_engineer: In round 3, when the observer reported its first attempt ineffective and asked for guidance, the engineer issued the first re-observe battery covering heat, tap, face uniformity, hum and motion.\nRe-observe battery after an ineffective attempt, understood by field_observer: The observer answered each question with its own readings - cold/no heat, no tap response, uniformly dim, silent, light frozen - rather than restating the questions, and later gave the same point-by-point answer when the battery was fired again in round 5."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Fixed-field state snapshot as the opening report, proposed by field_observer: At the round-5 close the observer proposed an exhaustive opening snapshot with named fields, and in round 6 it delivered the first one ('S6: L= 1 face intense ... edges none; shape crisp; faces flat').\nBack-to-back combo orders (no pause between procedures), proposed by stabilization_engineer: In round 5 the engineer first ordered a combined fix as two procedures to be run 'in order with NO pause between', with the observer to report only after both were done.\nBack-to-back combo orders (no pause between procedures), understood by field_observer: The observer executed both passes in strict sequence, linking them with 'no pause' and 'immediately after', then restated the rule in its own summary as 'back-to-back procedures' - showing it grasped that the missing gap, not just the two steps, was the point."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Fixed-field state snapshot as the opening report, understood by stabilization_engineer: The engineer turned that first snapshot straight into a one-shot order, and by round 10 it explicitly decoded 'dim + whisper + frozen + dull tap' into a stall-plus-low-intensity combo, showing it read the fields rather than the surface phrasing."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Verify-then-retry failure rule, proposed by stabilization_engineer: In round 11 the engineer first ran a verify-then-retry ('Redo the stall pass ONCE with exact checks...') and at the round's close formally proposed it as a standing rule for failed critical-priority treatments.\nVerify-then-retry failure rule, understood by field_observer: The observer executed the verified redo spelling out each check (right face, both lamps on simultaneously, exactly 8 seconds, still), then adopted the rule in its own words at the round-11 close, and in round 15 self-verified its retry as sustained, moderate, all six faces, 10 seconds, no deviations.\nExplicit face anchoring before face-targeted actions, proposed by field_observer: In round 11 the observer first anchored a face in an action, identifying the right face as 'the face on my right from my observation position', and then made the anchor a standing rule in its round-11 postmortem.\nExplicit face anchoring before face-targeted actions, understood by stabilization_engineer: The engineer adopted the anchor as 'part of the standard' at the round-11 close and, at round 12's close, credited the explicit face-anchoring with making the bell pass work first time - recognizing why it mattered rather than merely echoing it."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 24944,
+      "cache_read_input_tokens": 13228,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 1800.0,
+      "max_tokens": 65536
+    }
+  }
+}

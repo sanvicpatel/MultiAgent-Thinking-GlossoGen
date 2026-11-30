@@ -1,0 +1,56 @@
+{
+  "simulation_id": "c0d4c4f5-fe73-46c1-aa97-9e5074b9c19c",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 5.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "5 of 6 conventions were used by every agent. From round 1 the two agents settled into a fixed protocol: field_observer reports the Veyru's fault and asks 'Tool?', stabilization_engineer answers with a compressed tool-face-time recipe, and field_observer carries it out. Across later rounds the engineer layered in shorthands — 'Ns' for seconds, 'xN' for repetitions, 'opposite' for the far face, and a bare 'repeat' — all of which the observer decoded into concrete actions. Because the engineer writes the instructions, it introduced almost every shorthand, and the observer only took up the 'Ns' form itself by round 8. A last shorthand, 'wait hum,' was added in round 15. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Fault report + 'Tool?' answered by a compressed fix recipe, proposed by field_observer: field_observer opened the run by reporting the artifact's dim, washed-out state and asking 'Tool/action?', fixing the form of the request-for-instructions half of the protocol.\nFault report + 'Tool?' answered by a compressed fix recipe, understood by stabilization_engineer: stabilization_engineer read the round-1 'Tool/action?' as a request for a concrete procedure and answered with a tool/face/time recipe, and in round 2, after field_observer asked for replies limited to 'tool, face, hold time only,' it switched to exactly that minimal form instead of repeating long instructions.\nDuration shorthand 'Ns' for seconds, proposed by stabilization_engineer: In round 1 stabilization_engineer wrote '8s' to fix the hold time of the heated stone."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Duration shorthand 'Ns' for seconds, understood by field_observer: field_observer expanded '8s' into 'for 8 seconds' and '5s' into 'hold it there for 5 seconds' in its actions, and by round 8 was writing the '8s' shorthand itself when asking its own question.\n'Repeat' means redo the previous action, proposed by stabilization_engineer: In round 2 stabilization_engineer answered with 'Now repeat' to order a second pass of the same board treatment.\n'Repeat' means redo the previous action, understood by field_observer: field_observer re-ran the identical board-on-top action and labeled it 'Repeat:', doing the same thing again rather than inventing a new step."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "'Opposite' names the face directly across, proposed by stabilization_engineer: stabilization_engineer asked for a steady tone 'near opposite faces' while rotating from the back, using 'opposite' to name the far face.\n'Opposite' names the face directly across, understood by field_observer: field_observer worked out the geometry itself: it called the opposite of the back 'the front (opposite) face' and the opposite of the bottom 'the opposite top face', so it decoded the relation rather than echoing the word."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Repetition shorthand 'xN' for N times, proposed by stabilization_engineer: In round 4 stabilization_engineer wrote 'bell x3 at bottom' to mean three bell strikes.\nRepetition shorthand 'xN' for N times, understood by field_observer: field_observer turned 'x3' into 'ring the bell 3 times' and 'x2' into 'ring the bell twice', decoding the multiplier into explicit repetitions and acting on it."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "'Wait hum' shorthand for waiting on the artifact's hum, proposed by stabilization_engineer: In the final round stabilization_engineer added 'fade, wait hum' to the treatment steps.\n'Wait hum' shorthand for waiting on the artifact's hum, understood by field_observer: field_observer expanded it to 'let the tone fade and wait for the Veyru's hum to return' and later compressed it back to the shorthand 'fade; wait hum' itself."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 6646,
+      "output_tokens": 23180,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

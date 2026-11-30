@@ -1,0 +1,33 @@
+{
+  "target": "20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed45",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 1.0,
+  "summary": "1 of 3 conventions were used by every agent. The two agents settled into a working protocol in round 1: the stabilization_engineer posted treatment prescriptions on #link and the field_observer turned each into one stabilize_veyru action and reported the outcome. The engineer read those reports to choose later treatments, for example aiming edge-specific work after an \"edges\" complaint. Beyond this core loop, only the observer developed further shorthand, a single-letter face code for the front face from round 8, which the engineer never picked up, so the two never converged on anything richer. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 117.9,
+  "conventions": [
+    {
+      "name": "Outcome status reports (\"no change\" code)",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "The observer's follow-up #link message reports the Veyru's resulting state in a compact sensory code, where 'no change' means the just-applied treatment had no observable effect and other reports summarize attributes such as dim/bright, hot/cold, and hum/buzz/whine."
+    },
+    {
+      "name": "#link stabilization prescriptions",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A #link message from the stabilization_engineer is a command to apply a described treatment to the Veyru (tool, face or faces, duration, and contact pressure), which the field_observer carries out as a single stabilize_veyru action."
+    },
+    {
+      "name": "'F' shorthand for the front face",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "In the observer's reports, the single letter 'F' abbreviates the front face, so 'F whine' means the front face is whining."
+    }
+  ]
+}

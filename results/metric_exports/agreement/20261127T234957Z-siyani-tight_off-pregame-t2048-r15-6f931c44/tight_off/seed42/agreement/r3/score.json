@@ -1,0 +1,75 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed42",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 8.0,
+  "summary": "8 of 9 conventions were used by every agent. The engineer dictated terse protocols on the link channel while the observer carried them out, so their conventions formed as shorthand plus glosses rather than as a symmetric code. From round 1 the observer used a three-adjective status report and the engineer a 'tone / face / seconds' shorthand, and between rounds 3 and 11 further terms were fixed by question and answer: the observer asked what a term meant, the engineer gave a one-line gloss, and the observer then used that meaning on its own in later rounds. Repair habits were added as well, a yes/no check-back from round 5 and a request for a full restatement from round 8, and in round 9 'tone' was redefined from the bell to the observer's own voice. Only the three-word status report was never taken up or glossed by the engineer. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 2,
+  "seconds": 1169.2,
+  "conventions": [
+    {
+      "name": "Three-adjective sensory status report",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "The observer's message is a three-adjective snapshot of the artifact's current appearance, sound and temperature (e.g. dim, whisper, cool), coded in a fixed three-slot format rather than written out in prose."
+    },
+    {
+      "name": "Bell 'tone' shorthand with face and seconds",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "'Tone' means a bell tone sounded on the named face and held for the stated time."
+    },
+    {
+      "name": "'Rotate 20s' = step back, one slow full turn",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'Rotate 20s' means the observer steps back from the Veyru and turns it one slow full revolution over twenty seconds."
+    },
+    {
+      "name": "'Cool cloth' = room-temperature cloth over the whole face",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "A 'cool cloth' is any cloth at room temperature laid over the whole named face, not a pre-chilled or specially prepared one."
+    },
+    {
+      "name": "Yes/no check-back on a compressed reading",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "The observer compresses its reading of a protocol into a short question ending in '?', and the engineer's one-word 'yes.' confirms that reading."
+    },
+    {
+      "name": "'Firm' = brisk fanning",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'Firm' applied to the fan means fanning briskly, not pressing or rubbing harder."
+    },
+    {
+      "name": "'Restate full step?' request for the whole protocol",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "'Restate full step?' asks the engineer to repeat the entire protocol in order, including any step the observer left out."
+    },
+    {
+      "name": "'Tone'/'hum' = the agent's own steady vocal note",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "From round 9 'tone' or 'sustained hum' means the observer's own voice holding one steady note, not the bell."
+    },
+    {
+      "name": "'Cloth over all' = drape the whole box",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'Cloth over all' means draping the cloth so it covers the whole box at once, rather than applying it face by face."
+    }
+  ]
+}

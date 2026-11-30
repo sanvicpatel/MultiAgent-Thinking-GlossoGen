@@ -1,0 +1,185 @@
+{
+  "summary": "The two agents established a working protocol within the first two rounds. From round 1 the stabilization_engineer defined, and the field_observer adopted, a fixed four-field status report listing brightness, sound, temperature, and geometry, one item each. From round 2 the observer also used single-token status signals — 'Fail' for a failed attempt and a bare '?' to ask for clarification or a go-ahead — while the engineer issued compressed, abbreviated commands that the observer expanded into full procedures, clearly by round 5 and round 13. The report format and the command shorthand were used by both agents; the 'Fail' and '?' tokens came only from the observer, with the engineer answering them.",
+  "conventions": [
+    {
+      "name": "Four-field observation report",
+      "meaning": "The observer's opening message each round lists four properties in a fixed order — brightness (bright/dim), sound (hum/silence), temperature (hot/cold), and geometry (face/edge/corner) — one value each.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization_engineer set out the four report categories and the 'one item each' rule that would govern how sightings are written.",
+          "evidence": [
+            {
+              "message_id": "9cbbc455-e0ed-4d10-a224-bd0002f1c922",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Report bright/dim, hum/silence, hot/cold, and face/edge/corner. One item each."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field_observer replied with its own reading — bright, hum, hot, edge — placing a fresh value in each of the four slots in order, which shows it grasped the schema rather than echoing the engineer's wording.",
+          "evidence": [
+            {
+              "message_id": "6238df76-7b19-467e-8c9a-d7035139386d",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Bright, hum, hot, edge."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Bare '?' as a clarification / go-ahead request",
+      "meaning": "A lone '?' from the observer signals that it needs the engineer to clarify an instruction or to confirm it may go ahead, and the engineer answers with more detail or a 'Proceed'.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the field_observer sent a bare '?' to the link — the first use of the token on its own to ask how to continue.",
+          "evidence": [
+            {
+              "message_id": "7327d558-63ef-401b-bea5-f231c3c069ce",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: ?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "In round 9 the stabilization_engineer answered a '?' by supplying the missing specifics ('Once per face. Stone beside it.'), and in round 13 it answered another '?' with a flat 'Proceed.' — it read the bare token as a request it had to resolve, which the character alone does not state.",
+          "evidence": [
+            {
+              "message_id": "9bfe2bfb-94bd-4308-9e6a-d0bfff6c0bbc",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#link: ?"
+            },
+            {
+              "message_id": "40f65707-9929-433d-bcbf-67c8511d3fa3",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Once per face. Stone beside it."
+            },
+            {
+              "message_id": "5fdb3501-c2d4-4548-a547-685dfde9f300",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "#link: ?"
+            },
+            {
+              "message_id": "ea20251e-fc2b-4403-8916-2689cb4a8b4a",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Proceed."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "'Fail' as a failure report",
+      "meaning": "'Fail' from the observer means the last stabilization attempt did not work, so the engineer should propose a different approach.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the field_observer reported 'Fail. Next?' after the moderate-tone chime trial, introducing the shorthand for an unsuccessful attempt.",
+          "evidence": [
+            {
+              "message_id": "45695c00-eee8-4335-a671-a6336b7b82b9",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: Fail. Next?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the stabilization_engineer read the failure and dropped the chime to propose 'Cloth, fan all,' and in round 4 it swapped a failed bell pattern for a new one — reacting to the meaning of the token with fresh content rather than repeating it.",
+          "evidence": [
+            {
+              "message_id": "adf55bb2-9d6a-404b-94f4-2e9f548437a3",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth, fan all"
+            },
+            {
+              "message_id": "69eaf438-6bae-4e06-b629-bf766422ddda",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell firm, right+opp faces, 8s pause, 5 cycles."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Abbreviated command vocabulary expanded into full procedures",
+      "meaning": "The engineer's compressed commands use abbreviations and pattern terms — 'bot+opp' = bottom and opposite face, 'alt' = alternate, 'Nx' = repeated N times, 'Ns' = a duration in seconds — and the observer restates them as a complete, executable action.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization_engineer issued the first compressed instruction (using 'w/' and a '12s' duration), and in round 2 gave a pattern command ('...5s pause, 5 cycles') whose details the observer had to unpack.",
+          "evidence": [
+            {
+              "message_id": "ecfc9d8f-0630-4e7f-8efa-aa2f4a888692",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Left face, each corner: chime bell briefly at firm tone, then warm its 2 edges w/ heated stone 12s."
+            },
+            {
+              "message_id": "aeafdcbd-7166-4668-90f5-40da0d87e7b1",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell moderate tone, alternate two opposite faces from front, 5s pause, 5 cycles."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "In round 5 the field_observer rendered 'fan gentle bot+opp' as 'the bottom face and its opposite face,' and in round 13 turned 'top+bottom alt ... 5 cycles' into alternate gentle chimes on the top and bottom faces, '5 chimes alternating' — decoding the abbreviations into physical steps, which a verbatim repeat would not.",
+          "evidence": [
+            {
+              "message_id": "59cfb276-8117-43bf-bf2c-b313650a6be7-chatcmpl-tool-93531b093fff5da8",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cool cloth 5s; fan gentle bottom and opposite face 5s — lay the cloth over the Veyru to cool it for 5s, then gently fan the bottom face and its opposite face for 5s.\"}"
+            },
+            {
+              "message_id": "1f84b19b-ff6b-4daa-8826-45347b20f6f8-chatcmpl-tool-b323f9d69a92ab75",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Bell gentle on top face, 5s pause, bell gentle on bottom face, 5 chimes alternating.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    }
+  ]
+}

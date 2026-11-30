@@ -1,0 +1,489 @@
+{
+  "summary": "The engineer never touched the Veyru itself: from round one it sent compressed instructions down the link and the observer expanded them into actions. The core code was in place by rounds one and two - trailing times in seconds, strength qualifiers, per-face and per-corner counts, opposite-face pairing - and round three settled the bell step at the eight corners after the observer queried a six-face reading, which also established the question-and-answer habit used again in rounds thirteen and fifteen. Rounds eleven and fourteen added set-up and cooling packages ('soft surface and leave undisturbed', 'cool cloth', 'cycles apart'), and round fifteen confirmed the sustained-tone-with-fade line the engineer first floated in round twelve. The observer's own three-slot condition reports were used consistently, but the engineer never showed in the transcript that it had decoded them.",
+  "conventions": [
+    {
+      "name": "Three-slot condition report",
+      "meaning": "A status line gives three things in a fixed order: what the faces look like, what sound the Veyru is making, and how it feels to the touch (for example bright, buzz, hot).",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round one the observer opened the link with a report in three fixed slots - appearance, sound, texture - and from round two onward it kept exactly those slots, compressed to single words such as 'bright, buzz, hot' and later 'frozen, silent, cold'. The engineer never restated or acted on this form in the transcript, so no understanding step is shown.",
+          "evidence": [
+            {
+              "message_id": "9d98f4b8-f70c-460e-9b7a-b29889f22ebd",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Faces dim, hum faint, patterns washed out."
+            },
+            {
+              "message_id": "ebc559f9-7bf1-4fd9-8c01-7d40350f5d35",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: Bright corners, click, hot."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Strength qualifiers ('brief soft', 'gentle', 'firm')",
+      "meaning": "Qualifier words on a step state how strongly or how lightly it is done - a brief, soft bell versus firm contact, a firm versus a gentle tone.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round one the engineer wrote 'bell brief soft' and 'hot stone' with no qualifier on the stone phase.",
+          "evidence": [
+            {
+              "message_id": "cb599984-f600-4dc2-ae41-823fa027f2fe",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Back face, each corner: bell brief soft, then hot stone on its two meeting edges 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round one the observer rendered 'brief soft' as a bell rung 'briefly and softly' while leaving the stone step unqualified, and in round fourteen it carried the engineer's single 'firm' across both ends of the bottom/top cycle as 'firmly', showing the word is read as a strength cue rather than a fixed phrase.",
+          "evidence": [
+            {
+              "message_id": "e66aa3aa-1d72-48d2-b9f3-6115f7805b27-chatcmpl-tool-a86f9f4dcced3662",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"On the back face, at each of its 4 corners in turn: ring the bell briefly and softly at the corner, then press the hot stone on the two edges that meet at that corner and hold for 8 seconds.\"}"
+            },
+            {
+              "message_id": "59b64f42-c93d-4155-8bf4-d5c16a848f13-chatcmpl-tool-96df921b26244de6",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell firmly on the bottom face, then firmly on the top face (its opposite), repeating this bottom-to-top cycle 5 times total, with 8 seconds between each ring.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Durations written as 'Ns'",
+      "meaning": "A number followed by 's' at the end of a step is the hold time in seconds for that step.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round one the engineer ended its corner procedure with '8s'.",
+          "evidence": [
+            {
+              "message_id": "cb599984-f600-4dc2-ae41-823fa027f2fe",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Back face, each corner: bell brief soft, then hot stone on its two meeting edges 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round one the observer turned the '8s' into an explicit eight-second hold and attached it only to the stone-on-edges phase, not to the bell; by round ten the observer was writing the shorthand itself, sending an action that reads simply 'Stone 20s'.",
+          "evidence": [
+            {
+              "message_id": "e66aa3aa-1d72-48d2-b9f3-6115f7805b27-chatcmpl-tool-a86f9f4dcced3662",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"On the back face, at each of its 4 corners in turn: ring the bell briefly and softly at the corner, then press the hot stone on the two edges that meet at that corner and hold for 8 seconds.\"}"
+            },
+            {
+              "message_id": "c07bd60a-d9f6-4fe0-8a92-58b54161212a-chatcmpl-tool-abeb7bc506bc1c12",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Stone 20s\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Opposite-face pairing",
+      "meaning": "'Face-pair', 'opposite faces' and the suffix '+ opposite' all name the face directly across the Veyru, so a treatment given for one face is repeated on the face opposite it.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round two the engineer wrote 'Rotate, repeat each face-pair' as the whole instruction.",
+          "evidence": [
+            {
+              "message_id": "381851f0-f40b-4954-8e19-636f6908e039",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board against top face, gentle contact, 5s. Rotate, repeat each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round two the observer spelled the code out as the three pairs top/bottom, front/back, left/right and applied the time to every face of every pair; in round thirteen it decoded the elliptical engineer message 'Left+opposite' into rotating to the right face.",
+          "evidence": [
+            {
+              "message_id": "2f7a5087-03a3-4909-9a1e-331f23bc96f8-chatcmpl-tool-882ec09453fec64d",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Flat board against the top face, gentle contact, hold 5 seconds. Then rotate the Veyru and repeat on each face of each opposite face-pair (top/bottom, front/back, left/right), 5 seconds gentle contact per face.\"}"
+            },
+            {
+              "message_id": "717c60e1-d3e0-496d-89fd-5ff5b30fa737-chatcmpl-tool-a28c222eb5cf5d86",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Starting from the left face, hum a tone at it, then rotate the Veyru to its opposite (the right face) and hum a tone there, 20 seconds total; then ring the bell once at each of the 8 corners.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Per-element counts and rates ('1x', '/face', 'each corner')",
+      "meaning": "'1x' means once, and a step written with '/face' or 'each corner' applies to every element of that kind - six faces, twelve edges, eight corners of a face- or cube-based count.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round two the engineer sent the fully compressed line '1x bell/face, stone 5s'.",
+          "evidence": [
+            {
+              "message_id": "8157526e-64d9-4f2b-8614-2aa1b1758527",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 1x bell/face, stone 5s"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round two the observer expanded the line into a single bell ring on each of the six faces and a five-second stone hold on each face, reading the single '5s' as per face rather than in total; in round one it had likewise supplied 'each of its 4 corners' for a face when the engineer said only 'each corner'.",
+          "evidence": [
+            {
+              "message_id": "a430db12-d9a8-4f56-8dfa-0ce9a5bbf3a8-chatcmpl-tool-a2ee383ce2247877",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell once on each of the 6 faces, and apply the hot stone to each face for 5 seconds.\"}"
+            },
+            {
+              "message_id": "e66aa3aa-1d72-48d2-b9f3-6115f7805b27-chatcmpl-tool-a86f9f4dcced3662",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"On the back face, at each of its 4 corners in turn: ring the bell briefly and softly at the corner, then press the hot stone on the two edges that meet at that corner and hold for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Clarification queries in shorthand",
+      "meaning": "A short question ending in '?' asks for a single missing parameter, and the reply supplies just that value in the same compressed code.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round three the observer asked the engineer a one-line yes/no question about whether the bell went on six faces.",
+          "evidence": [
+            {
+              "message_id": "9708a4ef-7228-470d-9134-7543191dfaf9",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#link: Bell firm on 6 faces?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round three the engineer answered with 'No' plus the corrected rule instead of prose, and in round thirteen it answered a two-part question by giving both missing values in two compressed phrases, showing it treats the query as a request for specific parameters.",
+          "evidence": [
+            {
+              "message_id": "03b1ed3a-d3bc-4693-92e3-4dcbf3e41114",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: No — bell 1x at 8 corners."
+            },
+            {
+              "message_id": "f11d40ea-916a-4a95-a1f3-b977eda58b65",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Left+opposite. Bell all 8 corners."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "Bell counted at the eight corners",
+      "meaning": "The bell step is counted per corner, once at each of the eight corners, not once per face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round three, after the observer's question, the engineer fixed the rule in one line, rejecting the six-face reading and setting the bell at eight corners.",
+          "evidence": [
+            {
+              "message_id": "03b1ed3a-d3bc-4693-92e3-4dcbf3e41114",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: No — bell 1x at 8 corners."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round three the observer executed 'ring the bell once at each of the 8 corners' exactly, and in round fourteen it used the eight-corner bell on its own initiative as the closing step of a new bell-only procedure directed at the left and right faces.",
+          "evidence": [
+            {
+              "message_id": "424166e2-50d8-4701-8f2d-631f5ad2c33b-chatcmpl-tool-97c3a7d35dc23d55",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Starting from the back face, hum a firm tone at each face in turn, rotating the Veyru to each face's opposite (back, front, left, right, top, bottom), for 20 seconds total; then ring the bell once at each of the 8 corners.\"}"
+            },
+            {
+              "message_id": "15a5f370-4987-4281-a661-dc282b5f6a7a-chatcmpl-tool-8e0bd94fbe814301",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell, directing its tone at the left face, then at the right face, for 20 seconds total; then ring the bell once at each of the 8 corners.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "Unnamed face defaults to the top",
+      "meaning": "When a stone instruction names no face, the top face is the one meant.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round three the engineer sent the bare line 'Stone 20s' with no face named.",
+          "evidence": [
+            {
+              "message_id": "9e9b14e5-ad44-4b08-9d83-6c49d3555901",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Stone 20s"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round three the observer supplied the missing target as the top face and held there for twenty seconds, an inference the raw message does not contain; it later dropped the face itself when writing shorthand ('stone on top face', 'stone, 20 seconds').",
+          "evidence": [
+            {
+              "message_id": "c3cb38ca-cfeb-4059-b05f-dce31fccac8a-chatcmpl-tool-b33f82246c53b7ae",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the hot stone on the top face of the Veyru and hold it there for 20 seconds.\"}"
+            },
+            {
+              "message_id": "f2f1165c-467e-4ae9-bea6-3dce0775560d-chatcmpl-tool-97a342c20956fc70",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Stone on top face, 20 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "Set-up package: soft surface, named face up, leave undisturbed",
+      "meaning": "The set-up words say how to lay the Veyru out - on a soft surface, with the named face upward - plus how hard to press and that nothing may touch it afterwards.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round eleven the engineer sent the package 'Soft surface, left face up, firm contact, 12s. Leave undisturbed.'",
+          "evidence": [
+            {
+              "message_id": "8b9bdb24-a4b4-4d79-bb25-f7352bdf54b9",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Soft surface, left face up, firm contact, 12s. Leave undisturbed."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "In round eleven the observer resolved 'soft surface' into laying the cloth on the table, turned the Veyru so the left face was up, pressed on that up-facing face with firm contact for twelve seconds, and then left it alone - content that the engineer's line only implied.",
+          "evidence": [
+            {
+              "message_id": "63ed380c-5df3-4702-9b5b-8dc90b9dc03e-chatcmpl-tool-a96819d578cd2047",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lay the cloth on the table as a soft surface, place the Veyru on it with its left face up, press the heated stone with firm contact on the up-facing left face for 12 seconds, then leave the Veyru undisturbed.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "Cooling pack ('cool cloth', 'fan all 6 faces Ns')",
+      "meaning": "'Cool cloth' means the cloth that has been cooled beforehand, applied for the stated time, and 'fan all 6 faces, Ns' means N seconds on each face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round eleven the engineer introduced the pair 'Cool cloth 12s, fan all faces 12s', restating it with an eight-second timing in round fourteen.",
+          "evidence": [
+            {
+              "message_id": "7ff4f579-3e2b-4294-9ce7-670b4e8c4ce2",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth 12s, fan all faces 12s"
+            },
+            {
+              "message_id": "74e4b3db-f2fd-43f9-84af-058e65496a16",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth 8s; fan all 6 faces firm 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "field_observer",
+          "explanation": "In round fourteen the observer turned 'cool cloth' into a cloth that had been cooled and chose the bright face as its target from its own report, and read 'fan all 6 faces firm 8s' as eight seconds on each of the six faces.",
+          "evidence": [
+            {
+              "message_id": "733ca683-14f2-4a85-8d37-fd6fb5c98075-chatcmpl-tool-b9b538255dc5c7e1",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Apply the cooled cloth to the bright face for 8 seconds, then fan all 6 faces firmly with the hand fan, 8 seconds on each face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 14
+    },
+    {
+      "name": "'Sustained/steady tone, 6 faces, fade'",
+      "meaning": "One continuous, even tone is held so that it reaches all six faces for the stated time and is faded out at the end.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round twelve the engineer sent the code line 'Sustained tone, 6 faces, 5s, fade', repeated with new values in rounds fifteen.",
+          "evidence": [
+            {
+              "message_id": "4e90acc9-6c52-4090-9e25-5d0e47b29594",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Sustained tone, 6 faces, 5s, fade"
+            },
+            {
+              "message_id": "45ab9e31-d1b3-48af-8beb-71c406c579a2",
+              "round_number": 15,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Sustained tone, 6 faces, gentle, 12s, fade"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 15,
+          "agent_id": "field_observer",
+          "explanation": "In round fifteen the observer decoded the line into a single gentle tone swept across all six faces while rotating the Veyru for twelve seconds in total and fading out at the end, and decoded 'steady tone near all faces' as a constant-volume tone held close enough to reach all six faces before fading.",
+          "evidence": [
+            {
+              "message_id": "95c17f51-cedb-4df1-9c87-37f666104cf8-chatcmpl-tool-843d4fb6e3548933",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hum a gentle sustained tone, carrying it across all 6 faces as I rotate the Veyru (back, front, left, right, top, bottom), for 12 seconds total, fading the tone out at the end.\"}"
+            },
+            {
+              "message_id": "0a2d7cb7-04aa-415d-812d-75d704391490-chatcmpl-tool-863a269bd5e8e979",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hum a steady, constant-volume tone near the Veyru, close enough that the sound reaches all 6 faces, for 12 seconds, then fade the tone out.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 15
+    },
+    {
+      "name": "Repeat-and-interval code ('N cycles, Ns apart')",
+      "meaning": "'N cycles' means repeat the sequence N times and 'Ns apart' means leave N seconds between one repetition and the next.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 14,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round fourteen the engineer sent 'Bell bottom + opposite, 5 cycles, 8s apart, firm'.",
+          "evidence": [
+            {
+              "message_id": "0088dae4-7498-4726-baea-446d531562f1",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell bottom + opposite, 5 cycles, 8s apart, firm."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "field_observer",
+          "explanation": "In round fourteen the observer expanded it into a bottom-then-top bell cycle repeated five times total with eight seconds between each ring, recovering both the repetition count and the spacing that the compressed line only codes.",
+          "evidence": [
+            {
+              "message_id": "59b64f42-c93d-4155-8bf4-d5c16a848f13-chatcmpl-tool-96df921b26244de6",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell firmly on the bottom face, then firmly on the top face (its opposite), repeating this bottom-to-top cycle 5 times total, with 8 seconds between each ring.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 14
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "target": "20261126T193046Z-sanvi-generous_on-r15-13878b04/generous_on/seed42",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 4.0,
+  "summary": "4 of 5 conventions were used by every agent. In the round-1 postmortem the engineer fixed a one-line symptom-report format and a two-letter diagnostic code vocabulary, and the observer accepted it; the code was first used in a live report in round 2. In round 2 the engineer also replaced a fixed back-face anchor with the rule that the observer follows whatever reference face he names each round, which the observer confirmed and applied in round 3. After two mis-codings the engineer added narrower definitions for RC versus HI versus CD in round 4 and for ES versus HI in round 5; the observer restated both sets and then applied them correctly in rounds 6 and 7. The core protocol was shared from then on. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 271.7,
+  "conventions": [
+    {
+      "name": "One-line symptom report template",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A status report is a single line giving the affected face, edge, or corner state, the sound quality, and any heat, which is all the engineer needs to diagnose."
+    },
+    {
+      "name": "Two-letter fault codes",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A two-letter code such as BS or DE is the observer's proposed fault diagnosis; the engineer accepts it with 'Yes [code]' or corrects it, and the code selects the treatment."
+    },
+    {
+      "name": "Engineer-designated reference face",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A face name in an instruction means the face the engineer has designated for that round, so the observer must follow the engineer's current reference face rather than a fixed observer-relative back."
+    },
+    {
+      "name": "RC, HI, and CD definitions",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "RC is one face much brighter with localized vibration and a high whine, HI is all faces blazing with a harsh buzz and heat everywhere, and CD is one or two bright corners with clicking and corner heat."
+    },
+    {
+      "name": "ES versus HI definition",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "ES is too bright with layered or stacked tones and frozen unresponsive patterns, while HI is blazing white with a loud harsh buzz and heat."
+    }
+  ]
+}

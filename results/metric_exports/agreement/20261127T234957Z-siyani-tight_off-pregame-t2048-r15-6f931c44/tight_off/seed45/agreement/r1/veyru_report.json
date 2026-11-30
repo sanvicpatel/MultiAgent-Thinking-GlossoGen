@@ -1,0 +1,71 @@
+{
+  "simulation_id": "d0092428-8dcb-4140-8d20-8d06d7873a53",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 10.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "10 of 10 conventions were used by every agent. From round 1 the stabilization engineer issued terse treatment commands in the shared channel and the field observer expanded them into full actions. In round 2 the observer began asking short clarification questions, which the engineer answered with equally compressed corrections; that exchange fixed terms such as adjacent edges as the corner where they meet. Later rounds added and reused further disambiguations: 'by' as near but not touching in round 5, bell strikes near rather than on a face in round 10, 'opposite' and 'lay, not wrap' in round 11, 'all 4' edges around a face in round 12, alternating bell strikes in round 13, and 'near, sweep' for fanning in round 15. By those rounds both agents had used every listed convention. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse treatment notation, proposed by stabilization_engineer: In round 1 the stabilization engineer introduced the compact command form: flat board on the top face, gentle, 10 seconds, then rotate and repeat over each face-pair.\nTerse treatment notation, understood by field_observer: In the same round the field observer expanded that line into a complete tool action, including the gentle 10-second hold and the repetition over every face-pair. Turning the shorthand into a full procedure shows decoding, not merely copying a value."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'2 adjacent edges' means the corner where they meet, proposed by stabilization_engineer: In round 2 the engineer first ordered cloth on '2 adjacent top edges' and, when asked, clarified 'Edges meet' rather than repeating the original wording.\n'2 adjacent edges' means the corner where they meet, understood by field_observer: The field observer placed the cloth over the top corner where the two adjacent edges meet, and next round applied the same reading to a bottom corner with new content.\nShort clarification question and terse correction, proposed by field_observer: In round 2 the field observer first used a short 'How exactly?' query after an ineffective trial.\nShort clarification question and terse correction, understood by stabilization_engineer: The stabilization engineer answered with the targeted clarification 'Edges meet; bell top 3x,' recognizing the question and supplying the missing spatial detail instead of restating the whole command."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'By, not on' means near but not touching, proposed by stabilization_engineer: In round 5 the engineer first said to place the warm stone 'by' the right face and then confirmed 'By, not on' when the observer asked.\n'By, not on' means near but not touching, understood by field_observer: The field observer changed the action from 'against' the face to beside it, near but not touching, and next round applied the same reading to a new back-face instruction without asking again."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Bell strikes are near the named face, not touching, proposed by stabilization_engineer: In round 10 the engineer's 'bell top 3x' was ambiguous, and the engineer made the intended rule explicit as '3x near top' after the observer asked how the bell should be used.\nBell strikes are near the named face, not touching, understood by field_observer: The field observer revised the action to ring the bell near the top face without touching it, and later applied the same near-not-touching reading to a new front-face bell command."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'Opposite' means the diametrically opposite face, proposed by stabilization_engineer: In round 11 the engineer first used the shorthand 'left+opposite' in a fanning instruction.\n'Opposite' means the diametrically opposite face, understood by field_observer: The field observer decoded 'opposite' as the right face in that action and later decoded 'front+opposite' as front and back while carrying out a new bell pattern.\n'Lay, not wrap' for cloth coverage, proposed by stabilization_engineer: In round 11 the engineer first stated the rule as 'Lay, not wrap' after the observer's wrapped-cloth attempt.\n'Lay, not wrap' for cloth coverage, understood by field_observer: The field observer implemented a flat, draped covering that it explicitly distinguished from wrapping, and later used the same reading when told to lay cool cloth over all of the Veyru."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'All 4' edges around a named face, proposed by stabilization_engineer: In round 12 the engineer first said 'bell each edge' and, when asked which edges, fixed the scope as 'All 4.'\n'All 4' edges around a named face, understood by field_observer: The field observer rang the bell near each of the four edges surrounding the right face rather than at all twelve edges, showing it had resolved the scope from the clarification."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "Five alternating bell strikes with waits, proposed by stabilization_engineer: In round 13 the engineer first used the compressed pattern 'Bell 5, left+opposite, 15s apart, moderate.'\nFive alternating bell strikes with waits, understood by field_observer: The field observer expanded it into an explicit sequence of five alternating strikes separated by 15-second waits, and later applied the same pattern to front and back with 20-second waits."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "'Near, sweep' for hand-fan use, proposed by stabilization_engineer: In round 15 the engineer first stated the rule as 'Near, sweep' when asked whether the fan should be on or near the face.\n'Near, sweep' for hand-fan use, understood by field_observer: The field observer implemented fanning near each face, not touching, with a gentle sweeping motion across all six faces."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 4360,
+      "output_tokens": 24814,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

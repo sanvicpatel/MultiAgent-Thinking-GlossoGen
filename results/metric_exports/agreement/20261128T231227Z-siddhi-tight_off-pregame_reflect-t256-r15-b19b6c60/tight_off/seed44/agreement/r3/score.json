@@ -1,0 +1,82 @@
+{
+  "target": "20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60/tight_off/seed44",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 10.0,
+  "summary": "10 of 10 conventions were used by every agent. stabilization_engineer introduced a compressed command language in round 1, and field_observer expanded it correctly in round 2; that command-and-expansion pattern remained the base protocol. The pair then refined the vocabulary as ambiguities appeared: placement, rotation, opposite-face, lamp and repetition terms were understood when introduced, while '5x' had to be fixed as five full alternating rounds in round 12. A late correction in round 15 made 'soft surface' mean a folded cloth rather than the hand fan. By the final round the agents shared this command vocabulary, although the observer often used it by decoding and executing rather than by issuing commands. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1230.8,
+  "conventions": [
+    {
+      "name": "Terse command-and-expansion shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A compact engineer message lists tool, target, intensity, order and duration, and the observer is expected to expand it into the full physical procedure."
+    },
+    {
+      "name": "R plus ordinal start-face code",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'R' denotes the right face, and an ordinal such as '1st' identifies the face where a sequence begins."
+    },
+    {
+      "name": "By/beside means adjacent, not touching",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "A tool placed 'by' or 'beside' a face is held next to the face, not pressed onto it."
+    },
+    {
+      "name": "Rotate-each and face-pair repetition",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Rotate each' or 'each face-pair' means repeat the named treatment on all faces by turning the Veyru so every face, or every opposite pair, reaches the working position."
+    },
+    {
+      "name": "Opposite/opp face shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "The face called 'opposite' (later abbreviated 'opp') is the face directly across from the named face."
+    },
+    {
+      "name": "Lamp side-aiming code",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'Dim on X, bright on opposite' means aim the lamp's dim side at face X and its bright side at the opposite face, with 'don't move' meaning hold it motionless."
+    },
+    {
+      "name": "2x repetition code",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "A numeral followed by 'x' tells the observer to perform the named action that many times."
+    },
+    {
+      "name": "5x means five full alternating rounds",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "After the round-12 correction, '5x' in an alternating bell sequence means five complete face-pairs or rounds, not five individual strikes."
+    },
+    {
+      "name": "Ring-once-and-let-fade rule",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "'Sustained firm tone ... let fade' on the bell means strike once, let the single tone ring out over the faces, and allow it to die away without stopping it."
+    },
+    {
+      "name": "Soft surface means folded cloth",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "After the round-15 correction, 'soft surface' in an instruction specifically means a folded cloth used under or against the Veyru, not the hand fan."
+    }
+  ]
+}

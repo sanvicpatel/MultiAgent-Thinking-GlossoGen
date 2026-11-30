@@ -1,0 +1,317 @@
+{
+  "summary": "The two agents settled into a fixed division of labour in the first round and never changed it: the field observer posts a compressed list of state words, and the engineer answers with a one-line recipe naming a tool, a face, a pressure word and a length in seconds. The engineer's recipes grew steadily more compressed across the run — a bare \"each face\" tail, dim/bright lamp pairs, then \"2x\" and \"LR\" — and the observer decoded each of these into full multi-face actions, from the round 2 chime sequence and round 3 lamp pair through the round 7 and round 9 abbreviations. Repetition and clarification tokens (\"Again?\", \"Clarify?\", \"How?\") appeared in round 3 and were in use from both sides by round 8, when the engineer itself issued \"Again.\" to trigger a verbatim re-run. Because one agent only ever instructs and the other only ever reports and executes, several of the conventions are effectively owned by one side even though both agents acted on them.",
+  "conventions": [
+    {
+      "name": "State-word symptom report",
+      "meaning": "A short list of observable condition words (\"frozen, dim, silent, cold\" or \"one face bright, whine\") is a report of the box's current state, offered as a standing request for the next procedure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field observer opened the channel with a clipped list of what it could see — bright corners, ticking, heat concentrated at the bright corners — and closed with \"Instructions?\", fixing the report format the rest of the run follows.",
+          "evidence": [
+            {
+              "message_id": "0778f26b-c293-4f7a-9a80-b9b029e7b71b",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: V1: 1-2 corners glow bright, ticking near them, heat concentrated at bright corners. Instructions?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer answered that round 1 report with a two-part procedure instead of echoing the symptoms, and in round 7 it invoked the format from its own side with the bare word \"Symptoms?\", which the observer answered with a fresh state list (hot, dim, rumble, gritty, red). The format was being driven from both ends, not merely repeated.",
+          "evidence": [
+            {
+              "message_id": "43d6b261-de7b-4b89-ad4b-b58d76e0ff9e",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Chime gently once at each face center (start right). Warm stone beside 8s."
+            },
+            {
+              "message_id": "29f4bf11-c808-4b67-99a7-c1a369c9231c",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Symptoms?"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Clipped recipe telegram (tool, face, pressure, seconds)",
+      "meaning": "A one-line message naming a tool, a face or starting face, a pressure word (gentle, firm, moderate) and a number of seconds tells the field observer exactly which action to perform and how long to hold it.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer issued its first instruction in this compressed form: a chime at each face centre starting from the right, plus a warm stone for 8 seconds, with nothing said about how to carry the sequence out.",
+          "evidence": [
+            {
+              "message_id": "43d6b261-de7b-4b89-ad4b-b58d76e0ff9e",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Chime gently once at each face center (start right). Warm stone beside 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the observer expanded the chime clause into an explicit six-chime sequence beginning at the right face, adding the count \"six total\" and one-per-face repetition the telegram only implied; in round 4 it performed the same expansion with the start face moved to the bottom, gentle pressure and a 15-second stone hold. The clipped parameters were being read rather than parroted.",
+          "evidence": [
+            {
+              "message_id": "2ca34ee5-a0ac-4a3a-a809-d1812e8362df-chatcmpl-tool-99fd61f26e84344a",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Chime the bell gently once at the center of the right face, then gently chime once at the center of each of the other five faces, six total, one per face.\"}"
+            },
+            {
+              "message_id": "cd13a174-c1b8-42f8-8394-a69c91195e1c-chatcmpl-tool-92dc4b0d0e692b00",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Gently chime the bell once at the center of the bottom face, then gently chime once at the center of each of the other five faces, six faces total. Then place the heated stone beside the Veyru and hold it firmly in place for 15 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Six-face sweep from a named start face",
+      "meaning": "A tail such as \"each face\", \"each of the other five faces\", \"repeat each face\" or \"each face-pair\" means the same procedure must be run over all six faces, beginning with the face just named.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer began attaching the bare tail \"each face\" to a procedure anchored on one named face (the bottom, firm, five seconds), leaving the full six-face order to be inferred.",
+          "evidence": [
+            {
+              "message_id": "59bf4838-7dcb-499f-82ce-a6b5658cedd1",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Stone by bottom, firm 5s; each face."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the observer turned that tail into the bottom face first and then each of the other five at five seconds apiece, and in round 7 it read \"each face-pair\" as three opposite pairs — back/front, left/right, top/bottom — each held twelve seconds. Both expansions supply ordering and pair structure that the instruction never states.",
+          "evidence": [
+            {
+              "message_id": "62812eca-f1b0-44ad-9730-d04c4f54d560-chatcmpl-tool-84be714fce77f294",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the heated stone on the bottom face and press it firmly for 5 seconds. Then move to each of the other five faces in turn, pressing the stone firmly for 5 seconds on each face.\"}"
+            },
+            {
+              "message_id": "a971e47f-b8ec-40ff-a569-4ea78b74c2c6-chatcmpl-tool-9a4a40bb661a516f",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lay the flat board gently on the back face and hold it there for 12 seconds. Then gently on the front face for 12 seconds, the left face for 12 seconds, the right face for 12 seconds, the top face for 12 seconds, and the bottom face for 12 seconds — each face-pair.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Dim/bright lamp pair on two named faces",
+      "meaning": "\"Dim X, bright Y, N seconds, manner\" means put the lamp on its dim setting against face X and its bright setting against face Y and hold that two-ended arrangement for N seconds with the stated firmness.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 the engineer introduced the compressed two-ended lamp formula, naming a dim face, a bright face, a duration and a firmness in a single clause.",
+          "evidence": [
+            {
+              "message_id": "73586757-2ecd-49b0-8329-ab1d0be84ecc",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim lamp back, bright lamp front, 12s firm."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round 3 the observer rendered it as a complete arrangement held twelve seconds; it repeated the decode with new faces and durations in round 5 (dim left, bright right, twenty seconds, gentle), and in round 15 it built its own dim-bottom/bright-top pair with no instruction asking for one, which re-sending the engineer's message could not explain.",
+          "evidence": [
+            {
+              "message_id": "0fbc3e09-2038-4055-96e8-489e69361861-chatcmpl-tool-bded5c7b72d8e268",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the lamp dim and place it at the back of the Veyru. Then set the lamp bright and place it at the front of the Veyru. Hold the arrangement firm for 12 seconds total.\"}"
+            },
+            {
+              "message_id": "074c12b2-9fd6-4be9-93f6-1e2ab12595f3-chatcmpl-tool-93d76c59a332a528",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the lamp dim and shine it gently on the left face, and set the lamp bright and shine it gently on the right face, holding both gently for 20 seconds.\"}"
+            },
+            {
+              "message_id": "e3bd0675-20aa-47fa-8524-2550ae350d22-chatcmpl-tool-bdd5b98210403d69",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the lamp dim and shine it gently on the bottom face, and set the lamp bright and shine it gently on the top face, holding both gently for 10 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "\"Again\" as a command to repeat the last action",
+      "meaning": "\"Again\" or \"Again?\" means run the immediately preceding procedure once more, unchanged.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round 3 the observer ended a failure report with the bare \"Again?\", asking for the same lamp procedure to be run a second time.",
+          "evidence": [
+            {
+              "message_id": "b67dccf5-1984-471f-970d-214880e678ca",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#link: No effect. Again?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer first confirmed the request, and in round 8 it issued \"Again.\" itself in reply to a \"How?\", after which the observer re-ran the previous rotation, tone and eight-corner chiming action verbatim. The engineer now uses the token to command a repeat rather than merely answering a yes/no question.",
+          "evidence": [
+            {
+              "message_id": "0287b206-74e3-467a-87c9-1b3fdc2937ae",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes, again."
+            },
+            {
+              "message_id": "139227dc-8ffe-4c9b-9b0f-9b85ab6ef9ab",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Again."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "\"How?\" as a request for a more concrete recipe",
+      "meaning": "A bare \"How?\" (or \"Clarify?\") after a recipe means the instruction was too vague to carry out and should be restated in more concrete terms.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round 3 the observer ended a run of failures with \"Clarify?\" and in round 5 cut the request down to the single word \"How?\", which it then reused in most later rounds.",
+          "evidence": [
+            {
+              "message_id": "a53ccebe-7c14-4602-b6db-2fd97678300b",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#link: Failed 3x. Clarify?"
+            },
+            {
+              "message_id": "1dbc4a4d-2645-4485-ad72-e922771e798f",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: How?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer treated the query as a demand for a re-encoding rather than a repetition: in round 5 it answered with a two-word pad instruction, and in round 6 it replaced its earlier vague \"soft surface, bottom up\" with \"put it on a pad, bottom up, rest 8 seconds\", which the observer's next action matched element for element.",
+          "evidence": [
+            {
+              "message_id": "354b22db-0614-4822-9e45-1ee4c0b2b71d",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Pad, left up."
+            },
+            {
+              "message_id": "3acb7b0a-8ecb-4864-a58c-bb3477001cc0",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Put it on a pad, bottom up, moderate, rest 8s."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Recipe shorthand for repeat counts and face pairs",
+      "meaning": "Tokens such as \"2x\" mean perform the step twice, and \"LR\" (also \"right+left\", \"top+bot\") means both named faces, with the count or the face identities left implicit.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 7 the engineer wrote \"bell edges 2x\" and in round 9 \"fan LR 20 s\", compressing a repeat count and a two-face target into symbols.",
+          "evidence": [
+            {
+              "message_id": "d5012944-cf0b-40c5-8848-f44e0d14905d",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth back 12s gentle; bell edges 2x."
+            },
+            {
+              "message_id": "f5976126-86dc-40ec-bff6-8b6786e7c3e7",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth 20s; fan LR 20s"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "The observer expanded \"2x\" into a twice-at-every-edge sweep over all twelve edges and \"LR\" into \"the left face and the right face\", supplying exactly the information the abbreviations omit.",
+          "evidence": [
+            {
+              "message_id": "e3079c9d-e9ba-4459-982d-0a70ce4cdb83-chatcmpl-tool-9cfb96fd1b573c29",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the cloth gently on the back face for 12 seconds, then chime the bell twice at every edge, each of the twelve edges twice.\"}"
+            },
+            {
+              "message_id": "5cd8d36d-6917-40ba-bf18-b5b0ffae672b-chatcmpl-tool-b92f371e4a651824",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the cloth gently on the bright face for 20 seconds. Then fan the left face and the right face with the hand fan for 20 seconds total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

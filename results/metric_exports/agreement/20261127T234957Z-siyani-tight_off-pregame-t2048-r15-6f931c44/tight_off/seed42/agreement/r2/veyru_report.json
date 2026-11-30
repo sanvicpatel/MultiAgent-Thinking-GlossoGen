@@ -1,0 +1,71 @@
+{
+  "simulation_id": "afb8034b-c35d-49f1-8e26-b7fe715f6f64",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 9.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "9 of 10 conventions were used by every agent. Both agents worked the #link channel from the first round: field_observer reported a three-adjective status of the Veyru and stabilization_engineer answered with a compressed treatment order that the observer expanded and executed in his stabilize_veyru call. The shared vocabulary was then built by explicit question-and-gloss exchanges — 'rotate 20s' as one slow full turn in round 3, the room-temperature cloth in round 4, flip/all six faces in round 5, 'firm' as brisk fanning in round 7, hum as the observer's own voice in round 9, and 'over all' as the whole box in round 11. Meanings also migrated: 'tone' meant the bell through the early rounds and the agent's own voice from round 9, which the observer applied on his own by round 13. Only the status triplet stayed one-sided — the engineer never sent one back — so the agents never fully shared that particular code. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Three-adjective status triplet on #link, proposed by field_observer: In round 1 field_observer opened the channel with three bare adjectives and no verb or request, and he kept the same three-slot order (light, sound, temperature) in every reporting round afterwards, e.g. bright/tick/hot or frozen/silent/cold.\nCompressed treatment orders from the engineer, proposed by stabilization_engineer: In round 1 the engineer moved from a full prose instruction to a shorthand order, 'tone 6f 8s', and from round 3 on consistently used the same compressed grammar (leading face, action, '1x/corner', explicit durations).\nCompressed treatment orders from the engineer, understood by field_observer: field_observer expanded the shorthand himself: in round 1 he read '6f' as face 6 and '8s' as eight seconds and wrote the action as a full sentence, and in round 3 he unpacked the whole order into a starting face, a 20-second rotation, a firm tone on the opposite faces and exactly one bell strike per corner — details the shorthand only implied.\n'tone' = ringing the bell (early meaning), proposed by stabilization_engineer: In round 1 the engineer ordered a 'tone' as the treatment and expected it to be produced with the bell."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'tone' = ringing the bell (early meaning), understood by field_observer: In round 2 field_observer wrote the equivalence in his own words — 'ring the bell (tone)' — and applied it both to the opposite face and to each corner, extending the order rather than repeating its wording."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Gloss-on-request questions on #link, proposed by field_observer: In round 3 field_observer stopped before acting and asked 'rotate 20s — how?', establishing the question form on the link.\nGloss-on-request questions on #link, understood by stabilization_engineer: stabilization_engineer answered each type of request correctly: a plain-language gloss of the rotation in round 3, a bare 'yes.' to the offered reading about board on all six faces in round 5, and a compressed restatement of the full step in round 8 — three different response forms, none of them a copy of the question.\n'rotate 20s' = step back and one slow full turn, proposed by stabilization_engineer: In round 3, asked how to rotate for 20 seconds, the engineer glossed his own order as 'back up, one slow turn in 20s'.\n'rotate 20s' = step back and one slow full turn, understood by field_observer: field_observer turned the gloss into concrete action in round 3, adding the step-back and the 360 degrees himself, and in round 13 he again rendered the engineer's narrow 'slow turn 20s' as one slow full turn in a round where no gloss was given."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'cool cloth' = any room-temperature cloth over the whole face, proposed by stabilization_engineer: In round 4 the engineer first ordered a 'cool cloth' and then, when asked what that was, defined it as 'any cloth, room temp, over all'.\n'cool cloth' = any room-temperature cloth over the whole face, understood by field_observer: field_observer rewrote the order as a room-temperature cloth covering the entire bottom face in round 4, and in round 7, with no further gloss, again used a room-temperature cloth over the entire left face — the definition carried into a new setting and a new duration."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'flip' / 'rotate all 6' = turn the Veyru over and treat every face, proposed by stabilization_engineer: In round 5 the engineer answered the question 'flip = ?' with 'Turn over; board on each face'.\n'flip' / 'rotate all 6' = turn the Veyru over and treat every face, understood by field_observer: field_observer converted the gloss into a procedure in round 5 — turn the Veyru over between faces and keep going until all six faces are treated — and in round 12, after confirming that 'rotate all 6' meant board on each face, he listed all six faces by name."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'firm' = brisk fanning, proposed by stabilization_engineer: In round 7, asked 'fan firm = ?', the engineer answered 'Firm = brisk fanning.'\n'firm' = brisk fanning, understood by field_observer: field_observer had been pressing the fan firmly against the face earlier in that same round, and after the gloss he switched to briskly fanning the left and opposite faces; in round 11, given 'fan all 6 faces firm', he again wrote 'briskly fan', so the gloss had replaced his original reading."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'hum' / 'tone' = the observer's own voice, proposed by stabilization_engineer: In round 9, asked what a sustained hum was, the engineer answered 'your voice, one steady note, 10s', deliberately moving the sound source from the bell to the observer.\n'hum' / 'tone' = the observer's own voice, understood by field_observer: In round 9 field_observer hummed one steady note with his voice, sweeping it past all six faces and letting it fade — a treatment only a voice can perform; and in round 13, given the bare order 'gentle tone', he rendered it as singing a steady tone with his voice before asking for any clarification."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'cloth over all' = drape the cloth over the whole box, proposed by stabilization_engineer: In round 11, asked 'cloth over all = ?', the engineer answered 'Drape it over the whole box', settling the phrase that had been ambiguous since round 8.\n'cloth over all' = drape the cloth over the whole box, understood by field_observer: field_observer immediately wrote 'drape the cloth over the whole box' in round 11 and used the same rendering again in round 14, three rounds later and with no prompting."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 21620,
+      "cache_read_input_tokens": 7475,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

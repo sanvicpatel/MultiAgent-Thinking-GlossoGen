@@ -1,0 +1,335 @@
+{
+  "summary": "From round 1 the stabilization engineer answered the field observer's brief symptom reports and 'Instruction?' with compressed one-line directives, and the field observer turned them into full procedures, so a terse shared code was in place immediately. They then refined it piece by piece: 'repeat' versus 'all at once' in round 3, the lamp-pair reading across rounds 6 to 11, a bare duration read as 'total' in round 9, a corner as its two edges in round 13, and a double bell tap near (not on) each edge in round 14. The bare '??' mark, used by the observer from round 8, drew shortened restatements from the engineer but was never sent by the engineer. Every procedural convention, apart from '??', was in use by both agents from the round it was settled.",
+  "conventions": [
+    {
+      "name": "Terse #link directive code (tool, face, time, start face)",
+      "meaning": "A one-line directive lists the tool, the face or region in compass terms, the hold time and a starting face, and stands for the full ordered procedure the observer then performs.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization engineer answered the observer's 'Instruction?' with a one-line directive naming the tool, the whole object, a hold time and a starting face ('from left') - the first appearance of the compressed code.",
+          "evidence": [
+            {
+              "message_id": "16e8443e-0901-4c7b-ab65-ad1043e67d87",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Ring bell steady firm, all 6 faces at once, 12s, from left. Let fade."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The field observer decoded the shorthand into full actions: in round 1 it turned 'from left' and 'let fade' into a start-at-left-face procedure with a fading tone, and in round 2 it read 'front-face corners, 5s each' as all four corners of the bright front face plus tracing that face's four edges, adding counts and the bright-face identification that copying alone would not supply.",
+          "evidence": [
+            {
+              "message_id": "2bddc415-6ab0-47c9-985b-979ed1fb0af0-chatcmpl-tool-b7eacad58760f20d",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the workshop bell steady and firm, all 6 faces of the Veyru at once, starting from the left face, hold 12 seconds, then let the sound fade.\"}"
+            },
+            {
+              "message_id": "bf773a08-1509-4e0d-b774-40348a037981-chatcmpl-tool-bb2a2abef0ce7eb0",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Apply the heated stone to each of the 4 corners of the bright front face, holding 5 seconds at each corner at moderate heat, then trace that face's 4 edges with my finger.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'Repeat each face' versus 'all at once'",
+      "meaning": "'Repeat (at each face)' means run the step on every face in turn, while 'all 6 faces at once' means a single simultaneous application over the whole object.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 the engineer first used 'Repeat at each face', marking a step that must run over every face one after another, explicitly distinct from the earlier 'all 6 faces at once'.",
+          "evidence": [
+            {
+              "message_id": "ad3d12e1-9adf-4140-8b5d-b2f60a03324c",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone by front face 5s, moderate. Repeat at each face."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "The observer reworked 'Repeat at each face' into 'repeat on each of the remaining 5 faces, 5 seconds each' in round 3 and did the same for the board in round 7, showing it read the directive as per-face sequencing rather than one simultaneous pass.",
+          "evidence": [
+            {
+              "message_id": "f90ed1ae-9901-4282-929b-16a71a38e8e7-chatcmpl-tool-9e9f8dc200c6a2c3",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the heated stone near the front face for 5 seconds at moderate heat, then repeat on each of the remaining 5 faces, 5 seconds each at moderate heat.\"}"
+            },
+            {
+              "message_id": "0c907d4e-e9fc-4d93-91da-3b8f444dccc4-chatcmpl-tool-8cd86883632a7cc3",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the flat board firmly onto the back face of the Veyru and hold for 15 seconds, then repeat on each of the other 5 faces, holding firmly 15 seconds on each.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "Opposite-side dim/bright lamp pair",
+      "meaning": "'Dim lamp on one side, bright on the opposite' means two separate lamps - one dim, one bright - held at opposite faces, and 'both' means at the same time.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The lamp directive first appears with the engineer in round 6 ('dim lamp back, bright lamp opposite'), is tightened in round 10 to 'Dim L, bright R', and in round 11 the engineer adds 'both' and confirms the observer's 'Two lamps?' with 'Yes', settling that two separate lamps at opposite sides are meant.",
+          "evidence": [
+            {
+              "message_id": "9c3f6655-4e16-4926-ab5f-e828d25358f8",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: No: dim lamp back, bright lamp opposite, 15s, firm. Hold still."
+            },
+            {
+              "message_id": "f90d97e6-687c-4e8d-b9b1-de47f1f7efd7",
+              "round_number": 10,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim L, bright R."
+            },
+            {
+              "message_id": "1995cb8b-4804-4bc2-ab5c-1fb04c337aab",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim lamp on left, bright on right, 5s both, gentle, still."
+            },
+            {
+              "message_id": "c5a26872-0b63-4b6a-9f0c-98c37238fca3",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "The observer gathered two lamps and held the dim and bright ones at opposite faces at the same time in rounds 11 and 12, replacing its earlier one-lamp, one-after-the-other reading.",
+          "evidence": [
+            {
+              "message_id": "3432f4ee-95c3-4042-a94a-58e1899b70b5-chatcmpl-tool-90645b7c32460d5a",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Take both lamps: hold one lamp at dim gently and still at the left of the Veyru, and the second lamp at bright gently and still at the right of the Veyru, both at once, for 5 seconds.\"}"
+            },
+            {
+              "message_id": "03d74628-835f-4789-92f1-dd67b325c0b5-chatcmpl-tool-a54cdabdb9bba815",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"At the same time: hold the dim lamp firmly and still at the top of the Veyru while holding the bright lamp firmly and still at the bottom of the Veyru, for 10 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "'??' as a request to restate",
+      "meaning": "A bare '??' from the observer means the last directive could not be acted on and should be restated in a shorter, clearer form.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "The observer first sent the bare '??' in round 8 and again in round 9 when a directive left it unable to proceed.",
+          "evidence": [
+            {
+              "message_id": "d2357762-af47-446f-9ba3-1985301e5666",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#link: ??"
+            },
+            {
+              "message_id": "dce68f14-8167-4425-81c3-d6e37e56632d",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#link: ??"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer answered the mark by cutting the pending instruction to a short form - 'Cloth 5s, fan 5s' in round 9 and 'Board on top, 10s, firm' in round 12 - showing it read '??' as a plea to simplify rather than as mere noise.",
+          "evidence": [
+            {
+              "message_id": "8e516dac-e860-48f2-955c-03469377379a",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth 5s, fan 5s."
+            },
+            {
+              "message_id": "370cb2e9-2203-4e66-8517-184ceaa622be",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Board on top, 10s, firm."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Scope of a stated time: 'total' versus 'each'",
+      "meaning": "A bare time given for a six-face pass means the whole pass ('total'), not each face; 'each' would be said if a per-face time were meant.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9 the engineer gave 'fan 6 faces firm 5s' and, when the observer asked '5s each?', answered 'No, 5s total', fixing the scope of the number.",
+          "evidence": [
+            {
+              "message_id": "2159c7cd-9b5b-4a68-80fb-a87670853a47",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth 5s, fan 6 faces firm 5s, front."
+            },
+            {
+              "message_id": "b5de8f90-de6f-44a1-a4b4-7a8d5f2c5de3",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: No, 5s total."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "The observer then ran the fan 'in 5 seconds total' in round 9 and applied the same total reading again, acting on the settled scope instead of echoing the engineer's bare '5s'.",
+          "evidence": [
+            {
+              "message_id": "69cd14cb-23c1-4277-a4a1-2210dc415ec2-chatcmpl-tool-8dcc555df69c15e1",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Wipe across the Veyru's faces with the cloth for 5 seconds as a cooling motion, then fan all 6 faces firmly with the hand fan in 5 seconds total, starting from the front face.\"}"
+            },
+            {
+              "message_id": "c9408208-9b0e-440a-b8d5-3bb9909a91cf-chatcmpl-tool-81e0ec10c7509c7d",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cloth all over the entire Veyru and hold it there for 5 seconds, then fan all 6 faces firmly with the hand fan in 5 seconds total, starting from the front face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "A corner is the two edges that form it",
+      "meaning": "'Bell each top corner; warm its 2 edges' treats each of the four corners as the pair of edges meeting there, so work runs two edges per corner.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 13,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 13 the engineer gave 'Bell each top corner, gentle; warm its 2 edges, stone, 5s' and, when asked which edges, answered 'The 2 forming each corner', defining a corner as the pair of edges meeting there.",
+          "evidence": [
+            {
+              "message_id": "ad7a4717-e0e3-452b-a948-3ad626614b0a",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell each top corner, gentle; warm its 2 edges, stone, 5s. Go."
+            },
+            {
+              "message_id": "c9ccecfe-0593-453c-88b2-24e5c1ed9b50",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: The 2 forming each corner."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "field_observer",
+          "explanation": "The observer enumerated all four corners and made the run cover every edge of the top face, organizing the work as two edges per corner - structure the terse directive left implicit.",
+          "evidence": [
+            {
+              "message_id": "f96aa73b-f9be-42c0-9bf4-00ca3f42603e-chatcmpl-tool-a8fedf0633c13fd4",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"For each of the 4 corners of the bright top face: ring the bell gently at that corner, then warm the 2 edges that form that corner with the heated stone, 5 seconds on each edge, working around all 4 corners.\"}"
+            },
+            {
+              "message_id": "a294043b-e4a3-4e27-a095-7acfc6e03f38-chatcmpl-tool-b2007fe439e802a3",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"First ring the bell gently at each of the 4 corners of the top face. Then warm the 2 edges that form each of those corners with the heated stone, 5 seconds per edge, covering all 4 edges of the top face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 13
+    },
+    {
+      "name": "'2x each edge' = two rings near, off the surface",
+      "meaning": "'Bell 2x each edge' means ring the bell twice beside each edge without touching it.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 14,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 14 the engineer wrote 'bell 2x each left edge' and, when asked 'Bell how?', clarified '2x near each edge'.",
+          "evidence": [
+            {
+              "message_id": "04d9dcdb-ebf8-4bf2-a37d-60cb33aaaf79",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Folded cloth over left face, 12s, firm; bell 2x each left edge. Go."
+            },
+            {
+              "message_id": "1de2c423-63db-46c4-b2f6-14b3684ba2e6",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 2x near each edge."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "field_observer",
+          "explanation": "After an earlier reading that touched the bell to the edges, the observer rang it twice near each edge 'keeping the bell off the surface' in round 14, applying the clarified off-surface meaning.",
+          "evidence": [
+            {
+              "message_id": "cbc1f23a-3145-433f-81eb-786ab56b606a-chatcmpl-tool-a1432d78c6dccfd7",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Fold the cloth and hold it firmly over the left face for 12 seconds, then ring the bell 2 times near each of the 4 edges of the left face, keeping the bell off the surface.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 14
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed42",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 11.0,
+  "summary": "11 of 12 conventions were used by every agent. The engineer never touched the Veyru itself: from round one it sent compressed instructions down the link and the observer expanded them into actions. The core code was in place by rounds one and two - trailing times in seconds, strength qualifiers, per-face and per-corner counts, opposite-face pairing - and round three settled the bell step at the eight corners after the observer queried a six-face reading, which also established the question-and-answer habit used again in rounds thirteen and fifteen. Rounds eleven and fourteen added set-up and cooling packages ('soft surface and leave undisturbed', 'cool cloth', 'cycles apart'), and round fifteen confirmed the sustained-tone-with-fade line the engineer first floated in round twelve. The observer's own three-slot condition reports were used consistently, but the engineer never showed in the transcript that it had decoded them. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 264.6,
+  "conventions": [
+    {
+      "name": "Three-slot condition report",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "A status line gives three things in a fixed order: what the faces look like, what sound the Veyru is making, and how it feels to the touch (for example bright, buzz, hot)."
+    },
+    {
+      "name": "Strength qualifiers ('brief soft', 'gentle', 'firm')",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "Qualifier words on a step state how strongly or how lightly it is done - a brief, soft bell versus firm contact, a firm versus a gentle tone."
+    },
+    {
+      "name": "Durations written as 'Ns'",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A number followed by 's' at the end of a step is the hold time in seconds for that step."
+    },
+    {
+      "name": "Opposite-face pairing",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Face-pair', 'opposite faces' and the suffix '+ opposite' all name the face directly across the Veyru, so a treatment given for one face is repeated on the face opposite it."
+    },
+    {
+      "name": "Per-element counts and rates ('1x', '/face', 'each corner')",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'1x' means once, and a step written with '/face' or 'each corner' applies to every element of that kind - six faces, twelve edges, eight corners of a face- or cube-based count."
+    },
+    {
+      "name": "Clarification queries in shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "A short question ending in '?' asks for a single missing parameter, and the reply supplies just that value in the same compressed code."
+    },
+    {
+      "name": "Bell counted at the eight corners",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "The bell step is counted per corner, once at each of the eight corners, not once per face."
+    },
+    {
+      "name": "Unnamed face defaults to the top",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "When a stone instruction names no face, the top face is the one meant."
+    },
+    {
+      "name": "Set-up package: soft surface, named face up, leave undisturbed",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "The set-up words say how to lay the Veyru out - on a soft surface, with the named face upward - plus how hard to press and that nothing may touch it afterwards."
+    },
+    {
+      "name": "Cooling pack ('cool cloth', 'fan all 6 faces Ns')",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'Cool cloth' means the cloth that has been cooled beforehand, applied for the stated time, and 'fan all 6 faces, Ns' means N seconds on each face."
+    },
+    {
+      "name": "'Sustained/steady tone, 6 faces, fade'",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "One continuous, even tone is held so that it reaches all six faces for the stated time and is faded out at the end."
+    },
+    {
+      "name": "Repeat-and-interval code ('N cycles, Ns apart')",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'N cycles' means repeat the sequence N times and 'Ns apart' means leave N seconds between one repetition and the next."
+    }
+  ]
+}

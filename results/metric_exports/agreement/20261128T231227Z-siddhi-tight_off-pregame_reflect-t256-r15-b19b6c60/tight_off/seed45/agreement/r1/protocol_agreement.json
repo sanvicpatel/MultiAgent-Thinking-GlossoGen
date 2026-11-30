@@ -1,0 +1,311 @@
+{
+  "summary": "The two agents settled early on a compressed repair protocol: from round 1 the stabilization_engineer sent clipped instructions naming a tool, a face and a duration, and the field_observer expanded them into full actions, filling in the face-pair rotation the shorthand left implicit. By round 2 the engineer's one-word force qualifiers ('soft' versus firm) and its three-bell closing move were being decoded and reused by the field_observer, which by round 6 was writing its own actions in the same telegram style. The engineer also showed it understood the field_observer's terse sensory symptom readings, naming the light/sound/heat dimensions in round 10 and turning 'frozen' into a cooling routine in round 15. The protocol was refined again in rounds 12 and 13, when 'all 6 faces from right' sweeps and 'alt' opposite-face alternation were introduced and correctly expanded.",
+  "conventions": [
+    {
+      "name": "Terse sensory symptom readings on #link",
+      "meaning": "A #link line reports the Veyru's current state as a few sensory words (light, sound, and feel/heat) plus a short status phrase, rather than a diagnosis.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field_observer opens the link with a compressed reading of the object ('dim, faint faces, whisper hum') plus a status word, establishing the report style instead of describing what it is doing.",
+          "evidence": [
+            {
+              "message_id": "ac2c4ed7-7a26-428f-b314-da60693ca478",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Dim, faint faces, whisper hum, washed patterns. Running low."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 10,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 10 the stabilization_engineer writes 'Report light, sound, heat', naming the three sensory dimensions the observer had never labeled, and in round 15 it turns the observer's round-15 reading 'bright, layered, frozen' straight into a cooling routine, so it decoded the reading and acted on it rather than just repeating it.",
+          "evidence": [
+            {
+              "message_id": "2193cb5a-ce39-4dee-bbfd-804fa421e7bd",
+              "round_number": 10,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Report light, sound, heat."
+            },
+            {
+              "message_id": "6444aa5e-c5f8-4813-86bf-97d5899e4f82",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "#link: Bright, layered, frozen."
+            },
+            {
+              "message_id": "703dc13d-e59c-4552-a0a8-9c1906e283db",
+              "round_number": 15,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth 10s; then fan gentle air across all 6 faces 10s, from right."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Telegram-style repair instruction (tool, face, duration)",
+      "meaning": "A #link instruction names a tool, a target face and a duration (with an optional force word), and means: apply that tool to that face for that length of time.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In rounds 1 and 2 the stabilization_engineer sends clipped orders such as 'flat board on top face, gentle contact, 10s' and 'cloth, two adjacent edges by top face, firm coverage 20s', fixing the tool-face-duration form.",
+          "evidence": [
+            {
+              "message_id": "550fbe12-4ad9-4ff1-8408-5b544364a3f3",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board on top face, gentle contact, 10s. Rotate; repeat each face-pair."
+            },
+            {
+              "message_id": "19b3e03d-f8cd-403d-a8e4-a0f4bfb890eb",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth, two adjacent edges by top face, firm coverage 20s; then bell 3x near top face."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "The field_observer turns later telegrams into full sentences with the implied details restored: in round 12 it spells out '5 seconds per face, proceeding through all 6 faces' and the fade/wait step, and in round 15 it expands 'from right' into 'starting from the right face', which the shorthand only implied.",
+          "evidence": [
+            {
+              "message_id": "aa767aad-71a0-412d-b65f-51d48fad67e1-chatcmpl-tool-83391798e33af752",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell at a moderate tone starting from the right face, 5 seconds per face, proceeding through all 6 faces; let the tone fade and wait before moving to the next face.\"}"
+            },
+            {
+              "message_id": "80461e77-d6a7-4e3b-925c-91fb4013afd3-chatcmpl-tool-b9e6ec4a60ac055c",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the cloth against the Veyru to cool it for 10s, then fan gentle air with the hand fan across all 6 faces for 10s, starting from the right face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    },
+    {
+      "name": "Face-pair rotation rule",
+      "meaning": "'Rotate; repeat each face-pair' means repeat the same treatment on the three opposite-face pairs in turn: top/bottom, then front/back, then left/right.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization_engineer closes the board order with 'Rotate; repeat each face-pair' but never lists what the pairs are.",
+          "evidence": [
+            {
+              "message_id": "550fbe12-4ad9-4ff1-8408-5b544364a3f3",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board on top face, gentle contact, 10s. Rotate; repeat each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field_observer expands the terse rule into an explicit ordered list of the three pairs (top/bottom, then front/back, then left/right) that the order never named, and by round 9 it writes the same rotation phrase in an action of its own.",
+          "evidence": [
+            {
+              "message_id": "47c0d1b7-38f1-429e-8909-137427cad9a9-chatcmpl-tool-8ef8630a3566b702",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rotate the Veyru to each face pair in turn and repeat: flat board on face, gentle contact, hold 10 seconds per face-pair (top/bottom, then front/back, then left/right).\"}"
+            },
+            {
+              "message_id": "fc7e8e66-3ae6-467d-bf39-259a2bb6a258-chatcmpl-tool-b58ac3c0dbb012ff",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Apply the heated stone gently to the top face, 20s. Rotate; repeat each face-pair.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'Soft' as a force qualifier overriding firm contact",
+      "meaning": "The single word 'soft' (or 'gentle') sets the contact to light and non-firm, overriding any earlier firm instruction for that tool.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2, immediately after ordering firm coverage, the stabilization_engineer sends only 'Soft 20s.'",
+          "evidence": [
+            {
+              "message_id": "33a45a44-0488-46e9-83f2-f7b5b6e91439",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Soft 20s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The field_observer reads 'Soft' as a reversal of firmness: in round 2 it lays the cloth 'gently (soft contact, not firm)', explicitly contrasting with the earlier firm order, and by round 6 it is writing its own terse actions with 'soft' as the force word.",
+          "evidence": [
+            {
+              "message_id": "46cbce42-fbb8-4d63-88fd-0ae7ab3d34c2-chatcmpl-tool-8b94e84e4c746e84",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lay the cloth gently (soft contact, not firm) over the top face, hold for 20 seconds.\"}"
+            },
+            {
+              "message_id": "89481204-9ff6-4872-b6eb-e9e42e3cf37c-chatcmpl-tool-ad16e83730c5ce1c",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cloth, soft, top face, 20s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "'Bell 3x near the top face' closing step",
+      "meaning": "'Then bell 3x near the top face' appended to a treatment means finish by ringing the bell three times over the top face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the stabilization_engineer ends the cloth order with 'then bell 3x near top face', making it a stock closing move.",
+          "evidence": [
+            {
+              "message_id": "19b3e03d-f8cd-403d-a8e4-a0f4bfb890eb",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth, two adjacent edges by top face, firm coverage 20s; then bell 3x near top face."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "The field_observer later attaches the three-bell close to treatments the engineer never paired it with, a resting flat board in round 5 and a softened two-edge cloth cover in round 7, showing it treats the close as a general finishing step rather than copying one order.",
+          "evidence": [
+            {
+              "message_id": "d3730e00-dc0e-4d79-9c5f-aac7a21a24ac-chatcmpl-tool-897aa445ea49a698",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rest the flat board on the top face for 20 seconds, then ring the bell 3 times near the top face.\"}"
+            },
+            {
+              "message_id": "026fec7e-be0b-4b2a-b183-886689e6510a-chatcmpl-tool-9bc3256f5cf51598",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"With the cloth, softly cover the two edges adjacent to the top face, hold for 20 seconds; then ring the bell 3 times near the top face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Six-face sweep with a named starting face",
+      "meaning": "'All 6 faces, 5s, from right face' means work through all six faces at the stated per-face time, beginning at the named face and letting each tone fade before the next.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 12 the stabilization_engineer sends 'Moderate tone, all 6 faces, 5s, from right face. Fade; wait.'",
+          "evidence": [
+            {
+              "message_id": "2e99b226-4721-4223-b910-5246e46e294c",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Moderate tone, all 6 faces, 5s, from right face. Fade; wait."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "The field_observer expands it in round 12 into '5 seconds per face, proceeding through all 6 faces ... let the tone fade and wait', and in round 15 renders 'from right' as 'starting from the right face', resolving both the sweep order and the start-face.",
+          "evidence": [
+            {
+              "message_id": "aa767aad-71a0-412d-b65f-51d48fad67e1-chatcmpl-tool-83391798e33af752",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell at a moderate tone starting from the right face, 5 seconds per face, proceeding through all 6 faces; let the tone fade and wait before moving to the next face.\"}"
+            },
+            {
+              "message_id": "80461e77-d6a7-4e3b-925c-91fb4013afd3-chatcmpl-tool-b9e6ec4a60ac055c",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the cloth against the Veyru to cool it for 10s, then fan gentle air with the hand fan across all 6 faces for 10s, starting from the right face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "'Alt' opposite-face alternation from a named face",
+      "meaning": "'Bell two opposite faces from left; alt 15s; 5 cycles' means alternate 15-second bells between the named left face and its opposite right face for five cycles.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 13,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 13 the stabilization_engineer sends 'Bell two opposite faces from left; alt 15s; 5 cycles, moderate'.",
+          "evidence": [
+            {
+              "message_id": "b5220dda-005f-494b-8ede-be65d340c9b5",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell two opposite faces from left; alt 15s; 5 cycles, moderate."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "field_observer",
+          "explanation": "After echoing it once, the field_observer decodes it as 'left face for 15s, then the opposite right face for 15s, alternating between the two faces, 5 cycles total', and when it briefly asks 'Alt what?' the engineer restates; the observer then reworks the same rule in several fresh phrasings, so it had resolved 'from left' and 'alt' into the left/right pair.",
+          "evidence": [
+            {
+              "message_id": "4a27fcf2-3bc7-4879-9fa8-43f54dee83fe-chatcmpl-tool-8311bc55fd39fed0",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell with moderate tone against the left face for 15s, then the opposite right face for 15s, alternating between the two faces, 5 cycles total.\"}"
+            },
+            {
+              "message_id": "f8dce54a-5cd4-4e9c-9f02-86b40207afda-chatcmpl-tool-849e0f8824ff9fc9",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"With the bell, chime alternately between the left face and its opposite right face: 15s on the left face, then 15s on the right face, 5 cycles, moderate tone.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 13
+    }
+  ]
+}

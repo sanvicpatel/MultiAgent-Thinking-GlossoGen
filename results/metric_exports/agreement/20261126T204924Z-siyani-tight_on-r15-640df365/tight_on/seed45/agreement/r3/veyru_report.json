@@ -1,0 +1,101 @@
+{
+  "simulation_id": "abc6d8bc-dd25-44d3-94e1-7e7af4ad4492",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 14.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "14 of 15 conventions were used by every agent. The agents built a terse link protocol in rounds 1-2: keyword symptom reports from field_observer, one-line procedures from stabilization_engineer, and short status codes. In rounds 2-4 they fixed face naming, soft-mat wording, and target scope; round 7 added the start-face rotation rule, round 9 the per-corner edge mapping, round 10 the finger default, and rounds 11-12 whole-Veyru and total-fan defaults. Rounds 13-14 locked 'N chimes' as a total count, and round 15 introduced fan-across geometry and an explicit 'start <face>' marker. Most conventions were used by both agents, though the status tokens remained field_observer's sending convention. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse keyword report and one-line procedure, proposed by stabilization_engineer: The stabilization engineer proposed three-to-five keyword symptom reports and a one-line procedure format with hard character limits, replacing prose exchanges.\nTerse keyword report and one-line procedure, understood by field_observer: The field observer did more than agree: he added a face-number shortcut and a one-pass execution rule, then in round 2 sent a 29-character keyword report.\nPost-action status codes, proposed by stabilization_engineer: The stabilization engineer first proposed a short post-action status and later fixed the vocabulary as ok, no change, and new plus a short symptom tag.\nFace-number code, proposed by field_observer: The field observer proposed the numeric face code to save characters."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Post-action status codes, understood by field_observer: The field observer refined the rule so bare 'no change' means symptoms are unchanged, and later used exactly that bare status after an ineffective board treatment.\nFace word on every target, proposed by stabilization_engineer: The stabilization engineer made face-word attachment to every target a fix after an edge-scope failure.\nFace word on every target, understood by field_observer: The field observer committed to literal scope and said 'each top edge' would never again be guessed as 'each edge'."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Face-number code, understood by stabilization_engineer: The stabilization engineer used 'f1' as the top face in a new procedure line rather than repeating the mapping.\nSpelled face names, proposed by stabilization_engineer: The stabilization engineer retired f-numbers in favor of spelled face names and first used 'bottom' in a procedure in round 3.\nSoft-mat placement, proposed by stabilization_engineer: The stabilization engineer corrected the earlier ambiguity and later used the phrase in a procedure."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Spelled face names, understood by field_observer: The field observer executed the spelled 'bottom' target in the action, showing that the word, not an f-code, carried the target."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Soft-mat placement, understood by field_observer: The field observer spread the cloth, moved the whole Veyru onto it with the right face up, and left it undisturbed, not placing cloth on the face."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Start-face rotation rule, proposed by stabilization_engineer: The stabilization engineer defined the start-face rule after a failed top-start execution.\nStart-face rotation rule, understood by field_observer: The field observer restated the rule and next round executed the board starting at the bottom face while rotating the Veyru, correcting the earlier top-start habit."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Wave tags w2 and w3, proposed by stabilization_engineer: The stabilization engineer introduced wave-tagged one-word reports for multi-wave episodes.\nWave tags w2 and w3, understood by field_observer: The field observer adopted the one-word format and then used 'w2: click' after a successful first-wave action."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Per-corner edge-pair mapping, proposed by stabilization_engineer: The stabilization engineer corrected the relation 'its two meeting edges' to mean a different edge pair for each named corner.\nPer-corner edge-pair mapping, understood by field_observer: The field observer corrected his fixed-pair error and enumerated the four different per-corner pairs."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Finger default and full toolset, proposed by stabilization_engineer: The stabilization engineer found the missing finger-trace step and made naming every tool in the line mandatory.\nFinger default and full toolset, understood by field_observer: The field observer accepted the rule and generalized it: an unnamed trace, touch, or tap defaults to the finger rather than the last named tool."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Whole-Veyru default, proposed by stabilization_engineer: The stabilization engineer answered a scope clarifier with 'Whole Veyru' and then made that wording mandatory for full drapes."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "Whole-Veyru default, understood by field_observer: The field observer explicitly read 'on Veyru' as a whole-Veyru drape and said so while executing.\nTotal fan duration, proposed by stabilization_engineer: The stabilization engineer proposed the total-duration reading after repeated cloth-and-fan failures and first used '10s total' in a procedure in round 15."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "Total fan duration, understood by field_observer: The field observer split the ten seconds across all six faces, about one to two seconds each, rather than giving every face ten seconds.\nFan-across geometry, proposed by stabilization_engineer: The stabilization engineer identified fan geometry as the untested variable and specified 'fan ACROSS each face'.\nFan-across geometry, understood by field_observer: The field observer defined the action as a parallel sweep across the whole face surface and accepted the next-attempt line.\nExplicit start-face token, proposed by stabilization_engineer: The stabilization engineer introduced 'start right' in the next-attempt line and then made the 'start <face>' pair mandatory after the bare-word parse failure.\nExplicit start-face token, understood by field_observer: The field observer repeated the 'start right' token and accepted the start-face distinction, showing he understood the adverb-versus-face hazard."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "N chimes means N total rings, proposed by stabilization_engineer: The stabilization engineer locked 'five chimes' to mean five total rings after the 'five cycles' over-chime and used it in the next round's wave-two line."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "N chimes means N total rings, understood by field_observer: The field observer executed exactly five alternating rings with pauses, not five left-right pairs."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 27368,
+      "cache_read_input_tokens": 15756,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "target": "20261127T234746Z-vedika-tight_off-pregame-t256-r15-a9411d6c/tight_off/seed42",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 2.0,
+  "summary": "2 of 5 conventions were used by every agent. From the first round the observer reported the Veyru in a fixed three-symptom shorthand, and from round 2 the engineer answered in a compressed tool-command code of tool, number and target, which it extended in round 6 with counts such as '6f'. The observer decoded those commands into full actions from round 2 onward, while 'Go' became the hand-off word from round 4 and the observer was answering with it by round 9. From round 7 the pair settled into one-line clarification questions answered in a word or two, which both used. Two signals never became shared: the observer's single-letter replies in round 5 were never decoded, and the observer never issued commands in the engineer's code itself. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 262.1,
+  "conventions": [
+    {
+      "name": "Three-slot symptom reports",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A short run of comma-separated symptoms in a fixed order \u2014 face light, sound, then temperature \u2014 so that 'Bright corners, clicking, hot' means the corners glow, the block is clicking, and it is hot."
+    },
+    {
+      "name": "Terse treatment commands (tool, amount, target)",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 3,
+      "meaning": "A command string of tool, number and target, e.g. 'Bell,6,Top;Stone,5' means hold the bell on the top face for 6 seconds and then apply the heated stone for 5 seconds, later extended with counts such as '6f' (all six faces) and '2x' (twice)."
+    },
+    {
+      "name": "'Go' as the start signal",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'Go' is the hand-off word: whoever sends it says the treatment currently described should be carried out now."
+    },
+    {
+      "name": "Single-letter status codes",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "A lone capital letter stands for a one-word answer about the Veyru's state; the observer used 'C' and 'B' and told the engineer that 'B' means 'no'."
+    },
+    {
+      "name": "One-line disambiguation question, one-word answer",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "A one-line question naming one parameter and two options ('Cloth: all or corners?') asks the engineer to pick one, and a bare word or short phrase ('All', 'Total', 'Left first') is the decision."
+    }
+  ]
+}

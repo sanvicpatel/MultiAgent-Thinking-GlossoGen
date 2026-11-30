@@ -1,0 +1,91 @@
+{
+  "simulation_id": "2ba79de0-f4c3-4f0d-8837-57e1cad5bccb",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 19.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "19 of 19 conventions were used by every agent. From round 1 onward, stabilization_engineer compressed each treatment into a telegraphic #link code while field_observer expanded those lines into concrete stabilize_veyru actions. By round 7 the pair shared a working vocabulary for face targets, bells, stones, lamps, repeating faces or face-pairs, cloth and fan operations, and resting the object with a named face up. The protocol needed repairs: rotation was not settled until round 13, cloth coverage was clarified in round 10, simultaneous two-lamp handling in round 11, and the meaning of x5 in an alternating bell sequence changed in round 12. By round 15 the core code was shared, though the final 'tone all' instruction was still being interpreted. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "F=face selector, proposed by stabilization_engineer: In round 1 stabilization_engineer uses F=right in a terse bell-and-stone instruction.\nF=face selector, understood by field_observer: In round 1 field_observer expands F=right into an action that starts the bell sequence at the right face and proceeds face to face.\nBell once at face centers, proposed by stabilization_engineer: In round 1 stabilization_engineer first compresses the bell treatment into 'Bell once center each face gentle'.\nBell once at face centers, understood by field_observer: In round 1 field_observer turns that phrase into a concrete action: one gentle ring at the center of each face, starting on the named face.\nWarm or heated stone placement, proposed by stabilization_engineer: In round 1 stabilization_engineer first uses 'Warm stone beside 8s' as shorthand for a stone treatment.\nWarm or heated stone placement, understood by field_observer: In round 1 field_observer turns the stone line into a full placement instruction for eight seconds, and in round 2 applies the same treatment to a specified bottom face and then the other five faces."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Repeat each face = all six faces, proposed by stabilization_engineer: In round 2 stabilization_engineer adds 'Repeat each face' after naming the bottom face.\nRepeat each face = all six faces, understood by field_observer: In round 2 field_observer expands this into the bottom face followed by each of the other five faces, each for five seconds."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Dim/bright lamp targeting, proposed by stabilization_engineer: In round 3 stabilization_engineer first encodes the lamp treatment as 'Dim lamp F=back, bright lamp F=front, firm, 12s, hold'.\nDim/bright lamp targeting, understood by field_observer: In round 3 field_observer decodes it into a dim back-face aim and a bright front-face aim held for twelve seconds, and in round 4 applies the shortened bottom/top version with the same mapping."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Cool cloth duration, proposed by stabilization_engineer: In round 6 stabilization_engineer first uses 'Cool cloth 8s' as a compressed treatment.\nCool cloth duration, understood by field_observer: In round 6 field_observer turns it into an action placing the cool cloth on the Veyru for eight seconds before fanning.\nFan listed faces, proposed by stabilization_engineer: In round 6 stabilization_engineer writes 'fan bottom+top, mod, 8s' and later the shorter 'Fan bottom top 8s'.\nFan listed faces, understood by field_observer: In round 6 field_observer turns the fan token into a hand-fan action on the bottom and top faces, and in round 9 transfers the same mapping to the left and right faces with a new duration.\nRest on cloth with a named face up, proposed by stabilization_engineer: In round 6 stabilization_engineer first uses 'Rest on cloth, bottom up, moderate, 8s'.\nRest on cloth with a named face up, understood by field_observer: In round 6 field_observer interprets 'bottom up' as laying the Veyru upside down on the cloth, and in rounds 14 and 15 correctly transfers the same rule to left-up and right-up."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Repeat face-pairs, proposed by stabilization_engineer: In round 7 stabilization_engineer first says 'repeat face-pairs' after naming the back face.\nRepeat face-pairs, understood by field_observer: In round 7 field_observer expands this into back/front, left/right, and top/bottom pairs, each treated for twelve seconds.\nBell xN on edges or corners, proposed by stabilization_engineer: In round 7 stabilization_engineer first uses 'bell x2 edges' as a compressed bell placement.\nBell xN on edges or corners, understood by field_observer: In round 7 field_observer expands 'bell x2 edges' into two rings on each of the twelve edges, and in round 8 decodes 'bell x1 corners' as one ring at each of the eight corners."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Rotate while tracking the tone, proposed by stabilization_engineer: In round 8 stabilization_engineer first uses 'Rotate 20s tone firm; bell x1 corners'."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "Rotate while tracking the tone, understood by field_observer: After the round 8 request for clarification and several attempts, the round 13 action rotates the Veyru itself and makes the tone move near the opposite faces before tapping the corners, showing a stable decoding rather than repetition."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Alternating bell between two faces, proposed by stabilization_engineer: In round 9 stabilization_engineer first uses 'Bell alt 2 faces F=left, 20s pause, x5, firm'.\nAlternating bell between two faces, understood by field_observer: In round 9 field_observer expands it into firm rings alternating between left and right, starting at left, with twenty-second pauses and five rings in that first reading."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Cloth on all faces individually, proposed by stabilization_engineer: In round 10 stabilization_engineer clarifies the cloth location as 'Cool cloth all faces 8s'.\nCloth on all faces individually, understood by field_observer: In round 10 field_observer responds by pressing the cool cloth against each face in turn for eight seconds each, not by covering the object with one piece.\nCover-all cloth drape, proposed by stabilization_engineer: In round 10 stabilization_engineer answers the coverage ambiguity with the rule 'Cover all'.\nCover-all cloth drape, understood by field_observer: In round 10 field_observer interprets 'Cover all' as draping the cloth over the Veyru so it covers every face, and in round 14 repeats that decoding for 'cool cloth over Veyru'."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "At once / hold = simultaneous action, proposed by stabilization_engineer: In round 11 stabilization_engineer answers the sequence question with 'At once, hold'.\nAt once / hold = simultaneous action, understood by field_observer: In round 11 field_observer changes from sequential attempts to a simultaneous action, dimming the right face with cloth while shining a bright lamp on the left and holding both.\nTwo-lamp dim/bright setup, proposed by stabilization_engineer: In round 11 stabilization_engineer removes the ambiguity by saying 'Lamps: dim right, bright left'.\nTwo-lamp dim/bright setup, understood by field_observer: In round 11 field_observer uses two separate lamps, one set dim at the right face and one bright at the left, holding both for the stated time."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "x5 as repeat pair five times, proposed by stabilization_engineer: In round 12 stabilization_engineer spells out 'Ring right, wait 5s, ring left; x5'.\nx5 as repeat pair five times, understood by field_observer: In round 12 field_observer expands this into five repetitions of the right-wait-left pair, for ten rings total, rather than the earlier five-ring interpretation.\nRing near faces without contact, proposed by stabilization_engineer: In round 12 stabilization_engineer answers the remaining bell question with 'Near faces'.\nRing near faces without contact, understood by field_observer: In round 12 field_observer interprets this as ringing in the air near the right and left faces without making contact."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "Tone all, proposed by stabilization_engineer: In round 15 stabilization_engineer first uses the very short instruction 'Tone all 10s'.\nTone all, understood by field_observer: In round 15 field_observer supplies the missing verb and timing by producing a sustained bell tone held near all faces for ten seconds total."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 26323,
+      "cache_read_input_tokens": 7710,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

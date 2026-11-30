@@ -1,0 +1,46 @@
+{
+  "simulation_id": "7c92b38a-86d6-4cf5-b26e-9e79424ee44b",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 3.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "3 of 3 conventions were used by every agent. The two agents settled into a working protocol in round 1 and kept it for the whole run. Each round the observer opens with a condensed state report in the channel and answers the following action with an outcome token, while the engineer replies with a one-line procedure that the observer expands into an explicit, executable action. Round 2 shows the codes being read rather than echoed: the engineer writes out that 'dim/low' means the flat-board step and starts sending procedures in compressed shorthand, and in round 3 it responds to 'No change' with an explicitly labelled retry, at which point the failure token too is in shared use. From round 3 onward the observer decodes fresh shorthand and fresh starting-face cues correctly, confirming the protocol held. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "One-line procedure spec in #link, expanded into a full action, proposed by stabilization_engineer: In round 1 the engineer began answering the observer's report with a one-line procedure in the channel (flat board on the top face, gentle contact, 10s, rotate and repeat each face-pair), and from round 2 it compressed the same information into shorthand, as in the cloth-and-bell line that closes round 2.\n'Dim / low' condition code mapped to the flat-board routine, proposed by field_observer: In round 1 the observer first signalled the Veyru's dim, low-hum state in that condensed form as its opening report, which is what the engineer's routines were keyed to from then on."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "One-line procedure spec in #link, expanded into a full action, understood by field_observer: The observer turned the engineer's shorthand into executable detail rather than echoing it: in round 3 it read '2 bot edges' and 'x3' as two bottom edges and three bell strikes; in round 6 it read 'back first' as starting at the back face and then covering every face; in round 10 it read 'stone each top corner 12s firm, trace each edge' as per-corner twelve-second applications followed by tracing. The engineer's words alone do not contain these expansions.\n'No' / 'No change' as a failure token, understood by stabilization_engineer: In round 3 the engineer answered 'No change' with 'Retry cloth 2 edges near bottom 8s firm', explicitly naming it a retry and shifting the location, and after the bare 'No' that followed it abandoned cloth-and-bell placement for a bell-plus-hot-stone regime. It was treating the token as a failure verdict, which no amount of copying the observer's words would explain."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'No' / 'No change' as a failure token, proposed by field_observer: In round 2 the observer first reported an outcome this way, posting 'No change' immediately after its flat-board action instead of describing the Veyru again.\n'Dim / low' condition code mapped to the flat-board routine, understood by stabilization_engineer: In round 2 the engineer wrote the code's meaning out in the channel — 'Dim/low = run the flat board step' — and in round 7, when the observer's report was worded quite differently ('Frozen dim, silent, cold'), it still answered with the flat-board routine. Keying on 'dim' inside an unfamiliar symptom set is decoding, not repeating an earlier line."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 18284,
+      "cache_read_input_tokens": 4337,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

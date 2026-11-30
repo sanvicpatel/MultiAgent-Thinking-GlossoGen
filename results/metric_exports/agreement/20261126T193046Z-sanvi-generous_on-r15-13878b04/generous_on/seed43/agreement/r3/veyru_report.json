@@ -1,0 +1,46 @@
+{
+  "simulation_id": "ae0990f2-2999-4784-b48e-66601f5d8558",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 5.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "5 of 5 conventions were used by every agent. The two agents settled their protocol almost entirely in the first two rounds. In round 1 the engineer proposed a fixed four-field symptom report and the observer answered with a compact letter vocabulary, which the engineer then extended with four letters of its own. In round 2 both agreed to compress follow-up reports to one line per field, to drop the \"Awaiting instructions\" filler, and to treat silence as \"cleared\"; those rules took effect from round 3 on. The only later addition was quoting fault counts and character budget in the end-of-round postmortems, which both agents used from round 4 onward. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Four-field symptom report (LIGHT/SOUND/HEAT/EDGES-CORNERS), proposed by stabilization_engineer: In round 1 the engineer asked for reports in the fixed frame LIGHT: / SOUND: / HEAT: / EDGES-CORNERS: so it could diagnose quickly and save link budget.\nFour-field symptom report (LIGHT/SOUND/HEAT/EDGES-CORNERS), understood by field_observer: The observer accepted the frame and immediately gave its own filling rules for it — short codes per channel and '-' when normal — rather than just repeating the engineer's line. It then produced its first real four-field report in round 2, mapping that round's symptoms (bright face, high whine, vibration) onto the fields, which is new content and not a copy.\nLetter codes for symptoms, proposed by field_observer: In round 1 the observer laid out its own letter vocabulary (A, P, V, L, C, D, F, E, H, W, M plus face letters R/L/T/B/F/Bk) as the way it would fill the report fields.\nLetter codes for symptoms, understood by stabilization_engineer: The engineer did not merely repeat the list: it extended the scheme with four new letters of its own (S frozen, O hollow, G gritty, K corner glow) and kept the face-letter suffix on K, which shows it understood the encoding rule well enough to add to it."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "One-line compact re-reports, proposed by stabilization_engineer: In round 2 the engineer asked for follow-ups to be kept to one line per field as a refinement of the report format.\nOne-line compact re-reports, understood by field_observer: The observer agreed in round 2 and from round 3 onward wrote each delta report as a single slash-separated line, compressing new symptom text into the new shape instead of the multi-line blocks it had used in round 2.\nPostmortem fault count and character budget, proposed by stabilization_engineer: From round 2 the engineer's postmortems reported the number of stacked faults cleared together with characters used out of the budget.\nSilence means cleared; report only new symptoms, proposed by field_observer: In round 2 the observer proposed dropping the 'Awaiting instructions' filler and staying silent whenever a treatment succeeded with no new symptoms, offering an optional 'clear' ping instead.\nSilence means cleared; report only new symptoms, understood by stabilization_engineer: The engineer turned the offer down and gave its own reason — it already sees resolution status on its side — so silence would be the signal, with reports only when symptoms change. Its behaviour then matched: it never asked for status pings and simply posted the round result."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Postmortem fault count and character budget, understood by field_observer: The observer picked up the accounting with numbers of its own — first as a three-round trend in round 4, then in round 5 with its own character total and its own enumeration of the round's fault stack, which the engineer then corrected to five motifs. Producing independent counts is more than echoing the engineer's figure."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 9919,
+      "cache_read_input_tokens": 10372,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

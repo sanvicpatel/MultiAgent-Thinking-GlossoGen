@@ -1,0 +1,47 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed43",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 4.0,
+  "summary": "4 of 5 conventions were used by every agent. The two agents had a working protocol from the first round: the stabilization_engineer dictated a four-slot status line (light, sound, warmth, feature), and the field_observer used it in its very first reply and in nearly every round afterwards. From round four the engineer compressed face relations into shorthand ('opp', 'alt'), which the observer unpacked into concrete faces from round five on, while its terse no-result reports ('Fail', later a bare '?') drew fresh instructions each time. In round eleven the engineer added a new brief rule, answering a bare '?' with 'Proceed as written', and by round thirteen the observer was acting on that contentless 'Proceed' by re-running the standing instruction in its own words, so the loop was fully shared. Only the observer's own 'flex/bulge/muffled' additions were never taken up by the engineer. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 217.6,
+  "conventions": [
+    {
+      "name": "Four-slot status line (light, sound, temperature, feature)",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A status report is a single line with exactly four slots, one word each: light (bright/dim), sound (hum/silence), temperature (hot/cold) and the feature the problem sits on (face/edge/corner)."
+    },
+    {
+      "name": "Compact face-relation shorthand ('opp', 'alt')",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "'opp' (opposite) names the face facing the one just mentioned, and 'alt' means alternate the action between the two named faces."
+    },
+    {
+      "name": "Terse no-result report ('Fail', then bare '?')",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A short report with no success value means the attempt produced no result and the engineer should supply the next move: 'Bell no effect / Fail' says the procedure ran and failed, and a bare '?' says no clear effect was seen."
+    },
+    {
+      "name": "One-word go-ahead 'Proceed'",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'Proceed (as written)' means the standing instruction is correct and should be run again unchanged, rather than replaced by a new one."
+    },
+    {
+      "name": "Observer's shape/sound anomaly words ('Flex, bulge, muffled')",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "'Flex, bulge, muffled' reports that the body flexed and bulged at the named feature and that the hum was deadened, a nuance beyond the agreed brightness/sound/temperature/feature slots."
+    }
+  ]
+}

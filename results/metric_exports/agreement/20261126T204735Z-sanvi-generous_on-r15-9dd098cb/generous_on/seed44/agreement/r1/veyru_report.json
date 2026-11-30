@@ -1,0 +1,61 @@
+{
+  "simulation_id": "c251c36a-aba6-4a1d-9348-1db4175e18bf",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 8.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "8 of 8 conventions were used by every agent. By the end of round 1 the pair had fixed two conventions — a closed keyword vocabulary for symptom reports and a numbered tool/target/duration/intensity order format — which the observer put to use from round 2 and which roughly cut message cost by 40 percent. Round 3's stall misread added a standard re-observe battery after any ineffective attempt, and the round-5 collapse produced a no-pause rule for combined passes plus a bare \"Ineffective.\" failure report. From round 6 the observer opened every round with a fixed full snapshot that the engineer diagnosed in one shot, and the second collapse in round 11 added explicit face anchoring before face-targeted actions together with the failure rule of one execution-verify exchange and a single verified retry. All eight conventions were in force from round 11 and held unchanged through round 15. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Keyword symptom reports (\"Stabilized. New: <keywords>\"), proposed by stabilization_engineer: In the round-1 postmortem the engineer listed the exact keyword phrases to use and demanded filler-free reporting; in round 2 the observer's opening link message abandoned prose for bare keyword fragments (\"Corners dark, edges faint, face centers fine\" / \"Hum thin + hollow at edges\").\nNumbered orders in \"tool | target | duration | intensity\" form, proposed by stabilization_engineer: The engineer set out the numbered, filler-free order format in the round-1 postmortem and issued its first order in that shape in round 2 (\"1. Warm stone beside bottom face, 5s, firm warmth. 2. Rotate, repeat for each face (all 6).\")."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Keyword symptom reports (\"Stabilized. New: <keywords>\"), understood by field_observer: The engineer read the observer's keyword line \"Frozen dim + silent\" as a stall rather than saturation and issued the paired dim/bright lamp order out of that reading, turning the shorthand into a new diagnosis instead of echoing it back.\nStandard re-observe battery after an ineffective attempt, proposed by stabilization_engineer: In round 3, after the first treatment changed nothing, the engineer ran the standard question set — confirm the execution, then heat, tap, faces, hum, motion — before re-diagnosing.\nStandard re-observe battery after an ineffective attempt, understood by field_observer: The observer answered every probe in the battery's order with concrete results and volunteered extra information about the unasked item (\"tap not yet tried\"), treating the battery as a checklist to fill rather than a script to mirror; it repeated this pattern in round 5."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Numbered orders in \"tool | target | duration | intensity\" form, understood by field_observer: The observer decoded the two shorthand lines into one ordered execution, supplying the target face, the per-face duration and the full six-face coverage — new content that a copy of the numbers would not produce."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Back-to-back, no-pause combination passes, proposed by stabilization_engineer: In round 5, after three separate passes had each failed, the engineer first ordered both passes as a single combined fix to be run \"BOTH in order with NO pause between\".\nBack-to-back, no-pause combination passes, understood by field_observer: The observer chained the two passes into one action with explicit \"no pause\" wording, and from round 10 onward wrote the no-pause chaining into its own execution text for a different case (soft-surface pass then cool-cloth/fan pass), showing it understood that the gap itself was the cause of failure.\nOne-word \"Ineffective.\" failure report, proposed by field_observer: The observer proposed in its round-5 postmortem that failure reports consist of exactly \"Ineffective.\" and nothing else, and it first emitted that bare form in round 11 after the lamp pass changed nothing.\nFull snapshot opening report (L | motion | hum | heat | tap | touch | edges | shape | faces), proposed by field_observer: The observer specified the exhaustive snapshot format in its round-5 postmortem, promising genuine tap/touch/lamp checks rather than guesses, and used it from round 6 (\"S6: L=1 face intense ... H=high whine near it; heat none; tap no clear tone ...\")."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "One-word \"Ineffective.\" failure report, understood by stabilization_engineer: The engineer treated the contentless two-word report as a definite stall failure and immediately moved to the next hypothesis, and in round 15 it read another bare \"Ineffective.\" as the trigger for the verified-retry rule.\nExplicit face anchoring before face-targeted actions, proposed by field_observer: In round 11 the observer first wrote the anchoring into its execution (\"identify the right face (the face on my right from my observation position)\") and then proposed making it mandatory before every face-targeted action.\nExplicit face anchoring before face-targeted actions, understood by stabilization_engineer: The engineer adopted the anchoring as part of the standard and named the missing face identification as the hidden cost of the round-11 collapse, then in round 14 credited the anchoring when a stall fixed on the first application instead of the fourth.\nFailure rule: one execution-verify exchange, then one verified retry, proposed by stabilization_engineer: In round 11 the engineer first ran an execution-verify pass (which physical face, both lamps on simultaneously, 8 s, perfectly still, gentle brightness) and then proposed it as a standing rule after the redo succeeded.\nFailure rule: one execution-verify exchange, then one verified retry, understood by field_observer: The observer accepted the rule and spelled out its own side (anchor the face, keep the bare \"Ineffective.\" report, shorten further under budget warnings), then in round 15 ran the single verified retry and reported the verification field by field — sustained, moderate, all six faces, 10 s, no deviations."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Full snapshot opening report (L | motion | hum | heat | tap | touch | edges | shape | faces), understood by stabilization_engineer: The engineer converted the round-10 snapshot fields (dim + whisper + frozen + dull tap) into a two-part back-to-back order for stall plus low intensity, and recorded in its postmortem that the round-5 failure mode had been caught from the snapshot and fixed in one message."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 15494,
+      "cache_read_input_tokens": 13228,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 1800.0,
+      "max_tokens": 65536
+    }
+  }
+}

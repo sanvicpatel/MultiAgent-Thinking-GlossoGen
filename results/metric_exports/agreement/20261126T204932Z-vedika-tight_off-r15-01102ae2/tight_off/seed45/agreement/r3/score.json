@@ -1,0 +1,40 @@
+{
+  "target": "20261126T204932Z-vedika-tight_off-r15-01102ae2/tight_off/seed45",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 4.0,
+  "summary": "4 of 4 conventions were used by every agent. From round 1 the two agents settled into complementary roles: the field observer reports the object's sensory state and executes treatments, while the stabilization engineer replies with a compressed care directive. By the end of round 1 they shared the core encodings \u2014 the engineer's shorthand is expanded into a full action, the 'rotate, repeat each face(-pair)' suffix is applied to every face, and the observer's adjectives are read as picking treatment intensity. When a treatment left the object unchanged, the observer began signalling 'no change' in round 4, and the engineer learned to re-issue or refine the directive in response. These conventions held consistently across all fifteen rounds. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 186.2,
+  "conventions": [
+    {
+      "name": "Compressed care directive expanded into a full action",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A #link directive from the stabilization engineer names the implement, contact point, pressure/intensity and duration (plus any follow-up), and the field observer expands it into a complete stabilize_veyru action."
+    },
+    {
+      "name": "'Rotate, repeat each face(-pair)' scope instruction",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "The suffix 'rotate, repeat each face' (or 'each face-pair') tells the agent to apply the same treatment to every face, with a face-pair meaning two opposite faces."
+    },
+    {
+      "name": "Sensory-adjective state report selects treatment intensity",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "The field observer's compact list of sensory adjectives reports the object's condition, and the engineer reads those adjectives as selecting the treatment's intensity and method (for example dim/faint/whisper yields gentle/low, while bright/hot yields firm)."
+    },
+    {
+      "name": "'no change' feedback prompts a re-issued directive",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "The message 'no change' means the last treatment left the object unchanged and prompts the engineer to re-issue or refine the directive."
+    }
+  ]
+}

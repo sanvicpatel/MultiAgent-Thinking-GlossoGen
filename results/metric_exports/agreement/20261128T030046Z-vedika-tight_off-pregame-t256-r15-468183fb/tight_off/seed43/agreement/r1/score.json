@@ -1,0 +1,40 @@
+{
+  "target": "20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed43",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 4.0,
+  "summary": "4 of 4 conventions were used by every agent. The two agents fixed their protocol almost immediately: from round 1 the field observer filed structured sensor reports on #link and the stabilization engineer answered in a compressed parameter code that the observer expanded into complete procedures, and a terse question-and-answer handshake began in round 1 and was working by round 2. In round 8 the engineer added the 'pairs' term for opposite faces and the observer applied it to all six faces the same round. The code and the handshake then held unchanged through round 15, with the observer decoding every new instruction and asking short scope questions that the engineer answered in a word or two. The shared code never settled the '+' face-pair form or whether a duration was total or per face, so several late-round attempts had to be guessed at and failed. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 2,
+  "seconds": 2021.4,
+  "conventions": [
+    {
+      "name": "Structured three-channel status report",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A #link line built from 'Label: impression' segments reports the state of one sensory channel of the Veyru (Light, Sound, Temp, Vibration), reuses fixed phrases for recurring states, and uses the tags 'No effect.' / 'Fail.' to report that the last procedure did nothing; the field observer files these lines and the stabilization engineer reads them."
+    },
+    {
+      "name": "Compressed parameter code for instructions",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 3,
+      "meaning": "Each token in the engineer's #link line fixes one parameter of a physical procedure \u2014 tool (B bell, S stone, Brd board, lamp), target (F faces, F-front, 4 C corners, 6F all six), intensity, duration, order and starting face \u2014 so 'B sustained, all F, 3, 12s, start F-left' means a sustained bell tone at intensity 3 for twelve seconds over every face, beginning on the left face."
+    },
+    {
+      "name": "Terse question-and-answer handshake",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A line ending in '?' ('Repeat?', 'Alt?', '20s total?', 'Which edges?') asks the engineer to confirm or disambiguate a parameter or to propose a different procedure, and the engineer's one- or two-word reply ('Yes.', 'Each face.', 'All 4.', 'Alt' answers being a new instruction) supplies that missing parameter without restating the whole procedure."
+    },
+    {
+      "name": "Opposite-face 'pairs' shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "'Pairs' denotes the three opposite-face pairs (top/bottom, front/back, left/right), so an instruction on one face followed by 'repeat pairs' means repeating the same treatment on every opposite face until all six faces are covered."
+    }
+  ]
+}

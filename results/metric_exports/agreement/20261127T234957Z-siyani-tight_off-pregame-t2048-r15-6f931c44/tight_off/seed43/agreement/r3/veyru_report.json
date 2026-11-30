@@ -1,0 +1,61 @@
+{
+  "simulation_id": "87a7b86d-fa49-4db0-b694-65cab1862f99",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 5.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "5 of 7 conventions were used by every agent. From the first round the two agents ran a telegraphic link: the engineer's lines compress tool, faces, strength and seconds (round 1 onward), while the observer's lines count the affected faces and name the symptom, from round 2 including 'Failed', 'Same' and 'Brief.'. In round 6 the engineer added the one-word request 'Status?' and the two-round habit of the observer answering it in that same code, and the lamp work added 'at once' for simultaneous dim and bright beams. A round-9 exchange created a repair convention: the observer answers a failed instruction with 'Cloth where?' or 'Cloth how?' and the engineer restates only the missing clause, reused for the lamp in round 10 and the cloth in round 14. The lamp rule was then tightened in round 11, where each beam is aimed at a named face rather than the lamp merely held near one, and in round 13 the corner instruction was changed to pair each top corner with its two edges. Only the engineer ever issues instruction lines and only the observer ever files reports, so those two notations were each used by one side alone. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Instruction shorthand from the engineer, proposed by stabilization_engineer: In round 1 the engineer's first line packs an entire procedure into four tokens, naming no tool and no method: 'Firm sustained tone, all faces, 12s, start left.'\nInstruction shorthand from the engineer, understood by field_observer: The observer never echoes the words back. In round 1 he turns 'all faces, 12s, start left' into a bell action sweeping all six faces for twelve seconds from the left; in round 4 he turns the four tokens 'Board right firm 8s' into pressing the flat board firmly on the right face for exactly eight seconds; in round 8 he turns 'rotate, pairs' into the top/bottom, left/right, front/back order. Each expansion supplies a tool, a face order and a method the line only implied.\nCounted fault report from the observer, proposed by field_observer: In round 1 the observer compresses the whole state into counts and symptoms ('2 clashing tones', '2 patterns'), and in round 2 fixes the count-first form: one bright, vibrating face with a high whine, the rest normal."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Counted fault report from the observer, understood by stabilization_engineer: In round 2 the engineer answers with 'then warm stone beside it': his 'it' can only be the single bright face the observer had just counted, so he read the count and the symptom and aimed a tool at that one face rather than repeating the description."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "'Status?' request and terse reply, proposed by stabilization_engineer: In round 6 the engineer stops waiting for unrequested observations and puts the request in a single word, 'Status?', which he then reuses in later rounds.\n'Status?' request and terse reply, understood by field_observer: The observer answers the bare question with three state tokens and, in round 8 when nothing had moved, with the one word 'Same' - a coded reply the question alone does not define, which the engineer accepts by going straight on to a new instruction.\n'At once' dual-beam lamp, proposed by stabilization_engineer: In round 6 the engineer first attaches 'at once' to the lamp instruction, so the simultaneity is stated rather than left to the observer.\n'At once' dual-beam lamp, understood by field_observer: The observer renders it as a single still hold whose dim light falls on the back face while its bright light falls on the opposite face 'both at once', choosing the simultaneous placement over the sequential dim-then-bright reading the same words could carry."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'Failed - where/how?' clarification request, proposed by field_observer: In round 9, after a cloth-and-fan instruction failed, the observer does not guess a fourth time but asks 'Failed. Cloth where?', narrowing the ambiguity to one missing clause.\n'Failed - where/how?' clarification request, understood by stabilization_engineer: The engineer answers with only the missing piece - 'Cover it 5s' in round 9, the explicit dim/bright faces in round 10, 'Fold it, cover whole left face, 12s' in round 14 - and in each case the observer's next action supplies the full covering that the fragment implied, so both had agreed the question asks for the missing clause, not a re-explanation."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Aim each beam at a named face, proposed by stabilization_engineer: After the round-10 lamp failure and the observer's 'Lamp where?', the engineer re-words the instruction in round 11 to have each beam aimed at a named face.\nAim each beam at a named face, understood by field_observer: The observer drops the 'hold it near the right face' reading he had used in rounds 7 and 10 and instead describes the lamp as aimed so its dim light falls on the named face and its bright light on the other, both at once - a new decoding of the re-worded line."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "Each corner paired with its two edges, proposed by stabilization_engineer: In round 13, after the first 'Top corners: bell, gentle; heat 2 edges 5s each' left the observer proposing several different edge sets, the engineer tightens the rule to pair each corner with its own two edges.\nEach corner paired with its two edges, understood by field_observer: The observer expands the tightened rule into a loop over all four top corners and, at each one, a chime followed by heating the two top-face edges meeting at that corner - the pairing and the 'four corners' detail the engineer's line only compressed."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 20507,
+      "cache_read_input_tokens": 7551,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

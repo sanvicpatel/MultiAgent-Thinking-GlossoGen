@@ -1,0 +1,303 @@
+{
+  "summary": "Agreement forms first on the reporting side: in round 1 the engineer sets the template (faces, edges and corners read for light, sound, heat and movement) and the observer uses it in every report through the final round. From round 2 the engineer writes instructions in an increasingly terse code — durations like 8s, counts like 3x, 'all 8s' for the eight corners, and from round 5 face-qualified sets such as 'top corners' — and the observer shows it has understood each note by expanding it into a full procedure, though it never writes the abbreviations back itself. Rounds 5, 7, 9 and 10 add further pieces the two share: the alternating top/bottom bell code, 'all over' for the whole object, and a pause length that is later compressed to 'alt 20s' and 'alt 8s'. The engineer's bare 'Go.' go-ahead is never taken up by the observer, so it does not become part of the shared protocol.",
+  "conventions": [
+    {
+      "name": "Status-report template: faces, edges, corners x light, sound, heat, movement",
+      "meaning": "A status report must say, for faces, edges and corners, what is seen (light), heard (sound), felt as heat, and any movement, so that 'edges/corners dim, hum a whisper, no heat' means edges and corners are faintly lit, the object hums quietly and it is not warm.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer states what a report must contain: faces, edges and corners, for light, sound, heat and any movement.",
+          "evidence": [
+            {
+              "message_id": "e9523e04-870f-4813-977c-a66681a5c9d6",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Report: faces, edges, corners — light, sound, heat, any movement."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The observer's round 1 reply fills that frame with its own readings (faces faint, edges and corners dim, a whisper of hum, no heat, no movement) and it keeps reporting every symptom in the same frame through round 15, which repeating the engineer's wording would not explain.",
+          "evidence": [
+            {
+              "message_id": "bd05befc-7f73-41a5-828d-819d2ba4feb0",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Faces faint, patterns washed out; edges/corners dim. Hum a whisper. No heat. No movement."
+            },
+            {
+              "message_id": "601bb4da-a9b5-4839-b939-9d9eb0b1db9f",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: All faces faint, whisper hum."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Timing and count codes: '8s' = eight seconds, '3x' = three times",
+      "meaning": "A numeral followed by s is a duration in seconds and a numeral followed by x is a repeat count, while 'all 8s' in the cloth note names the eight corners (the later '8s' in the same note being the duration).",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer writes durations as '8s' ('fan gentle cool air across all 6 faces 8s') and in round 4 adds a repetition count ('bell 3x at bottom').",
+          "evidence": [
+            {
+              "message_id": "d70f8f51-b035-4496-b364-d467fa9a2987",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth over all 8s, remove; then fan gentle cool air across all 6 faces 8s, start from rear."
+            },
+            {
+              "message_id": "39059b47-7efa-4acf-b3a3-0c9b78eaf2bd",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth on 2 adjacent edges near bottom 5s firm; bell 3x at bottom."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The observer converts the codes into a procedure of its own: in round 2 it reads the first '8s' as the eight corners but the second as eight seconds, and in round 4 it turns '5s firm; bell 3x' into pressing firmly for five seconds and striking the bell three times. Choosing between the two possible readings and converting suffix codes into duration, manner and count is decoding, not copying.",
+          "evidence": [
+            {
+              "message_id": "ca59cf8f-c5e3-4675-a8d8-1674e8daa6d2-chatcmpl-tool-92cd0eeccc0aac25",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cover all 8 corners with the cold cloth, then remove it; then use the hand fan to blow gentle cool air across all 6 faces for 8 seconds, starting from the rear face.\"}"
+            },
+            {
+              "message_id": "fb420650-4f13-497a-8142-14952e609f08-chatcmpl-tool-ba0baa9997e97a42",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth firmly over two adjacent edges near the bottom of the Veyru and hold for 5 seconds; then ring the bell 3 times at the bottom.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Face-qualified landmark sets: 'top corners' = the four corners of the top face",
+      "meaning": "'Each top corner' means the four corners of the top face and 'each top edge' the four edges of that face, with 'left corners' meaning the corners on the left face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 5 the engineer names sets of landmarks by the face they lie on: 'Warm each top corner 10s gentle, in turn; trace each top edge.'",
+          "evidence": [
+            {
+              "message_id": "e38d5c11-c16c-4ec6-bd55-42c2b17909f2",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm each top corner 10s gentle, in turn; trace each top edge."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "The observer supplies what the note leaves out: it renders 'each top corner ... each top edge' as 'each of the 4 top corners' and 'each of the 4 top edges' in round 5, and in round 8 turns 'Stone left corners 15s; trace' into warming the left corners with the heated stone and tracing the edges with a finger. Filling in the counts and the instrument is not something copying could explain.",
+          "evidence": [
+            {
+              "message_id": "94c25832-8409-4465-9b96-418d6bf3a711-chatcmpl-tool-b1caee1f4f41abe3",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Gently warm each of the 4 top corners with the heated stone for 10 seconds each, in turn; then gently trace each of the 4 top edges with the heated stone.\"}"
+            },
+            {
+              "message_id": "ddbfaf32-dd6e-4fe8-9522-e2b831c8e63d-chatcmpl-tool-89ecd9da0a417085",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Warm the left corners with the heated stone for 15 seconds; then trace the edges with my finger.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "Alternation code: 'Alt ... t/b xN' = strike alternately at the top and bottom face N times",
+      "meaning": "'Alt bell t/bx5' means strike the bell alternately at the top and bottom faces, one strike at each in turn, five strikes in all, with 't/b' standing for the top and bottom faces as a pair.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 5 the engineer writes the compressed instruction 'Alt bell t/bx5'.",
+          "evidence": [
+            {
+              "message_id": "0706728c-0c35-4fdd-b019-793c071d0f05",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Alt bell t/bx5"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "The observer spells out the strike order the code only implies ('top, bottom, top, bottom, top') and later in the same round runs the same recipe starting from the bottom face, showing it read 't/b' as a pair of faces with a repeat count rather than a fixed phrase.",
+          "evidence": [
+            {
+              "message_id": "66397c45-01d1-454e-bc3a-1c8229056a04-chatcmpl-tool-bc23a471819c0cbe",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell alternately at the top face and the bottom face, 5 times total: top, bottom, top, bottom, top.\"}"
+            },
+            {
+              "message_id": "e865a4dc-e04f-462d-80c3-4643708834a1-chatcmpl-tool-968f39b7070c1803",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell alternately at the bottom and top faces, 5 times total: bottom, top, bottom, top, bottom.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "Pause length in the alternate-bell recipe ('10s pauses', 'alt 20s', 'alt 8s')",
+      "meaning": "A time value attached to the alternating-bell recipe ('10s pauses', later compressed to 'alt 20s' or 'alt 8s') is the length of the silence between successive strikes, repeated for the stated number of cycles.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9 the engineer adds a pause parameter to the alternation: 'Bell bottom & top, alternate, 10s pauses, 5 cycles, moderate.'",
+          "evidence": [
+            {
+              "message_id": "841bff90-7956-4397-9b4c-499cf06ffd91",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell bottom & top, alternate, 10s pauses, 5 cycles, moderate."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "The observer decides where the pauses fall, turning round 9's note into a strike at the bottom, a ten-second pause, a strike at the top, and five cycles; in round 10 it reads the even shorter 'alt 20s' as twenty-second pauses and in round 14 'alt 8s' as eight-second pauses. Treating the compressed number as the pause length is decoding, not repetition.",
+          "evidence": [
+            {
+              "message_id": "36c1a3ad-8738-4656-87be-1154a55d7ff7-chatcmpl-tool-ac3ec75718a333f8",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell with moderate force at the bottom face, pause 10 seconds, ring it at the top face, pause 10 seconds; repeat for 5 cycles, alternating bottom and top.\"}"
+            },
+            {
+              "message_id": "ac31371f-6736-4255-aa85-21951d5f9537-chatcmpl-tool-bbfe3b08be40aca1",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell with firm force at the top face, pause 20 seconds, ring it firmly at the bottom face, pause 20 seconds; repeat for 5 cycles, alternating top and bottom.\"}"
+            },
+            {
+              "message_id": "1af63d90-e9ce-413d-b624-4b926087947d-chatcmpl-tool-91bdd5e09ad9d525",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell with firm force at the bottom face, pause 8 seconds, ring it firmly at the top face, pause 8 seconds; repeat for 5 cycles, alternating bottom and top.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "'All over' = the whole Veyru, every face",
+      "meaning": "'All over' (later just 'all') means the whole object rather than one named face, i.e. every face, and by extension its edges and corners.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 7, answering the observer's question 'Cloth where?', the engineer replies only 'All over.'",
+          "evidence": [
+            {
+              "message_id": "1f710b4b-7391-4ec2-9ac8-785aaed4b2f1",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: All over."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "The observer turns 'All over' into covering every face with the cold cloth in round 7, and in round 15, when the engineer writes only 'Cool cloth all', it renders that as draping the cloth over the entire object, all faces, edges and corners. Extending the shorthand to edges and corners shows it grasped the meaning rather than echoing the words.",
+          "evidence": [
+            {
+              "message_id": "6cb7918d-947c-49f5-a337-35481550a73d-chatcmpl-tool-822345faa2bab5f4",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cover every face, all over, with the cold cloth for 15 seconds; then fan firm cool air on the left and right faces for 15 seconds.\"}"
+            },
+            {
+              "message_id": "ddfbcd53-4061-46a5-bf4a-f4dea622e52f-chatcmpl-tool-ab5c3a298f525ef0",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cold cloth over the entire Veyru, covering all faces, edges, and corners; then fan cool air on the left and right faces.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "Bare go-ahead markers ('Go.' and '.')",
+      "meaning": "A message that is only 'Go.' (and later a bare '.') is a go-ahead carrying no new content: the instruction already given is approved and should now be carried out.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 5 the engineer begins replying with a bare 'Go.', repeats it in round 6 right after giving a plan, and from round 7 uses a bare '.' in the same slot.",
+          "evidence": [
+            {
+              "message_id": "6e45da30-f566-4a63-ab63-b59b20bf6902",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Go."
+            },
+            {
+              "message_id": "af5837fc-d30b-4caf-a55e-9ca822c3f3dd",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Go."
+            },
+            {
+              "message_id": "138bdd05-bed1-483d-8467-bc395493459b",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: ."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

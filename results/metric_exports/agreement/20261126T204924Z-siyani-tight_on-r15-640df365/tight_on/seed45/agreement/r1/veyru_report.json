@@ -1,0 +1,91 @@
+{
+  "simulation_id": "abc6d8bc-dd25-44d3-94e1-7e7af4ad4492",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 15.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "15 of 15 conventions were used by every agent. In round 1 stabilization_engineer proposed a compact link protocol, and field_observer adopted it in round 2, after which the two refined it after each failure. They added codes for face names, soft-mat placement, face-qualified targets, start faces, wave tags, corner and edge identities, finger traces, whole-Veyru scope, total fan duration, and chime counts, usually turning a round's ambiguity into a new rule. By rounds 12-14 most of this protocol was shared and in active use; the fan-across and \\\"start <face>\\\" forms agreed in round 15 were not actually used afterward. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Keyword report and one-line procedure, proposed by stabilization_engineer: In round 1 stabilization_engineer proposed that field_observer send three to five keyword phrases and that it reply with one compact procedure line, then tightened that into character limits and status rules.\nStatus tokens: ok, no change, new, proposed by stabilization_engineer: In round 1 stabilization_engineer introduced short statuses and in round 2 locked the exact vocabulary of ok, no change, and new.\nFace-number code 1-6, proposed by field_observer: In round 1 field_observer introduced the mapping 1=top, 2=bottom, 3=front, 4=back, 5=left, 6=right."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Keyword report and one-line procedure, understood by field_observer: In round 2 field_observer sent only \"dim all, whisper, washed, low,\" compressing the observation into symptoms plus intensity rather than prose and following the role split.\nFace-number code 1-6, understood by stabilization_engineer: In round 2 stabilization_engineer used \"f1\" as a target for the top face and then explicitly confirmed that f1 was the observer's code for top.\nSpelled-out face names, proposed by stabilization_engineer: In round 2 stabilization_engineer proposed spelling faces in words, accepting a few extra characters to remove numbering ambiguity.\nSoft-mat placement, proposed by stabilization_engineer: In round 2 stabilization_engineer corrected the phrase from cloth on the Veyru to placing the Veyru on a spread cloth, and confirmed that the observer must move it there with a named face up."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Status tokens: ok, no change, new, understood by field_observer: In rounds 3 and 4 field_observer used \"no change, dim\" after a failed action and \"new: pulsing\" after a new symptom wave, applying the status vocabulary to fresh outcomes.\nSpelled-out face names, understood by field_observer: In round 3 field_observer executed a procedure aimed at the \"bottom face\" and the opposite \"top face,\" using spelled names for both the contact face and the opposite face."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Soft-mat placement, understood by field_observer: In round 5 field_observer spread the cloth, moved the Veyru onto it with the right face up, and rested it, generalizing the earlier top-up example to a new face and duration."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Face word on every target, proposed by stabilization_engineer: After the round 4 miss, stabilization_engineer made it a rule that every target reference must carry its face word.\nFace word on every target, understood by field_observer: In round 4 field_observer accepted that \"each top edge\" and \"each edge\" are different scopes, and in round 10 he acted on top-qualified corners and edges by enumerating only top-face elements."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Named start face and rotate the Veyru, proposed by stabilization_engineer: In round 7 stabilization_engineer specified that the board stays against the starting face while the Veyru rotates through all six faces."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Named start face and rotate the Veyru, understood by field_observer: In round 8 field_observer started the board on the named bottom face and rotated the Veyru so each other face met the board, rather than moving the board to each face.\n\"rotate 6\" shorthand, proposed by stabilization_engineer: In round 8 stabilization_engineer proposed \"rotate 6\" as the compressed form meaning all six faces after a named start face.\n\"rotate 6\" shorthand, understood by field_observer: In round 8 field_observer decoded it operationally as \"start face stays under the tool, Veyru rotates through all six,\" adding the execution meaning rather than merely repeating the phrase.\nWave tags w2/w3, proposed by stabilization_engineer: In round 8 stabilization_engineer asked the observer to tag later-wave reports with \"w2:\" or \"w3:\"."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Wave tags w2/w3, understood by field_observer: In round 10 field_observer sent \"w2: click,\" using the tag for a new wave and supplying its own one-word motif; the engineer then treated it as the second wave.\nFinger-trace default, proposed by stabilization_engineer: In round 10 stabilization_engineer identified the missing trace step as a finger trace and added a rule that body-part tools must be explicit.\nFinger-trace default, understood by field_observer: In round 10 field_observer generalized the rule to any unnamed trace, touch, or tap, committing to use a finger rather than the last named tool."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Edge and corner naming, proposed by field_observer: In round 9 field_observer proposed a fixed vocabulary for edge and corner identifiers so answers like \"faintest\" or \"meeting\" would be replaced by executable names.\nEdge and corner naming, understood by stabilization_engineer: In round 9 stabilization_engineer accepted the observer's set and immediately used the names to map each corner to its two edges.\nPer-corner edge pair, proposed by stabilization_engineer: In round 9 stabilization_engineer explained that the edge pair rotates per corner and that \"its 2 edges\" must be read corner by corner.\nPer-corner edge pair, understood by field_observer: In round 9 field_observer corrected his fixed top-plus-front error by enumerating all four corner-to-edge-pair mappings, applying the rule to every corner."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "\"Whole Veyru\" cloth scope, proposed by stabilization_engineer: After the round 11 scope question, stabilization_engineer made \"whole Veyru\" the required phrase for a full drape and required a face word for a face placement."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "\"Whole Veyru\" cloth scope, understood by field_observer: In round 12 field_observer read \"cool cloth on Veyru\" as whole-Veyru coverage and stated that no face word meant the whole Veyru before executing.\n\"N seconds total\" fan duration, proposed by stabilization_engineer: In round 12 stabilization_engineer chose the TOTAL reading for fan duration and planned to lead with it on the next cloth-and-fan procedure.\n\"N seconds total\" fan duration, understood by field_observer: In round 12 field_observer said he would divide a total across faces, and in round 15 he executed \"10 seconds total\" as about one to two seconds per face across all six faces."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "\"N chimes\" means N total rings, proposed by stabilization_engineer: After the round 13 over-chiming, stabilization_engineer locked \"5 chimes\" as five total rings alternating from the start face.\n\"N chimes\" means N total rings, understood by field_observer: In round 13 field_observer restated the total-count reading, and in round 14 he executed five firm chimes front-back-front-back-front with twenty-second gaps."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 14477,
+      "output_tokens": 30395,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

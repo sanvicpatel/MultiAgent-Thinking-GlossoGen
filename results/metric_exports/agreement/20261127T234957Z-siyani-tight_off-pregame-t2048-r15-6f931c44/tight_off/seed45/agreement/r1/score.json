@@ -1,0 +1,82 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed45",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 10.0,
+  "summary": "10 of 10 conventions were used by every agent. From round 1 the stabilization engineer issued terse treatment commands in the shared channel and the field observer expanded them into full actions. In round 2 the observer began asking short clarification questions, which the engineer answered with equally compressed corrections; that exchange fixed terms such as adjacent edges as the corner where they meet. Later rounds added and reused further disambiguations: 'by' as near but not touching in round 5, bell strikes near rather than on a face in round 10, 'opposite' and 'lay, not wrap' in round 11, 'all 4' edges around a face in round 12, alternating bell strikes in round 13, and 'near, sweep' for fanning in round 15. By those rounds both agents had used every listed convention. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 349.0,
+  "conventions": [
+    {
+      "name": "Terse treatment notation",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A short #link treatment line packs the tool, target face or edge, pressure or intensity, hold time, and repetition into one phrase; for example, 'rotate, repeat each face-pair' means apply the same treatment across all faces."
+    },
+    {
+      "name": "'2 adjacent edges' means the corner where they meet",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "When the engineer says to put cloth on two adjacent edges, it means the corner where those two edges meet."
+    },
+    {
+      "name": "Short clarification question and terse correction",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A one-line question such as 'How exactly?' asks for the ambiguous part of the previous command, and the reply is a terse correction rather than a full restatement."
+    },
+    {
+      "name": "'By, not on' means near but not touching",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "A tool described as 'by' a face is held beside that face, near it but not in contact with it."
+    },
+    {
+      "name": "Bell strikes are near the named face, not touching",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "A command to ring the bell a given number of times at a face means ring it near that face without contact."
+    },
+    {
+      "name": "'Opposite' means the diametrically opposite face",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "In 'left+opposite' or 'front+opposite,' the second face is the face diametrically opposite the named one, such as right for left or back for front."
+    },
+    {
+      "name": "'Lay, not wrap' for cloth coverage",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "Cloth is laid flat over the top and draped down over the faces to cover the Veyru; it is not wrapped around the object."
+    },
+    {
+      "name": "'All 4' edges around a named face",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "When a bell instruction says 'each edge' of a named face, it means the four edges surrounding that face, not all twelve edges of the cube."
+    },
+    {
+      "name": "Five alternating bell strikes with waits",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "'Bell 5, X+opposite, Ns apart' means five strikes total, alternating between face X and its opposite, with N seconds between consecutive strikes."
+    },
+    {
+      "name": "'Near, sweep' for hand-fan use",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "The hand fan is held near each face without touching it and moved in a gentle sweeping motion."
+    }
+  ]
+}

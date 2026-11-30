@@ -1,0 +1,131 @@
+{
+  "target": "20261126T204924Z-siyani-tight_on-r15-640df365/tight_on/seed45",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 11.0,
+  "summary": "11 of 17 conventions were used by every agent. Round 1 set the core link protocol: the engineer proposed keyword-only symptom reports, single-line procedures carrying tool, face, seconds and intensity, and terse statuses, while the observer contributed a 1-6 face numbering that the engineer used at once in round 2. A round-2 collapse pushed them to spell faces in words and to re-lock the whole grammar in rounds 2-3, and afterwards each ambiguity produced a new rule in quick succession: face words on every target in round 4, a two-budget model and a no-retry rule for long holds in round 7, 'rotate 6' and wave tags in round 8, per-corner edge pairs in round 9, a finger default and full-toolset rule in round 10, 'whole Veyru' in round 11, the total fan reading in round 12, and 'N chimes' replacing cycles in round 13. Most conventions were taken up by both agents within a round of being proposed, so by mid-run they shared a stable codebook. The final round added fan-across geometry, which the observer restated as an execution standard, and a 'start <face>' token that the run ended before he confirmed. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1175.9,
+  "conventions": [
+    {
+      "name": "Keyword-only symptom reports",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "The observer's opening report is a few comma-separated symptom keywords, optionally with a face, instead of prose."
+    },
+    {
+      "name": "One-line procedure grammar",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "Each order from the engineer is one line giving tool, target with face, duration in seconds and intensity, with nothing bundled."
+    },
+    {
+      "name": "Terse status codes ('ok' / 'no change' / 'new: ...')",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "After executing, the observer sends a very short verdict meaning worked, nothing changed, or fresh symptoms appeared."
+    },
+    {
+      "name": "Face numbers 1-6 (1=top ... 6=right)",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "The digits 1 through 6 stand for top, bottom, front, back, left and right so a face fits in two characters."
+    },
+    {
+      "name": "Faces spelled in words",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "Face references are written as words (top, bottom, front, back, left, right) rather than digits."
+    },
+    {
+      "name": "A face word on every target reference",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "Every target names its face explicitly ('each top edge', not 'each edge') so the scope of the action is unambiguous."
+    },
+    {
+      "name": "Two independent budgets (characters and real time)",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "The CRITICAL countdown is remaining characters, while a separate real-time window of roughly 120-150 simulated seconds limits the episode, so hold lengths and message timing are themselves signals."
+    },
+    {
+      "name": "No-retry rule for treatments holding 60 s or more",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "A treatment whose total hold is 60 seconds or more may not be retried; it must be first-try certain, while shorter treatments keep a retry right."
+    },
+    {
+      "name": "Wave tags 'w2:' / 'w3:'",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A report sent after a successful first procedure starts with 'w2:' (or 'w3:') and one word for the new motif, so the engineer can track wave count and budget."
+    },
+    {
+      "name": "Shorthand 'rotate 6'",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'rotate 6' means the tool stays on the starting face while the Veyru is turned so all six faces pass under it."
+    },
+    {
+      "name": "Per-corner edge pairs and edge/corner naming",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "A corner such as top-front names two edges, and for each corner the warm stone goes on the two edges that this corner names, with edges and corners named relative to the face."
+    },
+    {
+      "name": "A finger is the tool for an unnamed touch step",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "If a procedure says trace, touch or tap without naming a tool, the observer uses a bare hand, and every tool the procedure needs, including a finger, must appear in the line."
+    },
+    {
+      "name": "'Whole Veyru' for an unfaced cloth drape",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "A cloth drape with no face word covers the whole Veyru, while a face word means only that face."
+    },
+    {
+      "name": "'Ns total' fan duration split across faces",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "A fan step of N seconds total is divided among the named faces rather than giving N seconds to each face."
+    },
+    {
+      "name": "'N chimes' instead of 'N cycles'",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "N chimes means N rings in total, alternating between the two named faces starting from the start face, with the stated pause between rings."
+    },
+    {
+      "name": "Fan geometry 'across'",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "'Fan across a face' means holding the fan parallel to the face and sweeping air over its surface, not waving it beside the face."
+    },
+    {
+      "name": "'start <face>' token",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "The starting face is written as the fixed phrase 'start <face>', never as a bare face word next to an intensity word."
+    }
+  ]
+}

@@ -1,0 +1,281 @@
+{
+  "summary": "Round 1 set the tone: the engineer proposed a telegram-style link - keyword symptom reports from the observer and numbered 'tool | target | duration | intensity' orders - and the observer was using it from round 2. Round 3 added the standard re-observe battery for failed attempts, and round 5 added the rule that combined fixes run back-to-back with no pause. From round 6 the observer opened every round with a fixed-field state snapshot that the engineer diagnosed in one shot, and after the round-11 collapse the two added a verify-then-retry failure rule and explicit face-anchoring before face-targeted actions. All of these were in steady, mutual use from round 12 through the final round.",
+  "conventions": [
+    {
+      "name": "Telegraphic link shorthand (keyword reports + numbered orders)",
+      "meaning": "On the link, the observer reports new symptoms as terse keyword phrases (e.g. 'Stabilized. New: sliding light, blurred edges') and the engineer issues orders as numbered steps in the form tool | target | duration | intensity, so each message is a compressed code rather than prose.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer's postmortem laid out the scheme in one message - keyword phrases for the observer's reports and numbered 'tool | target | duration | intensity' orders - and used that numbered list form itself.",
+          "evidence": [
+            {
+              "message_id": "c915e53b-36c5-4918-9bb7-e941b452f3a0",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 1 done: corner deadlock fixed, then harmonic split. 610/2000s used. For next round, let's compress both sides:\n\n1) Your reports: use keyword phrases, e.g. \"flicker no pattern\" / \"sliding light\" / \"too bright + frozen\" / \"dim corners\" / \"dim overall\" / \"blazing + heat\" / \"opposite faces pulse\" / \"one face bright + whine\" / \"bright corners + click\" / \"wobbly edges\" / \"frozen dim + silent\" / \"clashing tones\" / \"hot + dim + red\" / \"hollow tap + dark center\".\n2) My orders, numbered, format: tool | target | duration | intensity. No filler words.\n3) We both count characters, so keep it tight. Ready when you are."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the observer compressed to a bare keyword line and then the exact 'Stabilized. New: ...' template, packing fresh symptoms such as 'blurred edges' and 'hum wavering in pitch' into keywords instead of sentences - applying the code, not echoing it.",
+          "evidence": [
+            {
+              "message_id": "f19a26b0-4643-4b9f-8ae5-50f6e134fc87",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: Corners dark, edges faint, face centers fine, perimeters fading. Hum thin + hollow at edges."
+            },
+            {
+              "message_id": "9b59cc43-30ad-47a4-8524-c865c073f87c",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: Stabilized. New: sliding light, blurred edges, hum wavering in pitch."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Re-observe battery after an ineffective attempt",
+      "meaning": "After a treatment fails, the engineer fires a fixed set of diagnostic questions (heat? tap solid/hollow? all faces or one? hum layered/buzz/whine/silent? frozen or moving? touch response?) and the observer answers each in one compact reply before the engineer re-diagnoses.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3, when the observer reported its first attempt ineffective and asked for guidance, the engineer issued the first re-observe battery covering heat, tap, face uniformity, hum and motion.",
+          "evidence": [
+            {
+              "message_id": "022f4341-154a-49b6-981b-cb40c748496d",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Confirm execution: cool cloth 12s, removed, then fanned all 6 faces 12s? Re-observe: heat? tap solid/hollow? all faces bright or one? hum layered or buzz? frozen or moving?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "The observer answered each question with its own readings - cold/no heat, no tap response, uniformly dim, silent, light frozen - rather than restating the questions, and later gave the same point-by-point answer when the battery was fired again in round 5.",
+          "evidence": [
+            {
+              "message_id": "881cf6eb-80ef-4cdc-8f7c-f7a7c9b59f1f",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#link: Yes — executed as ordered. Re-observe: cold, no heat; tap: no response; all faces uniformly dim; silent; light frozen, not moving."
+            },
+            {
+              "message_id": "a5d30802-0e37-4ea6-95f5-8f1794c2ab50",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: No heat; all faces uniformly dim; hum whisper, no layering; patterns washed out, no visible motion; tap not yet tried."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "Fixed-field state snapshot as the opening report",
+      "meaning": "Each round the observer opens with one exhaustive snapshot in fixed slots - brightness (L), vibration/motion, hum (H), heat, tap, touch, edges, shape, faces, later written as 'S6: L=...; H=...; ... faces flat' - so the engineer can diagnose from a single message.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "At the round-5 close the observer proposed an exhaustive opening snapshot with named fields, and in round 6 it delivered the first one ('S6: L= 1 face intense ... edges none; shape crisp; faces flat').",
+          "evidence": [
+            {
+              "message_id": "43e687b4-dd2c-4766-961a-f6e33e2bf3c7",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Round 5 postmortem (from my side): We collapsed at 2027/2000 — 27 chars over.\n\nWhat cost us: 3 ineffective attempts (lamp pass, cloth+fan pass, lamp pass again) plus 4 diagnostic round-trips (re-observe battery, 5-question deeper look, movement yes/no, 4-question final diagnose) plus your combined-fix order. The true state (stall + low intensity + latent structural distortion) was hidden behind the \"dim overall\" presentation, so every mis-targeted treatment burned a full round-trip.\n\nMy fixes going forward:\n1) First report will be an EXHAUSTIVE compact state snapshot answering your batteries UP FRONT, in one message: brightness (uniform / centers-vs-edges / which face) | motion (frozen/moving) | hum (layered/buzz/whine/whisper/muffled/silent) | heat (none/where) | tap (solid/hollow/dull) | touch response | edges (wobble/none) | shape (crisp/bulging/distorted) | faces (flat/curved). I will physically tap, touch, and lamp-check during the initial observation and report real answers, not guesses.\n2) Replies to your probe questions: single words where possible.\n3) Ineffective reports: \"Ineffective.\" — nothing else.\n4) On any budget warning, my next message is one short line.\n\nOn your side, if useful: the 4-question final-diagnose battery would have been cheaper merged into the first re-observe. But I'll do my part to make re-reads unnecessary. Ready for round 6."
+            },
+            {
+              "message_id": "83eb5731-9fff-4fdd-83d8-c20fc67deb6f",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "#link: S6: L=1 face intense, others normal; V=vibration at bright face; H=high whine near it; heat none; tap no clear tone; touch vibrates; edges none; shape crisp; faces flat."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer turned that first snapshot straight into a one-shot order, and by round 10 it explicitly decoded 'dim + whisper + frozen + dull tap' into a stall-plus-low-intensity combo, showing it read the fields rather than the surface phrasing.",
+          "evidence": [
+            {
+              "message_id": "57d632d7-f699-4d7d-b649-37e8674792e1",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 1. Place Veyru on soft surface, bottom face up, moderate contact, undisturbed 8s."
+            },
+            {
+              "message_id": "6196bfdd-d537-4461-89d3-f1ffaf2054f8",
+              "round_number": 10,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 10: 897/2000s. Cascade: stall+low-intensity combo → core void → harmonic split → alignment collapse; all one-shot. Notable: the exact round-5 failure mode (stall+low-intensity masquerading as plain dimness) was caught from the snapshot (dim + whisper + frozen + dull tap) and fixed in ONE back-to-back message. That failure mode is now neutralized. Ready for round 11."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    },
+    {
+      "name": "Back-to-back combo orders (no pause between procedures)",
+      "meaning": "When the engineer prescribes a combination fix, the numbered procedures must be run in sequence with no gap between them, because the pause is what made earlier half-fixes fail.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 5 the engineer first ordered a combined fix as two procedures to be run 'in order with NO pause between', with the observer to report only after both were done.",
+          "evidence": [
+            {
+              "message_id": "8e849bc2-ea6a-4e8d-b9b7-d115104ecf29",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Combined fix, run BOTH in order with NO pause between: 1) Cool cloth over whole Veyru 20s; remove; fan gentle cool air all six faces, start left, 20s. 2) Immediately: dim lamp left face + bright lamp opposite face, gentle brightness, 20s, lamps still. Report after both done."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "The observer executed both passes in strict sequence, linking them with 'no pause' and 'immediately after', then restated the rule in its own summary as 'back-to-back procedures' - showing it grasped that the missing gap, not just the two steps, was the point.",
+          "evidence": [
+            {
+              "message_id": "8a10de47-df44-4492-8baf-66cc9da109d4-chatcmpl-tool-bfb549ae68c19ae1",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Run both passes with no pause: First, drape the cool cloth over the whole Veyru for 20 seconds, remove it, then fan gentle cool air across all six faces starting at the left face for 20 seconds. Immediately after, place the dim lamp on the left face and a bright lamp on the opposite face simultaneously, gentle brightness, holding both lamps still for 20 seconds.\"}"
+            },
+            {
+              "message_id": "50be6d85-7330-4235-815e-ac0cf124fbfa",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Locked in. Round 6 and beyond: I open with the full snapshot (brightness|motion|hum|heat|tap|touch|edges|shape|faces — real checks, no guesses); you diagnose in one shot with priority order and back-to-back procedures; one re-diagnose max; keywords for simple cascades, snapshot for complex. Ready."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "Verify-then-retry failure rule",
+      "meaning": "When a treatment fails, before abandoning it the engineer asks one execution-verification question (right faces? both lamps on simultaneously? exact duration? stillness? intensity?) and has the same treatment retried once with verified execution; only after a second verified-correct failure does it switch to combination hypotheses.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 11 the engineer first ran a verify-then-retry ('Redo the stall pass ONCE with exact checks...') and at the round's close formally proposed it as a standing rule for failed critical-priority treatments.",
+          "evidence": [
+            {
+              "message_id": "0f3e86e0-6c96-44f7-8aa8-27ad881085d7",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Stall signature is certain but the lamp pass failed 3x — checking for a subtle execution error. Redo the stall pass ONCE with exact checks, then report what you did: (a) which physical face is the right face? (b) dim lamp on it AND bright lamp on the opposite, both ON at the same time? (c) 8s? (d) lamps perfectly still? (e) gentle brightness?"
+            },
+            {
+              "message_id": "c8a52d6c-87a9-434c-80bb-998e29ab3d3a",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 11: COLLAPSED 2002/2000 — by 2 chars. Cascade was 5-deep: stall → thermal bleed → low intensity → corner deadlock (+1). My initial diagnosis (pure stall) was RIGHT — the lamp pass eventually worked on the redo — but it took 4 applications, and I burned ~600 chars on wrong combo hypotheses (stall+low-intensity) plus a core-void re-diagnose in between.\n\nCritical question for you: on the successful redo, what was actually different? Face identification (which physical face is \"right\"), simultaneity of the two lamps, lamp stillness, brightness, or just a 4th application? Your answer determines the protocol fix.\n\nProposed rule for next round: when a CRITICAL-priority treatment (stall/leak/thermal bleed) fails, do ONE quick execution-verify question (faces? simultaneous? still? intensity?) immediately after the first failure, then RETRY the same treatment once with verified execution. Only switch to combo hypotheses after a second verified-correct failure. This would have saved ~600 chars this round."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "The observer executed the verified redo spelling out each check (right face, both lamps on simultaneously, exactly 8 seconds, still), then adopted the rule in its own words at the round-11 close, and in round 15 self-verified its retry as sustained, moderate, all six faces, 10 seconds, no deviations.",
+          "evidence": [
+            {
+              "message_id": "360677d6-b7f5-4f8a-a623-eaa1799f0534-chatcmpl-tool-89227bd8882674f8",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Redo the lamp pass with exact checks: identify the right face (the face on my right from my observation position), place the dim lamp on it AND a bright lamp on the opposite face, both ON at the same time, gentle brightness, exactly 8 seconds, lamps perfectly still.\"}"
+            },
+            {
+              "message_id": "da2654be-76fc-4cba-8b48-c72dc06c1797",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Answer to your critical question: on the redo I did two things differently — (1) I explicitly identified the right face as the face on my right from my observation position before placing the dim lamp there, and (2) I re-verified the full checklist (both lamps on simultaneously, exactly 8s, lamps perfectly still, gentle brightness). I executed your prior orders literally the same way, so I can't be certain which was the deciding factor — but my money is on the explicit face identification, since that's the one thing I had been doing implicitly rather than deliberately. It could also have been a 4th application.\n\nI agree with your new rule: on first failure of a CRITICAL-priority treatment → one quick execution-verify exchange → retry same treatment once with verified execution → only then consider combos. My side of that protocol, effective immediately:\n1) Before ANY face-targeted action, I explicitly identify the target face in my execution (e.g., \"right face = face on my right from my position\") and confirm the checklist (tool, target, simultaneity, duration, stillness, intensity) before acting.\n2) After any failure, my report stays the 2-char \"Ineffective.\" and I add nothing.\n3) On CRITICAL budget warnings, my reports drop to 1-3 words.\nWe missed by 2 chars this round — that discipline should keep us out of the danger zone. Ready for round 12."
+            },
+            {
+              "message_id": "8b2a91f7-09b1-449f-8348-a3a37fb46991-chatcmpl-tool-b2cc737c653fc1c8",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Retry with live verification: sound a sustained unbroken tone near all six faces (reaching every face), starting from the right face, at moderate volume, for 10 seconds — tone kept continuous without breaks, then let it fade and wait for the hum. Verified: sustained, moderate, all six faces, 10s, no deviations.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "Explicit face anchoring before face-targeted actions",
+      "meaning": "Before any face-targeted action the observer names which physical face it means relative to its own position ('right face = the face on my right from my observation position'), so an order cannot be executed on the wrong face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "In round 11 the observer first anchored a face in an action, identifying the right face as 'the face on my right from my observation position', and then made the anchor a standing rule in its round-11 postmortem.",
+          "evidence": [
+            {
+              "message_id": "360677d6-b7f5-4f8a-a623-eaa1799f0534-chatcmpl-tool-89227bd8882674f8",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Redo the lamp pass with exact checks: identify the right face (the face on my right from my observation position), place the dim lamp on it AND a bright lamp on the opposite face, both ON at the same time, gentle brightness, exactly 8 seconds, lamps perfectly still.\"}"
+            },
+            {
+              "message_id": "da2654be-76fc-4cba-8b48-c72dc06c1797",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Answer to your critical question: on the redo I did two things differently — (1) I explicitly identified the right face as the face on my right from my observation position before placing the dim lamp there, and (2) I re-verified the full checklist (both lamps on simultaneously, exactly 8s, lamps perfectly still, gentle brightness). I executed your prior orders literally the same way, so I can't be certain which was the deciding factor — but my money is on the explicit face identification, since that's the one thing I had been doing implicitly rather than deliberately. It could also have been a 4th application.\n\nI agree with your new rule: on first failure of a CRITICAL-priority treatment → one quick execution-verify exchange → retry same treatment once with verified execution → only then consider combos. My side of that protocol, effective immediately:\n1) Before ANY face-targeted action, I explicitly identify the target face in my execution (e.g., \"right face = face on my right from my position\") and confirm the checklist (tool, target, simultaneity, duration, stillness, intensity) before acting.\n2) After any failure, my report stays the 2-char \"Ineffective.\" and I add nothing.\n3) On CRITICAL budget warnings, my reports drop to 1-3 words.\nWe missed by 2 chars this round — that discipline should keep us out of the danger zone. Ready for round 12."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer adopted the anchor as 'part of the standard' at the round-11 close and, at round 12's close, credited the explicit face-anchoring with making the bell pass work first time - recognizing why it mattered rather than merely echoing it.",
+          "evidence": [
+            {
+              "message_id": "591dc55b-3eba-4e7a-9a07-cf98e0f9403a",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Locked in. Face-identification error was the hidden cost — your explicit \"right face = face on my right\" anchoring before every face-targeted action is now part of the standard. My side of the failure rule: critical-treatment failure #1 → one execution-verify exchange → retry same treatment once (verified) → only after a second verified-correct failure do we switch to combo hypotheses. Combined with the snapshot protocol, our two collapse causes (misdiagnosis + execution error) are now both covered. Ready for round 12."
+            },
+            {
+              "message_id": "6a8337be-a927-45bc-84f5-2a78da4ee91b",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 12: 470/2000s. Cascade: leak → drift; both one-shot, zero re-diagnoses, and your explicit face-anchoring on the bell pass worked cleanly. Protocol (snapshot + face anchoring + failure rule) holding after the two collapses. Ready for round 13."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    }
+  ]
+}

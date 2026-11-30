@@ -1,0 +1,205 @@
+{
+  "summary": "The two agents fixed their protocol almost immediately: from round 1 the field observer filed structured sensor reports on #link and the stabilization engineer answered in a compressed parameter code that the observer expanded into complete procedures, and a terse question-and-answer handshake began in round 1 and was working by round 2. In round 8 the engineer added the 'pairs' term for opposite faces and the observer applied it to all six faces the same round. The code and the handshake then held unchanged through round 15, with the observer decoding every new instruction and asking short scope questions that the engineer answered in a word or two. The shared code never settled the '+' face-pair form or whether a duration was total or per face, so several late-round attempts had to be guessed at and failed.",
+  "conventions": [
+    {
+      "name": "Structured three-channel status report",
+      "meaning": "A #link line built from 'Label: impression' segments reports the state of one sensory channel of the Veyru (Light, Sound, Temp, Vibration), reuses fixed phrases for recurring states, and uses the tags 'No effect.' / 'Fail.' to report that the last procedure did nothing; the field observer files these lines and the stabilization engineer reads them.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field observer sent its very first status line in a fixed template: light, sound and temperature, with 'n/a' where nothing was felt, instead of a free-form description.",
+          "evidence": [
+            {
+              "message_id": "3a0de763-b40d-442f-8a7d-c5b31e17fa56",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Veyru on crate. Light: 2 alternating patterns. Sound: 2 clashing tones. Temp: n/a."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization engineer answered that report with an instruction keyed to exactly the channels just logged — a single sustained tone in place of the two clashing tones, and all faces rather than alternating patterns — with values the report never contained (intensity 3, twelve seconds, starting at the left face). In round 2 it also acted on the observer's 'No effect' outcome tag by abandoning the bell and prescribing the heated stone, so it read the tag as failure of the previous procedure rather than echoing the observer's words.",
+          "evidence": [
+            {
+              "message_id": "61e0782a-ea75-4d72-acd1-06ac3d88af01",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: B sustained, all F, 3, 12s, start F-left. Fade, wait hum."
+            },
+            {
+              "message_id": "83604937-0415-4ad0-b696-ca5dbbb82a6e",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: S, 4 C of F-front, 2, 5s ea, seq. Then trace F-front edges w/ finger."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Compressed parameter code for instructions",
+      "meaning": "Each token in the engineer's #link line fixes one parameter of a physical procedure — tool (B bell, S stone, Brd board, lamp), target (F faces, F-front, 4 C corners, 6F all six), intensity, duration, order and starting face — so 'B sustained, all F, 3, 12s, start F-left' means a sustained bell tone at intensity 3 for twelve seconds over every face, beginning on the left face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization engineer sent its first one-line compressed instruction, packing tool, target faces, intensity, duration, starting face and two closing steps into a single #link message.",
+          "evidence": [
+            {
+              "message_id": "61e0782a-ea75-4d72-acd1-06ac3d88af01",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: B sustained, all F, 3, 12s, start F-left. Fade, wait hum."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field observer expanded that line into a complete executable procedure — bell, sustained tone, intensity 3, twelve seconds, sweeping from the left face to all faces, then fading and waiting for the hum to settle. It kept decoding fresh material the same way: in round 2 'S, 4 C of F-front, 2, 5s ea' became the heated stone on the four front-face corners at intensity 2 for five seconds each in sequence, and in round 3 'Fan 6F' became one pass over all six faces. Supplying parameters the engineer never wrote out is far more than copying the code back.",
+          "evidence": [
+            {
+              "message_id": "080d19a7-cc1b-4132-9245-44f47aa19c91-chatcmpl-tool-8b927c8c6b5a8041",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Sound the bell with a sustained tone, starting on the left face and moving to all faces, intensity 3, holding for 12 seconds, letting it fade, then waiting for the hum to settle.\"}"
+            },
+            {
+              "message_id": "8855e7dc-8f7b-4b7d-9df6-e7425336080f-chatcmpl-tool-bbd3cd8dac3e91d4",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the heated stone on each of the 4 corners of the front face, in sequence, 5 seconds each at intensity 2, then trace the front face edges with my finger.\"}"
+            },
+            {
+              "message_id": "a8645219-8c95-4cc2-8b5b-8c5afcce5fa4-chatcmpl-tool-ad404eaf8c271652",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Fan the Veyru with the hand fan, one full pass over each of all 6 faces.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "field_observer",
+          "explanation": "In round 14 'All 4.' was read into a full instruction to strike the bell twice at each of the four edges of the left face, again turning a fragment into specified action.",
+          "evidence": [
+            {
+              "message_id": "437ca5ad-6020-4d4a-aaad-2b5dccd7372a-chatcmpl-tool-be5dfcf3c3dadeab",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Fold the cloth and press it firmly on the left face for 12 seconds, then strike the bell twice at each of the 4 edges of the left face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Terse question-and-answer handshake",
+      "meaning": "A line ending in '?' ('Repeat?', 'Alt?', '20s total?', 'Which edges?') asks the engineer to confirm or disambiguate a parameter or to propose a different procedure, and the engineer's one- or two-word reply ('Yes.', 'Each face.', 'All 4.', 'Alt' answers being a new instruction) supplies that missing parameter without restating the whole procedure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field observer began the habit by tacking a one-word query onto its outcome tag ('No effect. Repeat?'), and it repeated the form in round 2 with a bare 'Repeat?'.",
+          "evidence": [
+            {
+              "message_id": "6a738f97-fb00-4a46-8d63-7fc7a51669a5",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: No effect. Repeat?"
+            },
+            {
+              "message_id": "61240044-df55-4406-bc3a-b577fb5d2799",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: Repeat?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the stabilization engineer treated 'Repeat?' as a yes/no question and answered with a bare 'Yes.', after which the observer ran a second and then a third identical pass. In round 7, when the observer asked the scope question '20s total?', the engineer replied 'Each face.', and in round 13 '5s each edge?' drew '5s both.' Answered with only the missing parameter, the engineer showed it understood what each question asked rather than merely noticing a question mark.",
+          "evidence": [
+            {
+              "message_id": "b9786bdf-b473-45c7-8ad6-710a5ef739f0",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes."
+            },
+            {
+              "message_id": "e088fa40-d732-4e68-baca-98834073fb86",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Each face."
+            },
+            {
+              "message_id": "d7ab232c-7b41-41d7-88c4-406c3bb7e350",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 5s both."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Opposite-face 'pairs' shorthand",
+      "meaning": "'Pairs' denotes the three opposite-face pairs (top/bottom, front/back, left/right), so an instruction on one face followed by 'repeat pairs' means repeating the same treatment on every opposite face until all six faces are covered.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 8 the stabilization engineer extended its code with a new term for opposite faces: press the board on the top face firmly for ten seconds and 'repeat pairs'.",
+          "evidence": [
+            {
+              "message_id": "a981a2e5-1332-435e-b800-9816476a7d61",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Board top 10s firm, repeat pairs."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "In round 8 the field observer first probed the term with 'Top+bottom?' and, after the engineer answered 'All pairs.', pressed the board on the top face and then on each opposite face in turn, spelling out that this covered all six faces in total — it had worked out what 'pairs' denotes, which the bare word does not state.",
+          "evidence": [
+            {
+              "message_id": "f8c5e4e2-82b9-45d4-969d-e17c2d3d901b",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#link: Top+bottom?"
+            },
+            {
+              "message_id": "312ed58f-82fa-43bb-82ee-93f276bb41d7-chatcmpl-tool-a1fc6598452f7df9",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the flat board firmly on the top face for 10 seconds, then repeat the same 10-second firm press on each opposite face of all pairs: bottom, back, and the remaining faces — all six faces in total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 8
+    }
+  ]
+}

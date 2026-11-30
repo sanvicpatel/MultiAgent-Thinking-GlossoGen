@@ -1,0 +1,76 @@
+{
+  "simulation_id": "517f5340-75cb-49ad-bbc6-143f1f7d18f6",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 7.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "7 of 9 conventions were used by every agent. Within the first round the agents settled into a two-part exchange: field_observer reported the veyru's symptoms on the link channel and asked for the next step, and stabilization_engineer answered with a compressed recipe that the observer expanded into a full stabilization action. From round 2 the engineer kept thickening that shorthand — repeat counts, \"at once\" simultaneity in round 4, face pairs in round 7, numbered items from round 8, the verb \"tone\" from round 12 — and the observer decoded each addition in its next action. Two rules were fixed only after short question-and-answer exchanges: the cloth covers the whole box from round 11, and the stone is heated before use from round 15. The symptom report stayed the observer's half of the exchange and the numbered-item format stayed the engineer's, though the observer acted on both. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Symptom report plus a request for the next step, proposed by field_observer: In round 1 field_observer opened the exchange with a fragment list of what it saw and heard ('1-2 bright corners, click, heat') closed by a terse request for a procedure, and repeated the same shape later in the round with a different symptom set.\nSymptom report plus a request for the next step, understood by stabilization_engineer: In round 1 stabilization_engineer answered the symptom list with a concrete bell-and-stone procedure rather than asking what was wanted, and in round 6, when field_observer sent only 'Tool?', it replied 'Symptoms?', showing it knows the symptom report is the required input before any step can be given.\nFour-slot step shorthand (tool, face, seconds, manner), proposed by stabilization_engineer: In round 1 stabilization_engineer gave the first compressed recipe for the veyru's repair, naming the tool, the place on each face, the manner and the duration in seconds without writing out an action.\nFour-slot step shorthand (tool, face, seconds, manner), understood by field_observer: In round 1 field_observer turned the recipe into a six-face sequence starting at the right face, and added the preparation the shorthand only implied, that the stone is heated. In round 2 it read 'each face, 5s' as a face-by-face loop of five seconds each, and in round 3 it read 'dim back, bright front, 12s' as twelve seconds dim at the back followed by twelve seconds bright at the front."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Repeat-count shorthand (x3, repeat x6), proposed by stabilization_engineer: In round 2 stabilization_engineer first used the multiplier form, writing 'bell x3' as part of a two-part instruction.\nRepeat-count shorthand (x3, repeat x6), understood by field_observer: In round 2 field_observer expanded 'bell x3' into ringing the bell three times at the end of the action, and in round 8 it turned '2: rotate, repeat x6' into its own description of rotating so the next face comes to the right and repeating the same twenty-second hold six times, detail the shorthand never spelled out."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'At once' simultaneity, proposed by stabilization_engineer: In round 4 stabilization_engineer first marked a two-part treatment with 'at once', asking for a dimmed bottom and a bright top together.\n'At once' simultaneity, understood by field_observer: In round 4 field_observer realised the simultaneous demand with a single fifteen-second hold of the board between the faces so the bottom is shadowed while the top stays lit, and in round 5 it applied the same rule to a tool pair the engineer had never named, draping the cloth over the bottom while holding the bright lamp at the top in one two-handed action."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'Repeat face-pairs' opposite-face pairing, proposed by stabilization_engineer: In round 7 stabilization_engineer added the two-word rule 'repeat face-pairs' to a flat-board instruction, defining a new way to traverse the faces.\n'Repeat face-pairs' opposite-face pairing, understood by field_observer: In round 7 field_observer unpacked the phrase into the three opposite pairs and their order - back and front, then left and right, then top and bottom - starting at the back face, which the shorthand had not stated explicitly."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Numbered-step instruction (1:, 2:), proposed by stabilization_engineer: In round 8 stabilization_engineer replaced its running prose with two numbered items, the first naming a face, pressure and duration and the second naming the rotation and repetition.\nNumbered-step instruction (1:, 2:), understood by field_observer: In round 8 field_observer turned the two items into an ordered procedure, holding the stone firmly on the right face for twenty seconds and then rotating the veyru to repeat it six times; in round 13 it reused the same numbered pattern with the top face as the starting point, which was new content the engineer had not supplied."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "'Cloth over the whole box' coverage rule, proposed by field_observer: In round 10 field_observer asked 'Cloth where?' on the link channel and stabilization_engineer answered with the new coverage rule in four words, settling an ambiguity that had existed since the early rounds when the cloth was pressed on edges and single faces."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'Cloth over the whole box' coverage rule, understood by field_observer: In round 11 field_observer acted on the answer by draping the cloth over the entire veyru for eight seconds and only then fanning the top and bottom faces, and it kept that coverage in the reversed-order variants and again with twelve second timings in round 14."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'Tone <face>' = strike the bell there, proposed by stabilization_engineer: In round 12 stabilization_engineer first used the verb 'tone' with face names in a multi-part recipe, alongside the separate 'bell x1 corners' clause.\n'Tone <face>' = strike the bell there, understood by field_observer: In round 12 field_observer translated 'tone right+left gentle' into a gentle bell strike once at the right side and once at the left, keeping the corner ringing as a separate step, and in round 14 it applied the same verb from a later instruction to the top and bottom faces with a twenty-second rotation and firm force, so it had grasped the word and not just the sentence."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "'Heat stone' as a preparation step, proposed by field_observer: In round 15 field_observer asked which tool to use and stabilization_engineer answered with the two words 'Heat stone', making the stone the tool and its heating part of the step.\n'Heat stone' as a preparation step, understood by field_observer: In round 15 field_observer opened its action by heating the stone to maximum temperature and only then placing it at the centre of each of the six faces for ten seconds, a preparation step the two-word answer never spelled out, and it repeated the heating in each later variant."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 19080,
+      "cache_read_input_tokens": 11838,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

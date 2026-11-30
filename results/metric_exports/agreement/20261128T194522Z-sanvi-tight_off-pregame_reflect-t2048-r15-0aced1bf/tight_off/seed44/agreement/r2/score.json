@@ -1,0 +1,103 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed44",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 13.0,
+  "summary": "13 of 13 conventions were used by every agent. Throughout the run the stabilization_engineer sent compressed directives over the link and the field_observer turned them into full action sequences, so a shared telegraphic code built up quickly. Already in round 1 the pair fixed that a trailing number-plus-'s' is a hold time, that 'from X' names the starting face, that 'warm stone' is the heated stone, and that force words like 'gentle' and 'firm' set pressure. Counts ('bell x3') were added in round 2, the dim/bright pair and 'at once' over rounds 4 and 5, and the 'Symptoms?' request drew terse status reports in round 7. From round 8 onward the engineer's '1:/2:' numbered steps and phrases like 'trace edges', 'whole box', 'tone', and 'soft surface' were each decoded correctly by the field_observer, leaving the two agents with a stable, compact protocol by round 14. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 270.7,
+  "conventions": [
+    {
+      "name": "Hold time written as 'Ns' (seconds)",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A number followed by the letter 's' tells how many seconds a tool is held or applied at a spot."
+    },
+    {
+      "name": "'from X' = starting face of the sequence",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "'from X' names the face where the six-face sequence begins."
+    },
+    {
+      "name": "'Warm stone' = the heated stone",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "'Warm stone' refers to the heated stone the actor then places or presses."
+    },
+    {
+      "name": "Force words 'gentle/firm/moderate'",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "'gentle', 'firm', and 'moderate' set how much pressure or softness to apply."
+    },
+    {
+      "name": "Repeat count written as 'xN'",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A suffix 'xN' (as in 'bell x3' or 'x6') means repeat the strike or action N times."
+    },
+    {
+      "name": "'Dim A, bright B' lighting pair",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "In 'Dim A, bright B' the first-named face is darkened and the second brightened."
+    },
+    {
+      "name": "'at once' = simultaneous two-handed action",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'at once' signals that the two operations should be carried out together at the same time."
+    },
+    {
+      "name": "'Symptoms?' request for a status report",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'Symptoms?' asks the field_observer to report the object's current state as a terse feature list."
+    },
+    {
+      "name": "Numbered steps '1:/2:' with 'rotate, repeat x6'",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "Entries '1:' and '2:' are steps done in order, and 'rotate, repeat x6' means turn the object to the next face and repeat for all six faces."
+    },
+    {
+      "name": "'trace edges' = all twelve edges",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'trace edges' means run the tool along every one of the object's twelve edges in sequence."
+    },
+    {
+      "name": "'whole box' = the entire object",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'Over the whole box' means drape the cloth so it covers the entire object, all its faces."
+    },
+    {
+      "name": "'tone X' = strike the bell at X",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'tone' plus faces ('tone right+left', 'tone top+bot') means strike or sound the bell at those faces."
+    },
+    {
+      "name": "'Soft surface' = the cloth as a prop",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'Soft surface' means using the cloth as a soft prop to raise one side of the object."
+    }
+  ]
+}

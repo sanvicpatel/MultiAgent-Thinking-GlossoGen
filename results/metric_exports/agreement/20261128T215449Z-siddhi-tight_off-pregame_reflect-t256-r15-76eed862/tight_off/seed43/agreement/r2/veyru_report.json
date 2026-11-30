@@ -1,0 +1,76 @@
+{
+  "simulation_id": "fb757685-4d5d-45cf-ae2c-3a121daba8c7",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 8.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "8 of 9 conventions were used by every agent. The pair settled on a working protocol in round 1: the observer sends a short symptom list ending in 'Instruction?', the engineer answers with one compressed command line, and the observer expands it into a full action and reports back. The command language was then refined in stages — 'repeat each face' with a per-face duration from round 3, clipped one-parameter questions and answers from round 5, 'both' for the two lamp steps from round 6, and 'total' for a whole-action duration from round 9. Rounds 10 to 12 added the engineer's stand-alone 'Go' and 'Wait' and turned the dim/bright lamp pair from two steps done in turn into two lamps held at opposite faces at once; the last change came in round 14, when 'near' was fixed as ringing the bell without touching the surface. Both agents used every one of these conventions themselves except 'Go' and 'Wait', which only the engineer sends. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Symptom report plus 'Instruction?' and 'No change.', proposed by field_observer: In round 1 the observer opened with three short symptom clauses and the single word 'Instruction?', setting the report-and-request form the pair used in every later round.\nSymptom report plus 'Instruction?' and 'No change.', understood by stabilization_engineer: In round 1 the engineer answered that symptom list with one command chosen for those symptoms — a steady, firm bell — instead of asking for detail, and in round 6, offered 'Bell alone?' after a failure, it replied 'No' and supplied a different tool pairing, showing it read both the report and the question as a request for the next command.\nCompressed command lines in the link channel, proposed by stabilization_engineer: In round 1 the engineer's first line packs the bell, its steady firm quality, all six faces at once, twelve seconds, the left face as start and 'Let fade' into a handful of words.\nCompressed command lines in the link channel, understood by field_observer: In round 1 the observer turned that line into a full action that kept every parameter and added the fade; in round 2 it read 'front-face corners' as all four corners of the bright front face and 'trace its 4 edges' as a following step; in round 6 it read 'bright lamp opposite ... hold still' as a second lamp step at the face across from the back, held motionless. None of these restate the engineer's words."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "'Repeat each face' with a per-face duration, proposed by stabilization_engineer: In round 3 the engineer wrote 'Warm stone by front face 5s, moderate. Repeat at each face.', the first use of a repeat instruction.\n'Repeat each face' with a per-face duration, understood by field_observer: In round 3 the observer read 'Repeat at each face' as 'each of the remaining 5 faces, 5 seconds each', inferring both that the front face already treated is not done again and that the five seconds belongs to every face; in round 8 it did the same with the board-on-top command, running the board over the other five faces at ten seconds each."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Clipped one-parameter questions and answers, proposed by field_observer: In round 5 the observer asked 'No change. 8s each face?', the first time it queried one parameter instead of restating the whole instruction.\nClipped one-parameter questions and answers, understood by stabilization_engineer: In round 5 the engineer answered with 'No: 5s' and re-issued only the bell clause; in round 9 it answered 'Cloth where?' with the bare phrase 'All over.'; in round 13 it answered 'Which edges?' by naming the two edges that meet at each corner, and the observer then covered all four edges of the top face from that answer alone."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "'both' for the two lamp steps, proposed by stabilization_engineer: In round 6, after the observer had run a single fifteen-second lamp sequence, the engineer answered 'Yes, 15s both.'\n'both' for the two lamp steps, understood by field_observer: The observer re-ran the whole action as two separate fifteen-second holds, one at the back and one at the opposite front face — an action it had not performed before, taken from the word 'both' plus the corrected duration."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'total' as a whole-action duration, proposed by stabilization_engineer: In round 9, asked '5s each?', the engineer answered 'No, 5s total.'\n'total' as a whole-action duration, understood by field_observer: In round 9 the observer rebuilt the fanning so that all six faces were done in five seconds in all, a different action from the five-seconds-per-face version it had just tried; in round 15 it wrote '12 seconds total' for one continuous bell sweep across all six faces."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "'Go' and 'Wait' as run and hold signals, proposed by stabilization_engineer: Round 10 ended with a bare 'Wait.' after a failed attempt, and from round 12 the engineer began attaching 'Go.' to the end of commands and later sending it alone."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "'Go' and 'Wait' as run and hold signals, understood by stabilization_engineer: In round 13 the observer, which had been trying variants before any go-ahead, ran the procedure as soon as the stand-alone 'Go' arrived and reported the result ('Bulging') straight after; in round 14 it executed the corrected bell version immediately after the engineer's 'Go'."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Two lamps held at opposite faces at once, proposed by stabilization_engineer: In round 11 the engineer asked for a dim lamp on the left and a bright lamp on the right for five seconds, and when the observer asked 'Two lamps?' answered 'Yes' — whereas the same pair of clauses in round 10 had been carried out as two steps done in turn.\nTwo lamps held at opposite faces at once, understood by field_observer: The observer took both lamps and held the dim one at the left and the bright one at the right at the same time for five seconds; in round 12 it did the same at top and bottom, writing 'At the same time', and in round 15 it again held the dim lamp at the back and the bright lamp at the front together."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "'near' an edge means without touching, proposed by stabilization_engineer: In round 14, after the observer had touched the bell to each edge and reported no change, the engineer answered 'Bell how?' with '2x near each edge.'\n'near' an edge means without touching, understood by field_observer: The observer re-ran the bell step as two rings near each of the four edges of the left face, adding of its own accord that the bell must stay off the surface; in round 15 it used the same word for a bell rung near each face 'without touching'."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 125,
+      "output_tokens": 27300,
+      "cache_read_input_tokens": 6400,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

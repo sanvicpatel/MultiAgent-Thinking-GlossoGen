@@ -1,0 +1,54 @@
+{
+  "target": "20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862/tight_off/seed43",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 5.0,
+  "summary": "5 of 6 conventions were used by every agent. The two agents settled almost at once into a call-and-response: the observer reports the Veyru's state in the link channel and asks for an instruction, and the engineer answers with a compressed keyword recipe that the observer expands into a full stabilize_veyru action, from round 1 onward. They then kept refining the code in short exchanges \u2014 a tag for whether a duration is per-face or total (rounds 5-9), a bare '??' meaning 'restate that' (rounds 8-12), a dim/bright two-lamp scheme with left/right shorthand (rounds 10-11), 'the 2 forming each corner' for a corner's edge-pair (round 13), and 'near' meaning sound the bell without touching (round 14). The engineer never used the '??' signal itself, but every other convention was taken up by both agents. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 173.4,
+  "conventions": [
+    {
+      "name": "Terse recipe expanded into a full action",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A #link line from the engineer is a compressed recipe \u2014 device, target faces, intensity, a duration and a starting face \u2014 that the observer expands into a full stabilize_veyru action."
+    },
+    {
+      "name": "Duration-scope code: 'each' vs 'total'/'both'",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "A duration carries a scope tag: 'each' means per face or per device, 'total' means for the whole operation, and 'both' means that long for each of the two devices."
+    },
+    {
+      "name": "'??' as a restate request",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A bare '??' in the link channel means the previous instruction was unclear and should be restated or made more specific."
+    },
+    {
+      "name": "Dim/bright opposite-side two-lamp scheme",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "The dim lamp goes on one side and the bright lamp on the opposite side or face ('L'/'R' = left/right), and when two lamps are specified they are used together, often at the same time."
+    },
+    {
+      "name": "'The 2 forming each corner' = corner edge-pair",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "'The 2 forming each corner' names the pair of edges that meet at a given corner."
+    },
+    {
+      "name": "'Near' = bell off the surface",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'Near' an edge or face means sounding the bell close to it without touching the surface."
+    }
+  ]
+}

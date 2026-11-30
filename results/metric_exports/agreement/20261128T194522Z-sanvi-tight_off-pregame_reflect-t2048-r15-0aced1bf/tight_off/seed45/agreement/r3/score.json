@@ -1,0 +1,47 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed45",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 0.0,
+  "summary": "0 of 5 conventions were used by every agent. The two agents settled immediately into a stable but one-sided protocol rather than a shared two-way one: from the first round the field observer reported the Veyru's state in terse sensory codes and the stabilization engineer replied with compressed recipes, and in round 2 the engineer made the decoding explicit by writing that dim/low means run the flat board step. From round 3 the shorthand became fully telegraphic and the observer routinely expanded it into ordered actions, splitting compound clauses into separate calls and resolving relative references such as the two edges there or the opposite face on its own. Later refinements were picked up just as fast: the failure token was understood as a signal to vary the recipe in round 3, and the engineer's habit of naming a starting face from round 6 onward was honoured with that face treated first. No convention ever became two-way, since the observer never issued a recipe and the engineer never filed a status report, so each stayed one-sided through round 15. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 142.7,
+  "conventions": [
+    {
+      "name": "Sensory status codes on the link channel",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A comma-separated string of terse sensory descriptors (light level, sound, temperature, texture, colour) reports the Veyru's current condition, and its leading descriptors are the key the engineer maps to a matching remedy."
+    },
+    {
+      "name": "Telegraphic remedy recipes",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A telegraphic clause giving item, count, place, duration and force, with 'x N' for repetitions, is an order to apply that item to that many places for that long at that strength in the written order, and the executor expands it into a full procedure."
+    },
+    {
+      "name": "Relative spatial references in recipes",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "Spatial references in a recipe are relative and abbreviated \u2014 'each face-pair', 'the opposite face', 'the two edges there', or a clause with no face at all \u2014 and the executor resolves them against the named face and the Veyru's geometry."
+    },
+    {
+      "name": "Failure token 'No change' / 'No'",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'No change' or 'No' means the recipe just executed did not alter the fault, so the engineer must send a different or adjusted recipe rather than repeat the diagnosis."
+    },
+    {
+      "name": "Named starting face",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'Back first', 'start bottom' or 'starting from the right face' names the face to treat first, and the executor begins there and then continues to all remaining faces in that order."
+    }
+  ]
+}

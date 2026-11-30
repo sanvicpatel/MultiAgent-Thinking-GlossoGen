@@ -1,0 +1,26 @@
+{
+  "target": "20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed45",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 1.0,
+  "summary": "1 of 2 conventions were used by every agent. By round 1 the two agents had settled into a stable reporting-and-prescription protocol: the field_observer sent compressed status reports and the stabilization_engineer answered with terse treatment prescriptions. The field_observer showed it had decoded the prescription code by round 3, expanding shorthand for alternating faces, pauses, and repeat counts into explicit action sequences. By rounds 14\u201315 the field_observer was recombining earlier prescriptions in the same terse notation on its own, confirming it had absorbed the convention. Its own status shorthand, including the single-letter 'F' for the front face, was never visibly taken up by the engineer, so the genuinely shared part of the protocol was the plan-and-execute convention rather than the reporting code. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 303.8,
+  "conventions": [
+    {
+      "name": "Compressed status reports with single-letter face codes",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "A status report packs the Veyru's brightness, sound, and surface/temperature into a few words, and a lone letter abbreviates a face ('F' = front face)."
+    },
+    {
+      "name": "Terse treatment prescription (material, face, seconds, pressure, count)",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A prescription names the material or technique plus the target face, gives a hold time in seconds, an intensity such as gentle/moderate/firm, and a repeat count such as x3 or 5x, all in one compressed line."
+    }
+  ]
+}

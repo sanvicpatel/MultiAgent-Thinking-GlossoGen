@@ -1,0 +1,287 @@
+{
+  "summary": "By round 2 the two agents had settled a compressed link protocol: the field observer sends a one-line symptom report with a one-word ask, the stabilization engineer answers with a brief tool–face–hold-time recipe (a shape the observer explicitly demanded after its round-1 attempt failed), and the observer expands that into a full action. Further rules were added piecemeal: pointed one-term queries answered by a single gloss from round 5, 'Either way' settling rotation sense from round 5, a duration given for several faces fixed as a total in round 8, and the alternating bell template given its 'seconds apart / cycles' reading from round 9, restored explicitly in round 14 after the ambiguous phrasing of round 10. The last shorthand, 'wait hum', meaning wait for the Veyru's own hum to return, was agreed in round 15. Every round after the second follows the same three-beat exchange, and neither agent ever wrote anything but the terse shorthand on the link channel.",
+  "conventions": [
+    {
+      "name": "Keyword recipe shorthand (tool–face–time–intensity)",
+      "meaning": "A short keyword string such as \"Board on top face 5s, gentle\" names the tool, the face or place to apply it, the hold time and the intensity, and must be carried out as a complete action in that order.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization engineer answered the observer's first status report not in prose but with a compressed keyword recipe — bell at each corner in order, heated stone on two edges for 8 seconds, all gentle. This is the first use of the shorthand.",
+          "evidence": [
+            {
+              "message_id": "927f438a-b40f-4794-8725-588997eb7f7c",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Back face: each corner in order - bell brief; warm its two edges, heated stone, 8s. All gentle."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the field observer turned that keyword string into a full, correctly ordered action: back face, each corner in order with a brief bell ring, then the two edges warmed with the heated stone for 8 seconds, gently. It attached the 8 seconds and the 'gentle' to the right steps and kept the count of two edges, which re-sending the message could not produce.",
+          "evidence": [
+            {
+              "message_id": "45e86954-84e8-49dd-ac8c-c6404a37ba8b-chatcmpl-tool-b049ae4ba2a6ad3c",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"On the back face, work each corner in order, ringing the bell briefly at each corner. Then, gently, warm the back face's two edges with the heated stone for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Brief tool–face–hold-time reply format",
+      "meaning": "A reply is meant to be a few words giving the tool, the face or place, and the hold time (plus one intensity word), usually with a single tool per instruction.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "After its round-1 recipe produced no effect, the field observer spelled out how replies should be shaped, asking for tool, face and hold time only, one tool, and a brief reply.",
+          "evidence": [
+            {
+              "message_id": "e63efe53-a28d-4c7f-900b-a0d1dbca6a22",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: No effect. Clarify tool, face, hold time only."
+            },
+            {
+              "message_id": "0d0606e2-b3f1-403f-a9ba-8ce093f6c9dd",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: 1-2 corners bright, clicking, heat there. One tool, brief reply?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer's next reply was one tool, one face, one hold time and one intensity word — board, top face, 5 seconds, gentle — dropping the two-step, extra-detail form of its round-1 message. Every later reply kept that compressed tool–face–time shape, usually to a single tool.",
+          "evidence": [
+            {
+              "message_id": "2c8c2145-fd99-4fe5-ad0d-a711eb90fb94",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Board on top face 5s, gentle."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Naming the vague term (\"Clarify?\" / \"X = ?\")",
+      "meaning": "A one-word follow-up question that points at the unclear detail is answered with just that detail's value, not with a restated recipe or a new status report.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "In round 5, after the engineer had written only 'trace edges', the observer sent a bare 'Clarify?' instead of another symptom report, opening a question about the one ambiguous word rather than the whole treatment.",
+          "evidence": [
+            {
+              "message_id": "6c96c9fa-d270-44a3-aabf-e5fef1d1c6fb",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: Clarify?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer answered with just the missing item — finger-trace the top edges — rather than restating the recipe, and the observer immediately folded 'trace the top edges with a finger' into its action. The pattern hardened later into pointed queries answered by single glosses: 'Cloth where?' answered by 'Folded cloth under it', 'Up left = ?' answered by 'Left face up', and 'Wait hum = ?' answered by 'Wait hum back'.",
+          "evidence": [
+            {
+              "message_id": "0e6db396-4ee5-4a46-9ef3-295509154b57",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Finger-trace top edges."
+            },
+            {
+              "message_id": "0e376b68-d353-45ea-b6dd-ae9cef3ce1e7-chatcmpl-tool-a51b356a810dc95d",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Gently hold the heated stone on each of the four top corners for 10 seconds each; then slowly trace the top edges with a finger.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "\"Either way\" for rotation sense",
+      "meaning": "When the observer asks about rotation sense, the answer \"Either way\" means the direction of rotation is unconstrained and any sense will do.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 5 the observer asked whether the rotation should be clockwise, and the engineer answered 'Either way', fixing the shorthand that the sense of rotation does not matter.",
+          "evidence": [
+            {
+              "message_id": "2ef80c11-d292-441f-9041-d6d4691cc9c2",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Either way."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "field_observer",
+          "explanation": "In round 13 the observer again asked about rotation direction, and after hearing 'Either way' it performed the rotation naming only the starting face and no sense at all; in round 14 it rotates the light from the left face without even asking. Acting direction-free is not something repeating the phrase would explain.",
+          "evidence": [
+            {
+              "message_id": "71884fb1-cb18-48d4-8b09-d1fbc7f49c3f",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "#link: Direction?"
+            },
+            {
+              "message_id": "dab5875b-889d-44f5-88cd-85b042dbd539-chatcmpl-tool-9db346accf05cfbb",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rotate the Veyru slowly for 20 seconds starting from the left face, humming gently near the right face; then tap the bell at each of the four left-face corners.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "Bare duration across several faces means the total",
+      "meaning": "A single duration given for several faces (\"all 6 faces 8s\") is the whole time budget shared across those faces, not the time spent on each face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 8 the engineer first gave one duration covering all six faces — hand fan all six faces 8 seconds, gentle, left first — leaving it open whether that was per face.",
+          "evidence": [
+            {
+              "message_id": "2268297c-95ef-4475-a823-876f551d3d62",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth over all 8s; remove, hand fan all 6 faces 8s, gentle, left first."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "The observer read the bare duration as a shared total, rendering 'all six faces ... for 8 seconds total, starting with the left face' and keeping the order constraint; when it asked whether that meant each face, the engineer confirmed 'Total 8s', and the observer rendered it the same way again. By round 14 the engineer was writing '8 seconds total' into the recipe itself.",
+          "evidence": [
+            {
+              "message_id": "55f4da51-61d3-4903-adcb-085c9d13e3a7-chatcmpl-tool-869cf2b2ba6d2b28",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cool cloth over the entire Veyru for 8 seconds; remove it. Then gently fan all six faces with the hand fan for 8 seconds total, starting with the left face.\"}"
+            },
+            {
+              "message_id": "b2ba1f80-dbcb-40ce-91bb-ae9846de90e5-chatcmpl-tool-9814af2af5990bb6",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cool the cloth by fanning it first; then drape it over the entire Veyru for 8 seconds; remove it; gently fan all six faces for 8 seconds total, starting with the left face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 8
+    },
+    {
+      "name": "Opposite-face bell: \"N seconds apart, N cycles\"",
+      "meaning": "\"X+opposite, alternate, N s apart, N cycles\" means strike the named face and its opposite in turn, waiting N seconds between successive strikes, for N such face-pairs.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9 the engineer first used the alternating template: bell on the bottom and its opposite, alternating, 10 seconds apart, 5 cycles, moderate.",
+          "evidence": [
+            {
+              "message_id": "31818a72-d585-4521-bffe-0ee07f4c7fdd",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell bottom+opposite, alternate, 10s apart, 5 cycles, moderate."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "The observer decoded it as bottom face, wait 10 seconds, opposite top face, repeated as a pair five times — reading 'opposite' as the top face and 'cycles' as pairs of strikes rather than single strikes. After round 10 used the vaguer '20 seconds, five times' and the observer produced eight different readings, the engineer returned to the explicit '8 seconds apart, five cycles' wording in round 14 and the observer rendered it once, correctly, with no further question.",
+          "evidence": [
+            {
+              "message_id": "0f92188c-e5bd-4d8d-aa22-4b8c1eb1bf2a-chatcmpl-tool-bb87a3e00ec144b7",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell moderate on the bottom face; wait 10 seconds; ring moderate on the opposite top face. Repeat this alternating bottom/top pair for 5 cycles total.\"}"
+            },
+            {
+              "message_id": "531d6355-93d6-4617-ae44-e597a887ffd6-chatcmpl-tool-9f63d2d7b05bf3a1",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell firm on the bottom face; wait 8 seconds; ring firm on the opposite top face. Repeat this alternating bottom/top pair for 5 cycles total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "\"Wait hum\" as the closing condition",
+      "meaning": "\"fade, wait hum\" means let the agent's own tone die away and then wait until the Veyru's own hum comes back.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 15,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 15 the engineer ended its recipe with 'fade, wait hum', a new shorthand for how to close the treatment.",
+          "evidence": [
+            {
+              "message_id": "72231752-cd2f-48e3-ad00-417d2876e27b",
+              "round_number": 15,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Sustained gentle tone all 6 faces 12s; fade, wait hum."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 15,
+          "agent_id": "field_observer",
+          "explanation": "The observer rendered it as 'let the tone fade and wait for the Veyru's hum to return', correctly separating the agent's hummed tone from the Veyru's own ambient hum. When it asked later in the same round what 'wait hum' meant, the engineer answered 'Wait hum back', and the observer used that reading in its remaining actions.",
+          "evidence": [
+            {
+              "message_id": "a62ceb8f-a9d2-4860-baf9-3d2e2e02ff77-chatcmpl-tool-a8721745c64f006f",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Sustain a gentle tone over all six faces for 12 seconds; then let the tone fade and wait for the Veyru's hum to return.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 15
+    }
+  ]
+}

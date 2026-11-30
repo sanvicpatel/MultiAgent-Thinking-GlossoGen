@@ -1,0 +1,56 @@
+{
+  "simulation_id": "67be6ae3-7b2a-408f-a929-86f6ecffced0",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 8.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "8 of 8 conventions were used by every agent. The field observer and stabilization engineer built a compact protocol in the early rounds: one-letter symptom codes and ok/fail/new replies in round 1, numbered P-set recipes in rounds 2 and 3, and a compact intensity/face notation adopted in round 3 and used in live lines from round 4. When failures appeared they first used one-question disambiguation in round 7, then switched to retry-first handling after round 7 and applied it from round 10. Round 12 added counted failure reports and a lift-free-bottom clause for blocked faces, which carried the agents through the remaining stabilized rounds. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Single-letter symptom codes, proposed by stabilization_engineer: In round 1 stabilization_engineer introduced the full one-letter symptom table and the short code-based reply format, establishing that a single code would stand for a symptom cluster.\nSingle-letter symptom codes, understood by field_observer: In round 1 field_observer matched the observed two-tone, alternating-light, shimmering symptoms to code X, and in round 2 it opened the channel with 'sym: R' for a new case. That shows it could encode fresh observations in the code system, not merely repeat the table.\nTerse action-status replies (ok / fail / new), proposed by field_observer: In round 1 field_observer proposed that after each instruction it would send only ok, fail, or a new-symptom line, tying each short token to a different outcome.\nTerse action-status replies (ok / fail / new), understood by stabilization_engineer: stabilization_engineer confirmed that on a fail it would recheck the star table and resend a corrected instruction, and in round 2 it actually answered a fail by sending a new treatment line. It treated the status tokens as branch conditions rather than acknowledgements."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Numbered P-set procedure templates, proposed by stabilization_engineer: In round 2 stabilization_engineer set out the fourteen numbered templates P1 through P14 and fixed the in-round line format with duration, intensity, and start-face slots.\nOne-question failure disambiguation, proposed by stabilization_engineer: In round 2 stabilization_engineer specified that a failed P-set would be followed by one short disambiguation question, a tiny yes/no reply, and then a corrected line."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Numbered P-set procedure templates, understood by field_observer: In round 3 field_observer expanded the one-line P12 instruction into the correct soft-surface, top-face action, then did the same for P13 and P10 with different targets. This required decoding template numbers and parameters rather than copying the engineer's wording.\nCompact template, intensity, and face notation, proposed by field_observer: In round 3 field_observer proposed compressing the line to forms such as 'B: 13 5g T', dropping 'P' and using seconds, an intensity letter, and a face letter.\nCompact template, intensity, and face notation, understood by stabilization_engineer: stabilization_engineer spelled out the g/m/f and T/B/F/X/L/R tables and then, in round 4, generated a fresh live line 'E: 11 8f R' with an intensity and face not used in field_observer's example. That shows it grasped the notation rather than merely copying it."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "One-question failure disambiguation, understood by field_observer: In round 7 field_observer answered the engineer's symptom questions with 'no, normal' and then 'no', matching the agreed yes/no reply format and letting the engineer rule out hidden higher-priority causes.\nRetry the same P-set before disambiguating, proposed by stabilization_engineer: After the expensive round-7 disambiguation, stabilization_engineer changed the failure playbook to resend the same P-set immediately on a fail and to delay disambiguation until a retry also failed.\nRetry the same P-set before disambiguating, understood by field_observer: field_observer explicitly accepted that change in round 7 and wrote that disambiguation was now only for a failed retry; in round 10, after signaling fail, it executed the identical P7 lamp line again rather than waiting for a new treatment."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "Lift-free-bottom instruction clause, proposed by stabilization_engineer: In round 12, after the same lamp procedure failed three times with the top face up, stabilization_engineer sent 'lift off crate, free bottom, P7' to unblock the bottom face.\nLift-free-bottom instruction clause, understood by field_observer: field_observer immediately translated the clause into lifting the Veyru off the counter and freeing the bottom before running P7, and in round 13 it did the same for a preemptive lift on a P2 instruction. It changed the physical setup, which copying the instruction text alone would not explain.\nCounted failure reports ('fail xN'), proposed by field_observer: In round 12 field_observer replaced the bare failure token with 'fail x3' after the lamp procedure had failed three times with the same start face.\nCounted failure reports ('fail xN'), understood by stabilization_engineer: stabilization_engineer read the count as a repeated rather than transient failure and responded with the lift-free-bottom fix instead of another identical retry; that diagnosis depended on the marker's value."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 28655,
+      "cache_read_input_tokens": 11089,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

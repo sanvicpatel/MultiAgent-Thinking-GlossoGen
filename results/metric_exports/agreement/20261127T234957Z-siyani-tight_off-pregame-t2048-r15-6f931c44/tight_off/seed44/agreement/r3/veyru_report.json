@@ -1,0 +1,46 @@
+{
+  "simulation_id": "b04f5ef8-7203-4df2-92a0-89918f9a6b94",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 1.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "1 of 3 conventions were used by every agent. Across the fifteen rounds the two agents settled into a compact request-and-command protocol. From round one the field observer sent terse symptom reports ending in a question mark, and the stabilization engineer answered with abbreviated treatment directives that the observer expanded into full procedures (most strikingly the dense code it decoded in round two). In round two the engineer's 'treat all six faces' shorthand became a rule both agents applied, recurring in later rounds. The command shorthand and the '?' requests stayed one-sided though: only the engineer wrote the coded commands and only the observer sent the '?' requests, while the all-faces rule was used by both from round two. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Compressed treatment commands, proposed by stabilization_engineer: In round one the stabilization engineer packed a chime at each face center, a gentle intensity, a starting face, and a warm stone held for eight seconds into a single terse directive, introducing the compressed command style.\nCompressed treatment commands, understood by field_observer: In round one the field observer turned that terse directive into an ordered full procedure, and in round two it decoded the far denser message 'Bot2e cloth 5s f bell3' into pressing the cloth on the bottom face for five seconds then ringing the bell three times there, a correct expansion that copying the tokens could not produce.\nStatus report ending in '?' as a request, proposed by field_observer: In round one the field observer began reporting the Veyru's symptoms as a comma-separated list (corners bright, click sound, heat) and closing with 'Action?', asking for the next step."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Treat all six faces by rotating, proposed by stabilization_engineer: In round two the stabilization engineer first added 'Repeat all 6 faces', establishing the shorthand that a treatment is to be applied to every face.\nTreat all six faces by rotating, understood by field_observer: The field observer converted that phrase into an explicit plan to rotate the Veyru so each of its six faces receives the warm stone for five seconds, spelling out the rotation that the phrase alone does not state, and it reused the same all-faces scheme in rounds seven, eight and thirteen."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Status report ending in '?' as a request, understood by field_observer: In round five the field observer sent a bare '?', and the stabilization engineer answered by reissuing the full instruction and restoring the dim-left-face step the observer had dropped, reading the '?' as a request for a corrected action, which merely repeating the earlier words would not explain."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 76,
+      "output_tokens": 23217,
+      "cache_read_input_tokens": 4352,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

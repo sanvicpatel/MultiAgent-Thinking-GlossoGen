@@ -1,0 +1,40 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed43",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 2.0,
+  "summary": "2 of 4 conventions were used by every agent. The agents established a working protocol rather than a solution. In round 1 stabilization_engineer defined a four-slot condition report and field_observer answered in it at once. From round 2 field_observer reported each failure and asked for the next procedure, and its bare question mark grew into a request for clarification or confirmation that stabilization_engineer answered with a simplified restatement or a 'Proceed' by round 11. The engineer's telegraphic shorthand was a code only it produced, which the observer always decoded. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 236.3,
+  "conventions": [
+    {
+      "name": "Four-slot condition report",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A status line gives one value in each of four slots \u2014 light (bright/dim), sound (hum/silence), temperature (hot/cold), and geometry (face/edge/corner) \u2014 describing the Veyru's current state."
+    },
+    {
+      "name": "'Fail'/'no effect' plus 'Next?' failure signal",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'Fail' or 'no effect' from the observer means the stabilization attempt did not work, and 'Next?' asks the engineer to supply a new procedure."
+    },
+    {
+      "name": "Telegraphic instruction shorthand",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "Terse fragments such as 'Cloth, fan all' or 'bot+opp' are the engineer's labels for whole procedures \u2014 lay the cloth then fan every face; the bottom face and its opposite face \u2014 which the observer must expand."
+    },
+    {
+      "name": "Bare '?' clarification/confirmation query answered by 'Proceed'",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "A bare '?' from the observer means the instruction is unclear or needs confirming, and the engineer's simplified restatement or 'Proceed' is the go-ahead."
+    }
+  ]
+}

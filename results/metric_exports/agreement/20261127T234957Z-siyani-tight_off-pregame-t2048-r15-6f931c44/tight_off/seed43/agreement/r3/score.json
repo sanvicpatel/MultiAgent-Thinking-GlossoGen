@@ -1,0 +1,61 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed43",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 5.0,
+  "summary": "5 of 7 conventions were used by every agent. From the first round the two agents ran a telegraphic link: the engineer's lines compress tool, faces, strength and seconds (round 1 onward), while the observer's lines count the affected faces and name the symptom, from round 2 including 'Failed', 'Same' and 'Brief.'. In round 6 the engineer added the one-word request 'Status?' and the two-round habit of the observer answering it in that same code, and the lamp work added 'at once' for simultaneous dim and bright beams. A round-9 exchange created a repair convention: the observer answers a failed instruction with 'Cloth where?' or 'Cloth how?' and the engineer restates only the missing clause, reused for the lamp in round 10 and the cloth in round 14. The lamp rule was then tightened in round 11, where each beam is aimed at a named face rather than the lamp merely held near one, and in round 13 the corner instruction was changed to pair each top corner with its two edges. Only the engineer ever issues instruction lines and only the observer ever files reports, so those two notations were each used by one side alone. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 288.2,
+  "conventions": [
+    {
+      "name": "Instruction shorthand from the engineer",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A single short line gives the tool, the faces to treat, a strength word and a duration in seconds (with a starting face, or 'pairs'), and it means the observer should carry out the whole six-face procedure with exactly those parameters."
+    },
+    {
+      "name": "Counted fault report from the observer",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'1 face bright, vibrating, high whine' tells the engineer that exactly one of the six faces is bright and whining while the rest are normal, with 'Same' and 'Failed' standing for an unchanged state and 'Brief.' asking for a shorter instruction."
+    },
+    {
+      "name": "'Status?' request and terse reply",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "A bare 'Status?' asks for the current state in the compressed report form, and a few symptom tokens, or the single word 'Same', count as a complete answer."
+    },
+    {
+      "name": "'Failed - where/how?' clarification request",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'Failed. Cloth where?' or 'Cloth how?' means the instruction had no effect and one clause of it - where a tool goes or how it is applied - was too vague, so the engineer should restate only that clause."
+    },
+    {
+      "name": "'At once' dual-beam lamp",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "'Dim lamp on the back face, bright lamp opposite, at once' means the one lamp is held so that its dim and bright beams act on the two opposite faces simultaneously rather than one after the other."
+    },
+    {
+      "name": "Aim each beam at a named face",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'Aim dim at left, bright at right' means the lamp is positioned so that each beam falls on its named face, replacing the earlier reading in which the lamp was simply held near one face."
+    },
+    {
+      "name": "Each corner paired with its two edges",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "'At each top corner: chime bell gentle; warm its 2 edges 5s' means that for every top corner in turn one chimes gently at that corner and then heats the two edges meeting at that same corner."
+    }
+  ]
+}

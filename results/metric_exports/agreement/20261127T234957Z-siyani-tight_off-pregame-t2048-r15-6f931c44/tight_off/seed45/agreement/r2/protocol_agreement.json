@@ -1,0 +1,269 @@
+{
+  "summary": "By the end of round 1 the two agents had a telegraphic #link protocol: the engineer sent compressed treatment orders (tool, face, pressure, seconds, repeat rule) and the observer replied with a few comma-separated symptom words, unpacking each order into a full procedure. From round 2 they added a repair loop of very short questions from the observer and equally short corrections from the engineer, after which the treatment was re-run in full. That loop gradually fixed the vocabulary of the shorthand, pinning 'by/near' to 'not touching' in round 5 and 'lay' to 'flat, not wrapped' in round 11, and both agents kept to those meanings afterwards. The engineer later compressed only larger structures into shorthand, such as five alternating bell strikes between a face and its opposite from round 13, and the observer decoded them without further explanation; the compressed order format itself stayed one-directional, since only the engineer ever produced it.",
+  "conventions": [
+    {
+      "name": "Compressed treatment order",
+      "meaning": "A single short #link line from the engineer packs an entire procedure into tool, target face or edge, pressure, duration in seconds, and a repeat rule (for example, board on the top face, gentle, ten seconds, rotate and repeat for each face-pair).",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer compressed a whole procedure into one short channel line: flat board, top face, gentle, ten seconds, then rotate and repeat for each face-pair, rather than describing the steps one by one.",
+          "evidence": [
+            {
+              "message_id": "2cf439c7-76e1-4c6e-bd51-15ecbdb63358",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board on top face, gentle, 10s; rotate, repeat each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The observer unpacked that line into a complete procedure, supplying content the shorthand never contained, namely that the rotation should work through the pairs until every face had been treated, while keeping every stated parameter (board, top face, gentle, ten seconds) unchanged.",
+          "evidence": [
+            {
+              "message_id": "0cddb5a5-0c77-4f24-bfe4-0db74e7f5e60-chatcmpl-tool-8fdaf4f36196c92e",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lay the flat board gently on the top face of the Veyru and hold it there for 10 seconds. Then rotate the Veyru and repeat the same gentle 10-second board placement on each face-pair, working through the pairs until all faces have been treated.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Symptom-word status report",
+      "meaning": "The observer's status line is a short comma-separated list of the object's symptoms (brightness, faintness, sound, texture, colour, movement) that stands in for a full description.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the observer opened the run with a telegraphic status line about dimness, faint faces, a whisper hum, washed-out patterns and running low, instead of a prose description of the object.",
+          "evidence": [
+            {
+              "message_id": "22bf7144-7f1b-4d87-98d3-99f0fe2b074b",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Dim overall, faces faint, hum whisper, patterns washed out, running low. Ready."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "In round 9 the engineer turned the reported locations into treatment targets: the report of dim corners and fading edges was answered by a bell at each corner and the heated stone on the two edges belonging to each corner, rather than a stock order repeated unchanged.",
+          "evidence": [
+            {
+              "message_id": "2508b20c-980c-4556-89f3-ff4e7de92b46",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#link: Dim corners, fading edges, hollow."
+            },
+            {
+              "message_id": "fd5c9f44-9fd5-4bcc-9172-ba512eb9d1bb",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell each right corner mod; hot stone its 2 edges 8s."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Question-and-correction repair loop",
+      "meaning": "When an order is ambiguous or an attempt fails, the observer asks a two- or three-word question about the single unclear parameter and the engineer answers with a two- or three-word correction, after which the whole treatment is run again.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2, after the corner attempt failed, the observer replied to the order with a short question, 'How exactly?', rather than a full sentence, establishing the question half of the exchange.",
+          "evidence": [
+            {
+              "message_id": "742199a5-c2a7-4cb8-9338-78bdd29f3dd2",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: No effect. How exactly?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer answered with a pinpointed correction that addressed only the ambiguity, saying that the two edges meet and that the bell still goes on the top face three times, instead of restating the whole order; the observer then re-ran the treatment as the corner where the two edges meet. By round 15 the exchange had settled into a brief question followed by a brief confirmation.",
+          "evidence": [
+            {
+              "message_id": "2320b911-d472-45ee-b563-6d2f70b0f51a",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Edges meet; bell top 3x."
+            },
+            {
+              "message_id": "d23f783f-9734-444e-9def-04144f184ae3-chatcmpl-tool-ab57176b6e146835",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lay the cloth firmly over the top corner where the two adjacent top edges meet, hold for 20 seconds. Then ring the bell on the top face 3 times.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Proximity code: by or near means not touching",
+      "meaning": "'By' or 'near' a face means the tool is held beside it without contact, in contrast to 'on' the face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 5 the engineer ordered the warm stone 'by' the right face; the observer asked 'By, not on?' and the engineer answered 'By, not on.', fixing what the preposition means.",
+          "evidence": [
+            {
+              "message_id": "1423f9dc-2e0d-4406-92c8-f17991ba9cd7",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone by right 5s gentle; rotate, repeat each face."
+            },
+            {
+              "message_id": "68c2af91-0f6b-4d72-914c-fccbcaa624dd",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: By, not on?"
+            },
+            {
+              "message_id": "2b1c5979-8e2c-49d0-9144-d079c0d27205",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: By, not on."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "The observer then wrote the treatment out as holding the stone beside each face, near it and not touching, an elaboration the shorthand did not contain, and in round 10 it applied the same rule unprompted, turning the engineer's bare 'near the top' into ringing the bell near the top face without touching it.",
+          "evidence": [
+            {
+              "message_id": "2572a397-3c6d-4e3a-bb68-da68eb909a25-chatcmpl-tool-b89ddc33bc2c2b49",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the heated stone gently beside the right face of the Veyru (near it, not touching) for 5 seconds. Then rotate the Veyru and repeat the same gentle 5-second heated stone placement beside each face, not touching, until every face has been treated.\"}"
+            },
+            {
+              "message_id": "2767a1ad-b5cc-46fb-ba22-44cb0ffae3aa-chatcmpl-tool-be02e8dfaf5d3dbd",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lay the cloth firmly over the two edges that meet at one top corner of the Veyru and hold for 12 seconds. Then ring the bell 3 times near the top face, without touching it.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "Cloth is laid flat, not wrapped",
+      "meaning": "'Lay the cloth over' something means spread it flat and let it drape over the surface, never wrapping or enclosing the object.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "In round 11, after the observer had wrapped the whole object, it asked 'Wrap or lay?' and the engineer fixed the convention with 'Lay, not wrap.'",
+          "evidence": [
+            {
+              "message_id": "d49cbfd9-dc95-42a9-8dc3-a042e7dc24df",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "#link: Wrap or lay?"
+            },
+            {
+              "message_id": "4ac9e49f-bbef-4abb-b865-e8b52e95f0cc",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Lay, not wrap."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "The observer immediately rendered 'over all' as laying the cloth flat over the top and draping it down over the faces, not wrapped, and in round 15 it applied that definition again without being told, when the engineer only said to lay the cloth over all.",
+          "evidence": [
+            {
+              "message_id": "b366e0a2-5e01-475d-af89-5f10c33133ea-chatcmpl-tool-afe55b14f78d7c43",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lay the cloth over the Veyru so it covers all of it (laid flat over the top, draping down over the faces, not wrapped), holding for 15 seconds. Then fan the left face with the hand fan for 15 seconds and the opposite (right) face for 15 seconds.\"}"
+            },
+            {
+              "message_id": "141392b9-038a-438c-9a94-fdd52de3f534-chatcmpl-tool-991fdd8ebb0bbba5",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lay the cloth over the whole Veyru (laid flat over the top, draping down over the faces, not wrapped) to cool it, holding for 10 seconds. Then fan all 6 faces with the hand fan, gently, 10 seconds per face, starting at the right face and working through every face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "Alternating-face bell sequence",
+      "meaning": "'Bell 5, left+opposite, 15s apart' means five strikes that alternate between the named face and its opposite, with the stated pause between consecutive strikes.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 13,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 13 the engineer compressed an alternating strike sequence for the first time into 'Bell 5, left+opposite, 15s apart, moderate'.",
+          "evidence": [
+            {
+              "message_id": "f5db8d63-e814-4e4c-bd90-589ee02d82ec",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell 5, left+opposite, 15s apart, moderate."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "field_observer",
+          "explanation": "The observer expanded it into an explicit strike-by-strike alternation, five strikes with a fifteen-second wait between each, beginning and ending on the left face, and it repeated the same decoding with the front and back faces in round 14; the ordering and the choice of start face were not in the shorthand.",
+          "evidence": [
+            {
+              "message_id": "fc76ec79-9fbe-4bcf-87fd-e25e0094c6d3-chatcmpl-tool-bc7af536430e5d93",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell with moderate strikes, 5 times total, alternating between the left face and the opposite (right) face: strike 1 near the left face, wait 15 seconds, strike 2 near the right face, wait 15 seconds, strike 3 near the left face, wait 15 seconds, strike 4 near the right face, wait 15 seconds, strike 5 near the left face.\"}"
+            },
+            {
+              "message_id": "d654ca24-1b6b-40a3-9cb2-765f722e183b-chatcmpl-tool-92b23919abcc1dd9",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell with firm strikes, 5 times total, alternating between the front face and the opposite (back) face: strike 1 near the front face, wait 20 seconds, strike 2 near the back face, wait 20 seconds, strike 3 near the front face, wait 20 seconds, strike 4 near the back face, wait 20 seconds, strike 5 near the front face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

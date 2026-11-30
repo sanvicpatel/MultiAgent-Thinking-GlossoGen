@@ -1,0 +1,47 @@
+{
+  "target": "20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed45",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 2.0,
+  "summary": "2 of 5 conventions were used by every agent. From the first round the two agents settled into an order-and-fill cycle: the stabilization engineer posted one-line procedures on the #link channel and the field observer turned each into an action and answered with a terse verdict such as \"no change\". The engineer's shorthand - \"rotate and repeat for each face-pair\", counts of seconds, bells and stones - was reliably decoded into explicit lists of faces and named edges from round five on, while the observer framed every round with fixed condition words. The engineer never took up the observer's condition vocabulary (the identical report in rounds four and thirteen drew completely different orders) and never wrote the \"no change\" token itself, so the reporting half of the protocol stayed one-sided. The observer's later abbreviations such as \"F whine\" for the front face also stayed private to it, so only the order-and-confirm cycle and the rotation shorthand were genuinely shared. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 159.6,
+  "conventions": [
+    {
+      "name": "Terse condition codes in #link status reports",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "A #link status line packs the Veyru's brightness (dim/bright/blazing), sound (whisper/hum/buzz/whine/silent), temperature (hot/cold/frozen) and surface condition (washed/warped/layered) into a few fixed adjectives instead of prose."
+    },
+    {
+      "name": "Work orders on #link, answered with an action and a verdict",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 3,
+      "meaning": "A #link message from the stabilization engineer is an executable procedure (instrument, face or edge, contact strength, seconds, and how to repeat), and the observer carries it out and answers with a short verdict."
+    },
+    {
+      "name": "'No change' failure verdict",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "The token 'no change' means the procedure left the Veyru's condition unaltered, that is, the attempt failed."
+    },
+    {
+      "name": "'Rotate and repeat each face-pair' expanded into a full face list",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 3,
+      "meaning": "'Rotate and repeat for each face(-pair)' is a shorthand for covering all six faces as three opposite pairs, repeating the stated contact and seconds on each."
+    },
+    {
+      "name": "Abbreviated face-and-sound code ('F ...')",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "'F' stands for the front face and 'w'/'whine' for the high-pitched hum it makes, so 'F bright, whine' is a compressed state report about that face."
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "simulation_id": "8c95434c-e5a4-4b64-8f2c-8270e831b69a",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 6.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "6 of 7 conventions were used by every agent. The two agents settled early on a compressed repair protocol: from round 1 the stabilization_engineer sent clipped instructions naming a tool, a face and a duration, and the field_observer expanded them into full actions, filling in the face-pair rotation the shorthand left implicit. By round 2 the engineer's one-word force qualifiers ('soft' versus firm) and its three-bell closing move were being decoded and reused by the field_observer, which by round 6 was writing its own actions in the same telegram style. The engineer also showed it understood the field_observer's terse sensory symptom readings, naming the light/sound/heat dimensions in round 10 and turning 'frozen' into a cooling routine in round 15. The protocol was refined again in rounds 12 and 13, when 'all 6 faces from right' sweeps and 'alt' opposite-face alternation were introduced and correctly expanded. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse sensory symptom readings on #link, proposed by field_observer: In round 1 the field_observer opens the link with a compressed reading of the object ('dim, faint faces, whisper hum') plus a status word, establishing the report style instead of describing what it is doing.\nTelegram-style repair instruction (tool, face, duration), proposed by stabilization_engineer: In rounds 1 and 2 the stabilization_engineer sends clipped orders such as 'flat board on top face, gentle contact, 10s' and 'cloth, two adjacent edges by top face, firm coverage 20s', fixing the tool-face-duration form.\nFace-pair rotation rule, proposed by stabilization_engineer: In round 1 the stabilization_engineer closes the board order with 'Rotate; repeat each face-pair' but never lists what the pairs are.\nFace-pair rotation rule, understood by field_observer: In round 1 the field_observer expands the terse rule into an explicit ordered list of the three pairs (top/bottom, then front/back, then left/right) that the order never named, and by round 9 it writes the same rotation phrase in an action of its own."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Terse sensory symptom readings on #link, understood by stabilization_engineer: In round 10 the stabilization_engineer writes 'Report light, sound, heat', naming the three sensory dimensions the observer had never labeled, and in round 15 it turns the observer's round-15 reading 'bright, layered, frozen' straight into a cooling routine, so it decoded the reading and acted on it rather than just repeating it."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "Telegram-style repair instruction (tool, face, duration), understood by field_observer: The field_observer turns later telegrams into full sentences with the implied details restored: in round 12 it spells out '5 seconds per face, proceeding through all 6 faces' and the fade/wait step, and in round 15 it expands 'from right' into 'starting from the right face', which the shorthand only implied.\nSix-face sweep with a named starting face, proposed by stabilization_engineer: In round 12 the stabilization_engineer sends 'Moderate tone, all 6 faces, 5s, from right face. Fade; wait.'\nSix-face sweep with a named starting face, understood by field_observer: The field_observer expands it in round 12 into '5 seconds per face, proceeding through all 6 faces ... let the tone fade and wait', and in round 15 renders 'from right' as 'starting from the right face', resolving both the sweep order and the start-face."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'Soft' as a force qualifier overriding firm contact, proposed by stabilization_engineer: In round 2, immediately after ordering firm coverage, the stabilization_engineer sends only 'Soft 20s.'\n'Soft' as a force qualifier overriding firm contact, understood by field_observer: The field_observer reads 'Soft' as a reversal of firmness: in round 2 it lays the cloth 'gently (soft contact, not firm)', explicitly contrasting with the earlier firm order, and by round 6 it is writing its own terse actions with 'soft' as the force word.\n'Bell 3x near the top face' closing step, proposed by stabilization_engineer: In round 2 the stabilization_engineer ends the cloth order with 'then bell 3x near top face', making it a stock closing move."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'Bell 3x near the top face' closing step, understood by field_observer: The field_observer later attaches the three-bell close to treatments the engineer never paired it with, a resting flat board in round 5 and a softened two-edge cloth cover in round 7, showing it treats the close as a general finishing step rather than copying one order."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "'Alt' opposite-face alternation from a named face, proposed by stabilization_engineer: In round 13 the stabilization_engineer sends 'Bell two opposite faces from left; alt 15s; 5 cycles, moderate'.\n'Alt' opposite-face alternation from a named face, understood by field_observer: After echoing it once, the field_observer decodes it as 'left face for 15s, then the opposite right face for 15s, alternating between the two faces, 5 cycles total', and when it briefly asks 'Alt what?' the engineer restates; the observer then reworks the same rule in several fresh phrasings, so it had resolved 'from left' and 'alt' into the left/right pair."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 9813,
+      "output_tokens": 16695,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

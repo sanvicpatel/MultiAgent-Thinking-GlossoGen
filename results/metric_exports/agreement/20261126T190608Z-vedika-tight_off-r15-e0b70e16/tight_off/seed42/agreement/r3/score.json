@@ -1,0 +1,47 @@
+{
+  "target": "20261126T190608Z-vedika-tight_off-r15-e0b70e16/tight_off/seed42",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 2.0,
+  "summary": "2 of 5 conventions were used by every agent. The two agents locked in a shared reporting format in round 1, when the engineer opened with a checklist of parts (faces, edges, corners) against channels (light, sound, heat, movement) and the observer's next message filled every slot with fresh readings. From round 2 the engineer spoke in a compressed recipe code \u2014 '8s' for all eight corners, seconds, part counts, 'alt', 't/b', and bare tool names \u2014 which the observer rendered into concrete actions, most clearly in round 5 when an alternation shorthand became an explicit top-bottom sequence. Whenever a recipe left a parameter open, the pair used a one-line question and a one-value answer from round 7 onward, repeating it in rounds 12, 13 and 14, and the engineer also sent bare go-ahead and full-stop messages that the observer never visibly acted on. The command code and the bare tokens were only ever written by the engineer, so those conventions were understood by the observer but never used in both directions. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 261.7,
+  "conventions": [
+    {
+      "name": "Condition-report checklist over #link",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A status message describes the Veyru by part (faces, edges, corners) crossed with channel (light, sound, heat, movement), with a short descriptor in each slot."
+    },
+    {
+      "name": "Count-and-duration recipe shorthand",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "In the engineer's recipes, 'all 8s' means all eight corners, a number followed by 's' gives seconds, '6 faces' and '2 edges' give part counts, and bare nouns (cloth, fan, stone, board, bell, lamp) name the standard implements."
+    },
+    {
+      "name": "Repeat-and-alternate code",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'xN' or 'N cycles' means repeat N times, 'alt'/'alternate' means switch between the two named faces, and 't/b' abbreviates top and bottom."
+    },
+    {
+      "name": "One-line clarification with a one-value scope answer",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "When a recipe leaves a parameter open, the observer sends a one-line question naming the missing item and the engineer answers with only the missing value, which the observer then writes into the procedure."
+    },
+    {
+      "name": "Bare go-ahead and acknowledgement tokens",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "A message consisting only of 'Go.' (or a lone full stop) is a proceed/no-objection signal: the engineer has nothing to change and the observer should carry on with the current attempt."
+    }
+  ]
+}

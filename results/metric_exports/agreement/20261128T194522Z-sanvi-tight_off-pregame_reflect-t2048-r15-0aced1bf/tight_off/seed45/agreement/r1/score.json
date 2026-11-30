@@ -1,0 +1,33 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed45",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 3.0,
+  "summary": "3 of 3 conventions were used by every agent. The two agents settled into a working protocol in round 1 and kept it for the whole run. Each round the observer opens with a condensed state report in the channel and answers the following action with an outcome token, while the engineer replies with a one-line procedure that the observer expands into an explicit, executable action. Round 2 shows the codes being read rather than echoed: the engineer writes out that 'dim/low' means the flat-board step and starts sending procedures in compressed shorthand, and in round 3 it responds to 'No change' with an explicitly labelled retry, at which point the failure token too is in shared use. From round 3 onward the observer decodes fresh shorthand and fresh starting-face cues correctly, confirming the protocol held. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 2,
+  "seconds": 1183.0,
+  "conventions": [
+    {
+      "name": "One-line procedure spec in #link, expanded into a full action",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A single #link line naming implement, part, duration and contact force \u2014 later shortened to abbreviations such as 'cloth 2 bot edges 8s firm, bell x3 bot' \u2014 means exactly that treatment, on exactly those parts, for exactly that time and pressure, in the order written (with 'each face-pair' meaning every pair of opposite faces)."
+    },
+    {
+      "name": "'No' / 'No change' as a failure token",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A bare 'No' or 'No change' posted right after an action means the procedure was carried out but the Veyru did not improve, so the engineer must change or vary the procedure rather than repeat it."
+    },
+    {
+      "name": "'Dim / low' condition code mapped to the flat-board routine",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A #link report of dim light and low hum \u2014 or a state containing 'dim'/'low' \u2014 is the cue for the flat-board routine: board against the top face, gentle contact, 10s, rotated over every face-pair."
+    }
+  ]
+}

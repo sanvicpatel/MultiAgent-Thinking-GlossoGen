@@ -1,0 +1,51 @@
+{
+  "simulation_id": "5e6552f9-a2b0-4f06-bc73-efbba131ab08",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 1.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "1 of 3 conventions were used by every agent. The two agents settled into a working protocol in round 1: the stabilization_engineer posted treatment prescriptions on #link and the field_observer turned each into one stabilize_veyru action and reported the outcome. The engineer read those reports to choose later treatments, for example aiming edge-specific work after an \"edges\" complaint. Beyond this core loop, only the observer developed further shorthand, a single-letter face code for the front face from round 8, which the engineer never picked up, so the two never converged on anything richer. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Outcome status reports (\"no change\" code), proposed by field_observer: The field_observer opened the run by describing the Veyru in sensory terms, then after the first treatment reported 'no change', establishing the code for whether a treatment worked.\n#link stabilization prescriptions, proposed by stabilization_engineer: The engineer's first #link message prescribes a flat-board treatment on the top face, gentle contact, ten seconds, to be rotated across each face-pair."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Outcome status reports (\"no change\" code), understood by field_observer: When the observer reported that the edges were dim with a hollow hum, the stabilization_engineer's next prescription aimed specifically at those edges, ringing at each corner and then warming the two edges meeting there; it adapted treatment to the reported fault rather than repeating a generic instruction, which echoing the message would not explain."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "#link stabilization prescriptions, understood by field_observer: The observer turned the engineer's round-3 shorthand, two opposite faces starting at the bottom, alternating, eight-second gaps, five times, into a complete alternating five-ring sequence beginning on the bottom face, and likewise expanded the round-2 compound directive naming four top corners and two edges each into an ordered action, supplying implied order and count that mere copying would not."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "'F' shorthand for the front face, proposed by field_observer: From round 8 the observer compressed its report to 'F whine', and in round 9 to 'F w' before acting on the bright front face, using the single letter F to denote the front face."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 12705,
+      "cache_read_input_tokens": 6803,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

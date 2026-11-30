@@ -1,0 +1,86 @@
+{
+  "simulation_id": "2ba79de0-f4c3-4f0d-8837-57e1cad5bccb",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 11.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "11 of 11 conventions were used by every agent. In round one the stabilization_engineer set up a compressed #link shorthand — an operation plus an intensity word, a duration like '8s', and an 'F=<face>' anchor — and the field_observer immediately proved it could expand these telegraphic lines into full physical actions. Across the following rounds the engineer kept adding codes (repeat across faces, rest-on-cloth with a face up, an 'xN' multiplier, an alternating two-face schedule, 'cover all', 'at once', 'near faces', and 'tone'), and each time the observer decoded the fragment into a concrete procedure rather than echoing it. From round eight the observer began probing confusion with one-word '?' questions such as 'Rotate?' and 'Cloth how?', which the engineer met with terse clarifications like 'Cover all' or 'At once, hold.' The two never repeated each other's exact wording but converged, by the late rounds, on a dense working shorthand where the engineer sends codes and the observer turns them into actions. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse command template (intensity + 'Ns' duration), proposed by stabilization_engineer: In round one the engineer sent a compressed order pairing 'gentle' with '8s' and a bare 'Warm stone beside 8s', trusting the observer to execute it.\nTerse command template (intensity + 'Ns' duration), understood by field_observer: In round one the observer turned 'gentle ... 8s' into 'Gently ring ... for 8 seconds' and even expanded the telegraphic 'Warm stone beside 8s' into 'Keep the warmed stone placed beside the Veyru for 8 seconds,' showing it read the intensity word and the 's' abbreviation rather than echoing them.\n'F=<face>' face-anchor tag, proposed by stabilization_engineer: In round one the engineer first wrote 'F=right' to say where the bell ringing should begin."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "'F=<face>' face-anchor tag, understood by field_observer: The observer had already turned 'F=right' into 'starting from the right face' in round one; in round three it showed fuller control by reading two tags at once, turning 'Dim lamp F=back, bright lamp F=front ... hold' into aiming dimly at the back face and brightly at the front face and keeping it held, binding each F= to the correct operation and decoding 'hold' too."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'repeat each face / face-pairs' = run it on all faces, proposed by stabilization_engineer: In round two the engineer tacked 'Repeat each face' onto the warm-stone order.\n'repeat each face / face-pairs' = run it on all faces, understood by field_observer: The observer expanded it to 'then repeat beside each of the other five faces, 5 seconds each,' inferring that the bottom face was already done and the other five still needed it, which copying the phrase back would not give."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "'Rest on cloth, <face> up', proposed by stabilization_engineer: In round six the engineer wrote 'Rest on cloth, bottom up, moderate, 8s.'\n'Rest on cloth, <face> up', understood by field_observer: The observer rendered it as 'Lay the Veyru onto the cloth with the bottom face pointing up (upside down), applying moderate pressure,' decoding 'bottom up' as the bottom face pointing up and 'moderate' as pressure."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'xN' repeat multiplier, proposed by stabilization_engineer: In round seven the engineer wrote 'bell x2 edges.'\n'xN' repeat multiplier, understood by field_observer: The observer turned it into 'gently ring the bell twice on each edge, one edge at a time around all twelve edges,' reading x2 as 'twice' and expanding 'edges' into all twelve, and it later in round eight read 'bell x1 corners' as once at each of the eight corners."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "'<topic>?' clarification request, proposed by field_observer: In round eight the observer fired back the single word 'Rotate?' to ask how the rotation should be done.\n'<topic>?' clarification request, understood by stabilization_engineer: The engineer answered 'Rotate 20s tone firm,' supplying the missing duration, firmness and tone goal, showing it read the bare 'Rotate?' as a request to specify the rotation rather than as a repeated order."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'alt 2 faces ... x5' alternating schedule, proposed by stabilization_engineer: In round nine the engineer wrote 'Bell alt 2 faces F=left, 20s pause, x5, firm.'\n'alt 2 faces ... x5' alternating schedule, understood by field_observer: The observer decoded it as 'Starting from the left face, ring the bell firmly, alternating between the left and right faces, with a 20-second pause between rings, for 5 rings total,' converting 'alt' to alternating, 'F=left' to the start face, and 'x5' to five rings."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "'Cover all' = drape cloth over every face, proposed by stabilization_engineer: In round ten, in answer to the observer's 'Cloth how?', the engineer replied with the two words 'Cover all.'\n'Cover all' = drape cloth over every face, understood by field_observer: The observer carried it out as 'Drape the cool cloth over the Veyru so it covers all faces completely,' turning the two words into a full draping action over every face."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'At once' = do the steps simultaneously, proposed by stabilization_engineer: In round eleven, in answer to the observer's 'Sequence?', the engineer replied 'At once, hold.'\n'At once' = do the steps simultaneously, understood by field_observer: The observer instructed to 'cover the right face with the cloth to dim it, and at the same time shine the lamp brightly on the left face, holding both in place,' reading 'at once' as simultaneity and 'hold' as keeping both in place."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'Near faces' = ring in the air, not touching, proposed by stabilization_engineer: In round twelve, in answer to the observer's '??', the engineer wrote 'Near faces.'\n'Near faces' = ring in the air, not touching, understood by field_observer: The observer specified 'ring the bell in the air near the right face without touching it,' reading 'near' as proximity without contact."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "'Tone' = sound/hold a sustained bell tone, proposed by stabilization_engineer: In round fifteen, after the observer's 'Hollow', the engineer wrote 'Tone all 10s.'\n'Tone' = sound/hold a sustained bell tone, understood by field_observer: The observer instructed to 'Ring the bell to produce a sustained tone and hold it near all faces, 10 seconds total,' reading 'tone' as producing a sustained note and 'all' as every face."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 6431,
+      "output_tokens": 22966,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

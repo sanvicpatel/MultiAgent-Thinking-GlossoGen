@@ -1,0 +1,86 @@
+{
+  "simulation_id": "fc52db92-2334-48e2-8ecd-621d715ad392",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 11.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "11 of 11 conventions were used by every agent. Both agents built their protocol almost entirely in the postmortem channel. In round 1 the field observer tabled a symptom/location/action codebook and the stabilization engineer adopted and extended it, so that by round 2 both were signalling in codes on the link; round 2's budget failure produced the one-instruction, K-receipt, OK/NE, one-parameter-per-NE handshake, and round 3 replaced intensity letters with the reading's literal words, forced face codes to be expanded to full words inside tool calls, and made 'at once' mandatory for dual lamps. Round 4 fixed the opposite-face pairs and round 6 onward fixed duration scope, so that from rounds 7-10 reports shrank to five-character motif codes and never-before-executed procedure families were sent as full verbatim sentences mirroring the reading, while round 9-12 pinned 'Ns PAUSE EACH' for alternating chimes. By round 12 the pair could run a two-issue round with no fix cycles and 73 characters to spare. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Shorthand symptom/location/action codebook on #link, proposed by field_observer: In the round 1 postmortem the field observer tabled a full symptom, location, action and reply code list (with OK/NE/SY: replies) plus a 20-character example report, explicitly to replace prose on the link.\nShorthand symptom/location/action codebook on #link, understood by stabilization_engineer: The stabilization engineer adopted the list wholesale and, instead of repeating it, extended it with codes of its own (ROT, TONE, WARM/COOL, OPP, ECH) and produced its own 49-character example instruction.\nIntensity letters G/M/S, proposed by stabilization_engineer: The engineer introduced an intensity field expressed as single letters ('INT (G/M/S)') when it adopted the codebook, and later spelled out the mapping gentle=G, firm=M, strong=S."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Intensity letters G/M/S, understood by field_observer: The observer used the letters on the link itself to ask 'M or S?', and after the engineer answered 'S' it wrote the value out as 'strong (S) firm warmth' in its tool action, decoding one letter into a physical parameter rather than echoing it.\nOne full instruction, 'K' receipt, OK/NE only, one parameter changed per NE, proposed by field_observer: After the round 2 budget failure the observer proposed the whole handshake: one full parameterized instruction per message, a one-character 'K' receipt, OK/NE-only results, and strictly one changed parameter per NE.\nOne full instruction, 'K' receipt, OK/NE only, one parameter changed per NE, understood by stabilization_engineer: The engineer accepted the sequence point by point and then followed it in round 3: a single full instruction, the observer's 'K', and, after the NE, a next message consisting only of 'FIRM not M.' - a one-parameter change (the 'K' step was dropped in the round 3 postmortem in favour of executing immediately).\nFace codes expanded to full words, start face explicit, proposed by stabilization_engineer: The engineer's diagnosis of the round 2 losses required the observer to expand every face code into full words in the action string, to reserve 'F' for the front face, to write 'all six faces' for each-face, and to state the start face."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Face codes expanded to full words, start face explicit, understood by field_observer: The observer turned the round 3 message 'LAMP dim B + bright F' into a tool action in which the front face is brightly lit while the back face is only dimly lit, expanding both codes to the right faces in a new combination rather than repeating letters.\n'at once' as the dual-lamp simultaneity keyword, proposed by stabilization_engineer: The engineer's first lamp instruction carried 'at once' as an explicit keyword: 'LAMP dim B + bright F at once, M, 12s, lamps fixed', and it later locked as a rule that dual-lamp procedures always contain the word.\n'at once' as the dual-lamp simultaneity keyword, understood by field_observer: The observer rendered the keyword physically: the front face is 'brightly lit while the back face is only dimly lit at the same time (light reaching both at once)', making the simultaneity explicit in the action rather than describing two lamp positions.\nLiteral intensity word instead of M/S letters, proposed by stabilization_engineer: After the observer's NE on 'M' intensity, the engineer's entire fix message was 'FIRM not M.', and in the same round it locked the rule that the literal word is always used and letters never are.\nLiteral intensity word instead of M/S letters, understood by field_observer: The observer rewrote the action at 'firm intensity' and in round 4 expanded 'BELLx1 GENTLE' into 'Chime the bell once, gently', carrying the literal word into the action string each time instead of transcribing a letter."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Opposite-face pairs F/B, L/R, T/DB, proposed by stabilization_engineer: After the round 4 lamp cycle the engineer fixed the pairing explicitly - 'Opposite-face pairs, no more guessing: F<->B, L<->R, T<->DB' - so that the pair could be read without guessing."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Opposite-face pairs F/B, L/R, T/DB, understood by field_observer: The observer decoded the round 5 instruction 'LAMP dim L + bright R' into 'the right face is brightly lit and the left face is dimly lit', applying the pairing to a fresh face pair with a new 20-second duration rather than reusing the bottom/top pair."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "TOTAL versus per-face / per-corner duration scope, proposed by stabilization_engineer: The engineer drew the rule out of the round 6 cooling failure: a duration token attaches to the clause it modifies, so one number given for a two-face sweep is a total, not a per-face time."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "TOTAL versus per-face / per-corner duration scope, understood by field_observer: The observer applied it without being told in round 10: from the engineer's bare '8s' it wrote a single sweep 'across the top face and the bottom face ... for 8 seconds total' rather than 8 seconds per face, and that cooling cycle succeeded first try; in round 13 it also articulated the converse, that a per-corner clause gives a per-corner duration.\nVerbatim full-sentence form for first-contact procedure families, understood by field_observer: The observer executed the full cooling sentence in round 10, and unlike the six compressed round 6 attempts it worked on the first try; in the same round it wrote its own verbatim template for the still-unverified tone family."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Extended motif codes and five-character reports, proposed by stabilization_engineer: The engineer published an extended report codebook in round 7 and in round 8 capped observer reports at about five characters, listing the shortest unambiguous code pairs to use."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Extended motif codes and five-character reports, understood by field_observer: The observer reported its own observations purely in those codes - 'DK,FR,CL', 'HW,DKc', 'C,DKE' - selecting the code words for what it saw rather than repeating the engineer's example list, which cut its per-report cost to a handful of characters."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Verbatim full-sentence form for first-contact procedure families, proposed by stabilization_engineer: After the round 9 bell-alternate failure the engineer set the rule that first contact with bell-alternate or cooling families gets a full verbatim natural-language instruction of roughly 90-110 characters, with compression only on later cycles.\n'Ns PAUSE EACH' for alternating chimes, proposed by stabilization_engineer: The engineer encoded the round 9 finding as 'BELL LRLRL FIRM, 20s PAUSE EACH.' - five chimes at face centres with a twenty-second gap after every one - after the observer's strings had rendered the twenty seconds as a total window or a per-face hold."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'Ns PAUSE EACH' for alternating chimes, understood by field_observer: The observer expanded 'BELL RLRRL GENTLE, 5s PAUSE EACH.' into a chime-by-chime action string with 'pause for 5 seconds' after each chime, using a different pattern, intensity and pause length, and the cycle succeeded first try."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 26445,
+      "output_tokens": 20492,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

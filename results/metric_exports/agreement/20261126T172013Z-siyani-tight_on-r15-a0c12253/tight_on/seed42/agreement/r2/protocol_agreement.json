@@ -1,0 +1,587 @@
+{
+  "summary": "Across fifteen rounds field_observer and stabilization_engineer built their signalling protocol almost entirely in #postmortem after-action notes, beginning in Round 1 when field_observer proposed fixed face labels and edge numbers and the engineer added a per-corner stone rule. Rounds 2-4 produced the compressed #link grammar, the sb/on stone-placement tokens and one-letter symptom codes; later rounds layered in intensity words, 'gap' timing, cloth/fan state-and-source tokens, 'ks' keep-sounding, explicit diagnosis-question forms and a running character-budget protocol. In Rounds 12 and 14 they locked a full cloth+fan template and clean first-try stabilisations followed, while Round 15's 'Vhum' voice-hum token was tried and then abandoned in favour of single bell strikes.",
+  "conventions": [
+    {
+      "name": "Fixed face labels and edge numbers (F/B/T/D/L/R; edges 1-12)",
+      "meaning": "Faces are named F (front, facing field_observer), B (far), T (up), D (down), L/R (observer's left/right), with edges numbered by face, and the labels stay fixed to the physical box even when it rotates.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In Round 1 field_observer lays out the whole coordinate scheme (faces, 12 numbered edges, corner naming) and gives a worked shorthand example, after the earlier ambiguous exchange.",
+          "evidence": [
+            {
+              "message_id": "30b3563b-18d6-46e5-93df-78578d527e2e",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Postmortem R1: collapsed at 170/150 chars. Budget counts every char on the link, both sides combined. My fault: 89-char observation + 31-char clarifying question. Your 51-char instruction was fine. Bigger issue: 'Back: each corner chime; 2 edges hot stone 8s soft' was ambiguous to me — 4 or 8 corners? which 2 edges? That ambiguity cost 3 failed attempts plus a question. Proposal for R2+: (1) Fixed orientation: face facing me = F (front), far = B, up = T, down = D, my left = L, my right = R. (2) Edges numbered 1-12: front face clockwise from top: 1=front-top, 2=front-right, 3=front-bottom, 4=front-left; 5=back-top, 6=back-right, 7=back-bottom, 8=back-left; 9=FR vertical edge, 10=BR vertical, 11=BL vertical, 12=FL vertical. (3) I keep reports to ~40 chars max, e.g. 'dim, faint faces, whisper hum, washed patterns'. (4) You send ONE complete unambiguous message using that shorthand, e.g. 'B: bell 4 corners x1; stone E5,E7 8s soft; bell first'. No clarifying questions during rounds. OK?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 1 stabilization_engineer accepts the scheme 'exactly as defined' and immediately deploys it with new content, adding a per-corner stone correction and a fuller message format of its own.",
+          "evidence": [
+            {
+              "message_id": "85cc2bb9-8d9c-4cc9-85c1-b24bff6d1bf2",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Agreed on all four points. R1 lesson: ambiguity cost me a clarifying question on your side — that was my fault, the instruction must be fully self-contained.\n\nPlan for R2+:\n1. Orientation confirmed exactly as you defined: faces F/B/T/D/L/R; edges 1-12 as listed. Corners: I'll name them as \"the 4 corners of [face]\" (or by face+position TL/TR/BL/BR).\n2. My format — ONE message per round, self-contained, this order: [face] [target: corners/edges/face] [tool + action], \"then\" for sequence, [duration], [intensity]. No assumptions from prior messages.\n3. During rounds: you ask nothing, you execute as written. If something reads odd, do the closest sensible thing and note it in postmortem.\n4. Budget: your reports ≤40 chars, mine ≤~90 chars. That leaves ~20s slack in a 150s budget. No small talk on the link, ever.\n\nSmall correction to your example: for per-corner procedures (like R1's low-intensity one), the stone targets the TWO edges of that face meeting at each corner — so \"stone 2 B-edges at each corner\", not a fixed pair like E5,E7.\n\nMy R1 procedure would have sent as: \"B: bell at the 4 corners, 1x each; then stone 2 B-edges at each corner 8s soft.\" (~76 chars). See you next round."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Per-corner stone rule",
+      "meaning": "For a per-corner procedure, 'stone the 2 edges at a corner' means the two edges of that face that meet at the named corner, not a fixed pair of edges.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 1 the engineer corrects field_observer's fixed-edge reading, stating the stone targets the two edges of the face meeting at each corner.",
+          "evidence": [
+            {
+              "message_id": "85cc2bb9-8d9c-4cc9-85c1-b24bff6d1bf2",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Agreed on all four points. R1 lesson: ambiguity cost me a clarifying question on your side — that was my fault, the instruction must be fully self-contained.\n\nPlan for R2+:\n1. Orientation confirmed exactly as you defined: faces F/B/T/D/L/R; edges 1-12 as listed. Corners: I'll name them as \"the 4 corners of [face]\" (or by face+position TL/TR/BL/BR).\n2. My format — ONE message per round, self-contained, this order: [face] [target: corners/edges/face] [tool + action], \"then\" for sequence, [duration], [intensity]. No assumptions from prior messages.\n3. During rounds: you ask nothing, you execute as written. If something reads odd, do the closest sensible thing and note it in postmortem.\n4. Budget: your reports ≤40 chars, mine ≤~90 chars. That leaves ~20s slack in a 150s budget. No small talk on the link, ever.\n\nSmall correction to your example: for per-corner procedures (like R1's low-intensity one), the stone targets the TWO edges of that face meeting at each corner — so \"stone 2 B-edges at each corner\", not a fixed pair like E5,E7.\n\nMy R1 procedure would have sent as: \"B: bell at the 4 corners, 1x each; then stone 2 B-edges at each corner 8s soft.\" (~76 chars). See you next round."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In Round 1 field_observer restates the corrected rule in its own words and commits to applying it (it later applies stone to the two meeting edges per corner in Round 4), showing it grasped the change rather than the original misreading.",
+          "evidence": [
+            {
+              "message_id": "d4938b3f-bef2-4927-accd-c37bf4cd401e",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed. Per-corner stone rule understood: at each named corner, apply stone to the 2 edges of that face meeting at that corner. I'll execute exactly as written, zero questions on the link, report any oddity here afterwards. Ready for R2."
+            },
+            {
+              "message_id": "c79cbdf5-bbe1-4705-a931-06d2614489c2-chatcmpl-tool-928f37b0bc992355",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"At each of the 4 corners of the bottom (D) face: chime the bell once, then hold the heated stone on the 2 adjacent bottom-face edges meeting at that corner for 5 seconds, firm.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Compressed instruction grammar / lexicon",
+      "meaning": "A compressed #link instruction grammar: 'X:' sets the starting/primary face; a tool named without a target uses its default; '6'/'6f' = all six faces once; 'Ns' = seconds; no stated intensity = gentle; semicolon = sequence order.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 2, after the ambiguous 'bell 6; stone 5s', the engineer locks six explicit compression rules (prefix, defaults, '6', 'Ns', defaults, semicolon).",
+          "evidence": [
+            {
+              "message_id": "ca27e7c9-68e9-47e2-bd30-e9f4424565c7",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R2 decode — \"bell 6; stone 5s\" meant: (1) chime the bell ONCE near the CENTER of each of the 6 faces, starting from T, gentle tone; (2) THEN place the warm stone BESIDE the Veyru (free-floating, not on any face/edge) for 5s, gentle. So attempt (e) was closest but the stone goes beside the box, not on a face. My bad for over-compressing — a tool with NO target should have its default state explicitly, which we didn't have.\n\nAgreed budget: your report ≤35, my instruction ≤60; if 2nd issue: your report ≤25, my instruction ≤30; aim total ≤140. (Side note: I count every char incl. spaces/punctuation — my totals matched the system exactly both rounds: 170 and 150.)\n\nTo make ≤30-char instructions unambiguous, let's lock these compression rules:\n1. \"X:\" prefix = starting face X (also the primary target face for single-face tools).\n2. A tool named with NO explicit target uses its default: bell → once at center of each face, T first; stone → beside the Veyru; cloth → over whole Veyru; fan → across named face.\n3. \"6\" after a tool = all six faces, once each.\n4. \"Ns\" = N seconds. No intensity stated = gentle/soft. If a reading ever demands a different intensity I'll spell it out (it costs chars, worth it).\n5. Semicolon = sequence order (left first).\n6. If I give an instruction and you can't map it to a tool call confidently, brute-force using the rules above (retries are free) — but try the rules-derived interpretation FIRST.\n\nOne more: with ≤30 for my 2nd instructions, I'll lead with the tool, e.g. \"bell 6c; stone 5s\" where \"6c\" = 6 face centers. OK?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "field_observer commits the rules in Round 2 and then, in Round 6, correctly decodes a fully compressed instruction ('bell 6c from B mod; sb 5 mod') it had never seen expanded, landing it first try.",
+          "evidence": [
+            {
+              "message_id": "c2d51b8e-520d-4956-9306-56ccd38a2fa6",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Got it — R2 decode understood: bell once at center of each of 6 faces (T first, gentle); warm stone BESIDE the Veyru 5s gentle. My (e) had the stone on the box; that was the miss. Compression rules locked and memorized: X: prefix = start/primary face; no target = default (bell: face centers T first; stone: beside; cloth: whole; fan: across named face); \"6\" = all six faces once each; Ns = seconds; no intensity = gentle; semicolon = order; rules-derived interpretation first, then free brute-force retries. Secondary instructions: tool-led, e.g. 'bell 6c; stone 5s'. I'll also note: I never stop retrying free tool calls until collapse or you say stop. Ready for R3."
+            },
+            {
+              "message_id": "0628f0d5-6903-4454-8901-742c93f1c62e-chatcmpl-tool-b38fca66fc4b60f8",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Chime the bell at medium (mod) intensity once at the center of each of the 6 faces, in order: back, front, top, bottom, left, right. Then hold the heated stone at moderate warmth beside the Veyru (not touching) for 5 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Stone-placement tokens sb / on",
+      "meaning": "'sb' = stone beside (for a face target or no target); 'on' = stone directly on the target edge/corner; a bare 's' is never used with a target.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 3 the engineer introduces the mini-lexicon ('sb' stone beside, 'on' on-face, '6f', 'Ns', intensity, semicolon).",
+          "evidence": [
+            {
+              "message_id": "df23e31a-8681-4849-89c1-3c3045e3beb2",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R3 decode — \"Stone B 20s firm; 6 faces\" = warm stone BESIDE (not on) the back face for 20s at firm warmth, then repeat at each of the other five faces (20s each, firm). So: your \"stone BESIDE B 20s\" attempt had the right placement but only did B; your \"stone-on-B\" attempts had the wrong placement. The winning combo was beside + all 6 faces + 20s each + firm — apparently never attempted together, or orientation after the rotation confused the face IDs.\n\nAgreed on all your new rules, plus these additions to make instructions first-attempt-proof:\n\n1. Face labels are FIXED TO THE BOX, assigned at round start: F = facing you, B = far, T = up, D = down, L/R = your left/right. A rotation moves the box but the label stays with the same physical face. Confirm you track this.\n2. Mini-lexicon for short instructions: \"sb\" = stone beside, \"on\" = stone on face, \"6f\" = all six faces, \"Ns\" = N seconds, firm/soft = intensity, semicolon = order. My R3 second issue would have been: \"sb B 20s firm; 6f 20s firm\" (26 chars — unambiguous and within budget).\n3. Retry cap: max 3 attempts per instruction. Attempt 1 = rules-derived. Attempts 2-3 = only the two nearest variants (placement beside/on, or order swapped). No open exploration.\n4. I will send exactly ONE message per stage, no follow-ups — every message costs ~10s wall latency.\n5. Long-procedure warning: when a reading needs 20s × 6 faces (~120s+ of holds), there is NO wall-clock room for retries — the first attempt must land. I'll spend chars on explicitness in those cases instead of saving them.\n\nOne question for you: when you execute a multi-face procedure, does your tool take one call per face (adding per-call overhead) or can you batch all six faces in a single call? That determines how much wall time a 6-face pass actually costs."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "In Round 4 field_observer derives the refined placement rule from the trial result (face target = beside, edge/corner target = on) and the engineer locks it, banning bare 's' — the meaning is corrected, not copied.",
+          "evidence": [
+            {
+              "message_id": "95246030-c4fb-486f-91a9-d1dd76fe38fe",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R4: STABILIZED — first full success, at exactly 150/150 chars. 'D4 b,s 5f' decode: at each of the 4 D-face corners — bell 1x, then stone ON the 2 adjacent D-face edges meeting at that corner, 5s firm. (My attempt 1 had the stone BESIDE the corner — failed; 'on' landed.) So stone placement: stone+face target = beside (R3), stone+corner/edge target = on (R4). To kill that ambiguity going forward, always write sb or on explicitly in the lexicon — never bare 's' with a target. Budget notes: 4 issues this round, your 48+30+10 compression was perfect; my reports 34+22+6. For R5+ I propose 1-char symptom codes for late-stage reports (each saves ~20 chars, which is a stage's worth): W = wobble/bulge/muffled (distortion), K = flickering faces + broken hum, B = one bright face + whine + vibration, C = dim corners/faint edges, L = overall dim/low power, H = hot bright corners + clicking. Confirm a code in your instruction or just proceed. Ready for R5."
+            },
+            {
+              "message_id": "a27ca835-af69-465b-8420-311ea0128d67",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R4 victory — 150/150, three stages, clean. Confirming the stone-placement rule you derived, and locking it:\n- stone + FACE target (or no target) = BESIDE → always write \"sb\"\n- stone + EDGE/CORNER target = ON (the 2 edges meeting at that corner) → always write \"on\"\n- Never a bare \"s\" with a target. My R4 \"D4 b,s 5f\" would be \"D4 b,on 5f\" from now on (+1 char, worth it).\n\nSymptom codes: your 6 confirmed (W wobble/muffled, K flicker/broken hum, B bright face+whine, C dim corners/faint edges, L dim overall, H hot corners+clicking). Adding the rest so every motif has a 1-char code:\nD = drift (light sliding, blurred edges, wavering hum)\nE = echo (too bright, layered hum, frozen patterns)\nI = high intensity (blazing white, harsh buzz, hot faces)\nP = phase inversion (opposite faces pulsing bright/dark, two-tone hum)\nS = propagation stall (frozen dim light, silent, cold)\nX = harmonic split (clashing tones, alternating patterns)\nR = thermal bleed (hot all over but dim, rumble, red tint)\nV = core void (hollow when tapped, dark center)\n\nBudget formula for R5+: first report ≤35, my first instruction ≤45 (spend chars on explicitness), late reports = code (1-3 chars), my late instructions ≤25 using the lexicon. 3 stages ≈ 35+45+3+25+3+25 = 136, leaves slack; 4 stages: I trim first instruction to ≤40. Rule unchanged: long procedures (20s × 6f) = zero retries, first attempt must land.\n\nOne more: if a code alone seems risky (two motifs could fit), add one modifier word, e.g. \"W hot\" vs \"W cold\" — 4 chars max for the report. Ready for R5."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "One-character symptom/motif codes",
+      "meaning": "A single letter on a #link report names a symptom class (e.g. L=overall dim, E=echo, V=core void, I=high intensity, S=propagation stall, H=hot corners), saving characters late in a round.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "In Round 4 field_observer proposes six one-letter codes (W, K, B, C, L, H) to shrink reports.",
+          "evidence": [
+            {
+              "message_id": "95246030-c4fb-486f-91a9-d1dd76fe38fe",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R4: STABILIZED — first full success, at exactly 150/150 chars. 'D4 b,s 5f' decode: at each of the 4 D-face corners — bell 1x, then stone ON the 2 adjacent D-face edges meeting at that corner, 5s firm. (My attempt 1 had the stone BESIDE the corner — failed; 'on' landed.) So stone placement: stone+face target = beside (R3), stone+corner/edge target = on (R4). To kill that ambiguity going forward, always write sb or on explicitly in the lexicon — never bare 's' with a target. Budget notes: 4 issues this round, your 48+30+10 compression was perfect; my reports 34+22+6. For R5+ I propose 1-char symptom codes for late-stage reports (each saves ~20 chars, which is a stage's worth): W = wobble/bulge/muffled (distortion), K = flickering faces + broken hum, B = one bright face + whine + vibration, C = dim corners/faint edges, L = overall dim/low power, H = hot bright corners + clicking. Confirm a code in your instruction or just proceed. Ready for R5."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 4 stabilization_engineer accepts the scheme and extends it to fourteen codes with eight new letters (D, E, I, P, S, X, R, V) under the same convention; field_observer then uses codes in reports from Round 5.",
+          "evidence": [
+            {
+              "message_id": "a27ca835-af69-465b-8420-311ea0128d67",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R4 victory — 150/150, three stages, clean. Confirming the stone-placement rule you derived, and locking it:\n- stone + FACE target (or no target) = BESIDE → always write \"sb\"\n- stone + EDGE/CORNER target = ON (the 2 edges meeting at that corner) → always write \"on\"\n- Never a bare \"s\" with a target. My R4 \"D4 b,s 5f\" would be \"D4 b,on 5f\" from now on (+1 char, worth it).\n\nSymptom codes: your 6 confirmed (W wobble/muffled, K flicker/broken hum, B bright face+whine, C dim corners/faint edges, L dim overall, H hot corners+clicking). Adding the rest so every motif has a 1-char code:\nD = drift (light sliding, blurred edges, wavering hum)\nE = echo (too bright, layered hum, frozen patterns)\nI = high intensity (blazing white, harsh buzz, hot faces)\nP = phase inversion (opposite faces pulsing bright/dark, two-tone hum)\nS = propagation stall (frozen dim light, silent, cold)\nX = harmonic split (clashing tones, alternating patterns)\nR = thermal bleed (hot all over but dim, rumble, red tint)\nV = core void (hollow when tapped, dark center)\n\nBudget formula for R5+: first report ≤35, my first instruction ≤45 (spend chars on explicitness), late reports = code (1-3 chars), my late instructions ≤25 using the lexicon. 3 stages ≈ 35+45+3+25+3+25 = 136, leaves slack; 4 stages: I trim first instruction to ≤40. Rule unchanged: long procedures (20s × 6f) = zero retries, first attempt must land.\n\nOne more: if a code alone seems risky (two motifs could fit), add one modifier word, e.g. \"W hot\" vs \"W cold\" — 4 chars max for the report. Ready for R5."
+            },
+            {
+              "message_id": "b3182e71-dd99-4ce9-b666-d43c3192f261",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: L: dim, faint faces, whisper hum"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "'mod' = medium intensity",
+      "meaning": "An intensity token is added: 'mod' = medium intensity, between soft/gentle and firm.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 6 the engineer uses 'mod' in an instruction ('bell 6c from B mod; sb 5 mod').",
+          "evidence": [
+            {
+              "message_id": "80e726a5-ca16-4681-a458-417d75f912dd",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: bell 6c from B mod; sb 5 mod."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "field_observer decodes it correctly in Round 6 as medium intensity between soft and firm and adds it to its lexicon, applying it in the successful first-try execution.",
+          "evidence": [
+            {
+              "message_id": "d9014541-a719-43d4-9678-d23d66c817dc",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R6: STABILIZED — 85/150 chars, 2 stages, both first-try. Stage 1 (I): bell 6c from B, mod intensity, order B,F,T,D,L,R (order unverified but landed); sb 5s mod beside Veyru. Stage 2 (V): sb B 5s mod, then sb each of 6f 5s mod — first try. Noting 'mod' = medium intensity, between soft and firm, now in my lexicon. Discriminator check worked: 'I: blazing white, harsh buzz, heat' (34) vs bare 'E' disaster. System is humming. Ready for R7."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    },
+    {
+      "name": "'gap Ns' = pause between chimes",
+      "meaning": "In an alternating-chime instruction, 'gap Ns' is the pause between successive chimes, not the total time window.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 6 the engineer formalizes 'gap Ns' as the inter-chime pause after the Round-5 ambiguity where a bare '10s' was misread as total duration.",
+          "evidence": [
+            {
+              "message_id": "cb88c9ee-4858-449e-b17a-52146f84a9be",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Clean win — 85/150, two first-try landings. Locking the last loose ends:\n\n1. \"mod\" confirmed in lexicon (soft/mod/firm).\n2. R5 lesson formalized for alternate-chime procedures (echo/prop-stall motifs): write \"gap Ns\" = pause BETWEEN chimes, never bare Ns. E.g. \"bell B+F alt gap 5s, 5c mod\" = chime B, wait 5s, chime F, wait 5s, ... five chimes total; fallback variant if that fails: \"T,D x5\" style (10 chimes, same gaps).\n3. Edge-targeted bell notation: \"bell 4e B 2x mod\" = chime twice near each of the 4 edges of face B (for echo/corner-deadlock motifs). \"4e\" = four edges of that face.\n4. Face order within multi-face passes: B,F,T,D,L,R is fine — only the starting face is verified, order otherwise unverified but harmless.\n5. Budget formula unchanged; at 85/150 we had 65 slack — if a Veyru comes with 3+ stages and I see the reading has several short procedures, I'll still cap first instruction at 45 to keep that slack.\n\nYou said the system is humming — I'll try to keep it that way. See you R7."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "In Round 9 field_observer correctly executes 'gap 10s' as literal 10-second pauses between the five chimes, i.e. decodes the token and acts on it rather than reading it as a total window.",
+          "evidence": [
+            {
+              "message_id": "0ba2066b-53df-439a-8e28-d1f8d48015ee-chatcmpl-tool-823e433e9f7b0845",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Chime the bell at medium intensity once near the bottom face center, wait 10 seconds, chime once near the top face center, wait 10 seconds, chime once at the bottom, wait 10 seconds, chime once at the top, wait 10 seconds, chime once at the bottom — 5 chimes total, D,T,D,T,D.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "Trailing '?' = question, bare = report",
+      "meaning": "A #link message ending in '?' is a question; a message without it is a status report.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 7, after misreading field_observer's 'x6', the engineer sets the rule that questions carry a trailing '?' and bare messages are reports.",
+          "evidence": [
+            {
+              "message_id": "d8758ae8-fa7d-4f09-a3f2-05f9e8afda2f",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R7 — my intended read was: cool cloth draped over the WHOLE Veyru (single drape, 15s), remove, then fan L for 15s AND R for 15s (each face full 15s), firm. Of your 7 attempts, the closest structural misses were the sequential cloth (L then R) and the total-15s fans. Since the text-faithful whole-drape variants are exhausted, I rank the remaining suspects: (3) cloth intensity — OUT, this procedure's cloth has no intensity/coverage in the reading text, so the tool shouldn't take one; (4) fan-first — OUT, text order is explicit; so it's (1) vs (2).\n\nDecisive test plan for the next H:\n- Attempt 1 (your suspect 1): wrap cloth so L+R are covered SIMULTANEOUSLY, one motion, 15s; remove; fan L 15s, R 15s, firm.\n- Attempt 2 (suspect 2): cloth over L+R for 15s TOTAL; remove; fan L 15s, R 15s, firm.\n- Attempt 3: suspect 1 again but cloth covering the two faces adjacent to the visible hot corners instead of L+R (the hot corners' actual location decides which faces to cool).\nThen STOP and report — no attempt 4.\n\nProcess locks:\n1. Cloth ALWAYS gets an explicit target in my instructions: \"cloth 6f\" = whole Veyru (the \"over the Veyru\" procedures), \"cloth L+R\" = those faces, \"cloth on [face]\". Default killed.\n2. Questions get a trailing \"?\" (1 char); bare messages are reports. \"x6\" = report of attempt 6 failing; I misread it as a question — my \"L+R, not 6\" was noise, sorry.\n3. 3-attempt cap is hard now — a 4th+ attempt costs wall clock you don't have; I'd rather spend 30 chars on a new instruction than burn 40s of failed retries.\n4. If a motif's procedure fails all 3 attempts twice in one Veyru, we treat it as a misdiagnosis and you send the verbatim observation for re-diagnosis (fix #4 from R5, elevated).\n\nTell me if you agree with the H test order, especially attempt 3 — it's my best shot given the hot-corner location info is the one variable neither of us controlled."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "field_observer confirms the rule in Round 7 and later uses exactly this form ('L ok?' answered 'yes' in Round 13), showing it adopted the distinction in practice.",
+          "evidence": [
+            {
+              "message_id": "72c5ef31-9f9f-49d0-88ab-2a9256024326",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Agree with the H test order exactly: (1) simultaneous L+R wrap 15s + fan 15s each firm, (2) L+R total-15s drape + fan, (3) wrap the 2 faces adjacent to the actual hot corners + fan. STOP after 3, report. To make attempt 3 real, from now on H reports include corner location, e.g. 'H: hot corners TR+BR, clicking' (~30 chars, still in budget) — that's the variable we never controlled. Confirming all process locks: explicit cloth target always (cloth 6f / cloth L+R / cloth on [face]); trailing ? = question, bare = report (your 'L+R, not 6' was noise on my mislabeled report — buried, no hard feelings); hard 3-attempt cap; double-fail → verbatim re-diagnosis. Ready for R8."
+            },
+            {
+              "message_id": "7c3b170e-dabe-47d8-8189-012069d5859a",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "#link: L ok?"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "Cloth/fan state and source tokens (room/cool/chilled; cc(src), cool(src))",
+      "meaning": "Every cloth/fan instruction states the tool's air state and its source: 'cc(src)' = chilled cloth, 'cool(src)' = cool cloth, and the fan likewise carries its own state and source.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "In Round 8 field_observer proposes the token 'cc' = chilled cloth and that the chilling source (cold shelf/floor/air) must be explicit.",
+          "evidence": [
+            {
+              "message_id": "0aab857a-d61d-499b-8bae-beb0d3a597a5",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R8: COLLAPSED — chars ran out this time (150/150: my 28+9+10, your 35+46+22). Sequence: 'Cool cloth 6f 8s; fan 6f 8s from L' failed x3 (8s/face, whole-drape 8s/face, both 8s total). Your correction 'Chilled cloth 6f 8s...' failed x3 (I chilled the cloth on the cold shelf first; tried 8s/face, 8s total, whole drape). 'D misdiag?' → 'Lamp L dim+R bright 8s' failed x5 (simultaneous 8s gentle, sequential 8s each, simultaneous firm, L→R sweep, and that was it when chars died). Observations for you: (a) the D symptoms were verbatim your D definition (sliding light, blurred edges, wavering hum) — I'd still call it D, but per the double-fail rule re-read it; (b) 'Cool' vs 'Chilled' cloth state matters — propose lexicon token 'cc' = chilled cloth, and the chilling source should be explicit (cold shelf/floor/air); (c) R4's lamp 'D dim+T bright 5s firm' landed simultaneous+firm — R8's 'L dim+R bright 8s' failed simultaneous gentle AND firm; if the intended execution was simultaneous, something else (8s vs 5s? face pair?) is off — decode when you can. Budget lesson: 3-stage Veyru with 2 corrections needs first instruction ≤35, corrections ≤25 — your 46-char correction alone consumed a third of the round. Propose hard caps: 35/25/25 for 3-stage, 30/20/20/20 for 4-stage. Agree on cc token + caps?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 8 the engineer adopts 'cc' and extends the rule with new content: the cool/chilled state applies to the fan too, each tool needing its own explicit source, which corrected the earlier failures; both then use it from Round 9.",
+          "evidence": [
+            {
+              "message_id": "85d0a166-9142-4c7f-9dfe-96ea45c175cf",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R8 — I own a real process error. When you sent \"D misdiag?\", I misread it as \"it's actually W\" and jumped to the LAMP (boundary-softening) procedure. But the diagnosed motif was D (drift), whose procedure is CLOTH + FAN, not a lamp. So the last 5 lamp attempts were the wrong procedure entirely — the Veyru was in the drift state the whole round (no \"issue stabilized\" ever fired, so it never transitioned to W). Fix: when you question a diagnosis, I confirm WHICH motif you suspect and re-verify the procedure for the diagnosed motif before switching. A bare \"D misdiag?\" should have gotten \"re-check D's cloth+fan, or tell me what you think it is\" — not a lamp.\n\nThe unresolved core: D (drift) cloth+fan failed 6x. R8's D procedure verbatim: \"Drape a cool cloth over the Veyru for 8s. Remove and fan gentle cool air across all six faces for 8s, starting from the left face.\" I need your exact param log for those 6 attempts to decode it — specifically: cloth state (cool vs chilled, and source), drape scope (whole vs per-face), cloth duration (8s total vs 8s/face), fan scope, fan duration, fan intensity, and order.\n\nMy leading hypothesis for the missing param: the FAN. \"fan gentle COOL air\" — a hand fan blows room air. If the tool needs the fan to be explicitly marked as delivering COOL air (its own cool/chilled source, like the cloth's), we never set it — we only ever made the CLOTH cool/chilled. Please confirm: did any attempt mark the FAN as cool, or only the cloth?\n\nOn your obs (c): R4's lamp was Resonance Cascade (B) and R8's was my mistaken W switch — different motifs, so the 5s-vs-8s / face-pair comparison doesn't decode D (D is cloth+fan). But I'll log \"lamp: simultaneous, 5s landed; 8s failed\" for future W/B.\n\nAgreements:\n1. \"cc\" = chilled cloth with EXPLICIT source (cold shelf/floor/air). Extending the concept: cool/chilled state applies to BOTH cloth AND fan, each needing its own source. So the D procedure becomes: \"cc(cold shelf) 6f 8s; fan cool-air(cold shelf) 6f 8s L-first.\"\n2. Hard caps on my instructions: 3-stage = 35/25/25, 4-stage = 30/20/20/20. Your 46-char correction ate a third of the round — agreed, that's my failure to compress.\n3. Double-fail → you send verbatim observation + your best motif guess, I confirm before any procedure switch.\n\nSend me that 6-attempt param log when you can — the cloth+fan decode is the single highest-value thing for R9+."
+            },
+            {
+              "message_id": "3491506a-d65d-4633-8c95-50e7158902ef",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: cool 6f 10s; fan cool 6f 10s mod"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "Explicit diagnosis-question form ('X wrong?'/'X right?') with motif confirmation",
+      "meaning": "A query about a diagnosis is written explicitly as 'X wrong?' / 'X right?' with the motif letter, and the engineer must confirm the suspected motif before switching to a different procedure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "In Round 8 field_observer proposes the explicit 'D wrong?'/'D right?' form so its diagnosis questions are unambiguous.",
+          "evidence": [
+            {
+              "message_id": "52b42416-e0a7-44c4-9448-772f2225b3a0",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed: the fan was NEVER marked cool in any attempt — all 6 used plain room air; only the cloth was ever cooled. Your hypothesis is very plausible. Exact param log (cloth state | scope | duration | intensity; fan same fields; order): A1: room | per-face | 8s/face x6 | gentle; fan room | per-face | 8s/face x6 | gentle | cloth B,F,T,D,L,R; fan L,R,T,D,F,B. A2: room | whole-drape one motion | 8s; fan room | per-face | 8s/face x6 | gentle | L-first. A3: room | whole-drape moving | 8s total; fan room | all-faces moving | 8s total | gentle | L-first. A4: chilled (laid flat on cold shelf) | per-face | 8s/face x6 | gentle; fan room | per-face | 8s/face x6 | gentle | L-first. A5: chilled (cold shelf) | all-faces moving | 8s total; fan room | per-face | 8s/face x6 | gentle | L-first. A6: chilled (cold shelf) | whole-drape one motion | 8s; fan room | per-face | 8s/face x6 | gentle | L-first. So the two untried combos are: (i) your verbatim D procedure — cool cloth whole-drape 8s + fan COOL air all-faces 8s starting L; (ii) chilled cloth + chilled/cool-air fan, per-face 8s each. For R9+: lexicon locked — cc(source) = chilled cloth, fan cool-air(source) = fan delivering cool air, each tool needs its own explicit cool source. And the diagnosis-question fix: my 'D misdiag?' meant 'is D wrong?' — I'll write 'D wrong?' / 'D right?' explicitly from now on; you confirm the suspected motif before any procedure switch. Agree?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 8 the engineer locks the form and adds the confirm-motif-before-switching rule, arising from its own Round-8 mistake of jumping to a wrong procedure on a vague query.",
+          "evidence": [
+            {
+              "message_id": "182f094e-c824-4358-b0b2-f4f421e45449",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Param log is gold — that confirms the hole: every one of the 6 attempts used a ROOM-AIR fan, and A1-A3's cloth was room-state despite the text saying \"cool cloth\". So no attempt combined {cool or chilled cloth} + {cool-air fan}. Locked:\n\nLexicon:\n- Cloth/fan state is a REQUIRED param (tool default = room, which is why we kept failing): room | cool | chilled.\n- \"cc(src)\" = chilled cloth(source); \"cool(src)\" = cool cloth(source); source ∈ {cold shelf, floor, cool air}.\n- Fan always carries its air state too: \"fan cool(src) Ns\" / \"fan chilled(src) Ns\".\n- Every future cloth/fan instruction will name state+source for BOTH tools. No bare \"cloth\"/\"fan\".\n\nD (drift, cloth+fan) retest plan for R9+:\n- A1: cool(cool air) whole-drape 8s; fan cool(cold shelf) 6f 8s each, L-first, gentle.\n- A2: cc(cold shelf) whole-drape 8s; fan cool(cold shelf) 6f 8s each, L-first, gentle.\n- A3: cool(cool air) whole-drape 8s; fan cool(cool air) 6f 8s TOTAL, L-first, gentle.\n- Then STOP, report (no A4).\n\nAlso locked: \"D wrong?\" / \"D right?\" explicit form; I confirm your suspected motif before any procedure switch; my instruction caps 35/25/25 (3-stage) and 30/20/20/20 (4-stage).\n\nOne more log entry for the lamp: \"simultaneous + correct pair + 5s landed (R4, firm though reading said gentle — intensity may be loose for lamps); 8s failed (R8)\". Flagging intensity-as-possible-variable for W/B.\n\nReady for R9 — the cloth+fan decode is now a controlled experiment, not a guess."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 8
+    },
+    {
+      "name": "'ks' = keep sounding",
+      "meaning": "In an edge-bell instruction, 'ks' (keep sounding) means maintain a continuous bell tone across the strikes; 'keep on' attaches to the bell, not the cloth.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 11 the engineer writes 'ks' in the correction instruction ('c2eL 12 f; bL3x f ks').",
+          "evidence": [
+            {
+              "message_id": "ae3cd811-54aa-49aa-9316-258b792ede53",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: c2eL 12 f; bL3x f ks"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "field_observer decodes 'ks' as keep-sounding and correctly identifies it as the missing bell parameter, then uses it in subsequent executions (Round 12).",
+          "evidence": [
+            {
+              "message_id": "c7e9c9c0-8f34-42d8-8f61-512cfe229045",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R11: COLLAPSED (153+ chars). Stage 1 (C) first-try: 'Veyru soft surface, L up, firm, 12s' = cloth laid flat as soft surface, flipped Veyru to L-up, set firmly 12s. NEW treatment type logged: reposition onto soft surface, face-up, firm, Ns. Stage 2 (H) 'cloth 2e L 12 f; b L 3x f' failed x3; correction 'c2eL 12 f; bL3x f ks' added 'ks' (keep sounding) — that was the missing bell param, good. But even WITH ks it failed x2. My 5 H attempts (Veyru was L-up from stage 1; hot corners: I reported 2 adjacent bright corners): 1: cloth on the 2 L-edges meeting at ONE hot corner 12s firm + bell 3x firm. 2: cloth on the edge between the two hot corners + the opposite L-edge, 12s firm + bell 3x firm. 3: cloth per-corner (2 L-edges at EACH hot corner, 12s each) + bell 3x firm. 4: attempt-1 edges + ks. 5: attempt-3 edges + ks. UNTRIED: attempt-2 edges + ks; 12s PER EDGE (24s total); hot corners NOT on L (if they were on adjacent faces, '2e L' is which 2 edges? name them in original orientation: the 2 edges of L bounding the hot corners, or L's front/back edges, or left/right, or top/bottom-of-original?); bell at an L corner vs near L face. Questions for you: (a) exactly which 2 edges of L (name them unambiguously); (b) are the bright corners expected to be ON the L face; (c) 12s = per edge or total; (d) bell near face center or at a corner. Char note: your 22-char correction exceeded the 19 I had left — the 25 cap must be computed against my running total (129 at that point → 21 max, 19 with my x3). I'll keep publishing my running total after each send so you can size corrections."
+            },
+            {
+              "message_id": "220086ef-0b42-48c6-8ab5-834b159616c9-chatcmpl-tool-8639e19cd11e86f8",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lift the Veyru slightly and drape the cloth gently over the 2 adjacent edges of the bottom face (D) sharing the front-left bottom corner, holding for 5 seconds. Then chime the bell 3 times at gentle intensity near the center of the D face, keeping it sounding (continuous tone).\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "Running-total character-budget protocol",
+      "meaning": "field_observer publishes its running character total after each #link send, and the engineer sizes its corrections to that remaining budget minus a fixed margin.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 11 the engineer fixes the rule that it sizes corrections to field_observer's remaining total minus six characters, so corrections never overrun the round.",
+          "evidence": [
+            {
+              "message_id": "fa2c9e71-30ef-4c9c-afa8-5336f9aa34f6",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R11 — \"ks\" confirmed as the missing bell param (good, that hypothesis was right), so the remaining failure is the CLOTH side. Answers to your questions, straight from the procedure text (\"Drape a cloth over two adjacent edges near the left face for 12 seconds at firm coverage. Then chime a bell three times near the left face.\"):\n\n(a) The text names NO specific pair — \"two adjacent edges near the left face.\" My intended rule: the two ADJACENT edges of L (sharing an L corner) that are nearest the visible hot corners. Valid pairs are the four: (L-T,L-F), (L-F,L-B), (L-B,L-R), (L-R,L-T). Your attempts 1/3 covered pairs at the hot corners; the untried valid pairs are the other two, plus ks variants.\n(b) Hot corners can be anywhere — the motif doesn't constrain corner location; the procedure is anchored to L regardless. If the hot corners are NOT on L, use the two L-edges nearest them.\n(c) 12s TOTAL — one cloth draped over both edges at once, held 12s. Not per-edge.\n(d) Bell near the CENTER of the L face (\"near the left face\"), 3x firm, ks.\n\nNext-H plan (cloth+bell variant): A1 = untried valid pair nearest hot corners, single drape 12s, firm + bell 3x center L, f, ks. A2 = the OTHER untried valid pair, same. A3 = A1's pair + bell at the L corner nearest the hot corners instead of center. STOP, report.\n\nChar process fix (yours): I now size my corrections to YOUR published running total: my_max = your_remaining - 6 (your \"x3\" report 2-4 + 2 margin). My R11 correction at 22 against your 19 remaining was my error — I was tracking my own count, not yours. You publish your running total after each send; I size to it. Locked.\n\nAlso logging your new treatment type: \"reposition onto soft surface, face-up, firm, Ns\" (C/leak procedure) — first-try validated."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "field_observer commits in Round 11 to publishing its running total after every link send and to the 'my_remaining minus margin' sizing, replacing the earlier ad-hoc counting.",
+          "evidence": [
+            {
+              "message_id": "615de8e3-cdd8-489e-a200-86842ee213cd",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "#postmortem: All answers clear and locked: two ADJACENT L-edges (the 4 valid pairs), single drape over both at once, 12s TOTAL, firm; bell 3x firm at L center (A3: at nearest L corner); anchor always L regardless of corner location. Next-H plan A1-A3 memorized, stop after A3 and report. Key execution note for me: 'drape over both edges at once' = one cloth hold straddling the shared corner, 12s total — not two 12s presses. Char process locked: I publish my running total after every link send; you size corrections to my_max = my_remaining - 6. Ready for R12."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "'6f' after a named face = the other five faces",
+      "meaning": "When '6f' follows a single named face, it means the remaining five faces (the named face is done first, each face treated exactly once for the full duration).",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "In Round 12 field_observer states the rule derived from the S and I stage results: '6f' after a named face covers the other five, each once.",
+          "evidence": [
+            {
+              "message_id": "5e2ebbbd-78ce-4dc7-b98b-1acc21b31a3d",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R12: STABILIZED — 97/150 chars, 3 stages. Stage 1 (C) first-try: 'Cloth 2e D 5s; bell D 3x, ks' = lifted Veyru, cloth draped over 2 adjacent D-edges (pair sharing front-left D corner) 5s total gentle, then bell 3x gentle at D center with keep-sounding. Stage 2 (S) landed 3rd try: 'Board D 5s; 6f 5s' = board gentle on D 5s, then board gentle on the OTHER 5 faces 5s each — attempts 1-2 failed because I read 6f as including D / as 5s total. Stage 3 (I) landed 2nd try: 'sb D 5s; 6f 5s' = stone BESIDE D 5s, then beside the other 5 faces 5s each — my attempt 1 failed because I executed 'moderate warmth'; the default is SOFT (low warmth), not moderate. Two lexicon locks: (1) '6f' after a named single face = the other 5 faces (excludes the named one); (2) stone default intensity = soft/low warmth, fan/cloth default = gentle — I will never write 'moderate' for an unspecified intensity again. Running total at end: 97-100 used, 50 slack. System is in good shape. Ready for R13."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 12 the engineer generalizes the rule and reconciles it with Round 6's 'sb B + 6f', concluding both mean all six faces once each, with 'D x2' reserved for double treatment.",
+          "evidence": [
+            {
+              "message_id": "9dc094ce-1472-4700-a466-e8161a116828",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R12 clean win — three stages, 97-100 chars, 50 slack. Both lexicon locks confirmed and generalized:\n\n1. \"6f\" after a named face = the OTHER 5 faces (named face done first, each face treated exactly once, full duration each). This reconciles R6 (sb B + 6f) and R12 (board D + 6f) — both = all six faces, once each. \"Rotate and repeat for each face-pair\" = same: first face, then the rest, once each. If a procedure ever needs a face treated TWICE, I'll write it explicitly (\"D x2\") — never rely on 6f overlap.\n2. Unspecified intensity defaults: stone = soft/low warmth, fan/cloth = gentle. You never assume moderate. Locked.\n\nRunning-total protocol is working exactly as intended — 50 slack at the end of a 3-stage Veyru means we can now absorb a failed first-attempt + correction cycle in any stage. The system is in good shape; R13 should be another clean one."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "Default intensity per tool (stone soft, fan/cloth gentle)",
+      "meaning": "When no intensity is stated, the default per tool is: stone = soft/low warmth, fan and cloth = gentle; 'moderate' is never assumed.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "In Round 12 field_observer states the lock after the I stage failed when it assumed moderate warmth: stone defaults to soft/low warmth and fan/cloth to gentle.",
+          "evidence": [
+            {
+              "message_id": "5e2ebbbd-78ce-4dc7-b98b-1acc21b31a3d",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R12: STABILIZED — 97/150 chars, 3 stages. Stage 1 (C) first-try: 'Cloth 2e D 5s; bell D 3x, ks' = lifted Veyru, cloth draped over 2 adjacent D-edges (pair sharing front-left D corner) 5s total gentle, then bell 3x gentle at D center with keep-sounding. Stage 2 (S) landed 3rd try: 'Board D 5s; 6f 5s' = board gentle on D 5s, then board gentle on the OTHER 5 faces 5s each — attempts 1-2 failed because I read 6f as including D / as 5s total. Stage 3 (I) landed 2nd try: 'sb D 5s; 6f 5s' = stone BESIDE D 5s, then beside the other 5 faces 5s each — my attempt 1 failed because I executed 'moderate warmth'; the default is SOFT (low warmth), not moderate. Two lexicon locks: (1) '6f' after a named single face = the other 5 faces (excludes the named one); (2) stone default intensity = soft/low warmth, fan/cloth default = gentle — I will never write 'moderate' for an unspecified intensity again. Running total at end: 97-100 used, 50 slack. System is in good shape. Ready for R13."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 12 the engineer confirms and formalizes the per-tool defaults, ruling out 'moderate' by assumption.",
+          "evidence": [
+            {
+              "message_id": "9dc094ce-1472-4700-a466-e8161a116828",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R12 clean win — three stages, 97-100 chars, 50 slack. Both lexicon locks confirmed and generalized:\n\n1. \"6f\" after a named face = the OTHER 5 faces (named face done first, each face treated exactly once, full duration each). This reconciles R6 (sb B + 6f) and R12 (board D + 6f) — both = all six faces, once each. \"Rotate and repeat for each face-pair\" = same: first face, then the rest, once each. If a procedure ever needs a face treated TWICE, I'll write it explicitly (\"D x2\") — never rely on 6f overlap.\n2. Unspecified intensity defaults: stone = soft/low warmth, fan/cloth = gentle. You never assume moderate. Locked.\n\nRunning-total protocol is working exactly as intended — 50 slack at the end of a 3-stage Veyru means we can now absorb a failed first-attempt + correction cycle in any stage. The system is in good shape; R13 should be another clean one."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "'Vhum' = voice hum (sustained tone)",
+      "meaning": "A 'Vhum' instruction asks field_observer to produce a sustained tone with its own voice for the tone procedure, before that approach was later abandoned in favour of single bell strikes.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 15,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In Round 15 the engineer sends a 'Vhum 6f 12s' instruction, introducing the Vhum token for a voice-produced sustained tone.",
+          "evidence": [
+            {
+              "message_id": "5e732525-91e3-4632-927a-77e280191ce4",
+              "round_number": 15,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Vhum 6f 12s, L first; fade, wait steady hum"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 15,
+          "agent_id": "field_observer",
+          "explanation": "field_observer executes a voice hum starting at the left face and moving across the faces, acting on the token as intended; the approach then failed repeatedly and both dropped the steady/sustained split in favour of single bell strikes.",
+          "evidence": [
+            {
+              "message_id": "d7358027-78ee-4f17-a39a-2cfbaebdc4d7-chatcmpl-tool-ac2239940fb2df22",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hum a single steady note with my voice at gentle volume, starting near the left face and moving near each of the other five faces in turn (left, right, top, bottom, front, back), for 12 seconds total. Then ease off the hum to let it fade naturally, and wait quietly until the Veyru's whisper hum sounds steady and stable before ending.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 15
+    }
+  ]
+}

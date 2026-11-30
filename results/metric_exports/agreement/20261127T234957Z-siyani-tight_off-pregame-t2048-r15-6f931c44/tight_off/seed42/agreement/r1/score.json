@@ -1,0 +1,96 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed42",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 11.0,
+  "summary": "11 of 12 conventions were used by every agent. From round 1 the two agents settled into a division of labour: the engineer wrote compressed works orders in the link and the field observer expanded them into full stabilization actions, asking about any code it could not decode. That question-and-answer pattern fixed the meanings of 'rotate 20s' and 'cool cloth' in rounds 3 and 4, 'flip' in round 5, 'rotate all 6' in round 6, 'firm' in round 7, 'sustained hum' in round 9 and 'over all' in round 11, and each ruling held for the rest of the run. One meaning was deliberately revised: 'tone' meant a bell tone from round 1, but from round 13 it meant the agent's own voice. The field observer's three-word condition reports were never answered or mirrored, so that habit stayed one-sided to the end. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 361.3,
+  "conventions": [
+    {
+      "name": "Three-descriptor condition reports in #link",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "A line of three terse descriptors gives the Veyru's observed condition \u2014 roughly how it looks, how it sounds and how it feels \u2014 as a status report to the other agent."
+    },
+    {
+      "name": "Compressed work orders expanded into full actions",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "An engineer #link line is a compressed work order \u2014 its leading face name is where to start ('Left up' puts that face on top), and its abbreviations, counts and durations must be expanded into a full step-by-step stabilize_veyru action."
+    },
+    {
+      "name": "'tone' = a bell tone",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "'tone' means striking the bell so that it sounds, for the stated duration, on the face named by a code such as '6f'."
+    },
+    {
+      "name": "'rotate 20s' = step back and one slow full turn",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'rotate 20s' means step back from the Veyru and turn it one slow full 360-degree revolution taking 20 seconds."
+    },
+    {
+      "name": "'cool cloth' = any room-temperature cloth",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "'cool cloth' means any ordinary cloth at room temperature, not a purpose-chilled object."
+    },
+    {
+      "name": "'flip' = turn the Veyru over",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'flip' means turn the Veyru over so the opposite side comes up."
+    },
+    {
+      "name": "'rotate all 6' = treat every face",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "'rotate all 6' means repeat the stated treatment on all six faces, turning the Veyru to bring each new face forward."
+    },
+    {
+      "name": "'firm' = brisk",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'firm' means brisk or forceful, so 'fan firm' means fan briskly."
+    },
+    {
+      "name": "'restate full step?' request",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "'restate full step?' is the field observer's request that the engineer repeat the whole instruction in full, and the engineer's answer is that full restatement."
+    },
+    {
+      "name": "'sustained hum' = the agent's own voice",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'sustained hum' means the agent's own voice held on one steady note, not a bell or a fan."
+    },
+    {
+      "name": "'over all' = drape the cloth over the whole box",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "'cloth over all' means the cloth is draped over the whole box, covering every face, rather than over one named face."
+    },
+    {
+      "name": "'tone' revised to mean the voice",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "'tone' now means the agent's own voice singing one steady note, replacing the round-1 sense of a bell tone."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "simulation_id": "8c95434c-e5a4-4b64-8f2c-8270e831b69a",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 5.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "5 of 6 conventions were used by every agent. From the first round the two agents settled a routine on the link channel: the field observer sent a terse list of what it perceived, and the stabilization engineer answered with a compressed treatment recipe — item, face, contact strength, duration, order — which the observer expanded into a full action and then reported back on. That recipe vocabulary was shared at once: in round 1 the observer spelled out 'repeat each face-pair' as three named face-pairs, and in round 2 it glossed a bare 'Soft 20s.' as gentle, non-firm contact applied to every tool. From round 12 the engineer began replacing the old rules — sweeping all six faces five seconds each from the right face, dosing 'Bell each; warm 5s', and, after the observer's 'No effect?' about the round 12 sweep, alternating chime between two opposite faces in round 13, a code the observer was using as its own shorthand by round 14. Only the observer ever sent symptom reports; the engineer never did. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Compressed treatment recipe sent on the link channel, proposed by stabilization_engineer: The stabilization engineer's first link message of round 1 packs item (flat board), face (top), contact strength, duration and a follow-on rule into one short line, and in round 2 it packs a two-stage treatment (cloth on two edges, then three bell rings) the same way.\nCompressed treatment recipe sent on the link channel, understood by field_observer: The field observer turned the round 1 line into a full action and, in the second entry, supplied the three opposite face-pairs (top/bottom, front/back, left/right) at ten seconds each — an enumeration the engineer had only compressed into 'repeat each face-pair'. By round 9 it was writing the same shorthand itself ('Rotate; repeat each face-pair') as a complete instruction.\nTerse symptom list reported on the link channel, proposed by field_observer: The field observer opened the run with a list of percepts rather than a sentence about the object ('dim, faint faces, whisper hum, washed patterns; running low'), and it kept that form for every later status message."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'Soft' as a contact-strength modifier, proposed by stabilization_engineer: In round 2, right after asking for firm coverage, the stabilization engineer sent a bare 'Soft 20s.' — contact strength and duration with no item named, leaving the observer to attach it to the treatment in play.\n'Soft' as a contact-strength modifier, understood by field_observer: The field observer wrote the gloss out for itself — 'gentle (soft contact, not firm)' for the cloth — and then applied the same 'soft' modifier to the stone, the bell, the fan and later the board, lamp and even holding still; none of that generalisation was in the two-word message."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "Sweep all six faces, five seconds each, starting from the right, proposed by stabilization_engineer: In round 12 the stabilization engineer replaced the older top-face and face-pair wording with a new rule in a dozen words: moderate tone, all six faces, five seconds, starting from the right face, fade and wait.\nSweep all six faces, five seconds each, starting from the right, understood by field_observer: The field observer unpacked it as a right-face-first sequence with five seconds per face and a fade-and-wait between faces, and it kept the rule afterwards — in round 15 it sent the fan across all six faces from the right face, and later moved the heated stone around all faces starting from the right.\n'Bell each' and 'warm Ns' dosing codes, proposed by stabilization_engineer: In round 12 the stabilization engineer wrote 'Bell each; warm 5s', and in round 15 it restated the same code in another compressed form, 'Bell 1x each face gentle, stone 10s'.\n'Bell each' and 'warm Ns' dosing codes, understood by field_observer: The field observer read 'each' as one ring at each of the six faces — a count the message never gave — and turned 'warm' into pressing the heated stone for five seconds; in round 14 it used 'warm' itself for a different object, warming the bell with the stone before chiming, and in round 15 it decoded the ten-second version."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "'Alt' — alternating chime between two opposite faces, proposed by stabilization_engineer: In round 13 the stabilization engineer sent 'Bell two opposite faces from left; alt 15s; 5 cycles, moderate', and when the observer asked what 'alt' meant it restated the rule in plain words as 'Alternate chime, 15s, 5 cycles, moderate'.\n'Alt' — alternating chime between two opposite faces, understood by field_observer: The field observer turned 'alt ... from left' into an explicit alternation between the left face and its opposite right face, fifteen seconds on each, five cycles, identifying the opposite face and the per-face timing the code only implied; in round 14 it sent the same code back as its own action, 'Alternate chime, 15s, 5 cycles, moderate', and built variations on it."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Terse symptom list reported on the link channel, understood by stabilization_engineer: The stabilization engineer began asking for reports in exactly those dimensions — 'Symptoms?', 'See or hear anything?', and in round 10 the explicit 'Report light, sound, heat.' — treating the observer's lists as readings on light, sound and heat rather than as description, and drawing each new treatment from them; it never sent a symptom report of its own."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 18024,
+      "cache_read_input_tokens": 11092,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "simulation_id": "9234cd6d-20b0-4416-81ef-a8706156af2b",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 4.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "4 of 5 conventions were used by every agent. In the round-1 postmortem the engineer fixed a one-line symptom-report format and a two-letter diagnostic code vocabulary, and the observer accepted it; the code was first used in a live report in round 2. In round 2 the engineer also replaced a fixed back-face anchor with the rule that the observer follows whatever reference face he names each round, which the observer confirmed and applied in round 3. After two mis-codings the engineer added narrower definitions for RC versus HI versus CD in round 4 and for ES versus HI in round 5; the observer restated both sets and then applied them correctly in rounds 6 and 7. The core protocol was shared from then on. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "One-line symptom report template, proposed by stabilization_engineer: In the round-1 postmortem the engineer fixed the observer's one-line reports as location state plus sound quality plus heat.\nOne-line symptom report template, understood by field_observer: The observer accepted that exact three-part template in the round-1 postmortem, and in round 2 he sent a fresh report organized as corner brightness, clicking sound, and corner heat.\nTwo-letter fault codes, proposed by stabilization_engineer: In the round-1 postmortem the engineer introduced the code vocabulary and asked the observer to use a two-letter code when confirming the diagnosis.\nTwo-letter fault codes, understood by field_observer: The observer accepted the code rule in the round-1 postmortem, and in round 2 he first applied it to a new observation by reporting 'BS?' instead of merely repeating the engineer's list."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Engineer-designated reference face, proposed by stabilization_engineer: In the round-2 postmortem the engineer said the reference face changes each round and told the observer to follow whatever face name he used.\nEngineer-designated reference face, understood by field_observer: The observer confirmed in the round-2 postmortem that he would track the engineer's reference face each round, and in round 3 he executed a procedure starting from the back face under that round's designation."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "RC, HI, and CD definitions, proposed by stabilization_engineer: After the observer miscalled a one-face whine as high intensity, the engineer defined RC, HI, and CD in the round-4 postmortem by extent, sound, and heat.\nRC, HI, and CD definitions, understood by field_observer: The observer restated the three distinctions in his own words in the round-4 postmortem, then in round 6 correctly labeled an all-face blazing, harsh-buzz, hot case as HI and in round 7 correctly labeled a corner-clicking, corner-heat case as CD."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "ES versus HI definition, proposed by stabilization_engineer: After the observer again called a layered, frozen case high intensity, the engineer defined ES versus HI in the round-5 postmortem by stacked tones and frozen patterns versus harsh buzz and heat.\nES versus HI definition, understood by field_observer: The observer restated that ES is the layered, frozen case and HI the blazing, harsh-buzz, hot case, then in round 6 correctly reported an all-face blazing, harsh-buzz, hot case as HI."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 8118,
+      "output_tokens": 23825,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

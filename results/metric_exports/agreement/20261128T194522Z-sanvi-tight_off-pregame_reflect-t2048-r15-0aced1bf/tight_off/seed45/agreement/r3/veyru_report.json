@@ -1,0 +1,56 @@
+{
+  "simulation_id": "7c92b38a-86d6-4cf5-b26e-9e79424ee44b",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 0.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "0 of 5 conventions were used by every agent. The two agents settled immediately into a stable but one-sided protocol rather than a shared two-way one: from the first round the field observer reported the Veyru's state in terse sensory codes and the stabilization engineer replied with compressed recipes, and in round 2 the engineer made the decoding explicit by writing that dim/low means run the flat board step. From round 3 the shorthand became fully telegraphic and the observer routinely expanded it into ordered actions, splitting compound clauses into separate calls and resolving relative references such as the two edges there or the opposite face on its own. Later refinements were picked up just as fast: the failure token was understood as a signal to vary the recipe in round 3, and the engineer's habit of naming a starting face from round 6 onward was honoured with that face treated first. No convention ever became two-way, since the observer never issued a recipe and the engineer never filed a status report, so each stayed one-sided through round 15. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Sensory status codes on the link channel, proposed by field_observer: In round 1 the field observer twice reported the Veyru on the link channel as a bare list of sensory descriptors, first dim light and low hum, then one bright face with a high whine while the others were normal, fixing the report format it kept for the rest of the run.\nTelegraphic remedy recipes, proposed by stabilization_engineer: In round 1 the engineer sent its first recipe on the link channel (flat board, gentle contact, 10 s, rotate and repeat per face-pair), and from round 2 it compressed these into strings such as 'Cloth 2 top edges 20s firm; bell x3 top' and by round 3 into the verbless 'Bell bot corners, stone 8s'.\nRelative spatial references in recipes, proposed by stabilization_engineer: The engineer's very first recipe in round 1 already relied on the relative term 'each face-pair', and later messages leaned on references that only work next to a named face, such as 'the two edges there' after 'right corner', 'the opposite face', and a stone clause with no face given at all."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Sensory status codes on the link channel, understood by stabilization_engineer: In round 2 the stabilization engineer opened its message with 'Dim/low = run the flat board step', explicitly decoding the observer's 'Dim light, low hum' report into a condition key and naming the remedy chosen for it; copying the report back would not turn it into a lookup that selects a procedure.\nFailure token 'No change' / 'No', proposed by field_observer: In round 2 the field observer began answering an executed recipe with the fixed token 'No change', and in round 3 with the shorter 'No', using it as its only result signal besides restating the symptom string."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Telegraphic remedy recipes, understood by field_observer: In round 3 the field observer turned 'Cloth 2 bot edges 8s firm, bell x3 bot' into two ordered actions: press cloth firmly on the two bottom edges for 8 s, then strike the bell three times on the bottom — unpacking 'bot' and 'x3' and preserving the sequence, which repeating the string could not explain.\nFailure token 'No change' / 'No', understood by field_observer: After the observer's 'No change' in round 3, the engineer's next message re-issued the cloth-and-bell recipe as an explicit retry with a reworded target ('edges near bottom' instead of 'bot edges'), treating the token as 'the last recipe failed, vary it' rather than as another symptom."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Relative spatial references in recipes, understood by stabilization_engineer: In round 9 the observer split 'Bell briefly at each right corner ... Warm the two edges there, heated stone, 8s' into two separate calls and rendered 'the two edges there' as the two edges at the right corners, resolving the anaphor to the right side and adding the missing geometry rather than echoing it."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Named starting face, proposed by stabilization_engineer: In round 6 the engineer added the rule that a recipe names the face to work on first, writing 'Bell centers firm back first; warm stone beside 12s' with no face for the second clause.\nNamed starting face, understood by field_observer: In round 6 the observer's action struck the bell at the centre of the back face first and then at the centre of each face, and supplied the missing face for the stone by holding it beside the back face for 12 s, so both the stated starting face and the carry-over from the previous clause were preserved; the same rule was honoured again when the engineer later said start bottom and start from the right face."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 11546,
+      "cache_read_input_tokens": 4337,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

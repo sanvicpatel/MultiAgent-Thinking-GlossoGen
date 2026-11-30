@@ -1,0 +1,19 @@
+{
+  "target": "20261126T204932Z-vedika-tight_off-r15-01102ae2/tight_off/seed44",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 1.0,
+  "summary": "1 of 1 conventions were used by every agent. From the opening round the engineer answered the observer's state reports with a compressed code, instrument plus face plus firmness plus seconds, and the observer showed already in round 2 that it could expand that code into full actions. By round 3 the pair had added one-word control signals, \"again\" for an exact rerun and \"How?\" for a plainer method, and by round 7 the engineer was explicitly asking for the observer's terse symptom list before prescribing. In round 6 the engineer introduced a named handling, the cloth pad with a nominated face turned up, which both agents kept using through rounds 14 and 15. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 167.6,
+  "conventions": [
+    {
+      "name": "Compressed procedure code: instrument + face + firmness + seconds",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "In the engineer's short line, the noun names the instrument, the following word names the face it goes on, the qualifier says how gently or how firmly it is applied, and the number of seconds says how long it is held there."
+    }
+  ]
+}

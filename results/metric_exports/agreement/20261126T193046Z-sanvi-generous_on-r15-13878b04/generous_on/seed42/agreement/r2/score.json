@@ -1,0 +1,47 @@
+{
+  "target": "20261126T193046Z-sanvi-generous_on-r15-13878b04/generous_on/seed42",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 5.0,
+  "summary": "5 of 5 conventions were used by every agent. During the round-1 postmortems the two agents fixed a shared protocol: the observer sends one-line reports (state, sound, heat) optionally led by a two-letter symptom code, the engineer confirms or corrects the code, and the face named each round is the anchor. The observer put the codes into live use in round 2 and committed to tracking the rotating reference face. After wrong calls, they added disambiguation rules for RC/HI/CD in round 4 and ES/HI in round 5, and from about round 6 onward the observer's calls were essentially all first-try. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 2,
+  "seconds": 1961.3,
+  "conventions": [
+    {
+      "name": "Two-letter symptom codes",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A two-letter token placed at the start of a status report (LI, AC, HS, BS, DE, CV, etc.) names which diagnosed defect the observer believes it is, which the engineer then confirms or corrects."
+    },
+    {
+      "name": "One-line structured report format",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "Each status message is a single line giving face/edge/corner state, sound quality and any heat, optionally led by a matching two-letter code, and a clean procedure is acknowledged with 'OK'."
+    },
+    {
+      "name": "Named reference-face anchor",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "The face the engineer names in an instruction is the anchor for that round's procedure, with 'back' meaning the face facing away from the observer's own viewing position."
+    },
+    {
+      "name": "RC / HI / CD disambiguation rule",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "RC means one face dramatically brighter with localized vibration and a high whine while others stay normal, HI means all faces blazing with a loud harsh buzz and heat everywhere, and CD means one or two brightly glowing corners with clicking and corner heat."
+    },
+    {
+      "name": "ES / HI disambiguation rule",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "ES means over-bright with layered/stacked tones and frozen unresponsive face patterns, while HI means blazing white with a loud harsh buzz and heat."
+    }
+  ]
+}

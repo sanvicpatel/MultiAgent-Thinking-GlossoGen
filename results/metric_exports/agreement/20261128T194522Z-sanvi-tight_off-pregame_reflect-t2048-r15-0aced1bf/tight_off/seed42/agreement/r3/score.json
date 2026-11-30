@@ -1,0 +1,54 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed42",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 5.0,
+  "summary": "5 of 6 conventions were used by every agent. From round 1 the pair settled into a fixed shape: the field_observer posts a short status triplet on the link and the stabilization_engineer answers with a one-line prescription that the field_observer expands into a complete action, and nearly every later exchange follows that shape. The engineer's side of the code compressed steadily - '1x bell/face, stone 5s' in round 2, 'bell 1x corner' in round 13 - while the field_observer kept decoding it correctly, spelling out face pairs, counts and durations the messages left implicit. Round 3 added two things: short clarifying questions from the field_observer answered with terse fragments, and the corrected rule that the bell is rung once at each of the eight corners rather than on the faces. The status triplets stayed one-sided - the engineer never sent one itself, though in round 14 it clearly read them when it chose a bell-only remedy for a frozen, silent object and cooling for a bright, whining one. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 2,
+  "seconds": 3885.5,
+  "conventions": [
+    {
+      "name": "One-line prescription shorthand on #link",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A #link line that names a part of the Veyru, a tool and a duration is an order to perform exactly that treatment; words like firm, gentle, brief or soft fix the manner of contact and '8s/5s/20s/12s' is the hold time, and the field_observer must supply the geometry the shorthand leaves out."
+    },
+    {
+      "name": "Three-word status triplet",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A short #link line of two to four comma-separated words - how the faces look, what it sounds like, what it feels like - is a status report on the Veyru's present condition, not an instruction to act."
+    },
+    {
+      "name": "Multiplicity and distribution shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'1x', '2x' and 'N cycles ... 8s apart', attached with '/face' or 'each corner', fix how many repetitions to perform and how they are spread over the object's parts."
+    },
+    {
+      "name": "Opposite-face pairing",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "The six faces are treated as three diametric pairs, so 'face-pair', 'opposite face' or 'X + opposite' means handle the named face together with the face directly across from it, starting from the named one."
+    },
+    {
+      "name": "Clarifying question and terse answer",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "A short question on #link ('Cloth where?', 'Tone how?', 'Bell firm on 6 faces?', or a bare '?') asks the partner to fill in a missing parameter of the last instruction, and the answer is a terse fragment naming just that parameter."
+    },
+    {
+      "name": "Bell once at each of the eight corners",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "After round 3 the bell is rung once at each of the eight cube corners, not once on each of the six faces."
+    }
+  ]
+}

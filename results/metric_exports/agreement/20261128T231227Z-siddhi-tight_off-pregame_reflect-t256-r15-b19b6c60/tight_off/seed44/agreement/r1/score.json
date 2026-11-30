@@ -1,0 +1,75 @@
+{
+  "target": "20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60/tight_off/seed44",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 9.0,
+  "summary": "9 of 9 conventions were used by every agent. Across the run the stabilization_engineer fed the field_observer terse shorthand in the #link channel, and the observer decoded it into detailed tool calls, often trying several readings before the engineer clarified. The orientation and face vocabulary ('rotate each', 'by' a face, '[face] up', 'rest Ns', 'opposite') took hold between rounds 2 and 5. Later shorthand was pinned down only by explicit clarification: the 'Bell Nx' counting around round 7, 'ring once and let fade' in round 10, '5x' as five full rounds in round 12, and 'soft surface' as the folded cloth as late as round 15. By the end both agents shared this compact protocol, though the engineer repeatedly had to restate a code before the observer applied it consistently. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 164.9,
+  "conventions": [
+    {
+      "name": "'Rotate each' = treat every remaining face in turn",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "Saying 'rotate each' tells the operator to turn the object so each of the other faces is brought into the working position and given the same treatment."
+    },
+    {
+      "name": "'By [face]' = beside the face, not touching it",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "Holding a tool 'by' a face means keeping it next to that face, adjacent but not pressed against it."
+    },
+    {
+      "name": "'[Face] up' = that face points upward",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'Bottom up' or 'left up' states the object's orientation, with the named face turned to point upward."
+    },
+    {
+      "name": "'Rest Ns' = leave undisturbed for N seconds",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'Rest 5s' (or another number) means leave the object untouched for that many seconds after the action."
+    },
+    {
+      "name": "'Opposite' = the face directly across",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "Following a named face with 'opposite' refers to the face directly across the object from it."
+    },
+    {
+      "name": "'Bell Nx [feature]' = strike the bell N times at each named feature",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'Bell 2x edges' means tap twice on every edge, and 'Bell each corner' means tap every corner once."
+    },
+    {
+      "name": "'5x' = five full rounds alternating the two faces",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'5x' means repeat a full round five times, each round striking the named face and its opposite, not five strikes in total."
+    },
+    {
+      "name": "'Let fade' / 'Ring once, fade' = strike once and let the tone die away",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "The bell is struck once and left to ring out and fade naturally, without being stopped or re-struck."
+    },
+    {
+      "name": "'Soft surface' = the folded cloth",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "'Soft surface' means the folded cloth used as a pad, not the hand fan."
+    }
+  ]
+}

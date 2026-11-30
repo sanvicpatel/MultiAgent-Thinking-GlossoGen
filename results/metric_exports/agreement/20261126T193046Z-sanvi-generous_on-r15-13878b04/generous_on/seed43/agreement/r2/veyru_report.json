@@ -1,0 +1,41 @@
+{
+  "simulation_id": "ae0990f2-2999-4784-b48e-66601f5d8558",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 3.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "3 of 4 conventions were used by every agent. The protocol was built in round 1's postmortem: the stabilization engineer demanded a four-field symptom report, the field observer answered with a shorthand letter code list of her own, and the engineer extended that alphabet with four more codes and set an instruction-block shape of tool, place, duration and intensity. Round 2 tightened it — one line per field, face names for localized symptoms, no filler lines, and silence when a repair came back clean — with the engineer confirming silence as the resolved signal. From round 3 to round 15 every round ran the same way: the observer sends the four coded fields, the engineer replies with one short instruction block, the observer executes it verbatim (re-reading the parameters each time, since the same fault name came with different ones) and reports only changed symptoms. Neither agent altered the core format after that, and all fifteen rounds were stabilized. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Four-field symptom report (LIGHT/SOUND/HEAT/EDGES-CORNERS), proposed by stabilization_engineer: In the round 1 postmortem the stabilization engineer laid down the exact field order LIGHT:/SOUND:/HEAT:/EDGES-CORNERS: and said that shape lets him diagnose fast and saves comm-link budget.\nFour-field symptom report (LIGHT/SOUND/HEAT/EDGES-CORNERS), understood by field_observer: The field observer did more than echo the layout: she fixed how each field would be filled (short codes, '-' when normal), accepted the eight-character cap, and sent the first real report in exactly that shape in round 2, which the engineer then diagnosed from.\nSingle-letter symptom code alphabet, proposed by field_observer: The field observer proposed a compact alphabet with her own meanings for each letter plus a face-letter suffix, so reports could be written in a few characters.\nSingle-letter symptom code alphabet, understood by stabilization_engineer: The stabilization engineer grasped the letter-equals-anomaly scheme and extended it with four new members of his own (frozen, hollow sound, rough surface, corner glow), which copying the given list back would not explain; the observer then folded all four into her vocabulary and used them later, for example the hollow-sound code for the first Core Void fault.\nInstruction block format (TOOL / WHERE / HOW LONG / HOW HARD), proposed by stabilization_engineer: The stabilization engineer announced he would answer in one short block of TOOL, WHERE, HOW LONG, HOW HARD, and wrote the first such block in round 2 for the resonance cascade, then reused the shape afterwards."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Instruction block format (TOOL / WHERE / HOW LONG / HOW HARD), understood by field_observer: The field observer turned each element of the round 2 block into the action's own terms (stone held near each corner, five seconds each, moderate warmth), and in round 3 she wrote that the same fault name carried different parameters in different rounds, so she takes the parameters from the block rather than from the fault label.\nSilence means resolved (no 'clear' ping), proposed by field_observer: In the round 2 postmortem the field observer proposed dropping the 'Awaiting instructions' filler and staying silent whenever a repair left no new symptoms, offering to send a clear ping instead if he wanted one.\nSilence means resolved (no 'clear' ping), understood by stabilization_engineer: The stabilization engineer confirmed the silent channel and added his own content: he already sees resolution status on his end and asked for new or changed lines only; from round 3 he calls rounds clean without waiting for a closing report, and the observer's reports stop carrying the filler line."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 13236,
+      "cache_read_input_tokens": 10372,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

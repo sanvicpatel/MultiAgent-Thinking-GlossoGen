@@ -1,0 +1,41 @@
+{
+  "simulation_id": "5e6552f9-a2b0-4f06-bc73-efbba131ab08",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 1.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "1 of 2 conventions were used by every agent. By round 1 the two agents had settled into a stable reporting-and-prescription protocol: the field_observer sent compressed status reports and the stabilization_engineer answered with terse treatment prescriptions. The field_observer showed it had decoded the prescription code by round 3, expanding shorthand for alternating faces, pauses, and repeat counts into explicit action sequences. By rounds 14–15 the field_observer was recombining earlier prescriptions in the same terse notation on its own, confirming it had absorbed the convention. Its own status shorthand, including the single-letter 'F' for the front face, was never visibly taken up by the engineer, so the genuinely shared part of the protocol was the plan-and-execute convention rather than the reporting code. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Compressed status reports with single-letter face codes, proposed by field_observer: In round 1 the field_observer opened the run with a terse three-part condition ('all faces dim, hum whisper, patterns washed'), and from round 8 it compressed reports further into coded fragments such as 'F whine' and 'F w' for a whining front face.\nTerse treatment prescription (material, face, seconds, pressure, count), proposed by stabilization_engineer: In round 1 the stabilization_engineer set the format with 'Flat board on top face, gentle contact, 10s. Rotate, repeat each face-pair,' packing material, target face, a ten-second hold, and gentle pressure into a single line."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Terse treatment prescription (material, face, seconds, pressure, count), understood by stabilization_engineer: In round 3 the field_observer took the engineer's 'two opposite faces, start bottom, alt, 8s gap, 5x, firm' and produced an explicit five-ring sequence alternating bottom and top with eight-second waits, showing it grasped the alternating, gap, and repeat-count tokens rather than merely echoing them."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 5524,
+      "output_tokens": 25093,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "summary": "From round one the two agents locked into a fixed division of labour: field_observer opens each round with a short sensory status line and reports the result after acting, while stabilization_engineer answers every report with a compressed procedure. Each side understood the other's shorthand almost immediately — the engineer read the faint descriptors as low intensity in round one, and the observer expanded the terse directive into a concrete sequence that same round. The shared vocabulary then deepened: the observer showed it had resolved 'face-pair' into opposite faces by round seven, per-corner edge grouping by round nine, and the engineer's 'opposite'/'opp' face reference by round eleven, while the 'no change' null-result feedback was in steady use from round four. Under this protocol each convention was used by both agents — one to encode it, the other to decode and act on it — from the round reported.",
+  "conventions": [
+    {
+      "name": "Multi-sensory status line",
+      "meaning": "A short multi-sensory line (appearance, sound, temperature, texture) reports the Veyru's current condition, which the engineer reads as the fault to treat and the intensity to apply.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "field_observer opens the run with a terse sensory description of the Veyru, establishing the status-line format the engineer will answer.",
+          "evidence": [
+            {
+              "message_id": "75070d9c-12a5-411b-9df5-ad028b73e4ee",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: V1: dim, all faces faint, hum a whisper, patterns washed out."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 stabilization_engineer reads 'dim, all faces faint, hum a whisper' as a low-intensity problem and prescribes a gentle, low-intensity procedure, turning the faint descriptor words into concrete treatment parameters instead of echoing them.",
+          "evidence": [
+            {
+              "message_id": "f8001b37-18e6-4b8c-861a-8e05cabd899a",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Low intensity. Flat board, gentle contact, top face, 10s. Rotate, repeat each face-pair."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Compact prescription shorthand",
+      "meaning": "A compressed string of tool + target face or edge + duration in seconds + intensity (plus an optional second tool with a strike count) encodes one complete stabilization procedure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "stabilization_engineer's first reply is a telegraphic directive whose parameters must be expanded before they can be executed.",
+          "evidence": [
+            {
+              "message_id": "f8001b37-18e6-4b8c-861a-8e05cabd899a",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Low intensity. Flat board, gentle contact, top face, 10s. Rotate, repeat each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 field_observer turns the compressed directive into a full ordered procedure, unpacking 'rotate, repeat each face-pair' into an explicit rotate-and-repeat-on-each-face operation with 10 s of low-intensity contact, an expansion the shorthand alone does not spell out.",
+          "evidence": [
+            {
+              "message_id": "92bda5d4-3e73-40d7-8fa1-37a44ed9a751-chatcmpl-tool-b7942ecf2eb771c3",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Flat board, gentle contact, top face, low intensity, hold 10s. Then rotate the Veyru and repeat the same gentle 10s low-intensity contact on each face-pair.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "face-pair = opposite faces",
+      "meaning": "'face-pair' names a pair of opposite faces of the cube (top/bottom, front/back, left/right).",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "stabilization_engineer introduces 'face-pair' in the round-1 instruction and reuses it in later rounds as shorthand for covering opposite faces.",
+          "evidence": [
+            {
+              "message_id": "f8001b37-18e6-4b8c-861a-8e05cabd899a",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Low intensity. Flat board, gentle contact, top face, 10s. Rotate, repeat each face-pair."
+            },
+            {
+              "message_id": "fd18771f-9dce-4e67-9d2a-a349d986c388",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Board against back, then each face-pair: moderate 20s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 field_observer spells out what a face-pair is, treating back/front, left/right and top/bottom as the three opposite pairs, dividing the 20 s into 10 s per face and writing '(one face-pair done)' — decoding the term rather than repeating it.",
+          "evidence": [
+            {
+              "message_id": "eea556d7-da98-4a94-b3eb-0a78118167fd-chatcmpl-tool-a55afeca3db3e4c4",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Keep the Veyru still. Press the flat board against the back face with moderate pressure for 10s, then the front face 10s (one face-pair done). Repeat: left 10s, right 10s; top 10s, bottom 10s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "'opposite' / 'opp' face reference",
+      "meaning": "'opposite' (shortened to 'opp') names the face directly across from a named face — left↔right, front↔back.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "stabilization_engineer introduces 'opposite' in round 11 ('left + opposite') and leans on the abbreviation later in the run.",
+          "evidence": [
+            {
+              "message_id": "fddc194e-3d7b-4316-b65e-3d1f0129ee0d",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth 15s; remove, fan moderate cool air left + opposite 15s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "In round 11 field_observer resolves 'left + opposite' into the left face followed by the opposite right face, and in round 14 turns 'opposite faces, front' into front then opposite back — supplying the correct diametrically-opposed face each time.",
+          "evidence": [
+            {
+              "message_id": "c5a96915-9d00-4896-9759-06b60afb3139-chatcmpl-tool-b3cdbc7fa30ee9c2",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the cloth on the bright hot corner for 15s. Remove the cloth. Then fan moderate cool air with the hand fan over the left face for 15s, then the opposite right face for 15s.\"}"
+            },
+            {
+              "message_id": "0345235c-8b44-45ee-9ddd-9de7b39293fc-chatcmpl-tool-87ae19c2cb3ddbd9",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Starting from the front, ring the bell at firm intensity near the front face, pause 20s, then ring near the opposite back face, pause 20s, alternating, five cycles total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "'no change' null-result feedback",
+      "meaning": "'no change' reports that the last prescribed procedure had no effect, telling the engineer to repeat it more forcefully or switch approach.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "field_observer first sends the bare token 'no change' after executing the engineer's instruction, establishing it as a null-result signal.",
+          "evidence": [
+            {
+              "message_id": "ced1c43f-ce88-4639-80e5-ea7e755c03ff",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "#link: no change"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "After that first null report stabilization_engineer immediately re-issues the protocol with 'Again', and after the round-5 null report it raises the treatment from round 5's gentle contact to a firm 12 s routine in round 6 — reading 'no change' as a cue to repeat or intensify.",
+          "evidence": [
+            {
+              "message_id": "d3316a4f-168f-4fee-99bb-a5f5a5223276",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Again: folded cloth top 5s firm, bell 2x top edges."
+            },
+            {
+              "message_id": "f4aa4b7d-28e6-47f6-97aa-94a7c952c4ae",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone beside back, firm, 12s; rotate, repeat each face."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "Per-corner grouping",
+      "meaning": "'each corner: bell; stone 2 edges' means a repeated unit per corner — strike the bell at that corner, then treat the two edges meeting at it.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "stabilization_engineer introduces a per-corner unit in round 9, binding a bell strike and a two-edge stone treatment to 'each right corner'.",
+          "evidence": [
+            {
+              "message_id": "62938921-92ed-491c-ad88-1e6f432c9d76",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Each right corner: bell medium; warm 2 edges stone 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "In round 9 field_observer turns the shorthand into an explicit per-corner loop, ringing the bell at each corner and then holding the stone on the two edges meeting at that corner, 'corner by corner' — imposing the per-corner structure the directive implies.",
+          "evidence": [
+            {
+              "message_id": "cd1f8e5b-cf77-4c60-aef5-0dc4e6ad0a3a-chatcmpl-tool-97410486bde16e8a",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"For each of the four right-side corners: ring the bell at medium intensity near the corner, then hold the hot stone on the 2 edges meeting at that corner with medium pressure for 8s. Repeat corner by corner.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    }
+  ]
+}

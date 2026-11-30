@@ -1,0 +1,54 @@
+{
+  "target": "20261128T203551Z-siddhi-tight_off-pregame_reflect-t256-r15-fd98fe1a/tight_off/seed42",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 5.0,
+  "summary": "5 of 6 conventions were used by every agent. From round 1 the two agents settled into a fixed protocol: field_observer reports the Veyru's fault and asks 'Tool?', stabilization_engineer answers with a compressed tool-face-time recipe, and field_observer carries it out. Across later rounds the engineer layered in shorthands \u2014 'Ns' for seconds, 'xN' for repetitions, 'opposite' for the far face, and a bare 'repeat' \u2014 all of which the observer decoded into concrete actions. Because the engineer writes the instructions, it introduced almost every shorthand, and the observer only took up the 'Ns' form itself by round 8. A last shorthand, 'wait hum,' was added in round 15. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 190.0,
+  "conventions": [
+    {
+      "name": "Fault report + 'Tool?' answered by a compressed fix recipe",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "An observer line that reports the Veyru's fault and ends in 'Tool?' asks for a fix, and the engineer answers with a short tool-plus-face-plus-hold-time recipe that the observer then performs."
+    },
+    {
+      "name": "Duration shorthand 'Ns' for seconds",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "'8s', '5s', '20s' and the like written after a tool or face mean run or hold it for that many seconds."
+    },
+    {
+      "name": "'Repeat' means redo the previous action",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A bare 'repeat' orders the observer to perform the last action again, once unless a count is given."
+    },
+    {
+      "name": "'Opposite' names the face directly across",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "An 'opposite' face is the one directly across from a named face, so opposite of back is front, of bottom is top, of left is right."
+    },
+    {
+      "name": "Repetition shorthand 'xN' for N times",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'x3', 'x1', 'x2', '5x' attached to a strike or action mean perform it that many times."
+    },
+    {
+      "name": "'Wait hum' shorthand for waiting on the artifact's hum",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "'Fade, wait hum' means let the applied tone or light die away and stay still until the Veyru's own hum returns."
+    }
+  ]
+}

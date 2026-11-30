@@ -1,0 +1,47 @@
+{
+  "target": "20261127T234746Z-vedika-tight_off-pregame-t256-r15-a9411d6c/tight_off/seed42",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 4.0,
+  "summary": "4 of 5 conventions were used by every agent. Across the run the stabilization engineer and the field observer built a compact instruction code: the engineer's plain-prose treatments of round 1 were replaced in round 2 by tokenised shorthand (tool, seconds, face), which the field observer decoded into full actions and both agents then reused. Repeat counts such as '3x' (round 4), the 'Go.' execute-now token (round 4, echoed back by the observer from round 9) and the '6f' all-six-faces token (round 6) were added later and carried through to round 15. A terse single-letter answer code that the observer attempted in round 5 was never understood by the engineer, so it never became shared. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 2,
+  "seconds": 1991.9,
+  "conventions": [
+    {
+      "name": "Telegraphed tool-and-seconds shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A tool name paired with a number (e.g. 'Bell,6,Top;Stone,5') tells the field observer to apply that tool for that many seconds, in the stated order and on the named face."
+    },
+    {
+      "name": "'Nx' repeat-count shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "A number written before an 'x' after a tool ('3x', '2x') means carry out that action that many times."
+    },
+    {
+      "name": "'Go.' as the execute-now token",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'Go.' means the described treatment is to be carried out now (an execution go-ahead), and the field observer also uses it to signal that it is proceeding."
+    },
+    {
+      "name": "Single-letter yes/no answer code",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "A bare capital letter answers the engineer's question as a terse yes/no reply, with the observer defining B as 'no'."
+    },
+    {
+      "name": "'6f' = all six faces",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "'6f' means apply the treatment to each of the six faces, with the following number giving the seconds per face."
+    }
+  ]
+}

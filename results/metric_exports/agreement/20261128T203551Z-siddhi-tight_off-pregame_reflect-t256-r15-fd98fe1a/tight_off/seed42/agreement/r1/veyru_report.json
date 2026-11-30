@@ -1,0 +1,66 @@
+{
+  "simulation_id": "c0d4c4f5-fe73-46c1-aa97-9e5074b9c19c",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 7.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "7 of 7 conventions were used by every agent. By round 2 the two agents had settled a compressed link protocol: the field observer sends a one-line symptom report with a one-word ask, the stabilization engineer answers with a brief tool–face–hold-time recipe (a shape the observer explicitly demanded after its round-1 attempt failed), and the observer expands that into a full action. Further rules were added piecemeal: pointed one-term queries answered by a single gloss from round 5, 'Either way' settling rotation sense from round 5, a duration given for several faces fixed as a total in round 8, and the alternating bell template given its 'seconds apart / cycles' reading from round 9, restored explicitly in round 14 after the ambiguous phrasing of round 10. The last shorthand, 'wait hum', meaning wait for the Veyru's own hum to return, was agreed in round 15. Every round after the second follows the same three-beat exchange, and neither agent ever wrote anything but the terse shorthand on the link channel. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Keyword recipe shorthand (tool–face–time–intensity), proposed by stabilization_engineer: In round 1 the stabilization engineer answered the observer's first status report not in prose but with a compressed keyword recipe — bell at each corner in order, heated stone on two edges for 8 seconds, all gentle. This is the first use of the shorthand."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Keyword recipe shorthand (tool–face–time–intensity), understood by field_observer: In round 2 the field observer turned that keyword string into a full, correctly ordered action: back face, each corner in order with a brief bell ring, then the two edges warmed with the heated stone for 8 seconds, gently. It attached the 8 seconds and the 'gentle' to the right steps and kept the count of two edges, which re-sending the message could not produce.\nBrief tool–face–hold-time reply format, proposed by field_observer: After its round-1 recipe produced no effect, the field observer spelled out how replies should be shaped, asking for tool, face and hold time only, one tool, and a brief reply.\nBrief tool–face–hold-time reply format, understood by stabilization_engineer: The engineer's next reply was one tool, one face, one hold time and one intensity word — board, top face, 5 seconds, gentle — dropping the two-step, extra-detail form of its round-1 message. Every later reply kept that compressed tool–face–time shape, usually to a single tool."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Naming the vague term (\"Clarify?\" / \"X = ?\"), proposed by field_observer: In round 5, after the engineer had written only 'trace edges', the observer sent a bare 'Clarify?' instead of another symptom report, opening a question about the one ambiguous word rather than the whole treatment.\nNaming the vague term (\"Clarify?\" / \"X = ?\"), understood by stabilization_engineer: The engineer answered with just the missing item — finger-trace the top edges — rather than restating the recipe, and the observer immediately folded 'trace the top edges with a finger' into its action. The pattern hardened later into pointed queries answered by single glosses: 'Cloth where?' answered by 'Folded cloth under it', 'Up left = ?' answered by 'Left face up', and 'Wait hum = ?' answered by 'Wait hum back'.\n\"Either way\" for rotation sense, proposed by stabilization_engineer: In round 5 the observer asked whether the rotation should be clockwise, and the engineer answered 'Either way', fixing the shorthand that the sense of rotation does not matter."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "\"Either way\" for rotation sense, understood by field_observer: In round 13 the observer again asked about rotation direction, and after hearing 'Either way' it performed the rotation naming only the starting face and no sense at all; in round 14 it rotates the light from the left face without even asking. Acting direction-free is not something repeating the phrase would explain."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Bare duration across several faces means the total, proposed by stabilization_engineer: In round 8 the engineer first gave one duration covering all six faces — hand fan all six faces 8 seconds, gentle, left first — leaving it open whether that was per face.\nBare duration across several faces means the total, understood by field_observer: The observer read the bare duration as a shared total, rendering 'all six faces ... for 8 seconds total, starting with the left face' and keeping the order constraint; when it asked whether that meant each face, the engineer confirmed 'Total 8s', and the observer rendered it the same way again. By round 14 the engineer was writing '8 seconds total' into the recipe itself."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Opposite-face bell: \"N seconds apart, N cycles\", proposed by stabilization_engineer: In round 9 the engineer first used the alternating template: bell on the bottom and its opposite, alternating, 10 seconds apart, 5 cycles, moderate.\nOpposite-face bell: \"N seconds apart, N cycles\", understood by field_observer: The observer decoded it as bottom face, wait 10 seconds, opposite top face, repeated as a pair five times — reading 'opposite' as the top face and 'cycles' as pairs of strikes rather than single strikes. After round 10 used the vaguer '20 seconds, five times' and the observer produced eight different readings, the engineer returned to the explicit '8 seconds apart, five cycles' wording in round 14 and the observer rendered it once, correctly, with no further question."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "\"Wait hum\" as the closing condition, proposed by stabilization_engineer: In round 15 the engineer ended its recipe with 'fade, wait hum', a new shorthand for how to close the treatment.\n\"Wait hum\" as the closing condition, understood by field_observer: The observer rendered it as 'let the tone fade and wait for the Veyru's hum to return', correctly separating the agent's hummed tone from the Veyru's own ambient hum. When it asked later in the same round what 'wait hum' meant, the engineer answered 'Wait hum back', and the observer used that reading in its remaining actions."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 6646,
+      "output_tokens": 26114,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,183 @@
+{
+  "summary": "The two agents locked in a shared reporting format in round 1, when the engineer opened with a checklist of parts (faces, edges, corners) against channels (light, sound, heat, movement) and the observer's next message filled every slot with fresh readings. From round 2 the engineer spoke in a compressed recipe code — '8s' for all eight corners, seconds, part counts, 'alt', 't/b', and bare tool names — which the observer rendered into concrete actions, most clearly in round 5 when an alternation shorthand became an explicit top-bottom sequence. Whenever a recipe left a parameter open, the pair used a one-line question and a one-value answer from round 7 onward, repeating it in rounds 12, 13 and 14, and the engineer also sent bare go-ahead and full-stop messages that the observer never visibly acted on. The command code and the bare tokens were only ever written by the engineer, so those conventions were understood by the observer but never used in both directions.",
+  "conventions": [
+    {
+      "name": "Condition-report checklist over #link",
+      "meaning": "A status message describes the Veyru by part (faces, edges, corners) crossed with channel (light, sound, heat, movement), with a short descriptor in each slot.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In the opening channel message the engineer fixes the reporting template: faces, edges and corners crossed with light, sound, heat and movement.",
+          "evidence": [
+            {
+              "message_id": "e9523e04-870f-4813-977c-a66681a5c9d6",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Report: faces, edges, corners — light, sound, heat, any movement."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The observer's first reply fills every slot with its own readings — faint faces and dim edges and corners for light, a whispered hum for sound, no heat, no movement — instead of echoing the template, so it is using the checklist as a reporting format.",
+          "evidence": [
+            {
+              "message_id": "bd05befc-7f73-41a5-828d-819d2ba4feb0",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Faces faint, patterns washed out; edges/corners dim. Hum a whisper. No heat. No movement."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Count-and-duration recipe shorthand",
+      "meaning": "In the engineer's recipes, 'all 8s' means all eight corners, a number followed by 's' gives seconds, '6 faces' and '2 edges' give part counts, and bare nouns (cloth, fan, stone, board, bell, lamp) name the standard implements.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer's first full recipe is written in the clipped code: cold cloth over 'all 8s', then the fan over all six faces for '8s', starting from the rear.",
+          "evidence": [
+            {
+              "message_id": "d70f8f51-b035-4496-b364-d467fa9a2987",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth over all 8s, remove; then fan gentle cool air across all 6 faces 8s, start from rear."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The observer turns the line into a concrete action, reading the first '8s' as the eight corners and the second as eight seconds, and naming the cold cloth, hand fan and rear face; resolving the same token two different ways from context is more than copying the engineer's words.",
+          "evidence": [
+            {
+              "message_id": "ca59cf8f-c5e3-4675-a8d8-1674e8daa6d2-chatcmpl-tool-92cd0eeccc0aac25",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cover all 8 corners with the cold cloth, then remove it; then use the hand fan to blow gentle cool air across all 6 faces for 8 seconds, starting from the rear face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Repeat-and-alternate code",
+      "meaning": "'xN' or 'N cycles' means repeat N times, 'alt'/'alternate' means switch between the two named faces, and 't/b' abbreviates top and bottom.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer compresses an entire alternation recipe into four tokens, 'Alt bell t/bx5'.",
+          "evidence": [
+            {
+              "message_id": "0706728c-0c35-4fdd-b019-793c071d0f05",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Alt bell t/bx5"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "The observer expands the tokens into an explicit top, bottom, top, bottom, top sequence of five strikes, so it has decoded 'alt', 't/b' and 'x5' rather than repeating them back.",
+          "evidence": [
+            {
+              "message_id": "66397c45-01d1-454e-bc3a-1c8229056a04-chatcmpl-tool-bc23a471819c0cbe",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell alternately at the top face and the bottom face, 5 times total: top, bottom, top, bottom, top.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "One-line clarification with a one-value scope answer",
+      "meaning": "When a recipe leaves a parameter open, the observer sends a one-line question naming the missing item and the engineer answers with only the missing value, which the observer then writes into the procedure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "When the engineer's round-7 recipe says only 'Cool cloth 15s' with no location, the observer sends the single line 'Cloth where?' instead of guessing.",
+          "evidence": [
+            {
+              "message_id": "42ac6bed-62ab-4e02-8360-6b72ce1d905b",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: Cloth where?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer answers only the open slot with 'All over.', showing it read the question as a request for the cloth's location, and the observer immediately builds the full covering action on that answer; the same exchange recurs in rounds 12, 13 and 14.",
+          "evidence": [
+            {
+              "message_id": "1f710b4b-7391-4ec2-9ac8-785aaed4b2f1",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: All over."
+            },
+            {
+              "message_id": "6cb7918d-947c-49f5-a337-35481550a73d-chatcmpl-tool-822345faa2bab5f4",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cover every face, all over, with the cold cloth for 15 seconds; then fan firm cool air on the left and right faces for 15 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "Bare go-ahead and acknowledgement tokens",
+      "meaning": "A message consisting only of 'Go.' (or a lone full stop) is a proceed/no-objection signal: the engineer has nothing to change and the observer should carry on with the current attempt.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "From round 5 the engineer starts sending whole turns that are a single word: 'Go.' twice in round 5 and twice in round 6, and from round 7 a bare full stop appears on its own as a message.",
+          "evidence": [
+            {
+              "message_id": "6e45da30-f566-4a63-ab63-b59b20bf6902",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Go."
+            },
+            {
+              "message_id": "138bdd05-bed1-483d-8467-bc395493459b",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: ."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

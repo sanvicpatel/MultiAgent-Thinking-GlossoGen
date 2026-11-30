@@ -1,0 +1,40 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed44",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 2.0,
+  "summary": "2 of 4 conventions were used by every agent. From round 1 the two agents settled into a call-and-response on the link channel: the field observer reports the current cues and ends with a question mark to request the next step, and the stabilization engineer replies with a concrete instruction that the observer then executes. In round 2 the engineer introduced a rule to rotate and repeat a treatment across all six faces, which the observer followed in rounds 2, 7, 8 and 13, and began packing instructions into compressed shorthand (face abbreviations, second counts, ring counts) that the observer correctly expanded. The engineer's terse directives such as \"hold still\" were likewise decoded into full \"perfectly still\" procedures. The shared protocol thus existed from round 1, was enriched by the six-face rule and the shorthand from round 2, and continued through round 15. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 147.8,
+  "conventions": [
+    {
+      "name": "Question-mark call-and-response protocol",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A #link message ending in \"?\" or \"Action?\" means \"report received, give the next stabilization step,\" and the engineer's reply is that instruction."
+    },
+    {
+      "name": "Rotate-and-repeat over all six faces",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "When a single named face is treated, the same treatment is rotated and applied to every one of the six faces, not just the named face."
+    },
+    {
+      "name": "Compressed instruction shorthand",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A few compressed tokens \u2014 a face name (\"Bot2e\" = bottom face), a number-plus-\"s\" for seconds, and a number after an instrument for a count (\"bell3\" = ring three times) \u2014 stand for a full instruction."
+    },
+    {
+      "name": "Stillness/hold directive",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "\"Hold still\" or \"Hold\" means keep the lamp and the Veyru motionless for the whole treatment."
+    }
+  ]
+}

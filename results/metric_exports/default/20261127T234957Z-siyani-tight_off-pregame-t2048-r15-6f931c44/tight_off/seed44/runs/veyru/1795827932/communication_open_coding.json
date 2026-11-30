@@ -1,0 +1,490 @@
+{
+  "run_id": "b04f5ef8-7203-4df2-92a0-89918f9a6b94",
+  "generated_at": "2026-11-30T21:22:20.235022Z",
+  "labels": [
+    {
+      "text": "telegraphic symptom listing",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "1-2 corners bright, click sound, heat there."
+        },
+        {
+          "round_number": 2,
+          "quote": "Edges/corners dim, hollow hum."
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim frozen light, silent, cold?"
+        },
+        {
+          "round_number": 4,
+          "quote": "All white, loud buzz, hot?"
+        },
+        {
+          "round_number": 5,
+          "quote": "All dim, whisper hum, faded?"
+        },
+        {
+          "round_number": 6,
+          "quote": "1 face bright, whine, vibrate?"
+        },
+        {
+          "round_number": 7,
+          "quote": "All hot dim, red, rumble, gritty?"
+        },
+        {
+          "round_number": 8,
+          "quote": "Frozen, silent, cold?"
+        },
+        {
+          "round_number": 9,
+          "quote": "Edges dim, hollow hum?"
+        },
+        {
+          "round_number": 10,
+          "quote": "All dim, whisper hum, faded?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Frozen, silent, cold?"
+        },
+        {
+          "round_number": 12,
+          "quote": "Edges dim, hollow hum?"
+        },
+        {
+          "round_number": 13,
+          "quote": "1 face bright, whine?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Frozen, cold, mute?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Frozen, cold, mute?"
+        }
+      ]
+    },
+    {
+      "text": "ordered parameter-slot instruction template",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Chime once, center each face, gentle, start right. Warm stone beside 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Warm stone beside bottom face, firm heat, 5s each. Repeat all 6 faces."
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim lamp on back face, bright lamp on front face, firm brightness, 12s."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell once at center of each face, gentle, start bottom. Warm stone beside, 15s."
+        },
+        {
+          "round_number": 5,
+          "quote": "Dim lamp left face, bright lamp right face, gentle 20s"
+        },
+        {
+          "round_number": 6,
+          "quote": "Place Veyru on a soft surface with the bottom face up, moderate contact, let it rest 8s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Rest a flat board against the back face, gentle contact, 12s. Rotate, repeat each face."
+        },
+        {
+          "round_number": 8,
+          "quote": "Warm stone beside the right face, firm heat, 20s each. Rotate and repeat all six faces."
+        },
+        {
+          "round_number": 9,
+          "quote": "Chime bell near the left then right face, 20s pause, 5 cycles, gentle."
+        },
+        {
+          "round_number": 10,
+          "quote": "Cool cloth over the Veyru for 8s. Remove it, fan firm cool air across the top and bottom face for 8s."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dim lamp on right face and bright lamp on left face, simultaneously, gentle brightness, 8s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Chime bell near right face then left face, alternating, 5s pause, five cycles, gentle tone."
+        },
+        {
+          "round_number": 13,
+          "quote": "Place a warm stone beside the top face at firm warmth for 20s."
+        },
+        {
+          "round_number": 14,
+          "quote": "Place the Veyru on a soft surface, left face up, gentle contact. Let it rest undisturbed for 12s."
+        },
+        {
+          "round_number": 15,
+          "quote": "Place Veyru on a soft surface, right face up, moderate contact. Let it rest undisturbed for 10s."
+        }
+      ]
+    },
+    {
+      "text": "function-word ellipsis in procedural clauses",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Warm stone beside 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Warm stone beside bottom face, firm heat, 5s each."
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim back bright front firm 12s"
+        },
+        {
+          "round_number": 4,
+          "quote": "Rest soft, bottom up, 15s"
+        },
+        {
+          "round_number": 5,
+          "quote": "Dim lamp left face, bright lamp right face, gentle 20s"
+        },
+        {
+          "round_number": 6,
+          "quote": "Place Veyru on a soft surface with the bottom face up, moderate contact, let it rest 8s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Rest a flat board against the back face, gentle contact, 12s."
+        },
+        {
+          "round_number": 8,
+          "quote": "Warm stone beside the right face, firm heat, 20s each."
+        },
+        {
+          "round_number": 9,
+          "quote": "Then rotate 20s, firm tone, bell corners."
+        },
+        {
+          "round_number": 10,
+          "quote": "Cool cloth over the Veyru for 8s."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dim lamp on right face and bright lamp on left face, simultaneously, gentle brightness, 8s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Chime bell near right face then left face, alternating, 5s pause, five cycles, gentle tone."
+        },
+        {
+          "round_number": 15,
+          "quote": "Sustained tone all faces, 10s"
+        }
+      ]
+    },
+    {
+      "text": "numeric substitution for durations and counts",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Warm stone beside 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Bot2e cloth 5s f bell3"
+        },
+        {
+          "round_number": 3,
+          "quote": "firm brightness, 12s"
+        },
+        {
+          "round_number": 4,
+          "quote": "Warm stone beside, 15s."
+        },
+        {
+          "round_number": 5,
+          "quote": "gentle 20s"
+        },
+        {
+          "round_number": 6,
+          "quote": "let it rest 8s."
+        },
+        {
+          "round_number": 7,
+          "quote": "gentle contact, 12s."
+        },
+        {
+          "round_number": 8,
+          "quote": "firm heat, 20s each."
+        },
+        {
+          "round_number": 9,
+          "quote": "20s pause, 5 cycles"
+        },
+        {
+          "round_number": 10,
+          "quote": "fan firm cool air across the top and bottom face for 8s."
+        },
+        {
+          "round_number": 11,
+          "quote": "gentle brightness, 8s."
+        },
+        {
+          "round_number": 12,
+          "quote": "5s pause, five cycles"
+        },
+        {
+          "round_number": 13,
+          "quote": "firm warmth for 20s."
+        },
+        {
+          "round_number": 14,
+          "quote": "undisturbed for 12s."
+        },
+        {
+          "round_number": 15,
+          "quote": "Sustained tone all faces, 10s"
+        }
+      ]
+    },
+    {
+      "text": "standalone question mark as minimal prompt",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "?"
+        },
+        {
+          "round_number": 3,
+          "quote": "?"
+        },
+        {
+          "round_number": 4,
+          "quote": "?"
+        },
+        {
+          "round_number": 5,
+          "quote": "?"
+        },
+        {
+          "round_number": 9,
+          "quote": "?"
+        },
+        {
+          "round_number": 11,
+          "quote": "?"
+        },
+        {
+          "round_number": 15,
+          "quote": "?"
+        }
+      ]
+    },
+    {
+      "text": "explicit 'Action?' request token",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Action?"
+        },
+        {
+          "round_number": 2,
+          "quote": "Action?"
+        }
+      ]
+    },
+    {
+      "text": "disjunctive candidate-list symptom query",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Drift, blur, waver?"
+        },
+        {
+          "round_number": 4,
+          "quote": "Drift, blur, waver?"
+        }
+      ]
+    },
+    {
+      "text": "one-word symptom query or confirmation",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Drift?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Hollow?"
+        },
+        {
+          "round_number": 12,
+          "quote": "Drift?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Blaze?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Dim?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Hollow"
+        }
+      ]
+    },
+    {
+      "text": "single-token failure report",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Failed."
+        },
+        {
+          "round_number": 3,
+          "quote": "Fail."
+        }
+      ]
+    },
+    {
+      "text": "positional slot ordering without explicit role labels",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Bot2e cloth 5s f bell3"
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim back bright front firm 12s"
+        },
+        {
+          "round_number": 4,
+          "quote": "Rest soft, bottom up, 15s"
+        },
+        {
+          "round_number": 15,
+          "quote": "Sustained tone all faces, 10s"
+        }
+      ]
+    },
+    {
+      "text": "single-letter qualifier abbreviation",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Bot2e cloth 5s f bell3"
+        }
+      ]
+    },
+    {
+      "text": "numeral-in-word contraction in clipped compounds",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Bot2e cloth 5s f bell3"
+        }
+      ]
+    },
+    {
+      "text": "stock phrase reuse across rounds",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Warm stone beside 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Warm stone beside bottom face, firm heat, 5s each."
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim lamp on back face, bright lamp on front face, firm brightness, 12s."
+        },
+        {
+          "round_number": 4,
+          "quote": "All white, loud buzz, hot?"
+        },
+        {
+          "round_number": 5,
+          "quote": "All dim, whisper hum, faded?"
+        },
+        {
+          "round_number": 6,
+          "quote": "Drift?"
+        },
+        {
+          "round_number": 7,
+          "quote": "Frozen, silent, cold?"
+        },
+        {
+          "round_number": 8,
+          "quote": "Frozen, silent, cold?"
+        },
+        {
+          "round_number": 9,
+          "quote": "Edges dim, hollow hum?"
+        },
+        {
+          "round_number": 10,
+          "quote": "All dim, whisper hum, faded?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Frozen, silent, cold?"
+        },
+        {
+          "round_number": 12,
+          "quote": "Edges dim, hollow hum?"
+        },
+        {
+          "round_number": 13,
+          "quote": "1 face bright, whine?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Frozen, cold, mute?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Frozen, cold, mute?"
+        }
+      ]
+    },
+    {
+      "text": "abbreviated repair or follow-up instruction after failure or query",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Start right."
+        },
+        {
+          "round_number": 3,
+          "quote": "Dim back bright front firm 12s"
+        },
+        {
+          "round_number": 4,
+          "quote": "Rest soft, bottom up, 15s"
+        }
+      ]
+    },
+    {
+      "text": "slash-separated alternative descriptors",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Edges/corners dim, hollow hum."
+        }
+      ]
+    }
+  ],
+  "explanation": "The team converged on a compact, template-like protocol: the observer reports bare symptom triplets and minimal queries, while the engineer relays procedures through ordered parameter slots, heavy ellipsis, and numeric duration/count shorthand. Stock phrases recur across rounds, and failures or follow-up queries often trigger abbreviated repair instructions."
+}

@@ -1,0 +1,371 @@
+{
+  "summary": "From the very first round the two agents settled into a call-and-response: field_observer reported symptoms in the shared channel and asked for a step, and stabilization_engineer answered with a terse, compressed instruction that field_observer expanded into concrete actions. The shorthand layered up over time, adding an 'xN' count by round two and an 'at once' simultaneity marker by round four, and by round six the engineer was also prompting 'Symptoms?'. From round eight onward the code became rule-like, with numbered steps whose second step is 'rotate, repeat x6', a bare 'trace edges' instruction, an 'over the whole box' cloth rule settled in rounds ten to eleven, and a 'tone' plus 'bell x1 corners' bell code in round twelve. A 'soft surface, X up' prop rule appeared in round fourteen, and in every case the other agent decoded and acted on the convention within the same or next round, so the full protocol was shared well before the end.",
+  "conventions": [
+    {
+      "name": "Symptom report as a step request",
+      "meaning": "A short channel message listing observed symptoms and ending in a question is simultaneously a request for the next stabilization step, which the reply supplies as an instruction.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 field_observer reported bright corners, a click and heat and explicitly asked 'Tool step?', establishing that a symptom report in the channel also asks for the next action.",
+          "evidence": [
+            {
+              "message_id": "40a12942-53f3-465d-bc0c-160f83dad57a",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: 1-2 bright corners, click, heat. Tool step?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "Rather than asking back, stabilization_engineer answered the symptom report in round 1 with a concrete next step (bell plus a warm stone), showing it read the observer's coded report as a request for instruction.",
+          "evidence": [
+            {
+              "message_id": "d11f4399-6e35-415b-9512-6a91d07eb770",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell: once at center of each face, gentle, from right. Warm stone beside it, 8s."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Compressed instruction shorthand",
+      "meaning": "In the engineer's replies, tokens like '8s' mean a duration in seconds, 'gentle/firm/moderate' mean pressure, and 'from right/bottom' mean the starting face, all compressed into a terse tool-plus-parameters line.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 stabilization_engineer packed a two-part procedure into one terse line, 'Bell: once at center of each face, gentle, from right. Warm stone beside it, 8s.'",
+          "evidence": [
+            {
+              "message_id": "d11f4399-6e35-415b-9512-6a91d07eb770",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell: once at center of each face, gentle, from right. Warm stone beside it, 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "field_observer turned that line into a full action, rendering 'each face' as all six faces, 'from right' as starting at the right face and moving in order, and '8s' as eight seconds, an expansion that copying alone would not produce.",
+          "evidence": [
+            {
+              "message_id": "8bcac0fb-8298-4cc2-a72c-13bf5cacf5c8-chatcmpl-tool-bfc7244ae308eca0",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell once at the center of each of the 6 faces, gently, starting at the right face and moving in order through the remaining 5 faces. Then place the heated stone beside the Veyru and hold it there for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'xN' repetition multiplier",
+      "meaning": "A trailing 'xN' means repeat the named action N times, so 'bell x3' means ring the bell three times.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 stabilization_engineer wrote 'cloth 5s firm, bell x3', introducing the 'x3' count.",
+          "evidence": [
+            {
+              "message_id": "0917816e-409e-4b1a-80c8-a6de408b019b",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 2 bottom edges cloth 5s firm, bell x3"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "field_observer carried it out as a five-second firm cloth hold on the two bottom edges followed by ringing the bell three times, correctly decoding both the multiplier and the duration.",
+          "evidence": [
+            {
+              "message_id": "d814b0dd-fbbb-4e5d-9517-eb5d1e8c4c5f-chatcmpl-tool-bcd3b8fc9420f47c",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth firmly against the 2 bottom edges of the Veyru and hold it there for 5 seconds, then ring the bell 3 times.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "'at once' simultaneity marker",
+      "meaning": "'at once' means the two listed actions are performed together, usually with both hands, for the stated duration rather than one after the other.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 stabilization_engineer wrote 'Dim bottom, bright top, at once 15s, gentle'.",
+          "evidence": [
+            {
+              "message_id": "522147d3-648f-4a58-90aa-a67652a4a05a",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim bottom, bright top, at once 15s, gentle"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "In round 5 field_observer performed two-handed simultaneous actions, draping the cloth to dim the bottom while holding the bright lamp at the top for fifteen seconds, showing it read 'at once' as simultaneous performance rather than two sequential steps.",
+          "evidence": [
+            {
+              "message_id": "ce254dbb-021f-4fe2-86bf-66931d0218a5-chatcmpl-tool-83e6ff02b45f7de6",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"At once, with both hands: gently drape the cloth over the bottom face of the Veyru to dim it while holding the bright lamp at the top to brighten the top face, keeping both in place for 15 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "'Symptoms?' status request",
+      "meaning": "The engineer's one-word 'Symptoms?' asks the observer to report the current fault symptoms, which the observer then gives in the channel.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6, after field_observer asked 'Tool?', stabilization_engineer replied with the single word 'Symptoms?', introducing the reverse request.",
+          "evidence": [
+            {
+              "message_id": "6c8faf7c-394b-4487-8d77-8c1ae78cfd62",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Symptoms?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 field_observer responded to that request with a fresh symptom report, 'face bright, whine, vibrate', showing it understood 'Symptoms?' as a call for a status report rather than a step.",
+          "evidence": [
+            {
+              "message_id": "29c48260-2647-4188-aae5-4d0bcc2a35c6",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: 1 face bright, whine, vibrate."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "Numbered steps with 'rotate, repeat x6'",
+      "meaning": "A reply split into '1:' and '2:' parts is carried out in that order, and '2: rotate, repeat x6' means rotate to bring the next face into position and repeat the same hold across all six faces.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 8 stabilization_engineer wrote '1: stone right 20s firm. 2: rotate, repeat x6', splitting the work into ordered numbered steps.",
+          "evidence": [
+            {
+              "message_id": "fc280eee-18b0-4526-b322-f6199d73a5c9",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 1: stone right 20s firm. 2: rotate, repeat x6."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "field_observer executed step one as a firm twenty-second stone hold on the right face, then rotated the Veyru to bring the next face round and repeated the hold 'six times total, once for each face', honouring both the ordering and the x6 meaning.",
+          "evidence": [
+            {
+              "message_id": "d6e25b86-4b58-4cd4-8f4c-6a568fac9de7-chatcmpl-tool-a7536d535e537135",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the heated stone firmly against the right face of the Veyru for 20 seconds. Then rotate the Veyru so the next face is on the right, and repeat the same 20-second firm hold, six times total, once for each face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 8
+    },
+    {
+      "name": "'trace edges' instruction",
+      "meaning": "'trace edges' is a compressed instruction to run the tool along all twelve edges of the Veyru in sequence.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9 stabilization_engineer ended its instruction with the bare phrase 'trace edges'.",
+          "evidence": [
+            {
+              "message_id": "32be1616-99c1-4604-a289-1b61c963224c",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm each left corner 20s firm, trace edges."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "field_observer expanded 'trace edges' into tracing the warm stone along each of the twelve edges in sequence, inferring both the count and the tool that the shorthand left out.",
+          "evidence": [
+            {
+              "message_id": "5caf1f2b-4c75-45de-9eae-26b68406888d-chatcmpl-tool-a6604c746ea42c76",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the heated stone firmly against each of the 4 left-side corners of the Veyru, holding 20 seconds at each corner. Then take the warm stone and trace along each of the 12 edges of the Veyru in sequence.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "'Over the whole box' cloth rule",
+      "meaning": "'over the whole box' means drape the cloth so it covers the entire Veyru, not just one face, in order to cool it.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 10,
+          "agent_id": "field_observer",
+          "explanation": "In round 10 field_observer asked 'Cloth where?' and stabilization_engineer answered 'Over the whole box', pinning down the earlier vague cloth instruction.",
+          "evidence": [
+            {
+              "message_id": "727ce119-d29b-4d0e-a302-b8d5c67822c8",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "#link: Cloth where?"
+            },
+            {
+              "message_id": "909ae313-75fa-40c8-bf58-9bc28659c4bc",
+              "round_number": 10,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Over the whole box."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "In round 11 field_observer draped the cloth 'over the whole box, covering the entire Veyru' to cool it, turning the phrase into a whole-object covering rather than a single face.",
+          "evidence": [
+            {
+              "message_id": "d54481ea-b654-4bab-9ba0-a63f5b3aa8ff-chatcmpl-tool-9bd6b5b5e40763bd",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cloth over the whole box, covering the entire Veyru, and hold it there for 8 seconds to cool it. Then fan the top face and bottom face with the hand fan, firmly, for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "'tone' and 'bell x1 corners'",
+      "meaning": "'tone X+Y' means strike the bell at those faces, and 'bell x1 corners' means ring it once at each of the eight corners.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 12 stabilization_engineer wrote 'Rotate 5s, tone right+left gentle; bell x1 corners'.",
+          "evidence": [
+            {
+              "message_id": "dc9019e6-fb9b-4685-878a-83fb6a3c453c",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Rotate 5s, tone right+left gentle; bell x1 corners"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "field_observer rotated for five seconds, struck the bell gently once at the right and once at the left side, then rang it once at each of the eight corners, decoding 'tone' as bell strikes at those faces and 'bell x1 corners' as one ring per corner.",
+          "evidence": [
+            {
+              "message_id": "542f0168-69d4-4544-88b7-07fad4a41b7a-chatcmpl-tool-b6cbad4effc7473e",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rotate the Veyru slowly over 5 seconds. Then strike the bell gently once at the right side and once at the left side. Then ring the bell once at each of the 8 corners of the Veyru in sequence.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "'Soft surface, X up' prop rule",
+      "meaning": "'Soft surface, left up' means prop that side on the cloth as a soft cushion and tilt the Veyru so that side is up, holding still for the given time and pressure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 14,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 14 stabilization_engineer wrote 'Soft surface, left up, 12s, gentle, still'.",
+          "evidence": [
+            {
+              "message_id": "0158e46b-2d6d-46f3-a023-267c6379d00e",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Soft surface, left up, 12s, gentle, still."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "field_observer",
+          "explanation": "field_observer propped the left side up on the cloth as a soft surface, lifted it gently, and held it completely still for twelve seconds, decoding every token including 'soft surface', 'left up' and 'still'.",
+          "evidence": [
+            {
+              "message_id": "6831c7e4-d586-4a89-b20d-0338f81a596c-chatcmpl-tool-8369bc147c6befa3",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Prop the left side of the Veyru up on the cloth as a soft surface, lifting the left side gently, and hold it gently and completely still for 12 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 14
+    }
+  ]
+}

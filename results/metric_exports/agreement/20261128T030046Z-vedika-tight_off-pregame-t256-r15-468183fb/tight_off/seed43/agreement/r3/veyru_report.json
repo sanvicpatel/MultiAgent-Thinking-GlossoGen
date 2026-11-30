@@ -1,0 +1,81 @@
+{
+  "simulation_id": "738d0a3d-4690-46ee-9c54-055560eab3b5",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 3.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "3 of 5 conventions were used by every agent. The two agents had a working shorthand from round 1: the stabilization engineer wrote clipped instruction lines and the field observer turned them, parameter for parameter, into full physical actions. Round 2 added a one-word confirmation handshake, with \"Repeat?\" answered \"Yes.\" and the identical treatment run again, and round 5 added an \"Alt?\" request that made the engineer replace a failed treatment instead of repeating it. From round 7 onward the observer checked ambiguous quantities with one-line scope questions that the engineer answered in two or three words, and both reused that pattern for the rest of the run. The observer's own labelled symptom reports never drew a visibly decoded reply from the engineer, so that report format stayed one-sided. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Compressed treatment code on #link (engineer to observer), proposed by stabilization_engineer: In round 1 the stabilization engineer sent the first fully clipped instruction line, 'B sustained, all F, 3, 12s, start F-left', compressing action, face scope, intensity, duration and start face into one message, and fixing the pattern it kept for the rest of the run.\nCompressed treatment code on #link (engineer to observer), understood by field_observer: In round 1 the field observer expanded that line into a complete physical action: sustained bell tone, intensity 3, twelve seconds, starting at the left face and moving to all faces, then fading and waiting for the hum. Every parameter of the code was decoded into its own words rather than copied back.\nOne-word repeat confirmation, proposed by field_observer: In round 1, after reporting the bell treatment as having no effect, the field observer first used the bare query 'Repeat?' to offer a second identical run.\nLabelled symptom report from the observer, proposed by field_observer: In round 1 the field observer opened with 'Veyru on crate. Light: 2 alternating patterns. Sound: 2 clashing tones. Temp: n/a.', fixing a labelled Light/Sound/Temp report shape that it reused with shortened wording in every later round."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Compressed treatment code on #link (engineer to observer), understood by stabilization_engineer: In round 3 the engineer wrote only 'Fan 6F' and the observer performed one full pass of the hand fan over each of all six faces, reading a new abbreviation that had never been spelled out for it."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Compressed treatment code on #link (engineer to observer), understood by stabilization_engineer: In round 4 the engineer wrote 'Brd 8s' and the observer produced a firm eight-second press with the flat board, decoding a new object abbreviation and supplying the missing pressure itself."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "One-word repeat confirmation, understood by field_observer: In round 2 the observer asked 'Repeat?' again and the engineer answered with the single word 'Yes.', showing it read the terse query as a request to confirm a re-run rather than restating or modifying the instruction.\nOne-word repeat confirmation, understood by field_observer: The observer then re-ran the exact corner-by-corner stone treatment purely on the strength of that one word, and later ran a third pass the same way after a second confirmatory 'Yes.'; acting on a bare affirmation is more than echoing values.\nLabelled symptom report from the observer, understood by field_observer: The engineer never visibly decoded these reports: its replies, such as the corner-stone instruction after the single-bright-face report, do not address the reported channel, so no understanding step can be cited."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'Alt?' request for a different treatment, proposed by field_observer: In round 5, after the sustained-tone instruction produced no change, the field observer reported 'No effect.' and asked 'Try alt?', introducing the request-for-alternative signal.\n'Alt?' request for a different treatment, understood by stabilization_engineer: The engineer answered with a genuinely different treatment — warm stone beside each face, five seconds, gentle — instead of repeating the bell instruction, showing it understood 'alt' as a demand for a replacement method."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'Alt?' request for a different treatment, understood by field_observer: The pattern held with new content later: in round 9 the engineer replied to 'Alt?' with cool cloth and fanning rather than the previous cloth-and-fan sequence, and in round 11 with cool cloth and fanning instead of the lamp; in round 15 the observer even varied its failure report to 'Fail. Alt?' and the engineer again supplied a fresh treatment."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "One-line scope question and short scope answer, proposed by field_observer: In round 7, faced with a twenty-second warm-stone instruction whose scope was unclear, the field observer first asked the terse parameter question '20s total?' instead of guessing and executing.\nOne-line scope question and short scope answer, understood by stabilization_engineer: The engineer answered in two words, 'Each face.', showing it understood the question as being about total versus per-face duration, and gave only the scope rather than rewriting the instruction.\nOne-line scope question and short scope answer, understood by field_observer: The observer then executed twenty seconds on each of the six faces, applying the answer against the literal wording of the original instruction."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "One-line scope question and short scope answer, understood by field_observer: On a second question, 'Top+bottom?', the engineer answered 'All pairs.' and the observer pressed the board on all three opposite-face pairs — bottom, back and the remaining faces, six in total — an extension that the two-word answer alone does not spell out; in the same way '20s total.' was later converted into ten seconds on the left and ten on the right, and 'All 4.' into all four edges of the left face."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "One-line scope question and short scope answer, understood by field_observer: In round 14 the observer escalated inside the same format, first asking 'On left face?' and then 'Which edges?', and turned the engineer's 'All 4.' into two bell strikes at each of the four edges of the left face."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "One-line scope question and short scope answer, understood by field_observer: By round 10 the engineer answered '20s ea?' with '20s total.' and the observer split the firm lamp hold into ten seconds per side to honour the total, decoding a short scope answer into a different time allocation."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 16156,
+      "cache_read_input_tokens": 4913,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

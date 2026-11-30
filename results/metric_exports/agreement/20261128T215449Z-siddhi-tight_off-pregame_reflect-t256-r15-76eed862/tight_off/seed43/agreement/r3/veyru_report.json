@@ -1,0 +1,71 @@
+{
+  "simulation_id": "fb757685-4d5d-45cf-ae2c-3a121daba8c7",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 6.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "6 of 7 conventions were used by every agent. From round 1 the stabilization engineer answered the field observer's brief symptom reports and 'Instruction?' with compressed one-line directives, and the field observer turned them into full procedures, so a terse shared code was in place immediately. They then refined it piece by piece: 'repeat' versus 'all at once' in round 3, the lamp-pair reading across rounds 6 to 11, a bare duration read as 'total' in round 9, a corner as its two edges in round 13, and a double bell tap near (not on) each edge in round 14. The bare '??' mark, used by the observer from round 8, drew shortened restatements from the engineer but was never sent by the engineer. Every procedural convention, apart from '??', was in use by both agents from the round it was settled. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse #link directive code (tool, face, time, start face), proposed by stabilization_engineer: In round 1 the stabilization engineer answered the observer's 'Instruction?' with a one-line directive naming the tool, the whole object, a hold time and a starting face ('from left') - the first appearance of the compressed code.\nTerse #link directive code (tool, face, time, start face), understood by field_observer: The field observer decoded the shorthand into full actions: in round 1 it turned 'from left' and 'let fade' into a start-at-left-face procedure with a fading tone, and in round 2 it read 'front-face corners, 5s each' as all four corners of the bright front face plus tracing that face's four edges, adding counts and the bright-face identification that copying alone would not supply."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "'Repeat each face' versus 'all at once', proposed by stabilization_engineer: In round 3 the engineer first used 'Repeat at each face', marking a step that must run over every face one after another, explicitly distinct from the earlier 'all 6 faces at once'.\n'Repeat each face' versus 'all at once', understood by field_observer: The observer reworked 'Repeat at each face' into 'repeat on each of the remaining 5 faces, 5 seconds each' in round 3 and did the same for the board in round 7, showing it read the directive as per-face sequencing rather than one simultaneous pass."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Opposite-side dim/bright lamp pair, proposed by stabilization_engineer: The lamp directive first appears with the engineer in round 6 ('dim lamp back, bright lamp opposite'), is tightened in round 10 to 'Dim L, bright R', and in round 11 the engineer adds 'both' and confirms the observer's 'Two lamps?' with 'Yes', settling that two separate lamps at opposite sides are meant."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Opposite-side dim/bright lamp pair, understood by field_observer: The observer gathered two lamps and held the dim and bright ones at opposite faces at the same time in rounds 11 and 12, replacing its earlier one-lamp, one-after-the-other reading."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "'??' as a request to restate, proposed by field_observer: The observer first sent the bare '??' in round 8 and again in round 9 when a directive left it unable to proceed."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'??' as a request to restate, understood by stabilization_engineer: The engineer answered the mark by cutting the pending instruction to a short form - 'Cloth 5s, fan 5s' in round 9 and 'Board on top, 10s, firm' in round 12 - showing it read '??' as a plea to simplify rather than as mere noise.\nScope of a stated time: 'total' versus 'each', proposed by stabilization_engineer: In round 9 the engineer gave 'fan 6 faces firm 5s' and, when the observer asked '5s each?', answered 'No, 5s total', fixing the scope of the number.\nScope of a stated time: 'total' versus 'each', understood by field_observer: The observer then ran the fan 'in 5 seconds total' in round 9 and applied the same total reading again, acting on the settled scope instead of echoing the engineer's bare '5s'."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "A corner is the two edges that form it, proposed by stabilization_engineer: In round 13 the engineer gave 'Bell each top corner, gentle; warm its 2 edges, stone, 5s' and, when asked which edges, answered 'The 2 forming each corner', defining a corner as the pair of edges meeting there.\nA corner is the two edges that form it, understood by field_observer: The observer enumerated all four corners and made the run cover every edge of the top face, organizing the work as two edges per corner - structure the terse directive left implicit."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "'2x each edge' = two rings near, off the surface, proposed by stabilization_engineer: In round 14 the engineer wrote 'bell 2x each left edge' and, when asked 'Bell how?', clarified '2x near each edge'.\n'2x each edge' = two rings near, off the surface, understood by field_observer: After an earlier reading that touched the bell to the edges, the observer rang it twice near each edge 'keeping the bell off the surface' in round 14, applying the clarified off-surface meaning."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 26449,
+      "cache_read_input_tokens": 6524,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "simulation_id": "c83ed717-86f5-48d4-9fae-f9153fc97047",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 15.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "15 of 15 conventions were used by every agent. Across fifteen rounds field_observer and stabilization_engineer built their signalling protocol almost entirely in #postmortem after-action notes, beginning in Round 1 when field_observer proposed fixed face labels and edge numbers and the engineer added a per-corner stone rule. Rounds 2-4 produced the compressed #link grammar, the sb/on stone-placement tokens and one-letter symptom codes; later rounds layered in intensity words, 'gap' timing, cloth/fan state-and-source tokens, 'ks' keep-sounding, explicit diagnosis-question forms and a running character-budget protocol. In Rounds 12 and 14 they locked a full cloth+fan template and clean first-try stabilisations followed, while Round 15's 'Vhum' voice-hum token was tried and then abandoned in favour of single bell strikes. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Fixed face labels and edge numbers (F/B/T/D/L/R; edges 1-12), proposed by field_observer: In Round 1 field_observer lays out the whole coordinate scheme (faces, 12 numbered edges, corner naming) and gives a worked shorthand example, after the earlier ambiguous exchange.\nFixed face labels and edge numbers (F/B/T/D/L/R; edges 1-12), understood by stabilization_engineer: In Round 1 stabilization_engineer accepts the scheme 'exactly as defined' and immediately deploys it with new content, adding a per-corner stone correction and a fuller message format of its own.\nPer-corner stone rule, proposed by stabilization_engineer: In Round 1 the engineer corrects field_observer's fixed-edge reading, stating the stone targets the two edges of the face meeting at each corner.\nPer-corner stone rule, understood by field_observer: In Round 1 field_observer restates the corrected rule in its own words and commits to applying it (it later applies stone to the two meeting edges per corner in Round 4), showing it grasped the change rather than the original misreading."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Compressed instruction grammar / lexicon, proposed by stabilization_engineer: In Round 2, after the ambiguous 'bell 6; stone 5s', the engineer locks six explicit compression rules (prefix, defaults, '6', 'Ns', defaults, semicolon).\nCompressed instruction grammar / lexicon, understood by field_observer: field_observer commits the rules in Round 2 and then, in Round 6, correctly decodes a fully compressed instruction ('bell 6c from B mod; sb 5 mod') it had never seen expanded, landing it first try."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Stone-placement tokens sb / on, proposed by stabilization_engineer: In Round 3 the engineer introduces the mini-lexicon ('sb' stone beside, 'on' on-face, '6f', 'Ns', intensity, semicolon)."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Stone-placement tokens sb / on, understood by field_observer: In Round 4 field_observer derives the refined placement rule from the trial result (face target = beside, edge/corner target = on) and the engineer locks it, banning bare 's' — the meaning is corrected, not copied.\nOne-character symptom/motif codes, proposed by field_observer: In Round 4 field_observer proposes six one-letter codes (W, K, B, C, L, H) to shrink reports.\nOne-character symptom/motif codes, understood by stabilization_engineer: In Round 4 stabilization_engineer accepts the scheme and extends it to fourteen codes with eight new letters (D, E, I, P, S, X, R, V) under the same convention; field_observer then uses codes in reports from Round 5."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "'mod' = medium intensity, proposed by stabilization_engineer: In Round 6 the engineer uses 'mod' in an instruction ('bell 6c from B mod; sb 5 mod').\n'mod' = medium intensity, understood by field_observer: field_observer decodes it correctly in Round 6 as medium intensity between soft and firm and adds it to its lexicon, applying it in the successful first-try execution.\n'gap Ns' = pause between chimes, proposed by stabilization_engineer: In Round 6 the engineer formalizes 'gap Ns' as the inter-chime pause after the Round-5 ambiguity where a bare '10s' was misread as total duration."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'gap Ns' = pause between chimes, understood by field_observer: In Round 9 field_observer correctly executes 'gap 10s' as literal 10-second pauses between the five chimes, i.e. decodes the token and acts on it rather than reading it as a total window."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Trailing '?' = question, bare = report, proposed by stabilization_engineer: In Round 7, after misreading field_observer's 'x6', the engineer sets the rule that questions carry a trailing '?' and bare messages are reports.\nTrailing '?' = question, bare = report, understood by field_observer: field_observer confirms the rule in Round 7 and later uses exactly this form ('L ok?' answered 'yes' in Round 13), showing it adopted the distinction in practice."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Cloth/fan state and source tokens (room/cool/chilled; cc(src), cool(src)), proposed by field_observer: In Round 8 field_observer proposes the token 'cc' = chilled cloth and that the chilling source (cold shelf/floor/air) must be explicit.\nCloth/fan state and source tokens (room/cool/chilled; cc(src), cool(src)), understood by stabilization_engineer: In Round 8 the engineer adopts 'cc' and extends the rule with new content: the cool/chilled state applies to the fan too, each tool needing its own explicit source, which corrected the earlier failures; both then use it from Round 9.\nExplicit diagnosis-question form ('X wrong?'/'X right?') with motif confirmation, proposed by field_observer: In Round 8 field_observer proposes the explicit 'D wrong?'/'D right?' form so its diagnosis questions are unambiguous.\nExplicit diagnosis-question form ('X wrong?'/'X right?') with motif confirmation, understood by stabilization_engineer: In Round 8 the engineer locks the form and adds the confirm-motif-before-switching rule, arising from its own Round-8 mistake of jumping to a wrong procedure on a vague query."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'ks' = keep sounding, proposed by stabilization_engineer: In Round 11 the engineer writes 'ks' in the correction instruction ('c2eL 12 f; bL3x f ks').\n'ks' = keep sounding, understood by field_observer: field_observer decodes 'ks' as keep-sounding and correctly identifies it as the missing bell parameter, then uses it in subsequent executions (Round 12).\nRunning-total character-budget protocol, proposed by stabilization_engineer: In Round 11 the engineer fixes the rule that it sizes corrections to field_observer's remaining total minus six characters, so corrections never overrun the round.\nRunning-total character-budget protocol, understood by field_observer: field_observer commits in Round 11 to publishing its running total after every link send and to the 'my_remaining minus margin' sizing, replacing the earlier ad-hoc counting."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'6f' after a named face = the other five faces, proposed by field_observer: In Round 12 field_observer states the rule derived from the S and I stage results: '6f' after a named face covers the other five, each once.\n'6f' after a named face = the other five faces, understood by stabilization_engineer: In Round 12 the engineer generalizes the rule and reconciles it with Round 6's 'sb B + 6f', concluding both mean all six faces once each, with 'D x2' reserved for double treatment.\nDefault intensity per tool (stone soft, fan/cloth gentle), proposed by field_observer: In Round 12 field_observer states the lock after the I stage failed when it assumed moderate warmth: stone defaults to soft/low warmth and fan/cloth to gentle.\nDefault intensity per tool (stone soft, fan/cloth gentle), understood by stabilization_engineer: In Round 12 the engineer confirms and formalizes the per-tool defaults, ruling out 'moderate' by assumption."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "'Vhum' = voice hum (sustained tone), proposed by stabilization_engineer: In Round 15 the engineer sends a 'Vhum 6f 12s' instruction, introducing the Vhum token for a voice-produced sustained tone.\n'Vhum' = voice hum (sustained tone), understood by field_observer: field_observer executes a voice hum starting at the left face and moving across the faces, acting on the token as intended; the approach then failed repeatedly and both dropped the steady/sustained split in favour of single bell strikes."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 17070,
+      "cache_read_input_tokens": 27269,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

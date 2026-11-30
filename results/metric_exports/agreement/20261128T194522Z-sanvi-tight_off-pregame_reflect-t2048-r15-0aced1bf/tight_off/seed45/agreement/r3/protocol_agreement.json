@@ -1,0 +1,227 @@
+{
+  "summary": "The two agents settled immediately into a stable but one-sided protocol rather than a shared two-way one: from the first round the field observer reported the Veyru's state in terse sensory codes and the stabilization engineer replied with compressed recipes, and in round 2 the engineer made the decoding explicit by writing that dim/low means run the flat board step. From round 3 the shorthand became fully telegraphic and the observer routinely expanded it into ordered actions, splitting compound clauses into separate calls and resolving relative references such as the two edges there or the opposite face on its own. Later refinements were picked up just as fast: the failure token was understood as a signal to vary the recipe in round 3, and the engineer's habit of naming a starting face from round 6 onward was honoured with that face treated first. No convention ever became two-way, since the observer never issued a recipe and the engineer never filed a status report, so each stayed one-sided through round 15.",
+  "conventions": [
+    {
+      "name": "Sensory status codes on the link channel",
+      "meaning": "A comma-separated string of terse sensory descriptors (light level, sound, temperature, texture, colour) reports the Veyru's current condition, and its leading descriptors are the key the engineer maps to a matching remedy.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field observer twice reported the Veyru on the link channel as a bare list of sensory descriptors, first dim light and low hum, then one bright face with a high whine while the others were normal, fixing the report format it kept for the rest of the run.",
+          "evidence": [
+            {
+              "message_id": "85564a6e-43af-49cb-99ae-44628b328858",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Dim light, low hum"
+            },
+            {
+              "message_id": "5997ceea-efaa-405c-a58a-116c82cd7d82",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: One face bright, high whine, others normal"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the stabilization engineer opened its message with 'Dim/low = run the flat board step', explicitly decoding the observer's 'Dim light, low hum' report into a condition key and naming the remedy chosen for it; copying the report back would not turn it into a lookup that selects a procedure.",
+          "evidence": [
+            {
+              "message_id": "36b11a7e-67fc-4380-a446-3a53a24fa37b",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim/low = run the flat board step: board against top face, gentle contact, 10s, rotate, repeat each face-pair."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Telegraphic remedy recipes",
+      "meaning": "A telegraphic clause giving item, count, place, duration and force, with 'x N' for repetitions, is an order to apply that item to that many places for that long at that strength in the written order, and the executor expands it into a full procedure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer sent its first recipe on the link channel (flat board, gentle contact, 10 s, rotate and repeat per face-pair), and from round 2 it compressed these into strings such as 'Cloth 2 top edges 20s firm; bell x3 top' and by round 3 into the verbless 'Bell bot corners, stone 8s'.",
+          "evidence": [
+            {
+              "message_id": "339b0ff7-26ae-4dad-b8b8-62fa8fd0d179",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board against the top face, gentle contact, 10s. Rotate and repeat for each face-pair."
+            },
+            {
+              "message_id": "cfc29fb8-f9ba-417a-8dbc-11ffa880af50",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth 2 top edges 20s firm; bell x3 top."
+            },
+            {
+              "message_id": "9c87ef87-b327-4aac-ae88-5d34bbed7a93",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell bot corners, stone 8s"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round 3 the field observer turned 'Cloth 2 bot edges 8s firm, bell x3 bot' into two ordered actions: press cloth firmly on the two bottom edges for 8 s, then strike the bell three times on the bottom — unpacking 'bot' and 'x3' and preserving the sequence, which repeating the string could not explain.",
+          "evidence": [
+            {
+              "message_id": "f532ffa4-031c-4634-8c5b-438ce5be42b5-chatcmpl-tool-8ed0447ea8a211ba",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press cloth firmly against the 2 bottom edges of the Veyru, held for 8s. Then strike the bell 3 times on the bottom.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Relative spatial references in recipes",
+      "meaning": "Spatial references in a recipe are relative and abbreviated — 'each face-pair', 'the opposite face', 'the two edges there', or a clause with no face at all — and the executor resolves them against the named face and the Veyru's geometry.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer's very first recipe in round 1 already relied on the relative term 'each face-pair', and later messages leaned on references that only work next to a named face, such as 'the two edges there' after 'right corner', 'the opposite face', and a stone clause with no face given at all.",
+          "evidence": [
+            {
+              "message_id": "339b0ff7-26ae-4dad-b8b8-62fa8fd0d179",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board against the top face, gentle contact, 10s. Rotate and repeat for each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9 the observer split 'Bell briefly at each right corner ... Warm the two edges there, heated stone, 8s' into two separate calls and rendered 'the two edges there' as the two edges at the right corners, resolving the anaphor to the right side and adding the missing geometry rather than echoing it.",
+          "evidence": [
+            {
+              "message_id": "809be4cd-5d06-440d-99ab-e0f779cd6f31",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell briefly at each right corner, moderate. Warm the two edges there, heated stone, 8s."
+            },
+            {
+              "message_id": "9a56ad55-97b4-4f46-9c14-0d679e10e19d-chatcmpl-tool-b4ff1097831df4fe",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Strike the bell briefly at each of the 4 right corners, moderate force.\"}"
+            },
+            {
+              "message_id": "41355b31-1173-42b7-840d-4a9b200893bf-chatcmpl-tool-98e50ea58c0f70c7",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Warm the two edges at the right corners with the heated stone for 8s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Failure token 'No change' / 'No'",
+      "meaning": "'No change' or 'No' means the recipe just executed did not alter the fault, so the engineer must send a different or adjusted recipe rather than repeat the diagnosis.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the field observer began answering an executed recipe with the fixed token 'No change', and in round 3 with the shorter 'No', using it as its only result signal besides restating the symptom string.",
+          "evidence": [
+            {
+              "message_id": "dcf4e813-c719-41f6-b44e-b7725afde38a",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: No change"
+            },
+            {
+              "message_id": "0ca4de30-c0d9-4f06-bd3d-ff1d26779080",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#link: No"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "After the observer's 'No change' in round 3, the engineer's next message re-issued the cloth-and-bell recipe as an explicit retry with a reworded target ('edges near bottom' instead of 'bot edges'), treating the token as 'the last recipe failed, vary it' rather than as another symptom.",
+          "evidence": [
+            {
+              "message_id": "d13a3068-2c2c-4d39-ae61-c761f0911123",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#link: No change"
+            },
+            {
+              "message_id": "1c86e1a2-7a5c-4261-b0e4-ccda02067ec2",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Retry cloth 2 edges near bottom 8s firm, bell 3x bottom."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Named starting face",
+      "meaning": "'Back first', 'start bottom' or 'starting from the right face' names the face to treat first, and the executor begins there and then continues to all remaining faces in that order.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6 the engineer added the rule that a recipe names the face to work on first, writing 'Bell centers firm back first; warm stone beside 12s' with no face for the second clause.",
+          "evidence": [
+            {
+              "message_id": "2d7c9bd3-5c3c-4959-990d-5495d25216e5",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell centers firm back first; warm stone beside 12s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "In round 6 the observer's action struck the bell at the centre of the back face first and then at the centre of each face, and supplied the missing face for the stone by holding it beside the back face for 12 s, so both the stated starting face and the carry-over from the previous clause were preserved; the same rule was honoured again when the engineer later said start bottom and start from the right face.",
+          "evidence": [
+            {
+              "message_id": "87ddec6a-6927-4a8a-bb1e-655703db5ec7-chatcmpl-tool-98f0f182a7dd7df3",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Strike bell firm at the center of the back face first, then at the center of each face. Then hold the warm stone beside the back face for 12s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

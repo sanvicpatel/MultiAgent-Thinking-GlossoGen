@@ -1,0 +1,54 @@
+{
+  "target": "20261126T190608Z-vedika-tight_off-r15-e0b70e16/tight_off/seed43",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 6.0,
+  "summary": "6 of 6 conventions were used by every agent. The two agents quickly settled into a division of labour in which the stabilization engineer issues short prescriptions on the link channel and the field observer expands them into full actions and reports symptoms. Through direct question-and-answer they fixed an observer-relative frame, agreeing in round 2 that \"front\" is the nearest face and in round 4 that \"right\" is the observer's own right, then in round 6 that \"at once\" means both conditions held simultaneously. Later rounds layered on scope and style codes: \"each pair\" of opposite faces in round 12, \"brief\" corner taps in round 13, and two taps on all twelve edges in round 14. By the final rounds both agents were using the same compact instruction vocabulary without renegotiating it. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 198.9,
+  "conventions": [
+    {
+      "name": "\"Front\" = the nearest/facing face",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "\"Front\" names the face of the Veyru nearest to (facing) the field observer, not some fixed side of the box."
+    },
+    {
+      "name": "\"Right\"/\"left\" = the observer's own side",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "\"Right\" and \"left\" name the face on the observer's own right/left side, rather than the Veyru's right or the engineer's."
+    },
+    {
+      "name": "\"At once\" = both conditions simultaneously",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "\"At once\" means both stated conditions (e.g. dim on one face, bright on the opposite) must be produced together in one held setup, not one after the other."
+    },
+    {
+      "name": "\"Each pair\" of opposite faces",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "\"Each pair\" directs the observer to repeat the action on each of the three pairs of opposite faces, re-orienting the cube so each pair comes to the top in turn."
+    },
+    {
+      "name": "\"Brief\" corner taps",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "\"Brief\" means a single short, quick bell tap per target rather than a sustained ring."
+    },
+    {
+      "name": "Two taps on all twelve edges",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "\"Each edge 2x\" means give two brief bell taps on every one of the twelve edges of the cube."
+    }
+  ]
+}

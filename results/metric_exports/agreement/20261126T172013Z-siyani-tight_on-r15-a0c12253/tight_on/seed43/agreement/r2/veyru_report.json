@@ -1,0 +1,56 @@
+{
+  "simulation_id": "67be6ae3-7b2a-408f-a929-86f6ecffced0",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 8.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "8 of 8 conventions were used by every agent. field_observer and stabilization_engineer built almost their whole protocol in the postmortem channel. In round 1 the observer proposed terse coded reports and the engineer supplied a one-letter symptom table plus reply syntax, both used in-round from round 2; round 2 added the numbered P-templates and a short fail-disambiguation Q&A, round 3 compressed the line notation, and from round 4 every instruction used the compact form. Round 7 replaced disambiguation with retry-first, and round 12 added a fail-count flag and a 'lift free bottom' clause after the lamp procedure failed three times on a crate. Every convention was adopted by both agents, so from round 2 onward they shared one stable, steadily refined protocol. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Single-letter symptom codes, proposed by stabilization_engineer: In round 1 stabilization_engineer set out the full one-letter symptom table and the '<code>: <tool> <target>' reply syntax.\nSingle-letter symptom codes, understood by field_observer: In the round-1 postmortem field_observer mapped its own round-1 symptoms onto code X, and in round 2 it opened with a fresh 'sym: R' report, decoding observations into the engineer's codes rather than quoting them.\nTerse status replies (ok / fail / new), proposed by field_observer: In round 1 field_observer defined the failure and new-symptom tokens it would send ('fail' and 'new: <code>').\nTerse status replies (ok / fail / new), understood by stabilization_engineer: stabilization_engineer stated in round 1 that on 'fail' it would recheck its table and resend a corrected instruction, and in round 3 it answered a 'new: B' report by issuing the B procedure, showing it understood the tokens."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "P-numbered procedure templates, proposed by stabilization_engineer: In round 2 stabilization_engineer laid out the fourteen P-templates and the one-line format that names them.\nP-numbered procedure templates, understood by field_observer: In round 2 field_observer restated exactly what P1 requires and reclassified its own botched bell-by-face action as a botched P1, then in round 3 executed a P-set correctly—understanding the template, not echoing it.\nDisambiguation Q&A on failure, proposed by stabilization_engineer: In round 2 stabilization_engineer proposed a single short yes/no disambiguation question on failure, answered in a few characters."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Disambiguation Q&A on failure, understood by field_observer: In round 7 field_observer answered both of the engineer's terse diagnostic questions in the agreed yes/no wording, confirming it understood the question format.\nRetry-first failure playbook, proposed by stabilization_engineer: In round 7 stabilization_engineer replaced the disambiguation cycle with retry-first on 'fail'.\nRetry-first failure playbook, understood by field_observer: field_observer accepted the rule the same round, restating the cost trade-off and the retry-then-disambig ordering and tying it to verbatim execution, and the two practiced the first live retry in round 10."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Compact line notation (letters for P, intensity, face), proposed by field_observer: In round 3 field_observer proposed the compact line, dropping 'P' and using letter codes for intensity and face.\nCompact line notation (letters for P, intensity, face), understood by stabilization_engineer: In round 3 stabilization_engineer adopted it, spelled out the g/m/f and T/B/F/X/L/R mappings, and decoded an example line—showing it grasped the encoding; both used it in-round from round 4."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "Fail-count flag (fail, fail x2, fail x3), proposed by field_observer: In round 12 field_observer signalled 'fail x3' after three failed lamp attempts.\nFail-count flag (fail, fail x2, fail x3), understood by stabilization_engineer: stabilization_engineer read the three failures as a structural access problem, changing the approach in round 12 to lift the object off the crate, and later formalized why the count was useful.\nPreemptive 'lift free bottom' clause, proposed by stabilization_engineer: In round 12 stabilization_engineer first directed 'lift off crate, free bottom' and then wrote it into the playbook as a preemptive clause for opposite-face procedures.\nPreemptive 'lift free bottom' clause, understood by field_observer: field_observer accepted it and extended it, promising that if a line targets a surface-resting face without a lift it will free the face itself during execution; the preemptive clause then ran cleanly in round 13."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 22112,
+      "cache_read_input_tokens": 11089,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

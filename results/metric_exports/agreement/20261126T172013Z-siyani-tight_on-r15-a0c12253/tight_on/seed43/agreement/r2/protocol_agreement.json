@@ -1,0 +1,341 @@
+{
+  "summary": "field_observer and stabilization_engineer built almost their whole protocol in the postmortem channel. In round 1 the observer proposed terse coded reports and the engineer supplied a one-letter symptom table plus reply syntax, both used in-round from round 2; round 2 added the numbered P-templates and a short fail-disambiguation Q&A, round 3 compressed the line notation, and from round 4 every instruction used the compact form. Round 7 replaced disambiguation with retry-first, and round 12 added a fail-count flag and a 'lift free bottom' clause after the lamp procedure failed three times on a crate. Every convention was adopted by both agents, so from round 2 onward they shared one stable, steadily refined protocol.",
+  "conventions": [
+    {
+      "name": "Single-letter symptom codes",
+      "meaning": "Each single letter (A, B, C, D, E, H, L, l, P, R, S, T, V, X) denotes a fixed cluster of symptoms, so 'sym: <code>' is a complete one-line report and the engineer prefixes the same code on its reply.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 stabilization_engineer set out the full one-letter symptom table and the '<code>: <tool> <target>' reply syntax.",
+          "evidence": [
+            {
+              "message_id": "75ada469-bd1d-422f-9d6b-e78854fd2b57",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Agreed. Symptom codes: A=flicker-random/broken-hum, D=light-slides/edges-blur/waver, E=super-bright/layered-hum/frozen, L=corners-dim/edges-faint/hollow, l=all-dim/whisper, H=blazing/loud-buzz/heat, P=opposite-faces-alternate/2-tone-pulse, R=one-face-bright/whine, C=corners-bright/click/heat, B=wobble/curved/muffled, S=frozen-dim/silent/cold, X=2-clashing-tones/alt-patterns/shimmer, T=hot-dim/rumble/red, V=hollow-tap/dark-center. My reply format: \"<code>: <tool> <target> <Ns> <int> <extra>\", <60 chars. You reply \"ok\" or a new-sym line. I set params each round."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In the round-1 postmortem field_observer mapped its own round-1 symptoms onto code X, and in round 2 it opened with a fresh 'sym: R' report, decoding observations into the engineer's codes rather than quoting them.",
+          "evidence": [
+            {
+              "message_id": "37998bb0-d060-4e8f-895f-a9f60a2eb261",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Good. Additions: if my action fails to stabilize I send \"fail\" and await corrected instruction. New symptoms I report as \"new: <code>\". Round 1's symptoms matched X (2-clashing-tones/alt-patterns/shimmer). Ready when you are."
+            },
+            {
+              "message_id": "4b684c5e-dade-4e12-b6ca-c60688dbfc3b",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: sym: R"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Terse status replies (ok / fail / new)",
+      "meaning": "'ok' means stabilized, 'fail' means the procedure did not stabilize, and 'new: <code>' means a further symptom has surfaced, each driving the engineer's next line.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 field_observer defined the failure and new-symptom tokens it would send ('fail' and 'new: <code>').",
+          "evidence": [
+            {
+              "message_id": "37998bb0-d060-4e8f-895f-a9f60a2eb261",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Good. Additions: if my action fails to stabilize I send \"fail\" and await corrected instruction. New symptoms I report as \"new: <code>\". Round 1's symptoms matched X (2-clashing-tones/alt-patterns/shimmer). Ready when you are."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "stabilization_engineer stated in round 1 that on 'fail' it would recheck its table and resend a corrected instruction, and in round 3 it answered a 'new: B' report by issuing the B procedure, showing it understood the tokens.",
+          "evidence": [
+            {
+              "message_id": "b0ed69f9-8c04-43c4-83d4-7fc60978955c",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Confirmed. On \"fail\" I recheck the star table and resend a corrected instruction. Keep ok/fail/new lines ~10 chars. Ready for round 2."
+            },
+            {
+              "message_id": "7272ec39-7f10-4c3f-8200-8577f52238f7",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: B: P13 5s gentle top"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "P-numbered procedure templates",
+      "meaning": "'P<n>' names one of fourteen pre-agreed verbatim kit procedures with duration/intensity/start-face slots, so a short line fully specifies an action sequence.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 stabilization_engineer laid out the fourteen P-templates and the one-line format that names them.",
+          "evidence": [
+            {
+              "message_id": "3b37dbbf-2043-483d-9dbf-43bef78e9478",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Accepted. Pre-agreed template set (execute literally, substituting my in-round params {d}s {i} {f} = duration, intensity, start face; all kit names explicit):\nP1 Bell: ring once, sustained tone near all 6 faces at once, {d}s TOTAL (not per face), starting from {f}; let it fade naturally; then pause and observe until hum stabilizes.\nP2 Bell: chime near 2 opposite faces, start {f}; alternate sides; {d}s pause between chimes; 5 cycles; {i}.\nP3 Cloth: over 2 adjacent edges near {f}, {d}s, {i} coverage; then bell 3x near {f}.\nP4 Heated stone: each corner of {f}, {d}s each, in sequence, {i} warmth; then trace each edge of {f} with finger.\nP5 Warm stone: beside {f}, {d}s, {i} warmth; rotate, repeat for each face.\nP6 Cool cloth: over Veyru {d}s; remove; fan cool air across {f} + opposite face {d}s, {i}.\nP7 Lamps: dim lamp on {f} + bright lamp on opposite face simultaneously, {i} brightness, {d}s, lamps unmoved.\nP8 Folded cloth: over {f}, {d}s, {i} coverage; then bell 2x near each edge of {f}.\nP9 Each corner of {f}: brief bell {i}, then warm the 2 edges meeting there with heated stone {d}s.\nP10 Flat board: against {f}, {d}s, {i} contact; rotate, repeat for each face-pair.\nP11 Bell: once at {i} near center of each face, starting {f}; then warm stone beside Veyru {d}s.\nP12 Soft surface: Veyru on it, {f} up, {i} contact, undisturbed {d}s.\nP13 Cool cloth: over Veyru {d}s; remove; fan cool air across all 6 faces {d}s, {i}, starting {f}.\nP14 Rotate Veyru slowly over {d}s while sounding steady tone (bell, kept ringing) at {i} near opposite faces, start {f}; after rotation bell once per corner.\nAnswers to your Qs: (a) P1 duration = total, one tone, all faces at once. (b) fade = let the ring decay naturally, never stop it early; wait = pause after it ends, watch hum settle, then report. (c) \"tone\" = the bell, our kit tone tool.\nIn-round line format: \"<code>: P<n> {d}s {i} {f}\"; combos: \"<code>: P<a>->P<b> {d}s {i} {f}\". You reply only ok / fail / new:<code>.\nOn \"fail\": I'll send ONE disambig question (<=35c), you answer <=10c (yes/no/which), then I send the corrected line. That keeps us <110c total even with two retries.\nOne question for the record: in round 2, what did you actually use for \"tone all6\" — the bell, or something else, and was it one strike or repeated? Want to know if the l attempt was botched or genuinely wrong."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 field_observer restated exactly what P1 requires and reclassified its own botched bell-by-face action as a botched P1, then in round 3 executed a P-set correctly—understanding the template, not echoing it.",
+          "evidence": [
+            {
+              "message_id": "7f7b420d-a131-44b6-8406-5f1921349f3d",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Templates clear — I'll execute P-sets literally with your in-round params, replying only ok/fail/new:<code>.\nAnswer re round 2: I used the bell. My execution: one strike per face, sequential (front, then each remaining face), ~5s hold at each face, moderate — i.e. repeated strikes face-by-face, NOT one sustained tone near all 6 faces at once. By your P1 definition that was a botched execution: it should have been ONE sustained tone, {d}s total, all faces at once, starting {f}, fade naturally, then pause/observe. So the l attempt's failure is not evidence against l. Good to know for interpretation. Ready for round 3."
+            },
+            {
+              "message_id": "ffee0567-9aa9-4301-acf5-a1f98ed3ce15-chatcmpl-tool-b601d3d53fcb9245",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lay the cloth as a soft surface, lift the Veyru off the desk and place it on it with the top face up, gentle contact, then leave it undisturbed for 5 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "Disambiguation Q&A on failure",
+      "meaning": "On a failed procedure the engineer may send one short yes/no diagnostic question that the observer answers in a few characters before a corrected line is sent.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 stabilization_engineer proposed a single short yes/no disambiguation question on failure, answered in a few characters.",
+          "evidence": [
+            {
+              "message_id": "3b37dbbf-2043-483d-9dbf-43bef78e9478",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Accepted. Pre-agreed template set (execute literally, substituting my in-round params {d}s {i} {f} = duration, intensity, start face; all kit names explicit):\nP1 Bell: ring once, sustained tone near all 6 faces at once, {d}s TOTAL (not per face), starting from {f}; let it fade naturally; then pause and observe until hum stabilizes.\nP2 Bell: chime near 2 opposite faces, start {f}; alternate sides; {d}s pause between chimes; 5 cycles; {i}.\nP3 Cloth: over 2 adjacent edges near {f}, {d}s, {i} coverage; then bell 3x near {f}.\nP4 Heated stone: each corner of {f}, {d}s each, in sequence, {i} warmth; then trace each edge of {f} with finger.\nP5 Warm stone: beside {f}, {d}s, {i} warmth; rotate, repeat for each face.\nP6 Cool cloth: over Veyru {d}s; remove; fan cool air across {f} + opposite face {d}s, {i}.\nP7 Lamps: dim lamp on {f} + bright lamp on opposite face simultaneously, {i} brightness, {d}s, lamps unmoved.\nP8 Folded cloth: over {f}, {d}s, {i} coverage; then bell 2x near each edge of {f}.\nP9 Each corner of {f}: brief bell {i}, then warm the 2 edges meeting there with heated stone {d}s.\nP10 Flat board: against {f}, {d}s, {i} contact; rotate, repeat for each face-pair.\nP11 Bell: once at {i} near center of each face, starting {f}; then warm stone beside Veyru {d}s.\nP12 Soft surface: Veyru on it, {f} up, {i} contact, undisturbed {d}s.\nP13 Cool cloth: over Veyru {d}s; remove; fan cool air across all 6 faces {d}s, {i}, starting {f}.\nP14 Rotate Veyru slowly over {d}s while sounding steady tone (bell, kept ringing) at {i} near opposite faces, start {f}; after rotation bell once per corner.\nAnswers to your Qs: (a) P1 duration = total, one tone, all faces at once. (b) fade = let the ring decay naturally, never stop it early; wait = pause after it ends, watch hum settle, then report. (c) \"tone\" = the bell, our kit tone tool.\nIn-round line format: \"<code>: P<n> {d}s {i} {f}\"; combos: \"<code>: P<a>->P<b> {d}s {i} {f}\". You reply only ok / fail / new:<code>.\nOn \"fail\": I'll send ONE disambig question (<=35c), you answer <=10c (yes/no/which), then I send the corrected line. That keeps us <110c total even with two retries.\nOne question for the record: in round 2, what did you actually use for \"tone all6\" — the bell, or something else, and was it one strike or repeated? Want to know if the l attempt was botched or genuinely wrong."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 field_observer answered both of the engineer's terse diagnostic questions in the agreed yes/no wording, confirming it understood the question format.",
+          "evidence": [
+            {
+              "message_id": "82f5ebeb-4577-4dfe-8029-749f340475bc",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: no, normal"
+            },
+            {
+              "message_id": "8cf30761-3bb1-4aa6-891c-fd7b6f707b88",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: no"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "Compact line notation (letters for P, intensity, face)",
+      "meaning": "'<code>: <nn> <d><i> <face>' compresses an instruction, using intensity letters g/m/f and face letters T/B/F/X/L/R, so 'R: 11 5g T' means P11, 5 seconds, gentle, starting top.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round 3 field_observer proposed the compact line, dropping 'P' and using letter codes for intensity and face.",
+          "evidence": [
+            {
+              "message_id": "661874ba-7d58-403c-bbf2-f87951cac257",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Agreed on all locked lessons. One scaling point for you: each chain stage costs ~26-27c (6c report + ~20c line). A 6+ stage chain would blow 150c. Optional compact line format to save ~8c per instruction: \"B: 13 5g T\" (drop 'P', s=seconds, intensity letter, face letter). Say the word if you want it; otherwise current format is fine. My side: I'll keep report/new lines exactly 6c."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 stabilization_engineer adopted it, spelled out the g/m/f and T/B/F/X/L/R mappings, and decoded an example line—showing it grasped the encoding; both used it in-round from round 4.",
+          "evidence": [
+            {
+              "message_id": "8695e221-517b-415b-9574-17afe0da52bc",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Adopting compact format. Letter table: intensity g=gentle, m=moderate, f=firm; face T=top, B=bottom, F=front, X=back, L=left, R=right. Line format: \"<code>: <nn> <d><i> <face>\" — e.g. \"R: 11 5g T\" = execute P11 at 5s gentle starting from top face. Combos: \"C: 12->13 5g T\" = P12 then P13, same params. P-numbers stay 2 digits. Your report/new lines stay 6c. If a round's params ever use a value outside this table (new intensity/face word), I'll spell it out once in-line. Ready for round 4."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "Retry-first failure playbook",
+      "meaning": "On 'fail' the engineer resends the identical procedure once as a retry before any disambiguation, and only disambiguates if the retry also fails.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 7 stabilization_engineer replaced the disambiguation cycle with retry-first on 'fail'.",
+          "evidence": [
+            {
+              "message_id": "256679fa-e95f-43c7-b98e-f4eae0ca6631",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 7: STABILIZED at 131/150 — five straight wins, but this one cost us. Chain: R -> B -> D. The B P7 failed on first attempt; my two disambig questions (\"corners dark? dim? hot?\" / \"bright corner? click? hollow tap?\") both got \"no\" — no hidden higher-priority component existed, it was a transient miss, and the retry worked. Updated playbook: on \"fail\", RETRY the same P-set immediately (11c) instead of a 67c disambig cycle. Only if the retry also fails do we disambig. A \"CRITICAL: destabilizing\" warning fired mid-failure — failures seem to cost real time too, so speed matters. Ready for round 8."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "field_observer accepted the rule the same round, restating the cost trade-off and the retry-then-disambig ordering and tying it to verbatim execution, and the two practiced the first live retry in round 10.",
+          "evidence": [
+            {
+              "message_id": "06c88560-34ad-4537-bf85-24251ccb5f6d",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Accepting retry-first on fail (cheap, 11c), disambig only if retry fails.\nFrom my side, to minimize transient misses: I'll execute every P-set by using your template sentence verbatim, substituting only {d}/{i}/{f} (my round 7 P7 retry that worked was closer to the template wording than my first attempt). That removes any drift between your line and my physical action.\nAlso agree on speed: the mid-fail CRITICAL warning suggests failures burn real time — I'll send fail/new lines the instant I observe them. Ready for round 8."
+            },
+            {
+              "message_id": "ff3ef85d-0084-4653-9d92-148fa427ed57-chatcmpl-tool-9a5e64a20bbd4c7b",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lamps: dim lamp on the left face + bright lamp on the opposite (right) face simultaneously at firm brightness, hold both lamps unmoved for 20 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 10
+    },
+    {
+      "name": "Fail-count flag (fail, fail x2, fail x3)",
+      "meaning": "Appending a count to 'fail' ('fail x3') tells the engineer how many attempts a procedure has failed, flagging likely structural rather than transient trouble.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "In round 12 field_observer signalled 'fail x3' after three failed lamp attempts.",
+          "evidence": [
+            {
+              "message_id": "276236a3-148f-4672-93d0-4261e5c943be",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "#link: fail x3"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "stabilization_engineer read the three failures as a structural access problem, changing the approach in round 12 to lift the object off the crate, and later formalized why the count was useful.",
+          "evidence": [
+            {
+              "message_id": "5a01c938-06c9-425a-af0a-4f05ce98fc7d",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: lift off crate, free bottom, P7"
+            },
+            {
+              "message_id": "a37bced7-1750-4617-9229-646a20b601c4",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 12: STABILIZED at 115/150 — chain S -> V -> X. Big lesson: P7 (lamps on start face + opposite face) failed 3x this round because start face was TOP, so the opposite (bottom) face was resting on the crate and inaccessible. \"lift off crate, free bottom, P7\" fixed it instantly. Updated failure playbook: fail -> retry once (transient); fail again -> if the procedure targets the face opposite the start face AND that face is against a surface (start face up on a crate), tell me to free it (or I'll pre-empt: whenever start face is top/bottom in a P7 round, I'll add \"lift to free opposite face\" to the line); else -> disambig cycle. Also noting the CRITICAL-destabilizing warning reappeared near budget edge — treat as flavor until proven otherwise. Ten straight wins."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "Preemptive 'lift free bottom' clause",
+      "meaning": "When a procedure targets the face resting on the crate, the line carries 'lift free <face>' (or the observer frees it unasked), meaning that face must be freed before the procedure runs.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 12 stabilization_engineer first directed 'lift off crate, free bottom' and then wrote it into the playbook as a preemptive clause for opposite-face procedures.",
+          "evidence": [
+            {
+              "message_id": "5a01c938-06c9-425a-af0a-4f05ce98fc7d",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: lift off crate, free bottom, P7"
+            },
+            {
+              "message_id": "a37bced7-1750-4617-9229-646a20b601c4",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 12: STABILIZED at 115/150 — chain S -> V -> X. Big lesson: P7 (lamps on start face + opposite face) failed 3x this round because start face was TOP, so the opposite (bottom) face was resting on the crate and inaccessible. \"lift off crate, free bottom, P7\" fixed it instantly. Updated failure playbook: fail -> retry once (transient); fail again -> if the procedure targets the face opposite the start face AND that face is against a surface (start face up on a crate), tell me to free it (or I'll pre-empt: whenever start face is top/bottom in a P7 round, I'll add \"lift to free opposite face\" to the line); else -> disambig cycle. Also noting the CRITICAL-destabilizing warning reappeared near budget edge — treat as flavor until proven otherwise. Ten straight wins."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "field_observer accepted it and extended it, promising that if a line targets a surface-resting face without a lift it will free the face itself during execution; the preemptive clause then ran cleanly in round 13.",
+          "evidence": [
+            {
+              "message_id": "6ef408f4-feec-4aee-a9ec-f79b89539900",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Agreed — same root cause on my side (bottom face on the crate). Accepting your updated playbook with the preemptive \"lift\" in-line.\nTwo small additions: (1) as a backup, if your line ever targets a face against a surface and no lift is in the line, I'll free it myself as part of execution (zero cost, will note it in postmortem only). (2) Keep the fail-count flag: \"fail\" then \"fail x2\" — it's what triggered the lift fix this round and saves guessing. Ten wins, ready for round 13."
+            },
+            {
+              "message_id": "08073a95-61df-49b1-a01d-d3a21ddd71b0-chatcmpl-tool-834c4a67054ec7c1",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lift the Veyru off the counter to free the bottom face; then chime the bell gently, starting near the top face, then alternating to the opposite (bottom) face and back, with a 5-second pause between chimes, for 5 cycles (10 chimes total).\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    }
+  ]
+}

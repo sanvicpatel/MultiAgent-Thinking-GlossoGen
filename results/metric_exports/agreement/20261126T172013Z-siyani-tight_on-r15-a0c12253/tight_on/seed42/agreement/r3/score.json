@@ -1,0 +1,75 @@
+{
+  "target": "20261126T172013Z-siyani-tight_on-r15-a0c12253/tight_on/seed42",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 9.0,
+  "summary": "9 of 9 conventions were used by every agent. Across fifteen rounds the field_observer and stabilization_engineer turned their cramped #link channel into a compressed shorthand, layering rule upon rule in the #postmortem debriefs. In round 1 the field_observer fixed the face letters and a shared character budget, and between rounds 3 and 12 the pair added abbreviated instruction tokens, one-letter symptom codes, the sb/on stone-placement rule, a 'gap' pause token, required cool/chilled states for cloth and fan, a 'keep sounding' token, and the '6f = other five faces' rule \u2014 each first raised by one agent and confirmed or extended by the other. By rounds 12-14 the shorthand let multi-stage instructions land first try, even though several procedures still failed on mechanics and had to be re-diagnosed together. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 2,
+  "seconds": 2157.4,
+  "conventions": [
+    {
+      "name": "Fixed face letters F/B/T/D/L/R",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A single letter names a physical face of the Veyru (front/back/top/down/left/right), fixed to the box even after rotation, and a leading 'X:' marks an instruction's starting or primary face."
+    },
+    {
+      "name": "Shared character budget for #link",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "Every character sent on the link, both sides combined, counts against the round's ~150-character budget, so each agent caps its message length and later tracks a running total."
+    },
+    {
+      "name": "Compressed instruction tokens",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "A short token substitutes for a whole phrase in an instruction (Ns = N seconds, ';' = sequence order, sb/on = stone beside/on, 6f/6c = six faces/centres), so compressed instructions still parse."
+    },
+    {
+      "name": "One-letter symptom codes",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "A single capital letter stands for a whole symptom pattern in a report (L = dim overall, E = echo/too bright, I = high intensity), so a diagnosis costs only a character or two."
+    },
+    {
+      "name": "Stone placement: sb vs on",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "For the heated stone, a face (or no) target means hold it beside without touching ('sb'), while an edge/corner target means press it on the two edges meeting at that corner ('on')."
+    },
+    {
+      "name": "'gap Ns' = inter-chime pause",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "In an alternate-bell instruction, 'gap Ns' means a pause of N seconds between consecutive chimes, not a total time window."
+    },
+    {
+      "name": "Cloth and fan carry explicit cool/chilled state and source",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "Cloth and fan instructions must name the tool's cool/chilled state (room, cool, or chilled) and its explicit cooling source, e.g. cool(cool air) cloth or cool-air(cold shelf) fan."
+    },
+    {
+      "name": "'keep sounding' / ks = continuous bell tone",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "'keep on' or 'ks' after a bell target means keep the bell's tone sounding continuously (re-strike) rather than a single discrete chime."
+    },
+    {
+      "name": "'6f' after a named face = the other five faces",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "When an instruction first names one face and then says '6f', the six-face pass covers the remaining five faces once each, the named face having been treated first."
+    }
+  ]
+}

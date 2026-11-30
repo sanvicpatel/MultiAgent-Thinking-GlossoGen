@@ -1,0 +1,47 @@
+{
+  "target": "20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed43",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 3.0,
+  "summary": "3 of 5 conventions were used by every agent. The two agents had a working shorthand from round 1: the stabilization engineer wrote clipped instruction lines and the field observer turned them, parameter for parameter, into full physical actions. Round 2 added a one-word confirmation handshake, with \"Repeat?\" answered \"Yes.\" and the identical treatment run again, and round 5 added an \"Alt?\" request that made the engineer replace a failed treatment instead of repeating it. From round 7 onward the observer checked ambiguous quantities with one-line scope questions that the engineer answered in two or three words, and both reused that pattern for the rest of the run. The observer's own labelled symptom reports never drew a visibly decoded reply from the engineer, so that report format stayed one-sided. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 199.5,
+  "conventions": [
+    {
+      "name": "Compressed treatment code on #link (engineer to observer)",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 4,
+      "meaning": "A single #link line packs the whole treatment \u2014 action, face scope, intensity, duration and start face \u2014 so that 'B sustained, all F, 3, 12s, start F-left' means 'strike the bell with a sustained tone on all faces at intensity 3 for 12 seconds, beginning at the left face', with abbreviations such as '6F' for all six faces and 'Brd' for the flat board."
+    },
+    {
+      "name": "One-word repeat confirmation",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 3,
+      "meaning": "'Repeat?' or 'No?' after a failed treatment asks whether to run the identical action again, and the single word 'Yes.' means: do it again unchanged, with no new parameters."
+    },
+    {
+      "name": "'Alt?' request for a different treatment",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 3,
+      "meaning": "'No effect. Alt?' tells the engineer that the last treatment failed and asks for a different treatment, not a repeat; the engineer answers by issuing a new instruction of a different kind."
+    },
+    {
+      "name": "One-line scope question and short scope answer",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 6,
+      "meaning": "A one-line question such as '20s total?' or 'Top+bottom?' asks whether a quantity applies overall or per face/edge, and the two- or three-word answer ('Each face.', '20s total.', 'All pairs.', '5s both.', 'All 4.') sets the scope that the observer must execute."
+    },
+    {
+      "name": "Labelled symptom report from the observer",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "The observer's status reports follow a fixed labelled shape \u2014 the thing and its setting, then Light, Sound, Temp/Vibration each with a one-word value, 'n/a' for a channel that shows nothing \u2014 and 'No effect.' or 'Fail.' means the last treatment changed nothing."
+    }
+  ]
+}

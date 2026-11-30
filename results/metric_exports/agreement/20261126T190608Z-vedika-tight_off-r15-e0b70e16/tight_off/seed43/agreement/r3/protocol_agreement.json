@@ -1,0 +1,251 @@
+{
+  "summary": "The two agents quickly settled into a division of labour in which the stabilization engineer issues short prescriptions on the link channel and the field observer expands them into full actions and reports symptoms. Through direct question-and-answer they fixed an observer-relative frame, agreeing in round 2 that \"front\" is the nearest face and in round 4 that \"right\" is the observer's own right, then in round 6 that \"at once\" means both conditions held simultaneously. Later rounds layered on scope and style codes: \"each pair\" of opposite faces in round 12, \"brief\" corner taps in round 13, and two taps on all twelve edges in round 14. By the final rounds both agents were using the same compact instruction vocabulary without renegotiating it.",
+  "conventions": [
+    {
+      "name": "\"Front\" = the nearest/facing face",
+      "meaning": "\"Front\" names the face of the Veyru nearest to (facing) the field observer, not some fixed side of the box.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer first used \"front\" while prescribing work on the front corners; when the observer asked what \"front\" meant, the engineer fixed its meaning as the nearest face.",
+          "evidence": [
+            {
+              "message_id": "888f36a7-ff63-4ae0-8dc6-110d9f943928",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Heated stone: warm front corners 5s each, moderate, in order; trace front edges."
+            },
+            {
+              "message_id": "a4b3ea1c-61c3-430f-804a-e3908b5f859f",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Front = nearest face."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the observer discarded his earlier reading and re-ran the action, explicitly relabelling \"front\" as the face nearest to him, which shows he decoded the definition rather than merely repeating himself.",
+          "evidence": [
+            {
+              "message_id": "343b2b30-6b3d-4283-acbb-2a286c0212e3-chatcmpl-tool-930794fa4b3662cc",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Using the heated stone at moderate heat: work on the face of the Veyru nearest to me (the front face, corrected to mean the nearest face). Warm each of its four corners one by one in order, holding the stone at each corner for 5 seconds, and while moving between corners trace the stone along the four edges of that face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "\"Right\"/\"left\" = the observer's own side",
+      "meaning": "\"Right\" and \"left\" name the face on the observer's own right/left side, rather than the Veyru's right or the engineer's.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the engineer asked for the right face first and, when the observer queried it, confirmed \"your right\", pinning the term to the observer's own right side.",
+          "evidence": [
+            {
+              "message_id": "efb10a85-cb35-4628-ae23-993adccb624b",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Chime bell once near center of each face, right first, firm tone; warm stone beside it, 8s."
+            },
+            {
+              "message_id": "24c8d36e-29fe-4d2c-8744-ed906a25cf14",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes. Your right."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "In round 4 the observer re-executed the sequence starting from the face on his own right, stating he was using his right side as observer, and he reused the same convention later when treating the face on his left.",
+          "evidence": [
+            {
+              "message_id": "481033c0-e6f3-46cd-8aec-effe10408c3d-chatcmpl-tool-b96d7964df9cdfd5",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Re-execute with corrected direction: I face the Veyru and start with the face on MY right (my right side as the observer). Work through the remaining faces in order around the Veyru. At each face, strike the bell firmly once near the center of that face for a firm tone. Hold the heated stone in my other hand right beside the bell throughout, keeping it there for 8 seconds in total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "\"At once\" = both conditions simultaneously",
+      "meaning": "\"At once\" means both stated conditions (e.g. dim on one face, bright on the opposite) must be produced together in one held setup, not one after the other.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6 the engineer began specifying two opposite faces lit differently \"at once\"; after the observer read it as \"back then front\", the engineer reiterated that both must happen together.",
+          "evidence": [
+            {
+              "message_id": "7087ffae-8e63-489d-9f12-f478678a70a3",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim lamp back, bright lamp opposite, at once, firm, 15s, still."
+            },
+            {
+              "message_id": "517fa378-18b6-48d1-9bd1-0cb60ab716f7",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes, at once."
+            },
+            {
+              "message_id": "4e2e094a-38a9-445a-b043-7d8be6b959e9",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Both at once, 15s, still."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "In round 6 the observer replaced his earlier \"move the lamp across\" sequence with a single fixed lamp that lit the front bright while leaving the back dim, describing both conditions as present at once.",
+          "evidence": [
+            {
+              "message_id": "5a464fa7-ba67-46af-a263-fc23ae968cb9-chatcmpl-tool-8b173f7281ddcbe7",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Take the lamp, set it to bright, and hold it in one fixed position in front of the Veyru so that its bright light shines directly on the front face (the opposite side) while the back face is left only dim (not directly lit). Hold the lamp firmly and completely still for 15 seconds, with both conditions present at once, then remove it.\"}"
+            },
+            {
+              "message_id": "bafd6300-e7d0-4008-98de-8b937e282442-chatcmpl-tool-a89e56e53c9f08e5",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the lamp to its dim setting and hold it firmly, completely still, directly against the back face of the Veyru (the face farthest from me) for 15 seconds, so the dim light at the back passes through the Veyru and makes the opposite (front) face glow bright. Both conditions at once: dim at the back, bright at the opposite side, lamp unmoved the whole time.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    },
+    {
+      "name": "\"Each pair\" of opposite faces",
+      "meaning": "\"Each pair\" directs the observer to repeat the action on each of the three pairs of opposite faces, re-orienting the cube so each pair comes to the top in turn.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 12 the engineer prescribed holding the board firmly on top \"for each pair\", introducing the scope term.",
+          "evidence": [
+            {
+              "message_id": "2f7956ab-2d66-4621-b7bc-9e9c075861af",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Board on top, firm, 10s, each pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "In round 12 the observer expanded \"each pair\" into three passes, turning the cube so each pair of opposite faces came uppermost in turn, which shows he read the scope term rather than copying a single pass.",
+          "evidence": [
+            {
+              "message_id": "b4958b8b-5739-492e-b11c-2488d3186daa-chatcmpl-tool-a24380748492144c",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"For each pair of opposite faces: first with the original top face up, place the flat board firmly on top and hold it down with firm pressure for 10 seconds; then turn the Veyru so a left face is up and repeat the firm board press for 10 seconds; then turn it so a front face is up and repeat for 10 seconds. Each pair treated with the board on top, firm, 10s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "\"Brief\" corner taps",
+      "meaning": "\"Brief\" means a single short, quick bell tap per target rather than a sustained ring.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 13,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 13, after several attempts at the top-corner bell work, the engineer answered \"Brief\" to pin down how the bell should be sounded.",
+          "evidence": [
+            {
+              "message_id": "46abb350-8570-4834-94c5-b9068bf494c3",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Brief."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "field_observer",
+          "explanation": "In round 13 the observer translated \"brief\" into one short, quick ring per corner, explicitly \"not sustained\" and moving on without lingering, and carried that wording into his later attempts.",
+          "evidence": [
+            {
+              "message_id": "e6ddca32-6ad2-4009-b196-f0259efd8ae3-chatcmpl-tool-adb551636bf32923",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Give the bell one brief, gentle ring at each of the four top corners — short and quick, not sustained, moving corner to corner without lingering. Then hold the heated stone (moderate) on the top face's left and right edges for 5 seconds in total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 13
+    },
+    {
+      "name": "Two taps on all twelve edges",
+      "meaning": "\"Each edge 2x\" means give two brief bell taps on every one of the twelve edges of the cube.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 14,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 14 the engineer prescribed the bell \"each edge 2x\", introducing the quantity-and-scope term.",
+          "evidence": [
+            {
+              "message_id": "7572d31f-1e89-4ee9-9444-a766d800432a",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth left face, firm, 12s, then bell each edge 2x."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "field_observer",
+          "explanation": "In round 14 the observer carried the taps around all twelve edges, giving each edge two brief taps, and reused the same reading the following round, showing he had decoded the term rather than a single face's edges.",
+          "evidence": [
+            {
+              "message_id": "f67d9c84-5dd6-4940-a5ed-638570b6ac75-chatcmpl-tool-86ef0702ca4cd587",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth firmly against the Veyru's left face (the face on my left) and hold it there for 12 seconds. Then take the bell and give it two brief taps on each of the Veyru's 12 edges, working around all edges until each has been tapped twice.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 14
+    }
+  ]
+}

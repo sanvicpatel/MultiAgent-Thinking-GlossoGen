@@ -1,0 +1,51 @@
+{
+  "simulation_id": "b8b98773-92ec-4361-a84d-127666a7a643",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 2.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "2 of 5 conventions were used by every agent. The two agents locked in a shared reporting format in round 1, when the engineer opened with a checklist of parts (faces, edges, corners) against channels (light, sound, heat, movement) and the observer's next message filled every slot with fresh readings. From round 2 the engineer spoke in a compressed recipe code — '8s' for all eight corners, seconds, part counts, 'alt', 't/b', and bare tool names — which the observer rendered into concrete actions, most clearly in round 5 when an alternation shorthand became an explicit top-bottom sequence. Whenever a recipe left a parameter open, the pair used a one-line question and a one-value answer from round 7 onward, repeating it in rounds 12, 13 and 14, and the engineer also sent bare go-ahead and full-stop messages that the observer never visibly acted on. The command code and the bare tokens were only ever written by the engineer, so those conventions were understood by the observer but never used in both directions. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Condition-report checklist over #link, proposed by stabilization_engineer: In the opening channel message the engineer fixes the reporting template: faces, edges and corners crossed with light, sound, heat and movement.\nCondition-report checklist over #link, understood by field_observer: The observer's first reply fills every slot with its own readings — faint faces and dim edges and corners for light, a whispered hum for sound, no heat, no movement — instead of echoing the template, so it is using the checklist as a reporting format."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Count-and-duration recipe shorthand, proposed by stabilization_engineer: The engineer's first full recipe is written in the clipped code: cold cloth over 'all 8s', then the fan over all six faces for '8s', starting from the rear.\nCount-and-duration recipe shorthand, understood by field_observer: The observer turns the line into a concrete action, reading the first '8s' as the eight corners and the second as eight seconds, and naming the cold cloth, hand fan and rear face; resolving the same token two different ways from context is more than copying the engineer's words."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Repeat-and-alternate code, proposed by stabilization_engineer: The engineer compresses an entire alternation recipe into four tokens, 'Alt bell t/bx5'.\nRepeat-and-alternate code, understood by field_observer: The observer expands the tokens into an explicit top, bottom, top, bottom, top sequence of five strikes, so it has decoded 'alt', 't/b' and 'x5' rather than repeating them back.\nBare go-ahead and acknowledgement tokens, proposed by stabilization_engineer: From round 5 the engineer starts sending whole turns that are a single word: 'Go.' twice in round 5 and twice in round 6, and from round 7 a bare full stop appears on its own as a message."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "One-line clarification with a one-value scope answer, proposed by field_observer: When the engineer's round-7 recipe says only 'Cool cloth 15s' with no location, the observer sends the single line 'Cloth where?' instead of guessing.\nOne-line clarification with a one-value scope answer, understood by stabilization_engineer: The engineer answers only the open slot with 'All over.', showing it read the question as a request for the cloth's location, and the observer immediately builds the full covering action on that answer; the same exchange recurs in rounds 12, 13 and 14."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 28411,
+      "cache_read_input_tokens": 8876,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

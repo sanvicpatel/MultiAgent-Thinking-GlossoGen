@@ -1,0 +1,117 @@
+{
+  "target": "20261126T204924Z-siyani-tight_on-r15-640df365/tight_on/seed45",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 14.0,
+  "summary": "14 of 15 conventions were used by every agent. The agents built a terse link protocol in rounds 1-2: keyword symptom reports from field_observer, one-line procedures from stabilization_engineer, and short status codes. In rounds 2-4 they fixed face naming, soft-mat wording, and target scope; round 7 added the start-face rotation rule, round 9 the per-corner edge mapping, round 10 the finger default, and rounds 11-12 whole-Veyru and total-fan defaults. Rounds 13-14 locked 'N chimes' as a total count, and round 15 introduced fan-across geometry and an explicit 'start <face>' marker. Most conventions were used by both agents, though the status tokens remained field_observer's sending convention. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 319.5,
+  "conventions": [
+    {
+      "name": "Terse keyword report and one-line procedure",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A #link symptom report is a short comma-separated keyword phrase, and the engineer's reply is a single compressed procedure line naming tool, target/face, duration, and intensity."
+    },
+    {
+      "name": "Post-action status codes",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "After executing, the field observer signals stable with 'ok', unchanged symptoms with bare 'no change', and new symptoms with 'new: <one to three words>'."
+    },
+    {
+      "name": "Face-number code",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "The suffixes f1 through f6 name the top, bottom, front, back, left, and right faces."
+    },
+    {
+      "name": "Spelled face names",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "Faces are written as top, bottom, front, back, left, or right in procedure lines instead of numeric f-codes."
+    },
+    {
+      "name": "Soft-mat placement",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'Veyru on soft mat, X up' means spread the cloth on the bench, move the whole Veyru onto it with face X up, and leave it undisturbed."
+    },
+    {
+      "name": "Face word on every target",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "Every tool target states its face or scope explicitly, such as 'each top edge', so the observer executes literally without guessing."
+    },
+    {
+      "name": "Start-face rotation rule",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "In a multi-face procedure, the named start face is where the tool stays while the Veyru is rotated so each face in turn meets the tool."
+    },
+    {
+      "name": "Wave tags w2 and w3",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "A post-success report beginning 'w2:' or 'w3:' labels the one-word symptom of the next wave so the engineer can track wave count and budget."
+    },
+    {
+      "name": "Per-corner edge-pair mapping",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'Its two edges' at a named corner means the two edges meeting at that corner, so the edge pair rotates by corner, such as top-front meaning top plus front."
+    },
+    {
+      "name": "Finger default and full toolset",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "A procedure that says trace, touch, or tap without naming a tool is executed with a bare finger, and the engineer must name the finger whenever it is part of the procedure."
+    },
+    {
+      "name": "Whole-Veyru default",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "A cloth instruction with no face word means drape the whole Veyru, while naming a face restricts the action to that face."
+    },
+    {
+      "name": "Total fan duration",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "'N seconds total' for fanning means total time across all named faces, not N seconds per face."
+    },
+    {
+      "name": "N chimes means N total rings",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'N chimes' means N rings total, alternating between the named faces starting from the start face with the stated pause between rings, not N cycles."
+    },
+    {
+      "name": "Fan-across geometry",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "'Fan across a face' means holding the fan parallel to the face and sweeping air across its surface, not waving the fan beside the face."
+    },
+    {
+      "name": "Explicit start-face token",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "The starting face of a rotation is written as the fixed phrase 'start <face>', never as a bare face word next to an intensity word."
+    }
+  ]
+}

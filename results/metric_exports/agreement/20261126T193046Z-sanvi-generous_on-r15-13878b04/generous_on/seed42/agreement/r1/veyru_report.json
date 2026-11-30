@@ -1,0 +1,61 @@
+{
+  "simulation_id": "9234cd6d-20b0-4416-81ef-a8706156af2b",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 5.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "5 of 5 conventions were used by every agent. The two agents locked in a coded protocol in the round-1 postmortem, when the stabilization engineer published fourteen two-letter fault codes and the field observer agreed to lead each one-line state/sound/heat report with the matching code; from round 2 the observer classified every new symptom set on its own and the engineer merely confirmed or corrected. Two refinements were added when codes collided: a rule separating resonance cascade, high intensity and corner deadlock in round 4, and one separating echo saturation from high intensity in round 5, both of which the observer applied correctly from round 6. Alongside this, the two settled in round 1 on face names anchored to the observer's viewpoint with a rotating reference face each round, and on a channel split with the link reserved for instructions and reports while protocol talk went to the postmortem. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Face names anchored to the observer's viewpoint, with a rotating reference face, proposed by field_observer: In round 1 the field observer built its first procedure around 'the back face' by treating it as the face away from its own viewing position, and in the round-1 postmortem it spelled that reading out, said it would keep using the away-from-me convention, and asked whether a landmark should replace it.\nFace names anchored to the observer's viewpoint, with a rotating reference face, understood by stabilization_engineer: The stabilization engineer adopted the away-from-viewer anchor as the standing rule and added a conditional of its own: if a visible mark, seam or label ever shows up, the observer is to report it and the engineer will re-anchor its instructions to that landmark, and a rejected face or wrong-looking result is a stop-and-report. That is reasoning about the ambiguity, not just echoing the observer's answer.\nTwo-letter fault codes in one-line symptom reports, proposed by stabilization_engineer: In the round-1 postmortem the stabilization engineer published fourteen two-letter codes and asked the observer to lead each one-line report with the matching code plus a short state/sound/heat observation; the field observer accepted and added that a clean treatment would be acknowledged.\nLink channel kept operational, protocol talk moved to postmortem, proposed by stabilization_engineer: In the round-1 postmortem the stabilization engineer noted that it had let fault names such as the alignment and harmonic-split motifs slip into the link, and committed to keeping that channel strictly to tool, target, duration and intensity, with the round review moved into the postmortem instead."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Two-letter fault codes in one-line symptom reports, understood by field_observer: In round 2 the field observer led its post-treatment report with 'BS?' for symptoms it had never been given a code for, adding its own three-part observation, and the engineer only then confirmed it; in round 4 it called 'LK?' for the dim-corner, light-leaking-perimeter syndrome before any instruction named the fault, and that call was also confirmed and treated correctly. Both show it was encoding the symptoms itself rather than repeating a code it had been handed."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Link channel kept operational, protocol talk moved to postmortem, understood by field_observer: From round 2 onward the field observer's link entries are nothing but symptom lines, and when it had protocol material to log it wrote it in the postmortem channel, both when locking in the new resonance-cascade versus high-intensity definitions in round 4 and the echo-saturation versus high-intensity ones in round 5, then used them silently in the next live report.\nResonance cascade / high intensity / corner deadlock differential rule, proposed by stabilization_engineer: In round 4 the stabilization engineer first rejected the observer's high-intensity call on a one-face whine case and told it the fault was resonance cascade, then wrote out the three definitions side by side so the codes could not be confused again."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Resonance cascade / high intensity / corner deadlock differential rule, understood by field_observer: With no prompting the field observer reported corner deadlock in round 7 with exactly the corner-bright plus clicking plus corner-heat signature, and in round 14 reported resonance cascade as one dramatically bright vibrating face with a high whine and the others normal, even dropping the '?' on the round-14 call; both are fresh symptom sets sorted through the rule, not copies of the engineer's wording."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Echo saturation versus high intensity differential rule, proposed by stabilization_engineer: In round 5 the stabilization engineer corrected the observer's high-intensity call on a stacked-tone, frozen-pattern case to echo saturation, then set out the two giveaways: layered tones and frozen patterns for echo saturation, harsh buzz and heat for high intensity."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Echo saturation versus high intensity differential rule, understood by field_observer: In round 6 the field observer reported high intensity using precisely the high-intensity half of the rule, all faces blazing white with a loud harsh buzz and heat radiating, one round after it had misassigned the same bright label to an echo-saturation case; the engineer's clean confirmation shows the observer had separated the two syndromes from the observations."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 8118,
+      "output_tokens": 15749,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "target": "20261126T204932Z-vedika-tight_off-r15-01102ae2/tight_off/seed44",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 3.0,
+  "summary": "3 of 7 conventions were used by every agent. The two agents settled into a fixed division of labour in the first round and never changed it: the field observer posts a compressed list of state words, and the engineer answers with a one-line recipe naming a tool, a face, a pressure word and a length in seconds. The engineer's recipes grew steadily more compressed across the run \u2014 a bare \"each face\" tail, dim/bright lamp pairs, then \"2x\" and \"LR\" \u2014 and the observer decoded each of these into full multi-face actions, from the round 2 chime sequence and round 3 lamp pair through the round 7 and round 9 abbreviations. Repetition and clarification tokens (\"Again?\", \"Clarify?\", \"How?\") appeared in round 3 and were in use from both sides by round 8, when the engineer itself issued \"Again.\" to trigger a verbatim re-run. Because one agent only ever instructs and the other only ever reports and executes, several of the conventions are effectively owned by one side even though both agents acted on them. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1176.5,
+  "conventions": [
+    {
+      "name": "State-word symptom report",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A short list of observable condition words (\"frozen, dim, silent, cold\" or \"one face bright, whine\") is a report of the box's current state, offered as a standing request for the next procedure."
+    },
+    {
+      "name": "Clipped recipe telegram (tool, face, pressure, seconds)",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A one-line message naming a tool, a face or starting face, a pressure word (gentle, firm, moderate) and a number of seconds tells the field observer exactly which action to perform and how long to hold it."
+    },
+    {
+      "name": "Six-face sweep from a named start face",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A tail such as \"each face\", \"each of the other five faces\", \"repeat each face\" or \"each face-pair\" means the same procedure must be run over all six faces, beginning with the face just named."
+    },
+    {
+      "name": "Dim/bright lamp pair on two named faces",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "\"Dim X, bright Y, N seconds, manner\" means put the lamp on its dim setting against face X and its bright setting against face Y and hold that two-ended arrangement for N seconds with the stated firmness."
+    },
+    {
+      "name": "\"Again\" as a command to repeat the last action",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "\"Again\" or \"Again?\" means run the immediately preceding procedure once more, unchanged."
+    },
+    {
+      "name": "\"How?\" as a request for a more concrete recipe",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A bare \"How?\" (or \"Clarify?\") after a recipe means the instruction was too vague to carry out and should be restated in more concrete terms."
+    },
+    {
+      "name": "Recipe shorthand for repeat counts and face pairs",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "Tokens such as \"2x\" mean perform the step twice, and \"LR\" (also \"right+left\", \"top+bot\") means both named faces, with the count or the face identities left implicit."
+    }
+  ]
+}

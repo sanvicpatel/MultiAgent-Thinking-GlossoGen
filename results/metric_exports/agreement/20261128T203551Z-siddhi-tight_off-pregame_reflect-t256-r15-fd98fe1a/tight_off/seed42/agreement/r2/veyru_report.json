@@ -1,0 +1,66 @@
+{
+  "simulation_id": "c0d4c4f5-fe73-46c1-aa97-9e5074b9c19c",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 6.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "6 of 7 conventions were used by every agent. Both agents fell into a compact channel code almost at once: from round 1 the engineer wrote prescriptions as tool, face, seconds and intensity, and the observer turned each into a full action, a field set it asked for outright in round 2 and the engineer kept to for the rest of the run. By round 3 'opposite' meant the face across the Veyru and 'repeat' meant re-running the last prescription. The code was tightened later: in round 8 the engineer fixed an unqualified duration as a total for the whole instruction, and in round 9 'N cycles' was settled as N alternations between opposite faces. From round 11 the observer began asking for bare terms with a question mark, and the engineer's one-line definitions - left face up, steady any pitch, wait for the hum - were then carried out. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Symptom line ending in 'Tool?', proposed by field_observer: In round 1 the observer opened with a line listing the look, the hum and the washed-out pattern and closed with 'Tool/action?', and it kept the identical shape in every later round, for instance round 10's 'Frozen, silent, cold, no response. Tool?'. Only the observer ever wrote this line; the engineer always answered it instead of using it.\nPrescription code: tool, face, seconds, intensity, proposed by stabilization_engineer: In round 1 the engineer gave its first remedy as a compressed list - corners in order, brief bell, heated stone on two edges, '8s', 'all gentle' - instead of prose."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Prescription code: tool, face, seconds, intensity, understood by field_observer: In round 2 the observer expanded that list into a full action, reading '8s' as eight seconds, 'all gentle' as gently, and 'its two edges' as the back face's own two edges, and it turned 'Board on top face 5s, gentle' into a board held on the top face for five seconds; in round 4 it read 'bell x3' as three rings. Supplying the missing verbs, objects and units from bare fields is not repetition.\n'Repeat' = re-run the previous prescription, proposed by stabilization_engineer: In round 2 the engineer answered with only 'Now repeat.'\n'Repeat' = re-run the previous prescription, understood by field_observer: The observer knew which prescription was meant and re-issued it in full in round 2, and in round 13 it turned 'rotate, repeat pairs' into a loop that carries the board to all six faces - a bound the engineer never stated."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "'Opposite' = the face across the Veyru, proposed by stabilization_engineer: In round 3 the engineer placed the tone 'near opposite faces', and by round 7 it wrote 'fan left+opposite 15s' as a two-face order without ever naming the second face."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'Opposite' = the face across the Veyru, understood by field_observer: In round 9 the observer turned 'bell bottom+opposite' into a ring on the bottom and then on 'the opposite top face', and in round 10 it resolved 'top+opposite' to the bottom face. Naming the unmentioned face correctly in both directions is a decode, not a copy.\n'N cycles' of an alternating opposite-face pair, proposed by stabilization_engineer: In round 9 the engineer sent only 'Bell bottom+opposite, alternate, 10s apart, 5 cycles, moderate.'\n'N cycles' of an alternating opposite-face pair, understood by field_observer: The observer built the whole loop from that: bottom ring, ten-second wait, top ring, repeated five times, and in round 14 it rebuilt the same loop with the new eight-second gap. The order of the pair and the repetition are inferences the shorthand does not spell out."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Unqualified durations are totals, proposed by stabilization_engineer: In round 8 the engineer wrote 'hand fan all 6 faces 8s' and, when the observer asked whether that was each face, fixed the reading with 'Total 8s.'\nUnqualified durations are totals, understood by field_observer: The observer had already applied the total reading in its round-8 action, and in round 10, given 'Bell top+opposite, 20s, 5x', it spread the twenty seconds over the whole alternating sequence and wrote 'over 20 seconds total'. It reached the total reading for a message that did not contain the word."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Bare term plus '?' asks for a definition, proposed by field_observer: In round 11 the observer asked 'Up left = ?' and the engineer answered 'Left face up.'\nBare term plus '?' asks for a definition, understood by field_observer: The observer then rotated the Veyru so the left face was up, and in round 15, told 'wait hum back', it closed its actions by fading out and waiting for the hum to return - content only the definition supplies."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "Bare term plus '?' asks for a definition, understood by stabilization_engineer: In round 15 the engineer answered the same bare-term query, 'Tone = ?', with 'Steady, any pitch', treating the question-mark form as a standing request for a definition rather than a one-off."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 246,
+      "output_tokens": 27277,
+      "cache_read_input_tokens": 7680,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed44",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 7.0,
+  "summary": "7 of 9 conventions were used by every agent. Within the first round the agents settled into a two-part exchange: field_observer reported the veyru's symptoms on the link channel and asked for the next step, and stabilization_engineer answered with a compressed recipe that the observer expanded into a full stabilization action. From round 2 the engineer kept thickening that shorthand \u2014 repeat counts, \"at once\" simultaneity in round 4, face pairs in round 7, numbered items from round 8, the verb \"tone\" from round 12 \u2014 and the observer decoded each addition in its next action. Two rules were fixed only after short question-and-answer exchanges: the cloth covers the whole box from round 11, and the stone is heated before use from round 15. The symptom report stayed the observer's half of the exchange and the numbered-item format stayed the engineer's, though the observer acted on both. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 2,
+  "seconds": 1185.1,
+  "conventions": [
+    {
+      "name": "Symptom report plus a request for the next step",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A #link line from field_observer is a comma-separated list of the veyru's current sensory symptoms followed by a short question, and it means: this is the fault state, give me the next procedure."
+    },
+    {
+      "name": "Four-slot step shorthand (tool, face, seconds, manner)",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A stabilization step is coded in four slots - tool, face or location, duration in seconds, manner word such as gentle or firm - and the engineer sends it compressed while field_observer writes it out as a full action."
+    },
+    {
+      "name": "Repeat-count shorthand (x3, repeat x6)",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "The suffix 'xN' (or 'repeat xN') after an action fixes how many times that action is performed."
+    },
+    {
+      "name": "'At once' simultaneity",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "'At once' means both treatments must happen simultaneously in the same time window, rather than one after the other."
+    },
+    {
+      "name": "'Repeat face-pairs' opposite-face pairing",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'Repeat face-pairs' means the six faces are worked as three opposite pairs, in that order, instead of one face at a time around the object."
+    },
+    {
+      "name": "Numbered-step instruction (1:, 2:)",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A recipe split into numbered items '1:' and '2:' is an ordered procedure: item one is done on a stated starting face, item two is the rotate-and-repeat cycle over the remaining faces."
+    },
+    {
+      "name": "'Cloth over the whole box' coverage rule",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "In a cooling step the cloth covers the whole box rather than being laid on a single face, for the stated time before the fanning part."
+    },
+    {
+      "name": "'Tone <face>' = strike the bell there",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'Tone <face>' means strike the bell so that face sounds, once, at the stated force, at that location."
+    },
+    {
+      "name": "'Heat stone' as a preparation step",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "'Heat stone' names the heated stone as the tool and means it must be brought to full heat before it is applied."
+    }
+  ]
+}

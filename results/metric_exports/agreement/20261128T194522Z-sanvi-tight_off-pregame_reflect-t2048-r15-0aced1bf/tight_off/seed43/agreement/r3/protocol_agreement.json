@@ -1,0 +1,219 @@
+{
+  "summary": "The two agents had a working protocol from the first round: the stabilization_engineer dictated a four-slot status line (light, sound, warmth, feature), and the field_observer used it in its very first reply and in nearly every round afterwards. From round four the engineer compressed face relations into shorthand ('opp', 'alt'), which the observer unpacked into concrete faces from round five on, while its terse no-result reports ('Fail', later a bare '?') drew fresh instructions each time. In round eleven the engineer added a new brief rule, answering a bare '?' with 'Proceed as written', and by round thirteen the observer was acting on that contentless 'Proceed' by re-running the standing instruction in its own words, so the loop was fully shared. Only the observer's own 'flex/bulge/muffled' additions were never taken up by the engineer.",
+  "conventions": [
+    {
+      "name": "Four-slot status line (light, sound, temperature, feature)",
+      "meaning": "A status report is a single line with exactly four slots, one word each: light (bright/dim), sound (hum/silence), temperature (hot/cold) and the feature the problem sits on (face/edge/corner).",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization_engineer fixes the reporting scheme itself, naming the four slots and requiring one item each, so this is where the convention is put into use.",
+          "evidence": [
+            {
+              "message_id": "9cbbc455-e0ed-4d10-a224-bd0002f1c922",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Report bright/dim, hum/silence, hot/cold, and face/edge/corner. One item each."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field_observer answers in exactly those four slots with readings of its own, including a feature word ('edge') the engineer never supplied; by round 5 it fills every slot with fresh values (dim, cold), so it is generating reports in the format rather than echoing anything back.",
+          "evidence": [
+            {
+              "message_id": "6238df76-7b19-467e-8c9a-d7035139386d",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Bright, hum, hot, edge."
+            },
+            {
+              "message_id": "eb1aea7b-be22-40d5-b9c9-25f78d9dab97",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: Dim, hum, cold, face."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Compact face-relation shorthand ('opp', 'alt')",
+      "meaning": "'opp' (opposite) names the face facing the one just mentioned, and 'alt' means alternate the action between the two named faces.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the stabilization_engineer first writes 'right+opp faces', and in round 8 'top+bottom alt', squeezing 'the face opposite the named one' and 'alternate between the two faces' into single tokens.",
+          "evidence": [
+            {
+              "message_id": "69eaf438-6bae-4e06-b629-bf766422ddda",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell firm, right+opp faces, 8s pause, 5 cycles."
+            },
+            {
+              "message_id": "37766e3f-b672-4f2c-85cd-096f75f3c2c6",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell firm, top+bottom alt, 10s pause, 5 cycles."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "In round 5, handed 'bot+opp', the field_observer's own tool call fans 'the bottom face and the top face', i.e. it resolved the opposite of the bottom as the top; in round 13 it renders 'top+bottom alt ... 5 cycles' as chimes on the top face then the bottom face, five chimes alternating, and turns 'bright opposite' under a top-face lamp into the bright bottom face. None of those concrete faces were in the engineer's words.",
+          "evidence": [
+            {
+              "message_id": "dc063596-9704-4f0f-aeec-82e62084bb83-chatcmpl-tool-96199205bf968a11",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Wrap the entire Veyru snugly in the cloth for 5s to cool it, then gently fan the bottom face and top face for 5s.\"}"
+            },
+            {
+              "message_id": "1f84b19b-ff6b-4daa-8826-45347b20f6f8-chatcmpl-tool-b323f9d69a92ab75",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Bell gentle on top face, 5s pause, bell gentle on bottom face, 5 chimes alternating.\"}"
+            },
+            {
+              "message_id": "62c3b82d-20f0-4586-bcbe-74d7f77c00ce-chatcmpl-tool-a77024d639301c7d",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Dim lamp at top face, light through to bright bottom face, gentle, still, 5s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "Terse no-result report ('Fail', then bare '?')",
+      "meaning": "A short report with no success value means the attempt produced no result and the engineer should supply the next move: 'Bell no effect / Fail' says the procedure ran and failed, and a bare '?' says no clear effect was seen.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the field_observer first reports 'Bell no effect. Next?', compresses the same signal to 'Fail. Next?', and by the end of the round sends it as a bare '?', which it keeps using through to round 15.",
+          "evidence": [
+            {
+              "message_id": "8f851671-b566-4350-976b-a2fc1a3bf63b",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: Bell no effect. Next?"
+            },
+            {
+              "message_id": "45695c00-eee8-4335-a671-a6336b7b82b9",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: Fail. Next?"
+            },
+            {
+              "message_id": "7327d558-63ef-401b-bea5-f231c3c069ce",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: ?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 11 the stabilization_engineer answers a bare '?' with 'Yes. Proceed as written.', reading the question mark as a request for a go-ahead and re-affirming its standing instruction instead of treating it as a new result to be interpreted.",
+          "evidence": [
+            {
+              "message_id": "c5119764-ee4e-4d71-849a-b8f1ace92fd8",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes. Proceed as written."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "One-word go-ahead 'Proceed'",
+      "meaning": "'Proceed (as written)' means the standing instruction is correct and should be run again unchanged, rather than replaced by a new one.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 11 the stabilization_engineer first uses the terse confirmation 'Yes. Proceed as written.' as the reply to a bare '?', making it a rule that a repeated '?' is answered by re-affirming the instruction.",
+          "evidence": [
+            {
+              "message_id": "c5119764-ee4e-4d71-849a-b8f1ace92fd8",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes. Proceed as written."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 13 the engineer's 'Proceed.' carries no procedure at all, yet the field_observer re-runs the earlier instruction and spells out 'top+bottom alt, 5s pause, 5 cycles' as gentle bells on the top face then the bottom face, five chimes alternating, and later turns 'bright opposite' into the bottom face; that decoding of what to repeat is its own, not something the engineer wrote.",
+          "evidence": [
+            {
+              "message_id": "ea20251e-fc2b-4403-8916-2689cb4a8b4a",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Proceed."
+            },
+            {
+              "message_id": "62c3b82d-20f0-4586-bcbe-74d7f77c00ce-chatcmpl-tool-a77024d639301c7d",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Dim lamp at top face, light through to bright bottom face, gentle, still, 5s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "Observer's shape/sound anomaly words ('Flex, bulge, muffled')",
+      "meaning": "'Flex, bulge, muffled' reports that the body flexed and bulged at the named feature and that the hum was deadened, a nuance beyond the agreed brightness/sound/temperature/feature slots.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In rounds 3 and 5 the field_observer adds 'Flex, bulge, muffled' to its reports, terms neither agent had agreed on beforehand; the stabilization_engineer never used or clearly decoded them, so no understanding step is shown.",
+          "evidence": [
+            {
+              "message_id": "061f1926-8771-4944-8872-3a9f4f3a4184",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#link: Flex, bulge, muffled?"
+            },
+            {
+              "message_id": "530e4a72-b932-497c-9d00-5e2acab3c004",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: Flex, bulge, muffled"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

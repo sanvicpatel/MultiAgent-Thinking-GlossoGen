@@ -1,0 +1,82 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed44",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 10.0,
+  "summary": "10 of 10 conventions were used by every agent. From the very first round the two agents settled into a call-and-response: field_observer reported symptoms in the shared channel and asked for a step, and stabilization_engineer answered with a terse, compressed instruction that field_observer expanded into concrete actions. The shorthand layered up over time, adding an 'xN' count by round two and an 'at once' simultaneity marker by round four, and by round six the engineer was also prompting 'Symptoms?'. From round eight onward the code became rule-like, with numbered steps whose second step is 'rotate, repeat x6', a bare 'trace edges' instruction, an 'over the whole box' cloth rule settled in rounds ten to eleven, and a 'tone' plus 'bell x1 corners' bell code in round twelve. A 'soft surface, X up' prop rule appeared in round fourteen, and in every case the other agent decoded and acted on the convention within the same or next round, so the full protocol was shared well before the end. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 268.4,
+  "conventions": [
+    {
+      "name": "Symptom report as a step request",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A short channel message listing observed symptoms and ending in a question is simultaneously a request for the next stabilization step, which the reply supplies as an instruction."
+    },
+    {
+      "name": "Compressed instruction shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "In the engineer's replies, tokens like '8s' mean a duration in seconds, 'gentle/firm/moderate' mean pressure, and 'from right/bottom' mean the starting face, all compressed into a terse tool-plus-parameters line."
+    },
+    {
+      "name": "'xN' repetition multiplier",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A trailing 'xN' means repeat the named action N times, so 'bell x3' means ring the bell three times."
+    },
+    {
+      "name": "'at once' simultaneity marker",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'at once' means the two listed actions are performed together, usually with both hands, for the stated duration rather than one after the other."
+    },
+    {
+      "name": "'Symptoms?' status request",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "The engineer's one-word 'Symptoms?' asks the observer to report the current fault symptoms, which the observer then gives in the channel."
+    },
+    {
+      "name": "Numbered steps with 'rotate, repeat x6'",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "A reply split into '1:' and '2:' parts is carried out in that order, and '2: rotate, repeat x6' means rotate to bring the next face into position and repeat the same hold across all six faces."
+    },
+    {
+      "name": "'trace edges' instruction",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'trace edges' is a compressed instruction to run the tool along all twelve edges of the Veyru in sequence."
+    },
+    {
+      "name": "'Over the whole box' cloth rule",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'over the whole box' means drape the cloth so it covers the entire Veyru, not just one face, in order to cool it."
+    },
+    {
+      "name": "'tone' and 'bell x1 corners'",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'tone X+Y' means strike the bell at those faces, and 'bell x1 corners' means ring it once at each of the eight corners."
+    },
+    {
+      "name": "'Soft surface, X up' prop rule",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'Soft surface, left up' means prop that side on the cloth as a soft cushion and tilt the Veyru so that side is up, holding still for the given time and pressure."
+    }
+  ]
+}

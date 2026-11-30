@@ -1,0 +1,61 @@
+{
+  "simulation_id": "5e6552f9-a2b0-4f06-bc73-efbba131ab08",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 2.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "2 of 5 conventions were used by every agent. From the first round the two agents settled into an order-and-fill cycle: the stabilization engineer posted one-line procedures on the #link channel and the field observer turned each into an action and answered with a terse verdict such as \"no change\". The engineer's shorthand - \"rotate and repeat for each face-pair\", counts of seconds, bells and stones - was reliably decoded into explicit lists of faces and named edges from round five on, while the observer framed every round with fixed condition words. The engineer never took up the observer's condition vocabulary (the identical report in rounds four and thirteen drew completely different orders) and never wrote the \"no change\" token itself, so the reporting half of the protocol stayed one-sided. The observer's later abbreviations such as \"F whine\" for the front face also stayed private to it, so only the order-and-confirm cycle and the rotation shorthand were genuinely shared. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse condition codes in #link status reports, proposed by field_observer: At the opening of rounds one and two the field observer used the same small set of adjectives for brightness, sound and surface, and in round seven it applied the same format to a sub-region by reporting that two corners were hot. This is a deliberate report format, not a one-off description.\nWork orders on #link, answered with an action and a verdict, proposed by stabilization_engineer: The engineer's first message of round one is a complete, executable instruction - flat board, top face, gentle, ten seconds, plus how to repeat - and every later order is a variation on that same shape.\nWork orders on #link, answered with an action and a verdict, understood by field_observer: In round one the field observer turned the one-line order into a concrete action in its own words (flat board on the top face, held for ten seconds), performed it and then reported back; it acted on the order rather than echoing the text.\n'No change' failure verdict, proposed by field_observer: In round one, and again in round two, the observer closed out an executed procedure with the fixed verdict 'no change', a token it went on to reuse whenever an attempt had no effect.\n'Rotate and repeat each face-pair' expanded into a full face list, proposed by stabilization_engineer: The engineer introduced the shorthand in round one and in the same round glossed 'each face-pair' as three pairs at ten seconds each, fixing what the phrase is to cover."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Work orders on #link, answered with an action and a verdict, understood by field_observer: In round nine the observer had already executed the engineer's order for that round and had no fresh instruction, yet it picked three of the engineer's earlier procedures - flat board at firm contact for ten seconds, a single bell strike at a face centre, warm stone for twelve seconds - and applied them to the bright front face it had just reported, generalising the instruction format to targets of its own choosing."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'No change' failure verdict, understood by stabilization_engineer: After the observer's 'no change' verdict in round two the engineer dropped the cloth-and-bell procedure and issued a different one (bell at the four top corners, hot stone on two edges), so it read the verdict as a failed attempt rather than repeating the same order. The engineer never wrote the token itself."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'Rotate and repeat each face-pair' expanded into a full face list, understood by field_observer: Asked only to warm the stone at the right face and then 'rotate, each face', the observer in round five expanded the shorthand into a named run over the remaining faces, ending with bottom and then top at five seconds gentle each - detail the order never supplied."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'Rotate and repeat each face-pair' expanded into a full face list, understood by field_observer: In round seven the observer decoded 'each face-pair' into an ordered list of opposite pairs (front, then right and left, then top and bottom) carrying the stated twenty seconds at moderate contact, which repeating the phrase back could not have produced."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Abbreviated face-and-sound code ('F ...'), proposed by field_observer: From round eight the observer replaced its wordy reports with a face letter plus condition words ('F whine'), reused it in round nine ('F w') and spelled it out again in round ten ('F bright, whine'); its own subsequent action in that round spells the code out as the bright front face and its corners, which fixes the meaning."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 5524,
+      "output_tokens": 19046,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

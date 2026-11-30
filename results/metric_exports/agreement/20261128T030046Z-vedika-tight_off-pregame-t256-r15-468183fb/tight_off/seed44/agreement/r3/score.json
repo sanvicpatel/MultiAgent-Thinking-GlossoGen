@@ -1,0 +1,145 @@
+{
+  "target": "20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed44",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 19.0,
+  "summary": "19 of 19 conventions were used by every agent. From round 1 onward, stabilization_engineer compressed each treatment into a telegraphic #link code while field_observer expanded those lines into concrete stabilize_veyru actions. By round 7 the pair shared a working vocabulary for face targets, bells, stones, lamps, repeating faces or face-pairs, cloth and fan operations, and resting the object with a named face up. The protocol needed repairs: rotation was not settled until round 13, cloth coverage was clarified in round 10, simultaneous two-lamp handling in round 11, and the meaning of x5 in an alternating bell sequence changed in round 12. By round 15 the core code was shared, though the final 'tone all' instruction was still being interpreted. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 218.8,
+  "conventions": [
+    {
+      "name": "F=face selector",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "F=<face> names the cube face attached to the adjacent instruction, often the starting face of a face-by-face sequence."
+    },
+    {
+      "name": "Bell once at face centers",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "'Bell once center each face' means ring the bell once at the center of every face, with any force modifier applied to the ringing."
+    },
+    {
+      "name": "Warm or heated stone placement",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "'Warm stone beside Ns' means place the warmed or heated stone next to the Veyru or a named face for N seconds, with any stated strength applied."
+    },
+    {
+      "name": "Repeat each face = all six faces",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Repeat each face' means perform the treatment on all six faces: the named face first, then the other five."
+    },
+    {
+      "name": "Dim/bright lamp targeting",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'Dim X bright Y' means aim the lamp dimly at face X and brightly at face Y, with the stated force and duration."
+    },
+    {
+      "name": "Cool cloth duration",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "'Cool cloth Ns' means place or apply the cool cloth to the Veyru for N seconds."
+    },
+    {
+      "name": "Fan listed faces",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "'Fan X Y' means use the hand fan on each named face for the stated time and force."
+    },
+    {
+      "name": "Rest on cloth with a named face up",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "'Rest on cloth, X up' means lay the Veyru on the cloth with face X pointing upward, applying the stated pressure and duration."
+    },
+    {
+      "name": "Repeat face-pairs",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'Repeat face-pairs' means cover all six faces as three opposite pairs."
+    },
+    {
+      "name": "Bell xN on edges or corners",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'Bell xN edges/corners' means ring or tap the bell N times at each named edge or corner, unqualified meaning all twelve edges or eight corners."
+    },
+    {
+      "name": "Rotate while tracking the tone",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "'Rotate Ns, tone ... firm' means rotate the Veyru steadily for N seconds while tracking the tone, later specified as moving near opposite faces."
+    },
+    {
+      "name": "Alternating bell between two faces",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'Bell alt 2 faces F=X ... xN' means ring the bell alternately between two named faces, beginning at face X and using the stated pause and force."
+    },
+    {
+      "name": "Cloth on all faces individually",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "'Cool cloth all faces Ns' means press the cloth against each of the six faces individually for N seconds each."
+    },
+    {
+      "name": "Cover-all cloth drape",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "'Cover all' or 'cool cloth over Veyru' means drape one cloth over the Veyru so that it covers all faces at once."
+    },
+    {
+      "name": "At once / hold = simultaneous action",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'At once, hold' means perform the paired actions simultaneously and keep both in place, rather than doing them in sequence."
+    },
+    {
+      "name": "Two-lamp dim/bright setup",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'Lamps: dim X, bright Y' means use two separate lamps, one dim on X and one bright on Y, held together."
+    },
+    {
+      "name": "x5 as repeat pair five times",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "In an alternating-pair bell instruction, 'x5' counts five repetitions of the pair, producing ten rings, superseding the earlier five-ring total reading."
+    },
+    {
+      "name": "Ring near faces without contact",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'Near faces' means ring the bell in the air close to the named faces without touching them."
+    },
+    {
+      "name": "Tone all",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "'Tone all Ns' means ring the bell to make a sustained tone and hold it near the faces for N seconds, with 'all' initially read as a total duration."
+    }
+  ]
+}

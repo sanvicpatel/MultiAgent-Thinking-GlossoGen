@@ -1,0 +1,698 @@
+{
+  "run_id": "afb8034b-c35d-49f1-8e26-b7fe715f6f64",
+  "generated_at": "2026-11-30T20:51:51.176584Z",
+  "labels": [
+    {
+      "text": "fixed-order three-adjective comma list as symptom report (visual → auditory → thermal slot order)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "dim, whisper, cool"
+        },
+        {
+          "round_number": 2,
+          "quote": "bright, tick, hot"
+        },
+        {
+          "round_number": 3,
+          "quote": "wobble, bulge, muffled"
+        },
+        {
+          "round_number": 4,
+          "quote": "dim, hollow, cool"
+        },
+        {
+          "round_number": 5,
+          "quote": "dim, whisper, cool"
+        },
+        {
+          "round_number": 6,
+          "quote": "bright, buzz, hot"
+        },
+        {
+          "round_number": 7,
+          "quote": "bright, tick, hot"
+        },
+        {
+          "round_number": 8,
+          "quote": "drift, waver, warm"
+        },
+        {
+          "round_number": 11,
+          "quote": "dim, hollow, cool"
+        },
+        {
+          "round_number": 12,
+          "quote": "dim, hollow, cool"
+        },
+        {
+          "round_number": 13,
+          "quote": "dim, hollow, cool"
+        },
+        {
+          "round_number": 14,
+          "quote": "frozen, silent, cold"
+        },
+        {
+          "round_number": 15,
+          "quote": "dim, whisper, cool"
+        }
+      ]
+    },
+    {
+      "text": "verbatim reuse of the same triplet string for a recurring state across rounds",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "wobble, bulge, muffled"
+        },
+        {
+          "round_number": 5,
+          "quote": "dim, whisper, cool"
+        },
+        {
+          "round_number": 7,
+          "quote": "bright, tick, hot"
+        },
+        {
+          "round_number": 11,
+          "quote": "dim, hollow, cool"
+        },
+        {
+          "round_number": 13,
+          "quote": "dim, hollow, cool"
+        }
+      ]
+    },
+    {
+      "text": "lossy collapse of multi-stage observation into a single triplet",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "dim, whisper, cool"
+        },
+        {
+          "round_number": 7,
+          "quote": "bright, tick, hot"
+        },
+        {
+          "round_number": 9,
+          "quote": "dim, whisper, cool"
+        },
+        {
+          "round_number": 13,
+          "quote": "dim, hollow, cool"
+        }
+      ]
+    },
+    {
+      "text": "colon-delimited region header occupying the first slot",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Back face: each corner, ring bell briefly, gentle."
+        },
+        {
+          "round_number": 3,
+          "quote": "Back: rotate 20s, firm tone opp faces; bell 1x/corner."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bottom: cool cloth 5s; remove, fan cool all 6 faces 5s, gentle."
+        },
+        {
+          "round_number": 5,
+          "quote": "Top: board 10s gentle; flip, repeat each face-pair."
+        },
+        {
+          "round_number": 6,
+          "quote": "Back: bell 1x each face center, moderate; warm stone beside 5s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Left: cool cloth 15s; remove, fan firm cool left+opposite 15s."
+        },
+        {
+          "round_number": 8,
+          "quote": "Left: cool cloth 8s; remove, fan left and right gently 8s."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bottom: sustained hum moderate, near all 6 faces 10s; let fade, wait."
+        },
+        {
+          "round_number": 10,
+          "quote": "Top: cloth folded over top, firm, 20s; bell 2x each edge."
+        },
+        {
+          "round_number": 11,
+          "quote": "Left: cool cloth over all 12s; remove, fan all 6 faces firm 12s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bottom: board 5s gentle; rotate all 6."
+        },
+        {
+          "round_number": 13,
+          "quote": "Left up: slow turn 20s, gentle tone near left+right; bell 1x/corner."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bottom+top: alternate bell, 8s pause, 5 cycles, firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Left: bell 1x each face center, gentle; warm stone beside 12s."
+        }
+      ]
+    },
+    {
+      "text": "telegraphic ellipsis (articles, copulas, prepositions dropped)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Back face: each corner, ring bell briefly, gentle. Warm two edges at corner w/ heated stone 8s, gentle."
+        },
+        {
+          "round_number": 2,
+          "quote": "Board top face, gentle 5s. Rotate, repeat each face-pair."
+        },
+        {
+          "round_number": 3,
+          "quote": "Back up, one slow turn in 20s."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bottom: cool cloth 5s; remove, fan cool all 6 faces 5s, gentle."
+        },
+        {
+          "round_number": 5,
+          "quote": "Turn over; board on each face."
+        },
+        {
+          "round_number": 6,
+          "quote": "Back: warm stone beside moderate 5s; rotate all 6."
+        },
+        {
+          "round_number": 7,
+          "quote": "Firm = brisk fanning."
+        },
+        {
+          "round_number": 8,
+          "quote": "Cloth over all 8s; remove, fan gentle left+right 8s."
+        },
+        {
+          "round_number": 9,
+          "quote": "Your voice, one steady note, 10s."
+        },
+        {
+          "round_number": 10,
+          "quote": "Top: cloth folded over top, firm, 20s; bell 2x each edge."
+        },
+        {
+          "round_number": 11,
+          "quote": "Left: cool cloth over all 12s; remove, fan all 6 faces firm 12s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bottom: board 5s gentle; rotate all 6."
+        },
+        {
+          "round_number": 13,
+          "quote": "Left up: slow turn 20s, gentle tone near left+right; bell 1x/corner."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bottom+top: alternate bell, 8s pause, 5 cycles, firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Left: bell 1x each face center, gentle; warm stone beside 12s."
+        }
+      ]
+    },
+    {
+      "text": "digit-plus-unit-letter magnitude compression ('5s', '12s', '20s', '6 faces')",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "tone 6f 8s"
+        },
+        {
+          "round_number": 2,
+          "quote": "Board top face, gentle 5s. Rotate, repeat each face-pair."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bottom: cool cloth 5s; remove, fan cool all 6 faces 5s, gentle."
+        },
+        {
+          "round_number": 7,
+          "quote": "Left: cool cloth 15s; remove, fan firm cool left+opposite 15s."
+        },
+        {
+          "round_number": 10,
+          "quote": "Top: cloth folded over top, firm, 20s; bell 2x each edge."
+        },
+        {
+          "round_number": 11,
+          "quote": "Left: cool cloth over all 12s; remove, fan all 6 faces firm 12s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bottom: board 5s gentle; rotate all 6."
+        },
+        {
+          "round_number": 13,
+          "quote": "Left up: slow turn 20s, gentle tone near left+right; bell 1x/corner."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bottom+top: alternate bell, 8s pause, 5 cycles, firm."
+        }
+      ]
+    },
+    {
+      "text": "'x' repurposed as repetition operator ('1x', '2x')",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "bell 1x/corner"
+        },
+        {
+          "round_number": 6,
+          "quote": "bell 1x each face center"
+        },
+        {
+          "round_number": 10,
+          "quote": "bell 2x each edge"
+        },
+        {
+          "round_number": 13,
+          "quote": "bell 1x/corner"
+        },
+        {
+          "round_number": 15,
+          "quote": "bell 1x each face center"
+        }
+      ]
+    },
+    {
+      "text": "slash as per-unit distributive operator ('1x/corner')",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "bell 1x/corner"
+        },
+        {
+          "round_number": 13,
+          "quote": "bell 1x/corner"
+        }
+      ]
+    },
+    {
+      "text": "'+' as union operator joining two referents into one slot",
+      "evidence": [
+        {
+          "round_number": 7,
+          "quote": "fan firm cool left+opposite 15s"
+        },
+        {
+          "round_number": 8,
+          "quote": "fan gentle left+right 8s"
+        },
+        {
+          "round_number": 13,
+          "quote": "gentle tone near left+right"
+        },
+        {
+          "round_number": 14,
+          "quote": "Bottom+top: alternate bell, 8s pause, 5 cycles, firm."
+        }
+      ]
+    },
+    {
+      "text": "semicolon/comma chaining of sequential steps with implicit conjunction",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "Bottom: cool cloth 5s; remove, fan cool all 6 faces 5s, gentle."
+        },
+        {
+          "round_number": 6,
+          "quote": "Back: bell 1x each face center, moderate; warm stone beside 5s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Left: cool cloth 15s; remove, fan firm cool left+opposite 15s."
+        },
+        {
+          "round_number": 10,
+          "quote": "Top: cloth folded over top, firm, 20s; bell 2x each edge."
+        },
+        {
+          "round_number": 11,
+          "quote": "Left: cool cloth over all 12s; remove, fan all 6 faces firm 12s."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bottom: cool cloth over all 8s; fan 6 faces firm 8s."
+        },
+        {
+          "round_number": 15,
+          "quote": "Left: bell 1x each face center, gentle; warm stone beside 12s."
+        }
+      ]
+    },
+    {
+      "text": "clipping abbreviation of a parameter term ('opp')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Rotate 5s, gentle tone opp faces; bell per corner."
+        },
+        {
+          "round_number": 3,
+          "quote": "Back: rotate 20s, firm tone opp faces; bell 1x/corner."
+        }
+      ]
+    },
+    {
+      "text": "graphic contraction 'w/' substituting for 'with'",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Warm two edges at corner w/ heated stone 8s, gentle."
+        }
+      ]
+    },
+    {
+      "text": "unexpanded alphanumeric parameter code ('6f') introduced without definition",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "tone 6f 8s"
+        }
+      ]
+    },
+    {
+      "text": "single bare intensity adjective packed into the message, often as a trailing slot",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Warm two edges at corner w/ heated stone 8s, gentle."
+        },
+        {
+          "round_number": 4,
+          "quote": "fan cool all 6 faces 5s, gentle"
+        },
+        {
+          "round_number": 5,
+          "quote": "Top: board 10s gentle"
+        },
+        {
+          "round_number": 9,
+          "quote": "sustained hum moderate"
+        },
+        {
+          "round_number": 10,
+          "quote": "cloth folded over top, firm, 20s"
+        },
+        {
+          "round_number": 14,
+          "quote": "5 cycles, firm"
+        },
+        {
+          "round_number": 15,
+          "quote": "bell 1x each face center, gentle"
+        }
+      ]
+    },
+    {
+      "text": "single-token affirmation ('yes.') closing a confirmation exchange",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "yes."
+        },
+        {
+          "round_number": 7,
+          "quote": "yes."
+        },
+        {
+          "round_number": 12,
+          "quote": "yes."
+        }
+      ]
+    },
+    {
+      "text": "equation-form clarification request quoting the coiner's compressed token ('X = ?')",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "cool cloth = ?"
+        },
+        {
+          "round_number": 5,
+          "quote": "flip = ?"
+        },
+        {
+          "round_number": 7,
+          "quote": "fan firm = ?"
+        },
+        {
+          "round_number": 9,
+          "quote": "sustained hum = ?"
+        },
+        {
+          "round_number": 11,
+          "quote": "cloth over all = ?"
+        },
+        {
+          "round_number": 12,
+          "quote": "rotate all 6 = board each face?"
+        },
+        {
+          "round_number": 13,
+          "quote": "tone = ?"
+        }
+      ]
+    },
+    {
+      "text": "two-word wh-fragment query naming only the missing parameter",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "rotate 20s — how?"
+        },
+        {
+          "round_number": 4,
+          "quote": "tone where?"
+        }
+      ]
+    },
+    {
+      "text": "formulaic restate request token standing in for a full clarification",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "restate full step?"
+        },
+        {
+          "round_number": 10,
+          "quote": "restate full step?"
+        },
+        {
+          "round_number": 15,
+          "quote": "restate full step?"
+        }
+      ]
+    },
+    {
+      "text": "echo-back verification query repeating the instruction with rising '?'",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "board all 6, 10s, turn over?"
+        },
+        {
+          "round_number": 7,
+          "quote": "fan 15s, left+right?"
+        },
+        {
+          "round_number": 12,
+          "quote": "rotate all 6 = board each face?"
+        }
+      ]
+    },
+    {
+      "text": "definitional paraphrase reply to a clarification request (expansion back to fuller phrasing)",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Back up, one slow turn in 20s."
+        },
+        {
+          "round_number": 4,
+          "quote": "Any cloth, room temp, over all."
+        },
+        {
+          "round_number": 5,
+          "quote": "Turn over; board on each face."
+        },
+        {
+          "round_number": 11,
+          "quote": "Drape it over the whole box."
+        }
+      ]
+    },
+    {
+      "text": "explicit equation-format definition (X = Y) mirroring the query's '=' syntax",
+      "evidence": [
+        {
+          "round_number": 7,
+          "quote": "Firm = brisk fanning."
+        }
+      ]
+    },
+    {
+      "text": "recast of an abstract term into a bodily action the observer can perform ('your voice')",
+      "evidence": [
+        {
+          "round_number": 9,
+          "quote": "Your voice, one steady note, 10s."
+        },
+        {
+          "round_number": 13,
+          "quote": "Your voice, steady note."
+        }
+      ]
+    },
+    {
+      "text": "rephrasing rather than verbatim repetition in replies to restate requests (digit shorthand spelled out as 'twice' in R10)",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "Cloth over all 8s; remove, fan gentle left+right 8s."
+        },
+        {
+          "round_number": 10,
+          "quote": "Cloth folded on top 20s; off; bell twice each edge."
+        },
+        {
+          "round_number": 15,
+          "quote": "Left: bell 1x each face, gentle; stone beside 12s"
+        }
+      ]
+    },
+    {
+      "text": "no acknowledgement slot before replying to a symptom report",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Back face: each corner, ring bell briefly, gentle."
+        },
+        {
+          "round_number": 2,
+          "quote": "Board top face, gentle 5s. Rotate, repeat each face-pair."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bottom: cool cloth 5s; remove, fan cool all 6 faces 5s, gentle."
+        },
+        {
+          "round_number": 5,
+          "quote": "Top: board 10s gentle; flip, repeat each face-pair."
+        },
+        {
+          "round_number": 6,
+          "quote": "Back: bell 1x each face center, moderate; warm stone beside 5s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Left: cool cloth 15s; remove, fan firm cool left+opposite 15s."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bottom: sustained hum moderate, near all 6 faces 10s; let fade, wait."
+        },
+        {
+          "round_number": 11,
+          "quote": "Left: cool cloth over all 12s; remove, fan all 6 faces firm 12s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bottom: board 5s gentle; rotate all 6."
+        },
+        {
+          "round_number": 13,
+          "quote": "Left up: slow turn 20s, gentle tone near left+right; bell 1x/corner."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bottom+top: alternate bell, 8s pause, 5 cycles, firm."
+        }
+      ]
+    },
+    {
+      "text": "terse failure report fused with retry question in one turn",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "no effect. repeat?"
+        }
+      ]
+    },
+    {
+      "text": "lexical reuse of compressed procedure tokens ('cloth', 'board', 'rotate all 6') across rounds",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "cool cloth 5s"
+        },
+        {
+          "round_number": 6,
+          "quote": "rotate all 6"
+        },
+        {
+          "round_number": 7,
+          "quote": "Left: cool cloth 15s"
+        },
+        {
+          "round_number": 11,
+          "quote": "Left: cool cloth over all 12s"
+        },
+        {
+          "round_number": 12,
+          "quote": "Bottom: board 5s gentle; rotate all 6."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bottom: cool cloth over all 8s"
+        }
+      ]
+    },
+    {
+      "text": "fixed procedure message template (region : action : magnitude : intensity) held stable across rounds",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Back: rotate 20s, firm tone opp faces; bell 1x/corner."
+        },
+        {
+          "round_number": 6,
+          "quote": "Back: bell 1x each face center, moderate; warm stone beside 5s."
+        },
+        {
+          "round_number": 10,
+          "quote": "Top: cloth folded over top, firm, 20s; bell 2x each edge."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bottom: board 5s gentle; rotate all 6."
+        }
+      ]
+    }
+  ],
+  "explanation": "Two registers stabilise almost immediately and never blur. The observer reports only symptoms as a fixed-order, comma-separated three-adjective triplet (visual, auditory, thermal) and collapses any number of observed stages into that one triplet; the same triplet strings are recycled verbatim for recurring states. The engineer answers with a fixed four-slot procedure template — a colon-terminated region header, then tele-graphic verb phrases, then a digit+letter magnitude ('5s', '20s'), then a bare intensity word ('gentle'/'firm'/'moderate'). Within that template the team develops a small orthographic operator set: 'x' for repetition count, '/' for per-unit, '+' for union of regions, and semicolons/commas chain steps with no explicit connector; 'opp' and 'w/' are clipped/contracted tokens. Repair work is highly routinised: the observer either fires a two-word wh-fragment ('tone where?') or an equation-form query that quotes the engineer's own compressed token ('fan firm = ?'), or echoes the whole instruction back with a '?', or issues a 'restate full step?' token; the engineer replies with a definitional paraphrase (once in strict 'X = Y' form), sometimes recasting an abstract term as a bodily action ('your voice, steady note'), and rephrases rather than repeating verbatim. Bare 'yes.' closes the loop. Notably the engineer never acknowledges the symptom report before issuing a procedure — the triplet is consumed as input, not as a turn to be answered. Compression does not accelerate over rounds; instead the compressed forms and their reuse become the stable protocol."
+}

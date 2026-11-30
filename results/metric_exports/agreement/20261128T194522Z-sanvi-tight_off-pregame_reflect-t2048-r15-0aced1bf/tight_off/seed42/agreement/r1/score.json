@@ -1,0 +1,47 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed42",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 5.0,
+  "summary": "5 of 5 conventions were used by every agent. The field observer and the stabilization engineer built a two-way protocol on the #link channel. From the first round the field observer posted terse condition reports and the engineer answered with compact treatment recipes that the field observer expanded into full actions on the Veyru. In the third round the engineer pinned down two specific codes \u2014 ringing the bell once at each of the eight corners, and sweeping the opposite-face order back-to-front-left-right-top-bottom \u2014 which the field observer executed correctly after an initial misread and reused on fresh content in round thirteen. A 'fade' suffix for sustained tones, first used by the engineer in round twelve, was implemented by the field observer in round fifteen. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 216.3,
+  "conventions": [
+    {
+      "name": "Terse #link treatment recipes",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A short recipe message from the stabilization engineer names a treatment on the Veyru (which parts, which actions, what durations), and the field observer reads it as a complete, executable procedure rather than a suggestion."
+    },
+    {
+      "name": "Terse condition reports in #link",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A short triple of sensory descriptors from the field observer (brightness of faces, quality of the hum, surface patterns) reports the Veyru's current physical state and prompts the engineer's treatment reply."
+    },
+    {
+      "name": "'Bell 1x each corner' \u2014 ring once at every corner",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'Bell 1x [each] corner' means strike the bell once at each of the Veyru's eight corners, not once per face."
+    },
+    {
+      "name": "'Opposite faces' rotation order",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'Opposite faces' (or 'opp faces') means visit all six faces as three opposite pairs in the order back, front, left, right, top, bottom, rotating the Veyru to each face's opposite."
+    },
+    {
+      "name": "'fade' tone-out instruction",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "The suffix 'fade' on a sustained-tone recipe means gradually reduce the tone's volume to nothing at the end of the sustained interval."
+    }
+  ]
+}

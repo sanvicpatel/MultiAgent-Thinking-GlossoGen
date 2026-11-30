@@ -1,0 +1,56 @@
+{
+  "simulation_id": "8e2b9ce3-fca9-4543-b304-01394b653748",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 3.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "3 of 7 conventions were used by every agent. The two agents settled into a fixed division of labour in the first round and never changed it: the field observer posts a compressed list of state words, and the engineer answers with a one-line recipe naming a tool, a face, a pressure word and a length in seconds. The engineer's recipes grew steadily more compressed across the run — a bare \"each face\" tail, dim/bright lamp pairs, then \"2x\" and \"LR\" — and the observer decoded each of these into full multi-face actions, from the round 2 chime sequence and round 3 lamp pair through the round 7 and round 9 abbreviations. Repetition and clarification tokens (\"Again?\", \"Clarify?\", \"How?\") appeared in round 3 and were in use from both sides by round 8, when the engineer itself issued \"Again.\" to trigger a verbatim re-run. Because one agent only ever instructs and the other only ever reports and executes, several of the conventions are effectively owned by one side even though both agents acted on them. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "State-word symptom report, proposed by field_observer: In round 1 the field observer opened the channel with a clipped list of what it could see — bright corners, ticking, heat concentrated at the bright corners — and closed with \"Instructions?\", fixing the report format the rest of the run follows.\nState-word symptom report, understood by stabilization_engineer: The engineer answered that round 1 report with a two-part procedure instead of echoing the symptoms, and in round 7 it invoked the format from its own side with the bare word \"Symptoms?\", which the observer answered with a fresh state list (hot, dim, rumble, gritty, red). The format was being driven from both ends, not merely repeated.\nClipped recipe telegram (tool, face, pressure, seconds), proposed by stabilization_engineer: In round 1 the engineer issued its first instruction in this compressed form: a chime at each face centre starting from the right, plus a warm stone for 8 seconds, with nothing said about how to carry the sequence out."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Clipped recipe telegram (tool, face, pressure, seconds), understood by field_observer: In round 2 the observer expanded the chime clause into an explicit six-chime sequence beginning at the right face, adding the count \"six total\" and one-per-face repetition the telegram only implied; in round 4 it performed the same expansion with the start face moved to the bottom, gentle pressure and a 15-second stone hold. The clipped parameters were being read rather than parroted.\nSix-face sweep from a named start face, proposed by stabilization_engineer: In round 2 the engineer began attaching the bare tail \"each face\" to a procedure anchored on one named face (the bottom, firm, five seconds), leaving the full six-face order to be inferred.\nSix-face sweep from a named start face, understood by field_observer: In round 2 the observer turned that tail into the bottom face first and then each of the other five at five seconds apiece, and in round 7 it read \"each face-pair\" as three opposite pairs — back/front, left/right, top/bottom — each held twelve seconds. Both expansions supply ordering and pair structure that the instruction never states."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Dim/bright lamp pair on two named faces, proposed by stabilization_engineer: In round 3 the engineer introduced the compressed two-ended lamp formula, naming a dim face, a bright face, a duration and a firmness in a single clause.\nDim/bright lamp pair on two named faces, understood by field_observer: In round 3 the observer rendered it as a complete arrangement held twelve seconds; it repeated the decode with new faces and durations in round 5 (dim left, bright right, twenty seconds, gentle), and in round 15 it built its own dim-bottom/bright-top pair with no instruction asking for one, which re-sending the engineer's message could not explain.\n\"Again\" as a command to repeat the last action, proposed by field_observer: In round 3 the observer ended a failure report with the bare \"Again?\", asking for the same lamp procedure to be run a second time.\n\"Again\" as a command to repeat the last action, understood by stabilization_engineer: The engineer first confirmed the request, and in round 8 it issued \"Again.\" itself in reply to a \"How?\", after which the observer re-ran the previous rotation, tone and eight-corner chiming action verbatim. The engineer now uses the token to command a repeat rather than merely answering a yes/no question.\n\"How?\" as a request for a more concrete recipe, proposed by field_observer: In round 3 the observer ended a run of failures with \"Clarify?\" and in round 5 cut the request down to the single word \"How?\", which it then reused in most later rounds."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "\"How?\" as a request for a more concrete recipe, understood by stabilization_engineer: The engineer treated the query as a demand for a re-encoding rather than a repetition: in round 5 it answered with a two-word pad instruction, and in round 6 it replaced its earlier vague \"soft surface, bottom up\" with \"put it on a pad, bottom up, rest 8 seconds\", which the observer's next action matched element for element."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Recipe shorthand for repeat counts and face pairs, proposed by stabilization_engineer: In round 7 the engineer wrote \"bell edges 2x\" and in round 9 \"fan LR 20 s\", compressing a repeat count and a two-face target into symbols.\nRecipe shorthand for repeat counts and face pairs, understood by field_observer: The observer expanded \"2x\" into a twice-at-every-edge sweep over all twelve edges and \"LR\" into \"the left face and the right face\", supplying exactly the information the abbreviations omit."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 25932,
+      "cache_read_input_tokens": 12602,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

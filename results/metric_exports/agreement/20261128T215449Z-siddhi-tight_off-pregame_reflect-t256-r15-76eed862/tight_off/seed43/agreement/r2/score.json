@@ -1,0 +1,75 @@
+{
+  "target": "20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862/tight_off/seed43",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 8.0,
+  "summary": "8 of 9 conventions were used by every agent. The pair settled on a working protocol in round 1: the observer sends a short symptom list ending in 'Instruction?', the engineer answers with one compressed command line, and the observer expands it into a full action and reports back. The command language was then refined in stages \u2014 'repeat each face' with a per-face duration from round 3, clipped one-parameter questions and answers from round 5, 'both' for the two lamp steps from round 6, and 'total' for a whole-action duration from round 9. Rounds 10 to 12 added the engineer's stand-alone 'Go' and 'Wait' and turned the dim/bright lamp pair from two steps done in turn into two lamps held at opposite faces at once; the last change came in round 14, when 'near' was fixed as ringing the bell without touching the surface. Both agents used every one of these conventions themselves except 'Go' and 'Wait', which only the engineer sends. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 283.8,
+  "conventions": [
+    {
+      "name": "Symptom report plus 'Instruction?' and 'No change.'",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "The observer's clipped list of what the Veyru is doing, ending in 'Instruction?', is a request for the next command, and a follow-up 'No change.' means the last command failed so the engineer should correct a parameter or switch tool."
+    },
+    {
+      "name": "Compressed command lines in the link channel",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "One engineer line fixes tool, intensity, target faces or edges, a duration in seconds and a start face, with a closing modifier such as 'Let fade', 'Hold still' or 'Repeat', and every clause is meant literally."
+    },
+    {
+      "name": "'Repeat each face' with a per-face duration",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'Repeat each face' (or just 'Repeat') means run the same action at the same intensity and the same duration on each of the remaining faces, giving six faces in all."
+    },
+    {
+      "name": "Clipped one-parameter questions and answers",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "The observer may ask about a single missing parameter in a short question ('8s each face?', 'Cloth where?', 'Lamp how?'), and the engineer replies with only that parameter, the rest of the command standing as given."
+    },
+    {
+      "name": "'both' for the two lamp steps",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "In a two-step lamp command, '15s both' answers '15s each?' by giving the full stated duration to each of the two lamp steps rather than to the pair together."
+    },
+    {
+      "name": "'total' as a whole-action duration",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'N s total' makes the stated time cover the whole multi-face action, as opposed to an unmarked or 'each' duration that applies to every face."
+    },
+    {
+      "name": "'Go' and 'Wait' as run and hold signals",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "The engineer's 'Go' authorises the observer to carry out the current procedure now, and its 'Wait' tells the observer to stop and hold until the next instruction."
+    },
+    {
+      "name": "Two lamps held at opposite faces at once",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "A command naming a dim lamp on one face and a bright lamp on the opposite face calls for two separate lamps held at the two faces simultaneously for the stated time."
+    },
+    {
+      "name": "'near' an edge means without touching",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "Ringing the bell 'near' an edge or face means sounding it close to the surface without contact, as opposed to the default of touching the bell to the surface."
+    }
+  ]
+}

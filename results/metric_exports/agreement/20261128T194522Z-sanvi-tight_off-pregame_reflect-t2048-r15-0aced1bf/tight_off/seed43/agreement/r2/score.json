@@ -1,0 +1,40 @@
+{
+  "target": "20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed43",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 2.0,
+  "summary": "2 of 4 conventions were used by every agent. The two agents established a working protocol within the first two rounds. From round 1 the stabilization_engineer defined, and the field_observer adopted, a fixed four-field status report listing brightness, sound, temperature, and geometry, one item each. From round 2 the observer also used single-token status signals \u2014 'Fail' for a failed attempt and a bare '?' to ask for clarification or a go-ahead \u2014 while the engineer issued compressed, abbreviated commands that the observer expanded into full procedures, clearly by round 5 and round 13. The report format and the command shorthand were used by both agents; the 'Fail' and '?' tokens came only from the observer, with the engineer answering them. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 217.2,
+  "conventions": [
+    {
+      "name": "Four-field observation report",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "The observer's opening message each round lists four properties in a fixed order \u2014 brightness (bright/dim), sound (hum/silence), temperature (hot/cold), and geometry (face/edge/corner) \u2014 one value each."
+    },
+    {
+      "name": "Bare '?' as a clarification / go-ahead request",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A lone '?' from the observer signals that it needs the engineer to clarify an instruction or to confirm it may go ahead, and the engineer answers with more detail or a 'Proceed'."
+    },
+    {
+      "name": "'Fail' as a failure report",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'Fail' from the observer means the last stabilization attempt did not work, so the engineer should propose a different approach."
+    },
+    {
+      "name": "Abbreviated command vocabulary expanded into full procedures",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "The engineer's compressed commands use abbreviations and pattern terms \u2014 'bot+opp' = bottom and opposite face, 'alt' = alternate, 'Nx' = repeated N times, 'Ns' = a duration in seconds \u2014 and the observer restates them as a complete, executable action."
+    }
+  ]
+}

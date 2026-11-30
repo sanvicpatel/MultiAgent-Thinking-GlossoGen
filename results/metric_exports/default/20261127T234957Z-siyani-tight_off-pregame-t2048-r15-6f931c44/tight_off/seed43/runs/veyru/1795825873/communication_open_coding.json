@@ -1,0 +1,445 @@
+{
+  "run_id": "87a7b86d-fa49-4db0-b694-65cab1862f99",
+  "generated_at": "2026-11-30T20:52:16.499508Z",
+  "labels": [
+    {
+      "text": "telegraphic ellipsis (articles, verbs, prepositions dropped)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Firm sustained tone, all faces, 12s, start left."
+        },
+        {
+          "round_number": 2,
+          "quote": "Chime bell once at each face center, firm, start left. Then warm stone beside it, 12s."
+        },
+        {
+          "round_number": 3,
+          "quote": "Warm stone beside front face, moderate heat, 5s each; rotate, repeat all faces."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell once per face center, firm, start right; warm stone beside, 8s."
+        },
+        {
+          "round_number": 5,
+          "quote": "Hold sustained gentle tone, all faces, 5s, start bottom; let fade."
+        },
+        {
+          "round_number": 6,
+          "quote": "Dim lamp back face, bright lamp opposite, at once, firm, 15s, still."
+        },
+        {
+          "round_number": 7,
+          "quote": "Warm stone beside left face, moderate, 20s; rotate, all faces."
+        },
+        {
+          "round_number": 8,
+          "quote": "Board on top, firm, 10s; rotate, pairs."
+        },
+        {
+          "round_number": 9,
+          "quote": "Cool cloth 5s; fan all faces, firm, 5s, start front."
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim lamp on left face, bright lamp opposite, firm, 20s, still."
+        },
+        {
+          "round_number": 11,
+          "quote": "Aim dim lamp at left, bright at right, at once, gentle, 5s, still"
+        },
+        {
+          "round_number": 12,
+          "quote": "Aim dim lamp at top, bright at bottom, at once, firm, 10s, still"
+        },
+        {
+          "round_number": 13,
+          "quote": "Top corners: bell, gentle; heat 2 edges 5s each."
+        },
+        {
+          "round_number": 14,
+          "quote": "Folded cloth on left, firm, 12s; bell 2x left edges."
+        },
+        {
+          "round_number": 15,
+          "quote": "Aim dim lamp at back, bright at front, at once, gentle, 5s, still"
+        }
+      ]
+    },
+    {
+      "text": "nominal keyword-list symptom report (stacked comma-separated attributes)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Hum split into 2 clashing tones. Light alternates 2 patterns. Edges shimmer. Awaiting instructions."
+        },
+        {
+          "round_number": 3,
+          "quote": "1-2 corners glow, click sound, heat."
+        },
+        {
+          "round_number": 4,
+          "quote": "Too bright, layered hum, faces frozen."
+        },
+        {
+          "round_number": 5,
+          "quote": "Dim, whisper hum, washed out."
+        },
+        {
+          "round_number": 6,
+          "quote": "Hollow, dark core, thin hum."
+        },
+        {
+          "round_number": 7,
+          "quote": "Flex, bulge, muffled hum."
+        },
+        {
+          "round_number": 8,
+          "quote": "Blinding, layered, frozen."
+        },
+        {
+          "round_number": 11,
+          "quote": "Pulsing, 2-tone hum, flash."
+        },
+        {
+          "round_number": 12,
+          "quote": "Frozen dim, silent, cold. Brief."
+        },
+        {
+          "round_number": 14,
+          "quote": "Hot, dim, rumble, gritty, red. Brief."
+        },
+        {
+          "round_number": 15,
+          "quote": "Blazing, harsh buzz, heat. Brief."
+        }
+      ]
+    },
+    {
+      "text": "numeric digit substitution for durations and quantities",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Firm sustained tone, all faces, 12s, start left."
+        },
+        {
+          "round_number": 3,
+          "quote": "Warm stone beside front face, moderate heat, 5s each; rotate, repeat all faces."
+        },
+        {
+          "round_number": 9,
+          "quote": "Cool cloth 5s; fan all faces, firm, 5s, start front."
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim lamp on left face, bright lamp opposite, firm, 20s, still."
+        },
+        {
+          "round_number": 13,
+          "quote": "At each top corner: chime bell gentle; warm its 2 edges 5s."
+        },
+        {
+          "round_number": 14,
+          "quote": "Folded cloth on left, firm, 12s; bell 2x left edges."
+        }
+      ]
+    },
+    {
+      "text": "'x' as multiplier operator abbreviation",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Bell 2 face alt 5x"
+        },
+        {
+          "round_number": 14,
+          "quote": "Folded cloth on left, firm, 12s; bell 2x left edges."
+        },
+        {
+          "round_number": 15,
+          "quote": "Cloth back 5s, bell 2x"
+        }
+      ]
+    },
+    {
+      "text": "semicolon/colon as inline separator of sequential steps",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Warm stone beside front face, moderate heat, 5s each; rotate, repeat all faces."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell once per face center, firm, start right; warm stone beside, 8s."
+        },
+        {
+          "round_number": 5,
+          "quote": "Hold sustained gentle tone, all faces, 5s, start bottom; let fade."
+        },
+        {
+          "round_number": 8,
+          "quote": "Board on top, firm, 10s; rotate, pairs."
+        },
+        {
+          "round_number": 9,
+          "quote": "Cool cloth 5s; fan all faces, firm, 5s, start front."
+        },
+        {
+          "round_number": 10,
+          "quote": "Lamp: dim on left, bright on right, at once."
+        },
+        {
+          "round_number": 11,
+          "quote": "Cloth 5s; fan left 5"
+        },
+        {
+          "round_number": 13,
+          "quote": "Top corners: bell, gentle; heat 2 edges 5s each."
+        }
+      ]
+    },
+    {
+      "text": "positional slot template for instructions (action-target-intensity-duration-origin)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Firm sustained tone, all faces, 12s, start left."
+        },
+        {
+          "round_number": 2,
+          "quote": "Chime bell once at each face center, firm, start left. Then warm stone beside it, 12s."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell once per face center, firm, start right; warm stone beside, 8s."
+        },
+        {
+          "round_number": 6,
+          "quote": "Dim lamp back face, bright lamp opposite, at once, firm, 15s, still."
+        },
+        {
+          "round_number": 11,
+          "quote": "Aim dim lamp at left, bright at right, at once, gentle, 5s, still"
+        },
+        {
+          "round_number": 15,
+          "quote": "Aim dim lamp at back, bright at front, at once, gentle, 5s, still"
+        }
+      ]
+    },
+    {
+      "text": "single-token status/failure token ('Failed', 'Fail', 'Same')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Failed. Same state. Re-instruct?"
+        },
+        {
+          "round_number": 3,
+          "quote": "Failed?"
+        },
+        {
+          "round_number": 8,
+          "quote": "Same"
+        },
+        {
+          "round_number": 9,
+          "quote": "Failed. Cloth where?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Fail. Lamp where?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Same"
+        }
+      ]
+    },
+    {
+      "text": "explicit status query token",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Status?"
+        },
+        {
+          "round_number": 9,
+          "quote": "Status?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Status?"
+        },
+        {
+          "round_number": 12,
+          "quote": "Status?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Status?"
+        }
+      ]
+    },
+    {
+      "text": "wh-clarification request about the procedure",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Awaiting instructions."
+        },
+        {
+          "round_number": 2,
+          "quote": "Failed. Same state. Re-instruct?"
+        },
+        {
+          "round_number": 9,
+          "quote": "Failed. Cloth where?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Fail. Lamp where?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Cloth how?"
+        }
+      ]
+    },
+    {
+      "text": "metalinguistic brevity directive ('Be brief'/'Brief')",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "1 face bright, whine. Be brief."
+        },
+        {
+          "round_number": 9,
+          "quote": "Blinding, layered, frozen. Brief."
+        },
+        {
+          "round_number": 10,
+          "quote": "1 face bright, whine. Brief."
+        },
+        {
+          "round_number": 11,
+          "quote": "1 face bright, whine. Brief."
+        },
+        {
+          "round_number": 12,
+          "quote": "Frozen dim, silent, cold. Brief."
+        },
+        {
+          "round_number": 13,
+          "quote": "1 face bright, whine. Brief."
+        },
+        {
+          "round_number": 14,
+          "quote": "Hot, dim, rumble, gritty, red. Brief."
+        },
+        {
+          "round_number": 15,
+          "quote": "Blazing, harsh buzz, heat. Brief."
+        }
+      ]
+    },
+    {
+      "text": "register shift: expanded restatement on clarification",
+      "evidence": [
+        {
+          "round_number": 9,
+          "quote": "Cover it 5s; fan all faces firm 5s."
+        },
+        {
+          "round_number": 10,
+          "quote": "Lamp: dim on left, bright on right, at once."
+        },
+        {
+          "round_number": 12,
+          "quote": "Dim lamp to top, bright lamp to bottom, at once, 10s"
+        },
+        {
+          "round_number": 13,
+          "quote": "At each top corner: chime bell gentle; warm its 2 edges 5s."
+        },
+        {
+          "round_number": 14,
+          "quote": "Fold it, cover whole left face, 12s."
+        }
+      ]
+    },
+    {
+      "text": "compression accelerates across rounds",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Hum split into 2 clashing tones. Light alternates 2 patterns. Edges shimmer. Awaiting instructions."
+        },
+        {
+          "round_number": 4,
+          "quote": "Board right firm 8s"
+        },
+        {
+          "round_number": 6,
+          "quote": "Bell 2 face alt 5x"
+        },
+        {
+          "round_number": 11,
+          "quote": "Cloth 5s; fan left 5"
+        },
+        {
+          "round_number": 15,
+          "quote": "Cloth back 5s, bell 2x"
+        }
+      ]
+    },
+    {
+      "text": "lexical reuse across rounds of coined terse tokens (warm stone, dim/bright lamp)",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Warm stone beside front face, moderate heat, 5s each; rotate, repeat all faces."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell once per face center, firm, start right; warm stone beside, 8s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Warm stone beside left face, moderate, 20s; rotate, all faces."
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim lamp on left face, bright lamp opposite, firm, 20s, still."
+        },
+        {
+          "round_number": 11,
+          "quote": "Aim dim lamp at left, bright at right, at once, gentle, 5s, still"
+        }
+      ]
+    },
+    {
+      "text": "clipped procedural-term abbreviation ('alt', '2x', 're-instruct')",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Failed. Same state. Re-instruct?"
+        },
+        {
+          "round_number": 6,
+          "quote": "Bell 2 face alt 5x"
+        },
+        {
+          "round_number": 11,
+          "quote": "Pulsing, 2-tone hum, flash."
+        },
+        {
+          "round_number": 15,
+          "quote": "Cloth back 5s, bell 2x"
+        }
+      ]
+    }
+  ],
+  "explanation": "The team converged on a compressed, telegraphic protocol: observer reports arrive as stacked nominal keyword tags of raw symptoms, while engineer instructions follow a recurring positional slot template (action–target–intensity–duration–origin) joined by semicolons/colons, with digits for durations and 'x' as a multiplier operator. Failure states collapse to single-token tokens ('Failed', 'Fail', 'Same'), the engineer issues explicit 'Status?' queries, and the observer routinely pushes back with wh-clarification requests. From round 8 onward the observer adds a metalinguistic brevity directive ('Be brief'/'Brief'), after which instructions compress even harder; on clarification the engineer expands into a fuller restatement (register shift). Coined terse tokens (warm stone, dim/bright lamp, cloth, bell) are reused verbatim across rounds, and expressions shorten markedly from the verbose round-1 baseline to single-phrase procedure fragments by the late rounds."
+}

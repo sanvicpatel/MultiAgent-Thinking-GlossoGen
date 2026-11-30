@@ -1,0 +1,71 @@
+{
+  "simulation_id": "afb8034b-c35d-49f1-8e26-b7fe715f6f64",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 8.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "8 of 9 conventions were used by every agent. The engineer dictated terse protocols on the link channel while the observer carried them out, so their conventions formed as shorthand plus glosses rather than as a symmetric code. From round 1 the observer used a three-adjective status report and the engineer a 'tone / face / seconds' shorthand, and between rounds 3 and 11 further terms were fixed by question and answer: the observer asked what a term meant, the engineer gave a one-line gloss, and the observer then used that meaning on its own in later rounds. Repair habits were added as well, a yes/no check-back from round 5 and a request for a full restatement from round 8, and in round 9 'tone' was redefined from the bell to the observer's own voice. Only the three-word status report was never taken up or glossed by the engineer. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Three-adjective sensory status report, proposed by field_observer: In round 1 field_observer opened the link with 'dim, whisper, cool' and kept sending exactly one three-adjective snapshot of look, sound and feel in every later round, a format it invented rather than copied from anyone.\nBell 'tone' shorthand with face and seconds, proposed by stabilization_engineer: In round 1 stabilization_engineer sent the compressed three-part instruction 'tone 6f 8s', using 'tone' as shorthand for a bell tone on a named face for a stated duration.\nBell 'tone' shorthand with face and seconds, understood by field_observer: In round 1 field_observer expanded that shorthand into a full action: ring the bell to produce a tone on face 6 and hold it 8 seconds, which is a decoding of three compressed tokens rather than a copy of the engineer's wording."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "'Rotate 20s' = step back, one slow full turn, proposed by stabilization_engineer: In round 3 stabilization_engineer demanded 'rotate 20s' without saying how, and when field_observer asked, fixed the meaning as backing up and making one slow turn in twenty seconds.\n'Rotate 20s' = step back, one slow full turn, understood by field_observer: In round 3 field_observer wrote the whole action out — step back, one slow 360-degree turn in 20 seconds — and at the start of round 4 applied the same 'slow full turn' idea on its own to a new starting orientation without being told again."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'Cool cloth' = room-temperature cloth over the whole face, proposed by stabilization_engineer: In round 4 stabilization_engineer first ordered a 'cool cloth' and then, when field_observer asked, defined it as any cloth at room temperature laid over all of the face.\n'Cool cloth' = room-temperature cloth over the whole face, understood by field_observer: In round 4 field_observer executed it as 'a room-temperature cloth over the entire bottom face', and in round 7 kept the room-temperature reading in a later round when the engineer's instruction no longer spelled it out."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Yes/no check-back on a compressed reading, proposed by field_observer: In round 5 field_observer began squeezing its understanding of the protocol into a terse question ('board all 6, 10s, turn over?') so the engineer could confirm or correct it.\nYes/no check-back on a compressed reading, understood by stabilization_engineer: In round 5 stabilization_engineer decoded that compressed restatement and answered 'yes.' in one word, and did the same in round 12 for the rotation reading, showing it understood what was being asked rather than echoing anything."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'Firm' = brisk fanning, proposed by stabilization_engineer: In round 7 stabilization_engineer asked for 'fan firm' and, when field_observer queried it, defined firm as brisk fanning.\n'Firm' = brisk fanning, understood by field_observer: In round 7 field_observer wrote 'briskly fan the left face and the opposite (right) face', and in round 11 carried the same brisk reading over to an all-faces fanning order without asking again."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "'Restate full step?' request for the whole protocol, proposed by field_observer: In round 8 field_observer added a terse repair request, 'restate full step?', asking for the complete protocol again instead of the fragment it had.\n'Restate full step?' request for the whole protocol, understood by stabilization_engineer: In round 8 stabilization_engineer answered with the whole protocol including the removal step, and in round 10 its restatement supplied the missing 'off' that field_observer's first attempt had dropped, which the observer then performed."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'Tone'/'hum' = the agent's own steady vocal note, proposed by stabilization_engineer: In round 9 stabilization_engineer asked for a 'sustained hum' and, on being asked, redefined it as the observer's voice holding one steady note for ten seconds, changing the earlier bell-tone reading.\n'Tone'/'hum' = the agent's own steady vocal note, understood by field_observer: In round 9 field_observer hummed one steady note with its own voice near all six faces, and in round 13 it read a fresh 'gentle tone' order as its own voice, singing a steady tone with its voice before asking anything."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'Cloth over all' = drape the whole box, proposed by stabilization_engineer: In round 11 stabilization_engineer asked for a 'cool cloth over all' and, when asked, defined it as draping the cloth over the whole box.\n'Cloth over all' = drape the whole box, understood by field_observer: In round 11 field_observer wrote 'Drape the cloth over the whole box', and in round 14 used exactly that whole-box drape again for a new eight-second cooling step, without any further gloss."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 19268,
+      "cache_read_input_tokens": 7475,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

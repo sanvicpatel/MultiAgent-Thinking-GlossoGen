@@ -1,0 +1,61 @@
+{
+  "target": "20261128T203551Z-siddhi-tight_off-pregame_reflect-t256-r15-fd98fe1a/tight_off/seed42",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 6.0,
+  "summary": "6 of 7 conventions were used by every agent. Both agents fell into a compact channel code almost at once: from round 1 the engineer wrote prescriptions as tool, face, seconds and intensity, and the observer turned each into a full action, a field set it asked for outright in round 2 and the engineer kept to for the rest of the run. By round 3 'opposite' meant the face across the Veyru and 'repeat' meant re-running the last prescription. The code was tightened later: in round 8 the engineer fixed an unqualified duration as a total for the whole instruction, and in round 9 'N cycles' was settled as N alternations between opposite faces. From round 11 the observer began asking for bare terms with a question mark, and the engineer's one-line definitions - left face up, steady any pitch, wait for the hum - were then carried out. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 241.0,
+  "conventions": [
+    {
+      "name": "Symptom line ending in 'Tool?'",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "A one-line report of how the Veyru currently looks and sounds, closed with 'Tool?', asks the engineer to name the next procedure to try."
+    },
+    {
+      "name": "Prescription code: tool, face, seconds, intensity",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A channel line naming a tool, the face or edge it goes on, a duration in seconds and an intensity word, with 'xN' for a number of times, is an order to perform exactly that action."
+    },
+    {
+      "name": "'Repeat' = re-run the previous prescription",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Repeat' means perform the immediately preceding prescription again, once unless a count is given."
+    },
+    {
+      "name": "'Opposite' = the face across the Veyru",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'Opposite' names the face directly across from the one just named, so 'bottom plus opposite' means the bottom and top faces."
+    },
+    {
+      "name": "Unqualified durations are totals",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "A duration in seconds covers the whole instruction; it means per face only when the engineer says so."
+    },
+    {
+      "name": "'N cycles' of an alternating opposite-face pair",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "'N cycles' after two opposite faces means N alternations between them, with the stated gap between rings."
+    },
+    {
+      "name": "Bare term plus '?' asks for a definition",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 3,
+      "meaning": "A bare term followed by a question mark asks the engineer to define it, and the engineer's one-line answer fixes what that term means for the action."
+    }
+  ]
+}

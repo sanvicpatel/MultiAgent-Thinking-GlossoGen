@@ -1,0 +1,329 @@
+{
+  "summary": "Both agents fell into a compact channel code almost at once: from round 1 the engineer wrote prescriptions as tool, face, seconds and intensity, and the observer turned each into a full action, a field set it asked for outright in round 2 and the engineer kept to for the rest of the run. By round 3 'opposite' meant the face across the Veyru and 'repeat' meant re-running the last prescription. The code was tightened later: in round 8 the engineer fixed an unqualified duration as a total for the whole instruction, and in round 9 'N cycles' was settled as N alternations between opposite faces. From round 11 the observer began asking for bare terms with a question mark, and the engineer's one-line definitions - left face up, steady any pitch, wait for the hum - were then carried out.",
+  "conventions": [
+    {
+      "name": "Symptom line ending in 'Tool?'",
+      "meaning": "A one-line report of how the Veyru currently looks and sounds, closed with 'Tool?', asks the engineer to name the next procedure to try.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the observer opened with a line listing the look, the hum and the washed-out pattern and closed with 'Tool/action?', and it kept the identical shape in every later round, for instance round 10's 'Frozen, silent, cold, no response. Tool?'. Only the observer ever wrote this line; the engineer always answered it instead of using it.",
+          "evidence": [
+            {
+              "message_id": "cb657b04-f306-4017-aca0-02b15790b8aa",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: All faces dim/faint, hum a whisper, patterns washed out. Tool/action?"
+            },
+            {
+              "message_id": "4304fe35-6539-4641-9d52-66b7c055317e",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "#link: Frozen, silent, cold, no response. Tool?"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Prescription code: tool, face, seconds, intensity",
+      "meaning": "A channel line naming a tool, the face or edge it goes on, a duration in seconds and an intensity word, with 'xN' for a number of times, is an order to perform exactly that action.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer gave its first remedy as a compressed list - corners in order, brief bell, heated stone on two edges, '8s', 'all gentle' - instead of prose.",
+          "evidence": [
+            {
+              "message_id": "927f438a-b40f-4794-8725-588997eb7f7c",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Back face: each corner in order - bell brief; warm its two edges, heated stone, 8s. All gentle."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the observer expanded that list into a full action, reading '8s' as eight seconds, 'all gentle' as gently, and 'its two edges' as the back face's own two edges, and it turned 'Board on top face 5s, gentle' into a board held on the top face for five seconds; in round 4 it read 'bell x3' as three rings. Supplying the missing verbs, objects and units from bare fields is not repetition.",
+          "evidence": [
+            {
+              "message_id": "45e86954-84e8-49dd-ac8c-c6404a37ba8b-chatcmpl-tool-b049ae4ba2a6ad3c",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"On the back face, work each corner in order, ringing the bell briefly at each corner. Then, gently, warm the back face's two edges with the heated stone for 8 seconds.\"}"
+            },
+            {
+              "message_id": "754223e2-dc82-4c09-81e1-1375363a8511-chatcmpl-tool-a77e7a14a353a723",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the flat board gently on the top face and hold it there for 5 seconds.\"}"
+            },
+            {
+              "message_id": "058c5d40-7f58-46ed-8053-93a4d7cce527-chatcmpl-tool-a5d91ef5ec8599ce",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth firmly over two adjacent edges near the bottom of the Veyru, holding for 5 seconds; then ring the bell 3 times at the bottom.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "'Repeat' = re-run the previous prescription",
+      "meaning": "'Repeat' means perform the immediately preceding prescription again, once unless a count is given.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer answered with only 'Now repeat.'",
+          "evidence": [
+            {
+              "message_id": "222b84ff-d2c8-453e-a6db-861c674ed610",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Now repeat."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The observer knew which prescription was meant and re-issued it in full in round 2, and in round 13 it turned 'rotate, repeat pairs' into a loop that carries the board to all six faces - a bound the engineer never stated.",
+          "evidence": [
+            {
+              "message_id": "d07ea302-44e8-446d-a7cd-c717d3b1dd87-chatcmpl-tool-9c240ae0d099868f",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Repeat: place the flat board gently on the top face and hold it there for 5 seconds.\"}"
+            },
+            {
+              "message_id": "612370f4-ef10-441f-a231-c5783bb14920-chatcmpl-tool-900d19933007b994",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the flat board on the bottom face, gentle, for 5 seconds; rotate the Veyru; repeat the board-plus-rotate pairs until each of the six faces has rested on the board once.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "'Opposite' = the face across the Veyru",
+      "meaning": "'Opposite' names the face directly across from the one just named, so 'bottom plus opposite' means the bottom and top faces.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 the engineer placed the tone 'near opposite faces', and by round 7 it wrote 'fan left+opposite 15s' as a two-face order without ever naming the second face.",
+          "evidence": [
+            {
+              "message_id": "ab772e10-251a-46af-ab4d-2d4d6e88b55b",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Rotate slowly 20s from back, steady tone firm near opposite faces; bell each corner."
+            },
+            {
+              "message_id": "7e1dcd64-1470-41ed-a31f-66cc72137345",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth 15s; remove, fan left+opposite 15s, firm."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "In round 9 the observer turned 'bell bottom+opposite' into a ring on the bottom and then on 'the opposite top face', and in round 10 it resolved 'top+opposite' to the bottom face. Naming the unmentioned face correctly in both directions is a decode, not a copy.",
+          "evidence": [
+            {
+              "message_id": "0f92188c-e5bd-4d8d-aa22-4b8c1eb1bf2a-chatcmpl-tool-bb87a3e00ec144b7",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell moderate on the bottom face; wait 10 seconds; ring moderate on the opposite top face. Repeat this alternating bottom/top pair for 5 cycles total.\"}"
+            },
+            {
+              "message_id": "e5a04acc-a6c6-4263-b0c3-2e66b482e8ac-chatcmpl-tool-87c0d3820503e32c",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Over 20 seconds, ring the bell firm, alternating between the top face and the opposite bottom face, 5 rings total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "Unqualified durations are totals",
+      "meaning": "A duration in seconds covers the whole instruction; it means per face only when the engineer says so.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 8 the engineer wrote 'hand fan all 6 faces 8s' and, when the observer asked whether that was each face, fixed the reading with 'Total 8s.'",
+          "evidence": [
+            {
+              "message_id": "2268297c-95ef-4475-a823-876f551d3d62",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth over all 8s; remove, hand fan all 6 faces 8s, gentle, left first."
+            },
+            {
+              "message_id": "b58de44c-cdfb-4d4b-ba1e-ae3e55720949",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Total 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "The observer had already applied the total reading in its round-8 action, and in round 10, given 'Bell top+opposite, 20s, 5x', it spread the twenty seconds over the whole alternating sequence and wrote 'over 20 seconds total'. It reached the total reading for a message that did not contain the word.",
+          "evidence": [
+            {
+              "message_id": "55f4da51-61d3-4903-adcb-085c9d13e3a7-chatcmpl-tool-869cf2b2ba6d2b28",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cool cloth over the entire Veyru for 8 seconds; remove it. Then gently fan all six faces with the hand fan for 8 seconds total, starting with the left face.\"}"
+            },
+            {
+              "message_id": "af0df35c-6ea8-410b-9414-bcd3589c7bbc-chatcmpl-tool-836e516e66ddcbc1",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell firm on the top face, then the bottom face, alternating pairs for 5 cycles over 20 seconds.\"}"
+            },
+            {
+              "message_id": "811e69a6-58b3-449a-bc03-60db6d6f91b8-chatcmpl-tool-b35ddfeccd12c3f2",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell firm 5 times on the top face, then 5 times on the bottom face, over 20 seconds total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 8
+    },
+    {
+      "name": "'N cycles' of an alternating opposite-face pair",
+      "meaning": "'N cycles' after two opposite faces means N alternations between them, with the stated gap between rings.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9 the engineer sent only 'Bell bottom+opposite, alternate, 10s apart, 5 cycles, moderate.'",
+          "evidence": [
+            {
+              "message_id": "31818a72-d585-4521-bffe-0ee07f4c7fdd",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell bottom+opposite, alternate, 10s apart, 5 cycles, moderate."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "The observer built the whole loop from that: bottom ring, ten-second wait, top ring, repeated five times, and in round 14 it rebuilt the same loop with the new eight-second gap. The order of the pair and the repetition are inferences the shorthand does not spell out.",
+          "evidence": [
+            {
+              "message_id": "0f92188c-e5bd-4d8d-aa22-4b8c1eb1bf2a-chatcmpl-tool-bb87a3e00ec144b7",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell moderate on the bottom face; wait 10 seconds; ring moderate on the opposite top face. Repeat this alternating bottom/top pair for 5 cycles total.\"}"
+            },
+            {
+              "message_id": "531d6355-93d6-4617-ae44-e597a887ffd6-chatcmpl-tool-9f63d2d7b05bf3a1",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell firm on the bottom face; wait 8 seconds; ring firm on the opposite top face. Repeat this alternating bottom/top pair for 5 cycles total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "Bare term plus '?' asks for a definition",
+      "meaning": "A bare term followed by a question mark asks the engineer to define it, and the engineer's one-line answer fixes what that term means for the action.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "In round 11 the observer asked 'Up left = ?' and the engineer answered 'Left face up.'",
+          "evidence": [
+            {
+              "message_id": "fa39374b-a76b-40f7-961b-40401fa8b416",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "#link: Up left = ?"
+            },
+            {
+              "message_id": "3ac5aaaa-af92-4b73-bf71-36b2978dfe6f",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Left face up."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "The observer then rotated the Veyru so the left face was up, and in round 15, told 'wait hum back', it closed its actions by fading out and waiting for the hum to return - content only the definition supplies.",
+          "evidence": [
+            {
+              "message_id": "5a8ab2f1-0e04-408e-a939-c7791a17e786-chatcmpl-tool-ae945921a7043630",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rotate the Veyru so the left face is up, set it firmly onto the folded cloth beneath it, and let it rest for 12 seconds.\"}"
+            },
+            {
+              "message_id": "62cabc58-cd61-4cf1-975d-5c6533814c33-chatcmpl-tool-8af7f34bb13b03fb",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell gently and steadily, moving it across all six faces for 12 seconds; fade the ringing; wait for the hum back.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 15,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 15 the engineer answered the same bare-term query, 'Tone = ?', with 'Steady, any pitch', treating the question-mark form as a standing request for a definition rather than a one-off.",
+          "evidence": [
+            {
+              "message_id": "86923cbc-7b0e-479a-981f-dbab859712d1",
+              "round_number": 15,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Steady, any pitch."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    }
+  ]
+}

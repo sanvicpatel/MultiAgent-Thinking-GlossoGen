@@ -1,0 +1,56 @@
+{
+  "simulation_id": "365b850d-b0b2-4e49-9d9d-d317f8dbabe4",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 6.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "6 of 6 conventions were used by every agent. From round one the two agents locked into a fixed division of labour: field_observer opens each round with a short sensory status line and reports the result after acting, while stabilization_engineer answers every report with a compressed procedure. Each side understood the other's shorthand almost immediately — the engineer read the faint descriptors as low intensity in round one, and the observer expanded the terse directive into a concrete sequence that same round. The shared vocabulary then deepened: the observer showed it had resolved 'face-pair' into opposite faces by round seven, per-corner edge grouping by round nine, and the engineer's 'opposite'/'opp' face reference by round eleven, while the 'no change' null-result feedback was in steady use from round four. Under this protocol each convention was used by both agents — one to encode it, the other to decode and act on it — from the round reported. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Multi-sensory status line, proposed by field_observer: field_observer opens the run with a terse sensory description of the Veyru, establishing the status-line format the engineer will answer.\nMulti-sensory status line, understood by stabilization_engineer: In round 1 stabilization_engineer reads 'dim, all faces faint, hum a whisper' as a low-intensity problem and prescribes a gentle, low-intensity procedure, turning the faint descriptor words into concrete treatment parameters instead of echoing them.\nCompact prescription shorthand, proposed by stabilization_engineer: stabilization_engineer's first reply is a telegraphic directive whose parameters must be expanded before they can be executed.\nCompact prescription shorthand, understood by field_observer: In round 1 field_observer turns the compressed directive into a full ordered procedure, unpacking 'rotate, repeat each face-pair' into an explicit rotate-and-repeat-on-each-face operation with 10 s of low-intensity contact, an expansion the shorthand alone does not spell out.\nface-pair = opposite faces, proposed by stabilization_engineer: stabilization_engineer introduces 'face-pair' in the round-1 instruction and reuses it in later rounds as shorthand for covering opposite faces."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "face-pair = opposite faces, understood by field_observer: In round 7 field_observer spells out what a face-pair is, treating back/front, left/right and top/bottom as the three opposite pairs, dividing the 20 s into 10 s per face and writing '(one face-pair done)' — decoding the term rather than repeating it."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'opposite' / 'opp' face reference, proposed by stabilization_engineer: stabilization_engineer introduces 'opposite' in round 11 ('left + opposite') and leans on the abbreviation later in the run.\n'opposite' / 'opp' face reference, understood by field_observer: In round 11 field_observer resolves 'left + opposite' into the left face followed by the opposite right face, and in round 14 turns 'opposite faces, front' into front then opposite back — supplying the correct diametrically-opposed face each time."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'no change' null-result feedback, proposed by field_observer: field_observer first sends the bare token 'no change' after executing the engineer's instruction, establishing it as a null-result signal.\n'no change' null-result feedback, understood by stabilization_engineer: After that first null report stabilization_engineer immediately re-issues the protocol with 'Again', and after the round-5 null report it raises the treatment from round 5's gentle contact to a firm 12 s routine in round 6 — reading 'no change' as a cue to repeat or intensify."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Per-corner grouping, proposed by stabilization_engineer: stabilization_engineer introduces a per-corner unit in round 9, binding a bell strike and a two-edge stone treatment to 'each right corner'.\nPer-corner grouping, understood by field_observer: In round 9 field_observer turns the shorthand into an explicit per-corner loop, ringing the bell at each corner and then holding the stone on the two edges meeting at that corner, 'corner by corner' — imposing the per-corner structure the directive implies."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 25530,
+      "cache_read_input_tokens": 6710,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "simulation_id": "8e2b9ce3-fca9-4543-b304-01394b653748",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 13.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "13 of 14 conventions were used by every agent. Across the fifteen rounds the two agents settled into a fixed division of labour: field_observer reported the Veyru's symptoms and stabilization_engineer answered in a compressed code that field_observer expanded into a concrete stabilize_veyru action. The first shared code, chiming once at each face centre starting from a named face, was in use by round 2, and the stone-beside-each-face and dim/bright lamp codes followed by rounds 2 and 3. Through rounds 5 to 11 the engineer kept adding new codes — soft-surface/cloth, 'pad', cloth-then-fan, board across every face, rotate-then-tone-then-bell-corners, alternate bell, and corner-warm — each shown understood when the observer carried it out with details the engineer never spelled out. A small 'How?'/'Again' handshake also grew up for asking for clearer or repeated instructions, while the terse symptom vocabulary stayed one-directional, produced only by the observer. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse symptom report, proposed by field_observer: In round 1 field_observer opens with a compressed symptom line about glowing corners, ticking and trapped heat instead of a plain description, establishing the short coded-report format it then reuses all run.\nChime once at each face centre, starting from a named face, proposed by stabilization_engineer: In round 1 stabilization_engineer writes the compact instruction that names the action, the 'each face centre' scope and a starting face."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Terse symptom report, understood by stabilization_engineer: In round 7 stabilization_engineer answers 'Dont know' situations by asking 'Symptoms?', and once field_observer returns hot-dim-rumble-gritty-red it replies with a targeted board remedy — treating the list as decision input rather than echoing any of its words.\n'Board on [face], Ns; each face-pair' = board on every face, proposed by stabilization_engineer: In round 7 stabilization_engineer issues the terse board instruction with the scope tag 'each face-pair'.\n'Board on [face], Ns; each face-pair' = board on every face, understood by field_observer: field_observer applies the board to back, front, left, right, top and bottom in turn for twelve seconds each, showing 'each face-pair' means all six faces worked through the opposite pairs, not a single face.\nCloth on a face, then chime the bell twice at the edges, proposed by stabilization_engineer: In round 7 stabilization_engineer pairs a cloth step with the new 'bell edges 2x' tag.\nCloth on a face, then chime the bell twice at the edges, understood by field_observer: field_observer performs the cloth on the back face for twelve seconds and then chimes the bell gently twice at the edges, decoding '2x' as two chimes and keeping the cloth step separate."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Chime once at each face centre, starting from a named face, understood by field_observer: In round 2 field_observer expands it into an explicit action that chimes the right face first and then each of the other five, six in all, decoding both 'start right' and the six-face scope.\nPlace the heated stone beside a face, then every face, proposed by stabilization_engineer: In round 2 stabilization_engineer condenses the stone remedy into object, face, pressure, seconds and an 'each face' scope tag.\nPlace the heated stone beside a face, then every face, understood by field_observer: field_observer turns it into full actions applying the stone to the bottom face and then each of the other five for five seconds each, in two wordings, showing it read 'by' as beside and 'each face' as all six rather than one."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Dim lamp on one face, bright lamp on another, held N seconds, proposed by stabilization_engineer: In round 3 stabilization_engineer gives the compact two-face lamp code specifying which face is dim, which is bright, the duration and pressure.\nDim lamp on one face, bright lamp on another, held N seconds, understood by field_observer: field_observer carries out dim-at-back and bright-at-front held firm for twelve seconds, decoding which face gets which brightness along with the duration and firmness.\n'Again' = repeat the previous action, proposed by field_observer: In round 3 field_observer asks 'again?' after no effect and stabilization_engineer confirms 'yes, again', fixing the repeat signal between them.\n'Again' = repeat the previous action, understood by field_observer: field_observer then repeats the whole lamp procedure rather than inventing a new attempt, showing it read 'again' as repeat the same steps."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'Soft surface, [face] up' = push that face up with the cloth, proposed by stabilization_engineer: In round 5 stabilization_engineer invents the shorthand pairing 'soft surface' with a face and an upward action.\n'Soft surface, [face] up' = push that face up with the cloth, understood by field_observer: field_observer maps 'soft surface' to the cloth and 'left up' to pressing and pushing the left face surface upward for twenty seconds, supplying the object and motion the code only implied.\n'How?/Clarify?' = request a clearer restatement, proposed by field_observer: In round 5 field_observer answers a terse instruction it cannot execute with 'How?', establishing the clarification request.\n'How?/Clarify?' = request a clearer restatement, understood by stabilization_engineer: stabilization_engineer immediately restates it more simply as 'Pad, left up', and in round 6 after another 'How?' reissues the same remedy with explicit steps (fold a pad, turn it bottom-up, rest eight seconds) — showing it read the question as a call for expansion, not a new plan.\n'Pad' = folded cloth; 'put it on a pad, [face] up' = rest the box on the pad face up, proposed by stabilization_engineer: In round 5 stabilization_engineer introduces 'Pad, left up', and in round 6 spells out the resting form as 'put it on a pad, bottom up, rest'."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "'Pad' = folded cloth; 'put it on a pad, [face] up' = rest the box on the pad face up, understood by field_observer: field_observer first builds the folded cloth into a pad and uses it on the left face, then later turns the box so the bottom face is up and sets it resting on the pad for eight seconds — turning the code into physical steps the engineer never listed.\nCloth for N seconds, then fan the named faces, proposed by stabilization_engineer: In round 6 stabilization_engineer compresses a two-step cloth-plus-fan repair into 'cloth 8s; fan bottom/top'.\nCloth for N seconds, then fan the named faces, understood by field_observer: field_observer expands it into pressing the cloth on the faces for eight seconds and then fanning the bottom and top faces, keeping the two steps and the named faces distinct as the code intended."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Rotate for N seconds, tone two faces, then bell each corner, proposed by stabilization_engineer: In round 8 stabilization_engineer gives the three-part rotate / tone / bell-corner code.\nRotate for N seconds, tone two faces, then bell each corner, understood by field_observer: field_observer rotates the box for twenty seconds, produces a tone toward the right and left faces, and chimes once at each of the eight corners — supplying the corner count and order the code left implicit."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Alternate the bell between two faces, N-second pause, M cycles, proposed by stabilization_engineer: In round 9 stabilization_engineer introduces the alternating-bell pattern with pause length, cycle count and pressure.\nAlternate the bell between two faces, N-second pause, M cycles, understood by field_observer: field_observer alternates a firm chime between the left and right faces with a twenty-second pause over five cycles, unpacking the whole pattern into a timed, ordered action."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "At each corner of a face, chime the bell and warm the two meeting edges, proposed by stabilization_engineer: In round 11 stabilization_engineer compresses a corner-and-edge repair into 'Each right corner: bell, warm 2 edges 8s'.\nAt each corner of a face, chime the bell and warm the two meeting edges, understood by field_observer: field_observer goes corner by corner on the right face, chiming the bell and holding the heated stone on the two edges that meet at each corner for eight seconds, expanding the '2 edges' and the per-corner scope into concrete geometry."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 26842,
+      "cache_read_input_tokens": 12602,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

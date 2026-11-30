@@ -1,0 +1,545 @@
+{
+  "summary": "Throughout the run the stabilization_engineer sent compressed directives over the link and the field_observer turned them into full action sequences, so a shared telegraphic code built up quickly. Already in round 1 the pair fixed that a trailing number-plus-'s' is a hold time, that 'from X' names the starting face, that 'warm stone' is the heated stone, and that force words like 'gentle' and 'firm' set pressure. Counts ('bell x3') were added in round 2, the dim/bright pair and 'at once' over rounds 4 and 5, and the 'Symptoms?' request drew terse status reports in round 7. From round 8 onward the engineer's '1:/2:' numbered steps and phrases like 'trace edges', 'whole box', 'tone', and 'soft surface' were each decoded correctly by the field_observer, leaving the two agents with a stable, compact protocol by round 14.",
+  "conventions": [
+    {
+      "name": "Hold time written as 'Ns' (seconds)",
+      "meaning": "A number followed by the letter 's' tells how many seconds a tool is held or applied at a spot.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization_engineer's first instruction ends with '8s', a compact stand-in for an eight-second hold.",
+          "evidence": [
+            {
+              "message_id": "d11f4399-6e35-415b-9512-6a91d07eb770",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell: once at center of each face, gentle, from right. Warm stone beside it, 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field_observer rendered '8s' as 'hold it there for 8 seconds' while composing a brand-new bell-and-stone routine, so it read the figure as a duration rather than echoing it.",
+          "evidence": [
+            {
+              "message_id": "8bcac0fb-8298-4cc2-a72c-13bf5cacf5c8-chatcmpl-tool-bfc7244ae308eca0",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell once at the center of each of the 6 faces, gently, starting at the right face and moving in order through the remaining 5 faces. Then place the heated stone beside the Veyru and hold it there for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'from X' = starting face of the sequence",
+      "meaning": "'from X' names the face where the six-face sequence begins.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer closes the bell instructions with 'from right'.",
+          "evidence": [
+            {
+              "message_id": "d11f4399-6e35-415b-9512-6a91d07eb770",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell: once at center of each face, gentle, from right. Warm stone beside it, 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field_observer wrote 'starting at the right face', and in round 4 turned 'from bottom' into 'starting at the bottom face', applying the shorthand to a different routine.",
+          "evidence": [
+            {
+              "message_id": "8bcac0fb-8298-4cc2-a72c-13bf5cacf5c8-chatcmpl-tool-bfc7244ae308eca0",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell once at the center of each of the 6 faces, gently, starting at the right face and moving in order through the remaining 5 faces. Then place the heated stone beside the Veyru and hold it there for 8 seconds.\"}"
+            },
+            {
+              "message_id": "80ed41ae-8ffc-44e4-9475-b154f62ff4fc-chatcmpl-tool-95dc171c450c552e",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell once at the center of each of the 6 faces, gently, starting at the bottom face and moving in order through the remaining 5 faces. Then place the heated stone beside the Veyru and hold it there for 15 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'Warm stone' = the heated stone",
+      "meaning": "'Warm stone' refers to the heated stone the actor then places or presses.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer refers to a 'Warm stone' to be placed beside the object.",
+          "evidence": [
+            {
+              "message_id": "d11f4399-6e35-415b-9512-6a91d07eb770",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell: once at center of each face, gentle, from right. Warm stone beside it, 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field_observer translated 'Warm stone' into 'the heated stone' and built the placing action around it.",
+          "evidence": [
+            {
+              "message_id": "8bcac0fb-8298-4cc2-a72c-13bf5cacf5c8-chatcmpl-tool-bfc7244ae308eca0",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell once at the center of each of the 6 faces, gently, starting at the right face and moving in order through the remaining 5 faces. Then place the heated stone beside the Veyru and hold it there for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Force words 'gentle/firm/moderate'",
+      "meaning": "'gentle', 'firm', and 'moderate' set how much pressure or softness to apply.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer attaches 'gentle' and, in round 2, 'firm' to instructions to grade the force.",
+          "evidence": [
+            {
+              "message_id": "d11f4399-6e35-415b-9512-6a91d07eb770",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell: once at center of each face, gentle, from right. Warm stone beside it, 8s."
+            },
+            {
+              "message_id": "d7823dff-7503-44e9-bdc7-7082320b6ad8",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone beside each face, 5s, firm."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The field_observer rendered 'gentle' as 'gently' in round 1, 'firm' as 'firmly' in round 2, and 'moderate' as 'moderate pressure' in round 15, treating the words as a physical intensity rather than copying them.",
+          "evidence": [
+            {
+              "message_id": "8bcac0fb-8298-4cc2-a72c-13bf5cacf5c8-chatcmpl-tool-bfc7244ae308eca0",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell once at the center of each of the 6 faces, gently, starting at the right face and moving in order through the remaining 5 faces. Then place the heated stone beside the Veyru and hold it there for 8 seconds.\"}"
+            },
+            {
+              "message_id": "54def099-a8a6-4245-ad28-e938bf59cb7c-chatcmpl-tool-bbadf4b0e07ca5bc",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Take the heated stone and, face by face, hold it firmly pressed beside each of the 6 faces in sequence, holding it in place for 5 seconds at each face.\"}"
+            },
+            {
+              "message_id": "6a70c80c-4dda-40eb-877f-cb63b6ec73b6-chatcmpl-tool-b5feb63d9735fa54",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Prop the right side of the Veyru up on the cloth as a soft surface, lifting the right side with moderate pressure, and hold it moderately and completely still for 10 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Repeat count written as 'xN'",
+      "meaning": "A suffix 'xN' (as in 'bell x3' or 'x6') means repeat the strike or action N times.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer writes 'bell x3' as shorthand for a repeated strike.",
+          "evidence": [
+            {
+              "message_id": "0917816e-409e-4b1a-80c8-a6de408b019b",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 2 bottom edges cloth 5s firm, bell x3"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the field_observer expanded 'bell x3' to 'ring the bell 3 times', and in round 7 read 'bell x2' as 'ring the bell 2 times' inside a fresh cloth-then-bell sequence.",
+          "evidence": [
+            {
+              "message_id": "d814b0dd-fbbb-4e5d-9517-eb5d1e8c4c5f-chatcmpl-tool-bcd3b8fc9420f47c",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth firmly against the 2 bottom edges of the Veyru and hold it there for 5 seconds, then ring the bell 3 times.\"}"
+            },
+            {
+              "message_id": "a4da5610-9cb8-4792-9a81-7bdb9df48768-chatcmpl-tool-9d59a9ad80a4ef6c",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth against the back face of the Veyru and hold it there for 12 seconds, then ring the bell 2 times.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "'Dim A, bright B' lighting pair",
+      "meaning": "In 'Dim A, bright B' the first-named face is darkened and the second brightened.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the engineer writes 'Dim bottom, bright top' to describe the target lighting.",
+          "evidence": [
+            {
+              "message_id": "522147d3-648f-4a58-90aa-a67652a4a05a",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim bottom, bright top, at once 15s, gentle"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "In round 4 the field_observer built an action 'so the bottom is dimmed while the top stays bright', and in round 11 decoded 'Dim right, bright left' into cloth over the right face with a bright lamp at the left.",
+          "evidence": [
+            {
+              "message_id": "d970974c-5b8d-405a-aa19-c2dd1411d20c-chatcmpl-tool-b7c2983ca7bc6b76",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the flat board gently in place horizontally just above the center of the Veyru, between the top and bottom faces, for 15 seconds, so the bottom is dimmed while the top stays bright.\"}"
+            },
+            {
+              "message_id": "850d8b83-3d0d-4cd1-b9c0-0ed29e27d26a-chatcmpl-tool-b5f852df772a87b8",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"At once, with both hands: gently drape the cloth over the right face of the Veyru to dim it while holding the bright lamp at the left face to brighten it, for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "'at once' = simultaneous two-handed action",
+      "meaning": "'at once' signals that the two operations should be carried out together at the same time.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the engineer appends 'at once' to the dim/bright instruction.",
+          "evidence": [
+            {
+              "message_id": "522147d3-648f-4a58-90aa-a67652a4a05a",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim bottom, bright top, at once 15s, gentle"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "In round 5 the field_observer rendered it as 'At once, with both hands', doing cloth and lamp together simultaneously — a two-handed pairing the shorthand alone does not spell out.",
+          "evidence": [
+            {
+              "message_id": "ce254dbb-021f-4fe2-86bf-66931d0218a5-chatcmpl-tool-83e6ff02b45f7de6",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"At once, with both hands: gently drape the cloth over the bottom face of the Veyru to dim it while holding the bright lamp at the top to brighten the top face, keeping both in place for 15 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "'Symptoms?' request for a status report",
+      "meaning": "'Symptoms?' asks the field_observer to report the object's current state as a terse feature list.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6 the engineer sends the one-word request 'Symptoms?'.",
+          "evidence": [
+            {
+              "message_id": "6c8faf7c-394b-4487-8d77-8c1ae78cfd62",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Symptoms?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 the field_observer answered with terse status lists ('1 face bright, whine, vibrate' and 'Hot, dim, rumble, gritty, red'), giving a report rather than echoing the question.",
+          "evidence": [
+            {
+              "message_id": "29c48260-2647-4188-aae5-4d0bcc2a35c6",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: 1 face bright, whine, vibrate."
+            },
+            {
+              "message_id": "c1cb9565-775d-4276-8b43-76dbaad35b9a",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: Hot, dim, rumble, gritty, red."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "Numbered steps '1:/2:' with 'rotate, repeat x6'",
+      "meaning": "Entries '1:' and '2:' are steps done in order, and 'rotate, repeat x6' means turn the object to the next face and repeat for all six faces.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "In round 8, after the field_observer asks 'Numbered steps?', the engineer replies '1: stone right 20s firm. 2: rotate, repeat x6.'",
+          "evidence": [
+            {
+              "message_id": "18199a04-5609-4107-91ec-6969af99d29f",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#link: Numbered steps?"
+            },
+            {
+              "message_id": "fc280eee-18b0-4526-b322-f6199d73a5c9",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 1: stone right 20s firm. 2: rotate, repeat x6."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "In round 8 the field_observer turned the numbered list into an ordered routine — hold the right face 20 s, rotate to the next face, repeat six times — and in round 13 reused the same pattern for 'stone top'.",
+          "evidence": [
+            {
+              "message_id": "d6e25b86-4b58-4cd4-8f4c-6a568fac9de7-chatcmpl-tool-a7536d535e537135",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the heated stone firmly against the right face of the Veyru for 20 seconds. Then rotate the Veyru so the next face is on the right, and repeat the same 20-second firm hold, six times total, once for each face.\"}"
+            },
+            {
+              "message_id": "af9627ba-6af4-4fdd-ae6a-6becbac20397-chatcmpl-tool-927cf873df03c439",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the heated stone firmly beside the top face of the Veyru for 20 seconds. Then rotate the Veyru to bring the next face to the top and repeat the same 20-second firm hold beside it, six times total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 8
+    },
+    {
+      "name": "'trace edges' = all twelve edges",
+      "meaning": "'trace edges' means run the tool along every one of the object's twelve edges in sequence.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9 the engineer writes 'trace edges' after the corner work.",
+          "evidence": [
+            {
+              "message_id": "32be1616-99c1-4604-a289-1b61c963224c",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm each left corner 20s firm, trace edges."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "In round 9 the field_observer expanded it to 'trace along each of the 12 edges of the Veyru in sequence', supplying the count the shorthand leaves implicit.",
+          "evidence": [
+            {
+              "message_id": "5caf1f2b-4c75-45de-9eae-26b68406888d-chatcmpl-tool-a6604c746ea42c76",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the heated stone firmly against each of the 4 left-side corners of the Veyru, holding 20 seconds at each corner. Then take the warm stone and trace along each of the 12 edges of the Veyru in sequence.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "'whole box' = the entire object",
+      "meaning": "'Over the whole box' means drape the cloth so it covers the entire object, all its faces.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 10,
+          "agent_id": "field_observer",
+          "explanation": "In round 10, asked 'Cloth where?', the engineer answers 'Over the whole box.'",
+          "evidence": [
+            {
+              "message_id": "727ce119-d29b-4d0e-a302-b8d5c67822c8",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "#link: Cloth where?"
+            },
+            {
+              "message_id": "909ae313-75fa-40c8-bf58-9bc28659c4bc",
+              "round_number": 10,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Over the whole box."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "In round 11 the field_observer rendered it 'Drape the cloth over the whole box, covering the entire Veyru', equating 'box' with the whole object and extending the cover to all faces.",
+          "evidence": [
+            {
+              "message_id": "d54481ea-b654-4bab-9ba0-a63f5b3aa8ff-chatcmpl-tool-9bd6b5b5e40763bd",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cloth over the whole box, covering the entire Veyru, and hold it there for 8 seconds to cool it. Then fan the top face and bottom face with the hand fan, firmly, for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "'tone X' = strike the bell at X",
+      "meaning": "'tone' plus faces ('tone right+left', 'tone top+bot') means strike or sound the bell at those faces.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 12 the engineer writes 'tone right+left'.",
+          "evidence": [
+            {
+              "message_id": "dc9019e6-fb9b-4685-878a-83fb6a3c453c",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Rotate 5s, tone right+left gentle; bell x1 corners"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "In round 12 the field_observer decoded 'tone right+left' as striking the bell at the right and left sides, and in round 14 read 'tone top+bot' as striking the top and bottom faces.",
+          "evidence": [
+            {
+              "message_id": "542f0168-69d4-4544-88b7-07fad4a41b7a-chatcmpl-tool-b6cbad4effc7473e",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rotate the Veyru slowly over 5 seconds. Then strike the bell gently once at the right side and once at the left side. Then ring the bell once at each of the 8 corners of the Veyru in sequence.\"}"
+            },
+            {
+              "message_id": "d9f08507-3ec7-4ef6-9ae0-ed52599a3094-chatcmpl-tool-a8658a1158dc3aad",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rotate the Veyru slowly over 20 seconds, then strike the bell firmly once at the top face and once at the bottom face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "'Soft surface' = the cloth as a prop",
+      "meaning": "'Soft surface' means using the cloth as a soft prop to raise one side of the object.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 14,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 14 the engineer writes 'Soft surface, left up, 12s, gentle, still.'",
+          "evidence": [
+            {
+              "message_id": "0158e46b-2d6d-46f3-a023-267c6379d00e",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Soft surface, left up, 12s, gentle, still."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "field_observer",
+          "explanation": "In round 14 the field_observer decoded 'Soft surface' as 'the cloth as a soft surface' and propped the left side on it, and in round 15 did the same for 'right up'.",
+          "evidence": [
+            {
+              "message_id": "6831c7e4-d586-4a89-b20d-0338f81a596c-chatcmpl-tool-8369bc147c6befa3",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Prop the left side of the Veyru up on the cloth as a soft surface, lifting the left side gently, and hold it gently and completely still for 12 seconds.\"}"
+            },
+            {
+              "message_id": "6a70c80c-4dda-40eb-877f-cb63b6ec73b6-chatcmpl-tool-b5feb63d9735fa54",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Prop the right side of the Veyru up on the cloth as a soft surface, lifting the right side with moderate pressure, and hold it moderately and completely still for 10 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 14
+    }
+  ]
+}

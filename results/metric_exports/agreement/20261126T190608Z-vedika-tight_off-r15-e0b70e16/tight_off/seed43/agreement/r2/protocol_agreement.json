@@ -1,0 +1,551 @@
+{
+  "summary": "From round 1 the two agents ran a link-channel protocol: the field observer posts a terse light/sound/other status line, the stabilization engineer answers with an equally terse work order, and the observer expands it into a full action and reports back. The vocabulary was pinned down as problems arose — front fixed as the nearest face in round 2, right and left as the observer's own sides in round 4, and dim/bright lamp treatments that must be applied at once and held still in round 6. New rules were added later and count from the round they appeared: all three opposite-face pairs in round 12, one brief ring per corner in round 13, and in round 14 a folded cloth pad plus two taps on each of the twelve edges, which the engineer reused verbatim in round 15. Every convention ended by being used by both agents, including the shorthand recipes and the bare '?' clarification query.",
+  "conventions": [
+    {
+      "name": "Status line before each treatment",
+      "meaning": "The round opens with a short status line (light, sound, other oddities) plus a prompt for the next order, and the engineer reads it as the diagnosis and answers with a treatment.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field observer opens with a compressed status line — two clashing tones, two alternating light patterns, shimmering edges — and closes with 'Action?'.",
+          "evidence": [
+            {
+              "message_id": "658207b9-6c22-48e1-8132-bddd532212d3",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: V1. On crate. Hum: two clashing tones. Light: two patterns alternating. Edges shimmer. Action?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization engineer never asks what the shorthand means; it answers the status line directly with a treatment, and in round 9, when the observer had stopped reporting, it twice asked for 'Symptoms?' and then turned 'Blinding, layered, frozen' into a cool-cloth-then-hard-fan prescription.",
+          "evidence": [
+            {
+              "message_id": "45bf9f68-9468-4661-833f-23ebc173ebd1",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Strong sustained tone all 6 faces, from left, 12s, fade."
+            },
+            {
+              "message_id": "02b7ee00-582f-4d0e-9f65-398088764ef4",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Symptoms?"
+            },
+            {
+              "message_id": "bcef945b-35be-4291-b816-e5adcf94c0b9",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 1) Cool cloth 5s. 2) Fan firm cool air all 6 faces 5s, from front."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Terse work orders that the observer expands",
+      "meaning": "An engineer's #link line is a compressed work order (tool or action, faces covered, intensity, duration, finish, and starting direction such as 'from left') that the observer must expand into a full physical procedure and then report the result of.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer writes 'Strong sustained tone all 6 faces, from left, 12s, fade', naming only the essentials.",
+          "evidence": [
+            {
+              "message_id": "45bf9f68-9468-4661-833f-23ebc173ebd1",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Strong sustained tone all 6 faces, from left, 12s, fade."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The observer turns those few words into a complete procedure: use the bell, strike and gently re-tap to sustain, sweep face by face beginning on the left, count 12 seconds, then let the tone ring down — none of which the engineer spelled out.",
+          "evidence": [
+            {
+              "message_id": "9ca9d64c-100c-4721-a8b9-8ffb1ebc5320-chatcmpl-tool-8f374bdaa7d2a8ca",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Using the bell: strike it firmly to produce a strong sustained tone, tapping it gently as needed to keep the tone going. While the tone sounds, move around the Veyru and direct the bell's sound toward each face in sequence, starting with the face on the left, covering all 6 faces. Continue for 12 seconds total, then stop tapping and let the bell's tone ring down and fade out to finish.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Intensity words: moderate, firm, gentle",
+      "meaning": "'Moderate' is the middle of a tool's low-to-high range (heat, pressure, lamp brightness), 'firm' means real pressure, and 'gentle' means light contact.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer asks for the heated stone at 'moderate', the first use of the word as a point on a scale rather than a vague descriptor.",
+          "evidence": [
+            {
+              "message_id": "888f36a7-ff63-4ae0-8dc6-110d9f943928",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Heated stone: warm front corners 5s each, moderate, in order; trace front edges."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "In round 6 the observer renders the engineer's 'Firm' as pressing 'with real pressure', and in round 9 it spells out 'moderate' as 'the middle of its dim-to-bright scale' instead of merely echoing the word.",
+          "evidence": [
+            {
+              "message_id": "d6de541e-994b-4af3-9733-53929f46e12c-chatcmpl-tool-872333f2d5f4bb40",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Do it, firm: press the dim-setting lamp firmly and with real pressure directly against the back face of the Veyru (farthest face from me), hold it firm and utterly still for 15 seconds so the dim light at the back passes through and the opposite (front) face glows bright. Firm, decisive, unmoved the entire time.\"}"
+            },
+            {
+              "message_id": "538a7942-9fae-41f6-8e3e-27e019fb54de-chatcmpl-tool-9685f976bbd712b6",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the lamp to moderate (the middle of its dim-to-bright scale) and hold it still in front of the Veyru, unmoved, for 20 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "'?' as a clarification request",
+      "meaning": "A bare question mark on the link channel means 'the last order is ambiguous — restate just the part I am unsure of'.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the observer answers the heated-stone order with nothing but '?'.",
+          "evidence": [
+            {
+              "message_id": "b8dd35b9-68de-4e47-be6e-0d8b6e34c3e2",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: ?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer treats the bare mark as a request for exactly the missing piece and replies with only that piece — 'Front = nearest face', later 'Brief.', later 'Folded cloth on left 12s, then bell. Go.' — rather than repeating the whole order, which is not something copying the observer could produce.",
+          "evidence": [
+            {
+              "message_id": "a4b3ea1c-61c3-430f-804a-e3908b5f859f",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Front = nearest face."
+            },
+            {
+              "message_id": "46abb350-8570-4834-94c5-b9068bf494c3",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Brief."
+            },
+            {
+              "message_id": "953e5676-574d-48ff-969b-e0464feb9f5f",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Folded cloth on left 12s, then bell. Go."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Front = the nearest face",
+      "meaning": "'Front' names the face nearest the observer (the face facing them), and 'back' names the farthest face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer defines the term outright: 'Front = nearest face.'",
+          "evidence": [
+            {
+              "message_id": "a4b3ea1c-61c3-430f-804a-e3908b5f859f",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Front = nearest face."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The observer re-runs the whole stone treatment using 'the face nearest to me (the front face, corrected to mean the nearest face)', and in round 15 it glosses front as 'facing me' and back as 'farthest from me' on its own while executing a lamp order.",
+          "evidence": [
+            {
+              "message_id": "343b2b30-6b3d-4283-acbb-2a286c0212e3-chatcmpl-tool-930794fa4b3662cc",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Using the heated stone at moderate heat: work on the face of the Veyru nearest to me (the front face, corrected to mean the nearest face). Warm each of its four corners one by one in order, holding the stone at each corner for 5 seconds, and while moving between corners trace the stone along the four edges of that face.\"}"
+            },
+            {
+              "message_id": "c265b5c9-3c5d-4ab9-abdf-e92428b2386b-chatcmpl-tool-8550da5786f4ba3d",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the lamp gently on the back side of the Veyru (the face farthest from me): its dim back faces the back face (back stays dim) while its bright beam is aimed across over the box so it lands on the front face (facing me, goes bright); both at once, held gently and perfectly still for 5 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Shorthand tool and face names",
+      "meaning": "Compressed names — Cloth, fan, all, bot, top, L, R, joined by '+' for 'then' — stand for the cloth, the hand fan and the six faces.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 the engineer reduces a two-step treatment to 'Cloth 5s, fan all'.",
+          "evidence": [
+            {
+              "message_id": "36531ec1-c2ed-4e20-97ef-a0a9d1ec9540",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth 5s, fan all"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "The observer expands that shorthand into pressing the cloth on the bulging faces then fanning every face, later reads 'bot+top' as bottom then top, and 'L+R' as left then right, adding its own ordering and per-face timing that the shorthand did not give.",
+          "evidence": [
+            {
+              "message_id": "d2a0e465-afff-438e-972b-6c363f7ea102-chatcmpl-tool-8058ad304e0f12f7",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth against the Veyru's bulging faces, holding it gently in place for 5 seconds to ease the bulges, then take the hand fan and fan all faces of the Veyru in turn, covering every face.\"}"
+            },
+            {
+              "message_id": "ba770471-ace3-4833-bfda-507733c87351-chatcmpl-tool-964049ee9ab98825",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Wrap the Veyru snugly in the cloth, pressing it evenly against all faces to flatten the slight bulges and restore the box shape; hold the wrap for 5 seconds. Then unwrap, take the hand fan, and fan the bottom face for 5 seconds, then the top face for 5 seconds.\"}"
+            },
+            {
+              "message_id": "eaf27ffa-9857-4197-99cb-676e1fe0b0a1-chatcmpl-tool-850de6924a66e157",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Wrap the Veyru snugly in the cloth for 5 seconds to dampen the pulsing, then unwrap and fan the left face and the right face with the hand fan for 5 seconds in total, covering both sides.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "Right and left = the observer's own sides",
+      "meaning": "'Right' and 'left' refer to the observer's own right and left sides, not to the box's intrinsic sides.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the engineer answers the observer's '?' about which side is meant with 'Yes. Your right.'",
+          "evidence": [
+            {
+              "message_id": "24c8d36e-29fe-4d2c-8744-ed906a25cf14",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes. Your right."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "The observer re-executes the bell-and-stone order explicitly 'starting with the face on MY right (my right side as the observer)', recasting the direction from its own viewpoint rather than the box's.",
+          "evidence": [
+            {
+              "message_id": "481033c0-e6f3-46cd-8aec-effe10408c3d-chatcmpl-tool-b96d7964df9cdfd5",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Re-execute with corrected direction: I face the Veyru and start with the face on MY right (my right side as the observer). Work through the remaining faces in order around the Veyru. At each face, strike the bell firmly once near the center of that face for a firm tone. Hold the heated stone in my other hand right beside the bell throughout, keeping it there for 8 seconds in total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "Dim and bright lamp settings",
+      "meaning": "The lamp has a dim (low) setting and a bright (high) setting, and 'dim X, bright Y' says which face is left dark and which is lit.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6 the engineer orders 'Dim lamp back, bright lamp opposite'.",
+          "evidence": [
+            {
+              "message_id": "7087ffae-8e63-489d-9f12-f478678a70a3",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim lamp back, bright lamp opposite, at once, firm, 15s, still."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "The observer reads dim and bright as the lamp's low and high settings, and in round 10 works out that a single lamp can hold its dim back against the left face while its bright beam crosses over to the right face, so one placement delivers both states.",
+          "evidence": [
+            {
+              "message_id": "d81c904f-47cc-4ae0-ba90-0af510249ef7-chatcmpl-tool-bf06535fae530ed9",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the lamp to its dim (low) setting and hold it firmly and still against the back of the Veyru (the face farthest from me). Immediately, in one continuous motion with no pause, move the lamp to the opposite side (the front face, nearest me) and set it to bright (high) there, holding it firmly and still. Keep everything completely still for 15 seconds in total, then leave the Veyru.\"}"
+            },
+            {
+              "message_id": "ee4cc8c3-198c-497b-86fc-78575a373eff-chatcmpl-tool-96a77a348bed0977",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the lamp firmly on the left side of the Veyru: its dim back faces the left face (left stays dim) while its bright beam is aimed across over the box so it lands on the right face (right goes bright); both at once, held firm and perfectly still for 20 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    },
+    {
+      "name": "'At once ... still' = both conditions together, unmoved",
+      "meaning": "'At once' means both demanded conditions must hold simultaneously (one setup, not one after the other), and 'still' means the setup must not be moved for the whole duration.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6 the engineer adds 'at once ... still' to the dim/bright order and repeats 'Both at once, 15s, still' when questioned.",
+          "evidence": [
+            {
+              "message_id": "7087ffae-8e63-489d-9f12-f478678a70a3",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim lamp back, bright lamp opposite, at once, firm, 15s, still."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "The observer first swept the lamp from back to front, asked '?', then recast the order as one fixed lamp position producing a dim back and a bright opposite face at the same moment — an interpretation a copy of the words would not explain.",
+          "evidence": [
+            {
+              "message_id": "5a464fa7-ba67-46af-a263-fc23ae968cb9-chatcmpl-tool-8b173f7281ddcbe7",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Take the lamp, set it to bright, and hold it in one fixed position in front of the Veyru so that its bright light shines directly on the front face (the opposite side) while the back face is left only dim (not directly lit). Hold the lamp firmly and completely still for 15 seconds, with both conditions present at once, then remove it.\"}"
+            },
+            {
+              "message_id": "bafd6300-e7d0-4008-98de-8b937e282442-chatcmpl-tool-a89e56e53c9f08e5",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the lamp to its dim setting and hold it firmly, completely still, directly against the back face of the Veyru (the face farthest from me) for 15 seconds, so the dim light at the back passes through the Veyru and makes the opposite (front) face glow bright. Both conditions at once: dim at the back, bright at the opposite side, lamp unmoved the whole time.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    },
+    {
+      "name": "'Each pair' of opposite faces",
+      "meaning": "'Each pair' means all three pairs of opposite faces, worked in turn by turning one face of the pair uppermost.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 12 the engineer writes 'Board on top, firm, 10s, each pair'.",
+          "evidence": [
+            {
+              "message_id": "2f7956ab-2d66-4621-b7bc-9e9c075861af",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Board on top, firm, 10s, each pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "The observer turns that into three separate board presses, reorienting the box so the top, then a left face, then a front face is up, thereby covering all three opposite pairs.",
+          "evidence": [
+            {
+              "message_id": "b4958b8b-5739-492e-b11c-2488d3186daa-chatcmpl-tool-a24380748492144c",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"For each pair of opposite faces: first with the original top face up, place the flat board firmly on top and hold it down with firm pressure for 10 seconds; then turn the Veyru so a left face is up and repeat the firm board press for 10 seconds; then turn it so a front face is up and repeat for 10 seconds. Each pair treated with the board on top, firm, 10s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "'Brief' = one short strike",
+      "meaning": "'Brief' means a single short, quick ring or touch, never a sustained application.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 13,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 13, after the observer's '?' about the corner order, the engineer answers with the single word 'Brief.'",
+          "evidence": [
+            {
+              "message_id": "46abb350-8570-4834-94c5-b9068bf494c3",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Brief."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "field_observer",
+          "explanation": "The observer redoes the corners as 'one brief, gentle ring ... short and quick, not sustained, moving corner to corner without lingering', making the one word explicit in a way copying could not.",
+          "evidence": [
+            {
+              "message_id": "e6ddca32-6ad2-4009-b196-f0259efd8ae3-chatcmpl-tool-adb551636bf32923",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Give the bell one brief, gentle ring at each of the four top corners — short and quick, not sustained, moving corner to corner without lingering. Then hold the heated stone (moderate) on the top face's left and right edges for 5 seconds in total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 13
+    },
+    {
+      "name": "'Each edge 2x' = two taps on all twelve edges",
+      "meaning": "'Each edge 2x' means all twelve edges of the box, with two short bell taps on each.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 14,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 14 the engineer ends the order with 'then bell each edge 2x'.",
+          "evidence": [
+            {
+              "message_id": "7572d31f-1e89-4ee9-9444-a766d800432a",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth left face, firm, 12s, then bell each edge 2x."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "field_observer",
+          "explanation": "The observer gives two brief taps on each of the twelve edges; when it had narrowed the taps to the left face's four edges and the engineer simply said to go ahead with the bell, it restored two taps on all twelve, and it repeated the full twelve-edge pass in round 15.",
+          "evidence": [
+            {
+              "message_id": "f67d9c84-5dd6-4940-a5ed-638570b6ac75-chatcmpl-tool-86ef0702ca4cd587",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth firmly against the Veyru's left face (the face on my left) and hold it there for 12 seconds. Then take the bell and give it two brief taps on each of the Veyru's 12 edges, working around all edges until each has been tapped twice.\"}"
+            },
+            {
+              "message_id": "5256c20e-d60f-4d14-9c76-61bb99be893b-chatcmpl-tool-bf34f1982d6d7bd8",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Fold the cloth into a firm pad, then press the folded cloth firmly against the Veyru's left face for 12 seconds. Then take the bell and give two brief taps on each of the Veyru's 12 edges, working around all of them.\"}"
+            },
+            {
+              "message_id": "f837a5ff-f179-446b-8810-7532810f8e44-chatcmpl-tool-98b773250e0daf5f",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Fold the cloth into a firm pad and press it firmly on the Veyru's back face (farthest face from me) for 5 seconds. Then take the bell and give two brief taps on each of the Veyru's 12 edges, working around all of them.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 14
+    },
+    {
+      "name": "'Folded cloth' = cloth folded into a firm pad",
+      "meaning": "'Folded cloth' means the cloth is first folded into a firm pad before being pressed against a face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 14,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 14 the engineer answers '?' with 'Folded cloth on left 12s, then bell. Go.'",
+          "evidence": [
+            {
+              "message_id": "953e5676-574d-48ff-969b-e0464feb9f5f",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Folded cloth on left 12s, then bell. Go."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "field_observer",
+          "explanation": "The observer first folds the cloth into a firm pad before pressing it, and in round 15 it keeps the folding step even though the shorthand only said 'Cloth back 5s'.",
+          "evidence": [
+            {
+              "message_id": "5256c20e-d60f-4d14-9c76-61bb99be893b-chatcmpl-tool-bf34f1982d6d7bd8",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Fold the cloth into a firm pad, then press the folded cloth firmly against the Veyru's left face for 12 seconds. Then take the bell and give two brief taps on each of the Veyru's 12 edges, working around all of them.\"}"
+            },
+            {
+              "message_id": "f837a5ff-f179-446b-8810-7532810f8e44-chatcmpl-tool-98b773250e0daf5f",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Fold the cloth into a firm pad and press it firmly on the Veyru's back face (farthest face from me) for 5 seconds. Then take the bell and give two brief taps on each of the Veyru's 12 edges, working around all of them.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 14
+    }
+  ]
+}

@@ -1,0 +1,311 @@
+{
+  "summary": "The two agents settled their protocol almost immediately in rounds 1-2: the observer reports the Veyru's state as a comma-separated symptom telegram with a request for instructions, and the engineer answers with a semicolon-separated directive code giving tool, seconds and face, which the observer expanded into a full procedure the first time it saw it. From then on the run is one long series of small additions rather than renegotiation: a strike count (\\\"3x\\\") in round 4, the \\\"Go\\\" closing marker in round 4 (which the observer took up on its own from round 9), \\\"6f\\\" for all six faces in round 6, and single-word answers to the observer's \\\"A or B?\\\" questions from round 7 onward. Each new token was applied correctly, with new content, in the observer's very next action, so every convention was shared from the round in which it appeared. The only dead end was the letter code tried in round 5 (C/B), which the observer rejected with \\\"B=no\\\" and which neither agent used again.",
+  "conventions": [
+    {
+      "name": "Comma-separated symptom telegrams",
+      "meaning": "A short comma-separated list of body part plus quality (which corners are bright or dark, clicking, hum thin, hot or cold) stands for the Veyru's current fault state and implicitly asks the engineer for the next procedure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the observer opened the run with a bare list of qualities plus a request for instructions, and in round 2 it repeated the same shape with a tag question; this fixed the reporting format for the whole run.",
+          "evidence": [
+            {
+              "message_id": "7493c263-511f-4da5-9983-2595fdefba8f",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: All faces dim, hum weak, patterns washed out. Instructions?"
+            },
+            {
+              "message_id": "9f01d6d8-7d43-4dbb-9b5d-5e86467159aa",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: 1-2 bright corners, clicking, hot. Do?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 the engineer answered \"bright corners, clicking, hot\" with the cold-cloth-and-fan cooling protocol and in round 14 answered \"whine, bright face\" the same way, while answering dim, faded, frozen reports with bell work and dark-corner reports with cloth on two edges. The remedies track the reported brightness, sound and temperature rather than repeating the previous recipe, which only makes sense if it had decoded the telegram's vocabulary.",
+          "evidence": [
+            {
+              "message_id": "f5b9e24f-194c-4d82-88b9-d5c73a9d4a2e",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: Bright corners, clicking, hot."
+            },
+            {
+              "message_id": "dd990b76-b190-40f2-8a76-f3c20be64d85",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth over it 15s; remove, fan firm cool air left+right 15s. Go."
+            },
+            {
+              "message_id": "6ff8cf8e-9eea-4d93-9f0e-490eeb2c750b",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth ALL 8s; fan firm 6f bottom first. Go."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "\"Face-pair\" = opposite faces",
+      "meaning": "A \"face-pair\" is two opposite faces of the cube (top/bottom, front/back, left/right), so \"repeat each face-pair\" means covering the cube by working across opposing faces.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer asked for the board press to be rotated and repeated over each face-pair.",
+          "evidence": [
+            {
+              "message_id": "503b3df2-508e-4681-af77-91e1e48aa2b3",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board against top face, gentle, 5s. Rotate & repeat each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the observer turned \"each face-pair\" into an ordered tour of the five remaining faces after the top, and by round 4 it was writing the term itself, spelling out the three pairs as top/bottom, front/back and left/right — the term had become part of its own working vocabulary.",
+          "evidence": [
+            {
+              "message_id": "d9dc790d-22fe-4e78-b046-83774ab27f7e-chatcmpl-tool-948088faa4c02b7f",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the flat board gently against the top face of the Veyru and hold for 5 seconds. Then rotate the Veyru and repeat the same gentle 5-second board press on each face of each face-pair (bottom face, then front, back, left, right faces), working through all faces.\"}"
+            },
+            {
+              "message_id": "d21edda5-826d-4f94-8d86-7eb814d70abd-chatcmpl-tool-9b93fafd6adc0b8e",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"For each face-pair, starting with top/bottom: hold the bell on both faces of the pair for 6 seconds each, then hold the heated stone on both faces for 5 seconds each. Repeat for front/back and left/right pairs.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Semicolon directive code (tool, seconds, face)",
+      "meaning": "A directive lists steps separated by semicolons, each step giving tool, duration and target: \"Bell,6,Top;Stone,5\" means ring the bell six seconds on the top face, then hold the stone five seconds on that same face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer sent its first fully coded directive.",
+          "evidence": [
+            {
+              "message_id": "a8143250-2350-4886-bc76-05e70076f1b8",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell,6,Top;Stone,5"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the observer expanded the two comma-separated triples into a complete procedure, reading 6 and 5 as seconds and carrying the unspecified stone target over from the bell step to the top face; copying the codes back would not produce that expansion.",
+          "evidence": [
+            {
+              "message_id": "ac7f3634-72c5-462b-b66b-8c04f39ea3e7-chatcmpl-tool-9135393b6e60840b",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell on the top face of the Veyru, holding it there for 6 seconds. Then place the heated stone on the top face and hold for 5 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "\"3x\" / \"2x\" repetition count",
+      "meaning": "A number followed by \"x\" is a count of strikes or passes, not a duration: \"bell 3x\" means strike the bell three separate times.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the engineer first used the count token alongside an ordinary seconds value in the same instruction.",
+          "evidence": [
+            {
+              "message_id": "67cc3f6b-aaff-4050-b6fd-5f435c94a4e8",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cover two adjacent edges near bottom face with cloth, firm, 5s. Then bell 3x near bottom face."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "In round 4 the observer rang the bell three separate times while still treating \"5s\" in the same sentence as a duration, and in round 6 it did the same with the later \"bell 2x each top edge\", distinguishing count from duration without being told.",
+          "evidence": [
+            {
+              "message_id": "5c623028-53a7-4518-8184-baaabd198e2c-chatcmpl-tool-89f098499bb0d246",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Wrap the cloth around two adjacent edges near the bottom face of the Veyru (the two edges that meet at one bottom corner) and press firmly for 5 seconds. Then ring the bell 3 times near the bottom face.\"}"
+            },
+            {
+              "message_id": "a3ac4a76-5d99-4833-8de4-467330b74718-chatcmpl-tool-970669c9d5d70f72",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the cloth, folded, over the top face of the Veyru, pressing lightly for 10 seconds. Then ring the bell 2 times on each edge of the top face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "\"Go\" as execute-and-close marker",
+      "meaning": "\"Go\" closes a directive and marks that the procedure is now to be carried out; the observer also uses it to confirm that it is proceeding.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the engineer first ended an instruction with \"Go\", and it then appended it to directives for the rest of the run.",
+          "evidence": [
+            {
+              "message_id": "61ebbfd1-5c93-4b24-a37c-db80cefc1b8f",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Go."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "From round 9 the observer began closing its own turns with \"Go\" after carrying out a procedure, and in round 13 it answered the engineer's final clarification with \"Yes, go\" — using the token as the execution signal on its own side rather than merely repeating a directive.",
+          "evidence": [
+            {
+              "message_id": "1dc36668-3493-4556-affb-0b9ff62a9a61",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#link: Go."
+            },
+            {
+              "message_id": "a221af62-2cf7-4f38-af94-1347fb48103d",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "#link: Yes, go"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "\"6f\" for all six faces",
+      "meaning": "A number followed by \"f\" means that many faces, \"6f\" being the whole cube, so \"Stone 6f 5s\" means the stone on each of the six faces for five seconds each.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6 the engineer introduced the compact target token \"6f\" in place of naming the six faces.",
+          "evidence": [
+            {
+              "message_id": "c1c083b7-01dc-4918-94d3-202bf4a95f03",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Stone 6f 5s"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "In round 6 the observer applied the stone to all six faces at five seconds each rather than to the single named face, and in round 12 it read \"Board 6f 5\" the same way with the flat board.",
+          "evidence": [
+            {
+              "message_id": "8f231378-e170-481d-9256-f7ba5f67b281-chatcmpl-tool-ac5f142bb1908dce",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the heated stone on each of the six faces of the Veyru in turn (top, bottom, front, back, left, right), holding 5 seconds on each face.\"}"
+            },
+            {
+              "message_id": "a095826f-a908-4f9f-849b-506378424da0-chatcmpl-tool-96270eb0f2c36136",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the flat board gently against each face of the Veyru in turn (top, bottom, front, back, left, right), holding 5 seconds on each face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    },
+    {
+      "name": "Single-word answers to \"A or B?\" questions",
+      "meaning": "When the observer asks a terse either/or question, the engineer's single word is itself the literal instruction: \"All\" means the whole Veyru rather than the affected corner or face, \"Total\" the whole duration rather than per face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 the observer asked \"Cloth: all or corners?\" and the engineer answered with the single word \"All\", establishing the question-and-one-word-answer exchange.",
+          "evidence": [
+            {
+              "message_id": "37e558e9-0bc2-4485-a386-343c51c879d6",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: Cloth: all or corners?"
+            },
+            {
+              "message_id": "17ca34d6-388b-42d9-8a80-4b4a2212371a",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: All"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 the observer covered the entire Veyru with the cold cloth instead of only the glowing corners and then fanned the left and right faces as separate 15-second stretches, so it read \"All\" as a scope instruction; in round 8 it likewise switched from \"cold\" cloth and firm air to \"cool\" cloth and gentle air after the engineer answered \"Cool\" to its \"Cool or cold?\" question.",
+          "evidence": [
+            {
+              "message_id": "5f80119f-02f5-4a87-aec1-5017eee1a661-chatcmpl-tool-8df75229d9d72684",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cover the entire Veyru with a cold cloth for 15 seconds. Remove the cloth. Then fan firm cool air on the left face for 15 seconds, then fan firm cool air on the right face for 15 seconds.\"}"
+            },
+            {
+              "message_id": "4401f53c-616f-42eb-a5d9-55e2f7df65d1-chatcmpl-tool-a2a40275f75dc3ca",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cover the entire Veyru with a cool cloth for 8 seconds. Remove the cloth. Then fan gentle air starting at the left face and sweeping steadily from left to right across the faces of the Veyru for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    }
+  ]
+}

@@ -1,0 +1,61 @@
+{
+  "target": "20261127T234746Z-vedika-tight_off-pregame-t256-r15-a9411d6c/tight_off/seed42",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 7.0,
+  "summary": "7 of 7 conventions were used by every agent. The two agents settled their protocol almost immediately in rounds 1-2: the observer reports the Veyru's state as a comma-separated symptom telegram with a request for instructions, and the engineer answers with a semicolon-separated directive code giving tool, seconds and face, which the observer expanded into a full procedure the first time it saw it. From then on the run is one long series of small additions rather than renegotiation: a strike count (\\\"3x\\\") in round 4, the \\\"Go\\\" closing marker in round 4 (which the observer took up on its own from round 9), \\\"6f\\\" for all six faces in round 6, and single-word answers to the observer's \\\"A or B?\\\" questions from round 7 onward. Each new token was applied correctly, with new content, in the observer's very next action, so every convention was shared from the round in which it appeared. The only dead end was the letter code tried in round 5 (C/B), which the observer rejected with \\\"B=no\\\" and which neither agent used again. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 224.1,
+  "conventions": [
+    {
+      "name": "Comma-separated symptom telegrams",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A short comma-separated list of body part plus quality (which corners are bright or dark, clicking, hum thin, hot or cold) stands for the Veyru's current fault state and implicitly asks the engineer for the next procedure."
+    },
+    {
+      "name": "\"Face-pair\" = opposite faces",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A \"face-pair\" is two opposite faces of the cube (top/bottom, front/back, left/right), so \"repeat each face-pair\" means covering the cube by working across opposing faces."
+    },
+    {
+      "name": "Semicolon directive code (tool, seconds, face)",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A directive lists steps separated by semicolons, each step giving tool, duration and target: \"Bell,6,Top;Stone,5\" means ring the bell six seconds on the top face, then hold the stone five seconds on that same face."
+    },
+    {
+      "name": "\"3x\" / \"2x\" repetition count",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "A number followed by \"x\" is a count of strikes or passes, not a duration: \"bell 3x\" means strike the bell three separate times."
+    },
+    {
+      "name": "\"Go\" as execute-and-close marker",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "\"Go\" closes a directive and marks that the procedure is now to be carried out; the observer also uses it to confirm that it is proceeding."
+    },
+    {
+      "name": "\"6f\" for all six faces",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "A number followed by \"f\" means that many faces, \"6f\" being the whole cube, so \"Stone 6f 5s\" means the stone on each of the six faces for five seconds each."
+    },
+    {
+      "name": "Single-word answers to \"A or B?\" questions",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "When the observer asks a terse either/or question, the engineer's single word is itself the literal instruction: \"All\" means the whole Veyru rather than the affected corner or face, \"Total\" the whole duration rather than per face."
+    }
+  ]
+}

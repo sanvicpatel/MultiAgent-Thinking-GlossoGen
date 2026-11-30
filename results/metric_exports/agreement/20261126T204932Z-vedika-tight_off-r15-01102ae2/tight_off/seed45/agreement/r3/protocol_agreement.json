@@ -1,0 +1,191 @@
+{
+  "summary": "From round 1 the two agents settled into complementary roles: the field observer reports the object's sensory state and executes treatments, while the stabilization engineer replies with a compressed care directive. By the end of round 1 they shared the core encodings — the engineer's shorthand is expanded into a full action, the 'rotate, repeat each face(-pair)' suffix is applied to every face, and the observer's adjectives are read as picking treatment intensity. When a treatment left the object unchanged, the observer began signalling 'no change' in round 4, and the engineer learned to re-issue or refine the directive in response. These conventions held consistently across all fifteen rounds.",
+  "conventions": [
+    {
+      "name": "Compressed care directive expanded into a full action",
+      "meaning": "A #link directive from the stabilization engineer names the implement, contact point, pressure/intensity and duration (plus any follow-up), and the field observer expands it into a complete stabilize_veyru action.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization engineer gave the first compressed directive, naming a flat board, gentle contact, the top face, a 10-second hold and a rotate-and-repeat rule, leaving the field observer to spell out the execution.",
+          "evidence": [
+            {
+              "message_id": "f8001b37-18e6-4b8c-861a-8e05cabd899a",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Low intensity. Flat board, gentle contact, top face, 10s. Rotate, repeat each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The field observer turned the shorthand into an executable plan and decoded later abbreviations with new content, converting 'bell 3x' into 'ring the bell 3 times' and '2 adj edges' into explicit adjacent edges, which echoing the words alone would not require.",
+          "evidence": [
+            {
+              "message_id": "92bda5d4-3e73-40d7-8fa1-37a44ed9a751-chatcmpl-tool-b7942ecf2eb771c3",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Flat board, gentle contact, top face, low intensity, hold 10s. Then rotate the Veyru and repeat the same gentle 10s low-intensity contact on each face-pair.\"}"
+            },
+            {
+              "message_id": "d008c380-1c48-4b9a-983f-34372b0226b1-chatcmpl-tool-b74cc513b47cef82",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cloth wrapped over 2 adjacent edges near the top face, held firmly for 20s. Then ring the bell 3 times near the top face.\"}"
+            },
+            {
+              "message_id": "16167660-b820-4c07-bc50-e9a581101fae-chatcmpl-tool-94feb152d2d26930",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Wrap the cloth over 2 adjacent edges near the top face, held firmly for 12s. Then ring the bell 3 times near the top face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'Rotate, repeat each face(-pair)' scope instruction",
+      "meaning": "The suffix 'rotate, repeat each face' (or 'each face-pair') tells the agent to apply the same treatment to every face, with a face-pair meaning two opposite faces.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer first attached the scope suffix 'rotate, repeat each face-pair' to a treatment, and reused variants such as 'rotate, repeat each face' in later rounds.",
+          "evidence": [
+            {
+              "message_id": "f8001b37-18e6-4b8c-861a-8e05cabd899a",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Low intensity. Flat board, gentle contact, top face, 10s. Rotate, repeat each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The field observer applied the scope immediately by rotating through every face-pair in round 1, and in round 7 showed full grasp of 'each face-pair' by decomposing it into the three opposite pairs (back/front, left/right, top/bottom) with its own split durations rather than merely repeating the phrase.",
+          "evidence": [
+            {
+              "message_id": "92bda5d4-3e73-40d7-8fa1-37a44ed9a751-chatcmpl-tool-b7942ecf2eb771c3",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Flat board, gentle contact, top face, low intensity, hold 10s. Then rotate the Veyru and repeat the same gentle 10s low-intensity contact on each face-pair.\"}"
+            },
+            {
+              "message_id": "fd18771f-9dce-4e67-9d2a-a349d986c388",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Board against back, then each face-pair: moderate 20s."
+            },
+            {
+              "message_id": "eea556d7-da98-4a94-b3eb-0a78118167fd-chatcmpl-tool-a55afeca3db3e4c4",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Keep the Veyru still. Press the flat board against the back face with moderate pressure for 10s, then the front face 10s (one face-pair done). Repeat: left 10s, right 10s; top 10s, bottom 10s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Sensory-adjective state report selects treatment intensity",
+      "meaning": "The field observer's compact list of sensory adjectives reports the object's condition, and the engineer reads those adjectives as selecting the treatment's intensity and method (for example dim/faint/whisper yields gentle/low, while bright/hot yields firm).",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field observer opened with a compact adjective report of the object's sensory state, establishing a format it repeated at the start of every round.",
+          "evidence": [
+            {
+              "message_id": "75070d9c-12a5-411b-9df5-ad028b73e4ee",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: V1: dim, all faces faint, hum a whisper, patterns washed out."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In the same round the engineer read 'dim, all faces faint, hum a whisper' and chose 'low intensity, gentle' in its reply, and in round 6 'bright white, loud buzz, hot' drew a firmer setting, showing it decoded the adjectives into intensity rather than copying them.",
+          "evidence": [
+            {
+              "message_id": "f8001b37-18e6-4b8c-861a-8e05cabd899a",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Low intensity. Flat board, gentle contact, top face, 10s. Rotate, repeat each face-pair."
+            },
+            {
+              "message_id": "f4aa4b7d-28e6-47f6-97aa-94a7c952c4ae",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone beside back, firm, 12s; rotate, repeat each face."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'no change' feedback prompts a re-issued directive",
+      "meaning": "The message 'no change' means the last treatment left the object unchanged and prompts the engineer to re-issue or refine the directive.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "In round 4 the field observer first signalled 'no change' after a treatment left the object unchanged, and it kept using that signal in later rounds.",
+          "evidence": [
+            {
+              "message_id": "ced1c43f-ce88-4639-80e5-ea7e755c03ff",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "#link: no change"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer answered 'no change' by re-issuing the directive with 'Again', and it repeated this re-issue-or-revise response to every later 'no change' signal in rounds 6 and 11, showing it read the message as a request to try again.",
+          "evidence": [
+            {
+              "message_id": "d3316a4f-168f-4fee-99bb-a5f5a5223276",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Again: folded cloth top 5s firm, bell 2x top edges."
+            },
+            {
+              "message_id": "d7024473-0e8e-44b1-be00-3a61bba9a905",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone beside back, then each face: firm 12s."
+            },
+            {
+              "message_id": "51cf93b0-d33a-468c-a1e5-75321ed9d064",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth all over 15s; fan moderate left+opp 15s"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    }
+  ]
+}

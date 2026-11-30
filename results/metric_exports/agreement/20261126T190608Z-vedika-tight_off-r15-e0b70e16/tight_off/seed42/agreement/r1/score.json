@@ -1,0 +1,61 @@
+{
+  "target": "20261126T190608Z-vedika-tight_off-r15-e0b70e16/tight_off/seed42",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 5.0,
+  "summary": "5 of 7 conventions were used by every agent. Agreement forms first on the reporting side: in round 1 the engineer sets the template (faces, edges and corners read for light, sound, heat and movement) and the observer uses it in every report through the final round. From round 2 the engineer writes instructions in an increasingly terse code \u2014 durations like 8s, counts like 3x, 'all 8s' for the eight corners, and from round 5 face-qualified sets such as 'top corners' \u2014 and the observer shows it has understood each note by expanding it into a full procedure, though it never writes the abbreviations back itself. Rounds 5, 7, 9 and 10 add further pieces the two share: the alternating top/bottom bell code, 'all over' for the whole object, and a pause length that is later compressed to 'alt 20s' and 'alt 8s'. The engineer's bare 'Go.' go-ahead is never taken up by the observer, so it does not become part of the shared protocol. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 300.6,
+  "conventions": [
+    {
+      "name": "Status-report template: faces, edges, corners x light, sound, heat, movement",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A status report must say, for faces, edges and corners, what is seen (light), heard (sound), felt as heat, and any movement, so that 'edges/corners dim, hum a whisper, no heat' means edges and corners are faintly lit, the object hums quietly and it is not warm."
+    },
+    {
+      "name": "Timing and count codes: '8s' = eight seconds, '3x' = three times",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A numeral followed by s is a duration in seconds and a numeral followed by x is a repeat count, while 'all 8s' in the cloth note names the eight corners (the later '8s' in the same note being the duration)."
+    },
+    {
+      "name": "Face-qualified landmark sets: 'top corners' = the four corners of the top face",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'Each top corner' means the four corners of the top face and 'each top edge' the four edges of that face, with 'left corners' meaning the corners on the left face."
+    },
+    {
+      "name": "Alternation code: 'Alt ... t/b xN' = strike alternately at the top and bottom face N times",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'Alt bell t/bx5' means strike the bell alternately at the top and bottom faces, one strike at each in turn, five strikes in all, with 't/b' standing for the top and bottom faces as a pair."
+    },
+    {
+      "name": "Pause length in the alternate-bell recipe ('10s pauses', 'alt 20s', 'alt 8s')",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "A time value attached to the alternating-bell recipe ('10s pauses', later compressed to 'alt 20s' or 'alt 8s') is the length of the silence between successive strikes, repeated for the stated number of cycles."
+    },
+    {
+      "name": "'All over' = the whole Veyru, every face",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'All over' (later just 'all') means the whole object rather than one named face, i.e. every face, and by extension its edges and corners."
+    },
+    {
+      "name": "Bare go-ahead markers ('Go.' and '.')",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "A message that is only 'Go.' (and later a bare '.') is a go-ahead carrying no new content: the instruction already given is approved and should now be carried out."
+    }
+  ]
+}

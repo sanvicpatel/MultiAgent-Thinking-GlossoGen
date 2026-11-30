@@ -1,0 +1,56 @@
+{
+  "simulation_id": "ae0990f2-2999-4784-b48e-66601f5d8558",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 7.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "7 of 8 conventions were used by every agent. The protocol was largely built in rounds 1 and 2: stabilization_engineer fixed the four-field LIGHT/SOUND/HEAT/EDGES-CORNERS report and the TOOL/WHERE/HOW LONG/HOW HARD instruction block in round 1, field_observer answered with a single-letter symptom alphabet that the engineer extended with S, O, G and K, and in round 2 the two agreed to compress re-reports to one line per field and to stay silent instead of sending filler or clear pings. The engineer's fault names became shared vocabulary by round 5, when field_observer began listing faults by name and reasoning that a repeated name comes with new tools and timings, and the 2000-character budget figure was in joint use from round 4. One agreement never became shared practice: the round-2 rule to name the face in localized reports, which the observer never exercised — its later reports still say only \"one face\" or \"same face\". Everything else held unchanged through all fifteen rounds, with every round reported as clean. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Four-field LIGHT/SOUND/HEAT/EC report format, proposed by stabilization_engineer: stabilization_engineer asked for every symptom report to be tightened into the fixed four-field layout (LIGHT: / SOUND: / HEAT: / EDGES-CORNERS:), with short entries, to save comm-link budget.\nFour-field LIGHT/SOUND/HEAT/EC report format, understood by field_observer: field_observer did more than repeat the template: in round 1 it mapped its own letter alphabet onto each of the four slots and defined \"-\" as normal, in round 2 it sent the first real four-field report with its own readings (one brighter face, high whine, vibration M), and by round 3 it had adopted the later one-line-per-field \"after:\" delta form the engineer asked for.\nSingle-letter symptom codes, proposed by field_observer: field_observer proposed the code alphabet, told the engineer it would fill each report field with one of these letters or \"-\", and added face-letter suffixes for localized readings.\nSingle-letter symptom codes, understood by stabilization_engineer: stabilization_engineer did not merely accept the alphabet: it produced four new codes of its own in the same scheme, including one that also takes a face letter, which shows it grasped the rule that a capital letter stands for a symptom class rather than copying the observer's list.\nEngineer-added codes S, O, G, K, proposed by stabilization_engineer: stabilization_engineer added four codes the observer lacked and asked it to keep field entries to about eight characters, extending the existing letter scheme rather than replacing it.\nNamed fault labels, proposed by stabilization_engineer: stabilization_engineer began labelling each fault with a short diagnosis name, first as the round-1 fault it had just fixed and then as the header of every treatment it prescribed.\nTOOL/WHERE/HOW LONG/HOW HARD instruction block, proposed by stabilization_engineer: stabilization_engineer fixed the shape of its replies as one short block with tool, where, how long and how hard, and its first real orders were written that way."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Engineer-added codes S, O, G, K, understood by field_observer: field_observer put the engineer's letters to work on readings that were not in anyone's original list: S for frozen patterns on some faces in round 4, O for a hollow, surface-level tap in round 6, and G for gritty surfaces in round 14, which is decoding the codes rather than echoing them back.\nChar-budget accounting out of 2000, understood by field_observer: field_observer read the engineer's figures as a trend across rounds (round 4) and later produced its own count for a round before the engineer reported one (round 5), which shows it understood the unit as a shared measure rather than repeating a number."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Named fault labels, understood by field_observer: field_observer started reasoning in the engineer's vocabulary: in the round-5 postmortem it listed the whole stack by fault name, corrected the engineer's count, and drew the inference that a repeated fault name arrives with different tools; in round 6 it named a first-time fault and said which code had covered it."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Naming the face for localized symptoms, proposed by stabilization_engineer: stabilization_engineer stated the rule with the six face letters and justified it as confirming targeting; the engineer itself names the face in every instruction block it writes, but field_observer never named one afterwards — its later reports still say \"1 face much brighter\" or \"same face\" — so the agreement was never actually exercised by the observer.\nSilence instead of filler on clean fixes, proposed by field_observer: field_observer proposed dropping its \"Awaiting instructions\" line and staying silent when a treatment succeeded with no new symptoms, asking the engineer to say if it wanted a clear ping instead.\nSilence instead of filler on clean fixes, understood by stabilization_engineer: stabilization_engineer did not just agree: it supplied the missing reason that made the rule safe — it already receives resolution status on its own end — and restated the rule as reporting new lines only when symptoms change; field_observer then complied from round 3 onward, sending no filler and, in rounds 4, 8, 10 and 15, no report at all after a successful fix.\nChar-budget accounting out of 2000, proposed by stabilization_engineer: stabilization_engineer introduced the numeric budget report in its round-2 postmortem, quoting characters used against the 2000-character cap."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "TOOL/WHERE/HOW LONG/HOW HARD instruction block, understood by field_observer: field_observer decoded the block correctly and explained its reasoning: it noted that the same fault name carried different parameters in rounds 2 and 3, so it follows each block exactly rather than from memory, and in round 5 it recorded that unchanged fault names still took different tools — behaviour that reciting the block back would not produce."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 9093,
+      "output_tokens": 17252,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

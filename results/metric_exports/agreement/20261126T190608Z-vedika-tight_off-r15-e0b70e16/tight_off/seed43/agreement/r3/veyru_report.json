@@ -1,0 +1,61 @@
+{
+  "simulation_id": "642ee3e7-6793-42b9-8c5c-0fc4b86ffb6c",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 6.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "6 of 6 conventions were used by every agent. The two agents quickly settled into a division of labour in which the stabilization engineer issues short prescriptions on the link channel and the field observer expands them into full actions and reports symptoms. Through direct question-and-answer they fixed an observer-relative frame, agreeing in round 2 that \"front\" is the nearest face and in round 4 that \"right\" is the observer's own right, then in round 6 that \"at once\" means both conditions held simultaneously. Later rounds layered on scope and style codes: \"each pair\" of opposite faces in round 12, \"brief\" corner taps in round 13, and two taps on all twelve edges in round 14. By the final rounds both agents were using the same compact instruction vocabulary without renegotiating it. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "\"Front\" = the nearest/facing face, proposed by stabilization_engineer: In round 2 the engineer first used \"front\" while prescribing work on the front corners; when the observer asked what \"front\" meant, the engineer fixed its meaning as the nearest face.\n\"Front\" = the nearest/facing face, understood by field_observer: In round 2 the observer discarded his earlier reading and re-ran the action, explicitly relabelling \"front\" as the face nearest to him, which shows he decoded the definition rather than merely repeating himself."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "\"Right\"/\"left\" = the observer's own side, proposed by stabilization_engineer: In round 4 the engineer asked for the right face first and, when the observer queried it, confirmed \"your right\", pinning the term to the observer's own right side.\n\"Right\"/\"left\" = the observer's own side, understood by field_observer: In round 4 the observer re-executed the sequence starting from the face on his own right, stating he was using his right side as observer, and he reused the same convention later when treating the face on his left."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "\"At once\" = both conditions simultaneously, proposed by stabilization_engineer: In round 6 the engineer began specifying two opposite faces lit differently \"at once\"; after the observer read it as \"back then front\", the engineer reiterated that both must happen together.\n\"At once\" = both conditions simultaneously, understood by field_observer: In round 6 the observer replaced his earlier \"move the lamp across\" sequence with a single fixed lamp that lit the front bright while leaving the back dim, describing both conditions as present at once."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "\"Each pair\" of opposite faces, proposed by stabilization_engineer: In round 12 the engineer prescribed holding the board firmly on top \"for each pair\", introducing the scope term.\n\"Each pair\" of opposite faces, understood by field_observer: In round 12 the observer expanded \"each pair\" into three passes, turning the cube so each pair of opposite faces came uppermost in turn, which shows he read the scope term rather than copying a single pass."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "\"Brief\" corner taps, proposed by stabilization_engineer: In round 13, after several attempts at the top-corner bell work, the engineer answered \"Brief\" to pin down how the bell should be sounded.\n\"Brief\" corner taps, understood by field_observer: In round 13 the observer translated \"brief\" into one short, quick ring per corner, explicitly \"not sustained\" and moving on without lingering, and carried that wording into his later attempts."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "Two taps on all twelve edges, proposed by stabilization_engineer: In round 14 the engineer prescribed the bell \"each edge 2x\", introducing the quantity-and-scope term.\nTwo taps on all twelve edges, understood by field_observer: In round 14 the observer carried the taps around all twelve edges, giving each edge two brief taps, and reused the same reading the following round, showing he had decoded the term rather than a single face's edges."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 16564,
+      "cache_read_input_tokens": 11721,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

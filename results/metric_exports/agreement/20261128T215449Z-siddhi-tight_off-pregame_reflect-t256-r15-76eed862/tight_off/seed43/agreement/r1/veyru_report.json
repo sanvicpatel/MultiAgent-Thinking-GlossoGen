@@ -1,0 +1,71 @@
+{
+  "simulation_id": "fb757685-4d5d-45cf-ae2c-3a121daba8c7",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 5.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "5 of 6 conventions were used by every agent. The two agents settled almost at once into a call-and-response: the observer reports the Veyru's state in the link channel and asks for an instruction, and the engineer answers with a compressed keyword recipe that the observer expands into a full stabilize_veyru action, from round 1 onward. They then kept refining the code in short exchanges — a tag for whether a duration is per-face or total (rounds 5-9), a bare '??' meaning 'restate that' (rounds 8-12), a dim/bright two-lamp scheme with left/right shorthand (rounds 10-11), 'the 2 forming each corner' for a corner's edge-pair (round 13), and 'near' meaning sound the bell without touching (round 14). The engineer never used the '??' signal itself, but every other convention was taken up by both agents. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse recipe expanded into a full action, proposed by stabilization_engineer: In its first link reply the engineer gives the whole procedure as bare keywords: bell, steady and firm, all six faces at once, 12 s, from the left, let fade.\nTerse recipe expanded into a full action, understood by field_observer: The observer turns that keyword string into a complete action, expanding 'steady firm' to 'steady and firm', 'from left' to 'starting from the left face', fixing the 12 seconds, and rendering 'Let fade' as 'let the sound fade' — decoding rather than copying."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Duration-scope code: 'each' vs 'total'/'both', proposed by field_observer: The observer is first to pin down a duration's scope, asking in round 5 whether the figure is '8s each face?' instead of leaving it open."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Duration-scope code: 'each' vs 'total'/'both', understood by stabilization_engineer: In round 6 the engineer answers 'Yes, 15s both', using 'both' with fresh content to mean each lamp gets the full time, and in round 9 answers 'No, 5s total' to fix the opposite meaning — so the engineer has taken up both ends of the code, not just echoed a number."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "'??' as a restate request, proposed by field_observer: In round 8 the observer, stuck on an unclear instruction, sends a bare '??'."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'??' as a restate request, understood by field_observer: After the observer's '??' at the end of round 9 and again in round 12, the engineer replies with a shortened restatement ('Cloth 5s, fan 5s', later 'Board on top, 10s, firm'), showing it reads '??' as a request to restate; the engineer never sends the signal itself."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Dim/bright opposite-side two-lamp scheme, proposed by stabilization_engineer: In round 10 the engineer orders a dim lamp on the left with a bright one opposite, then shortens this to 'Dim L, bright R'.\nDim/bright opposite-side two-lamp scheme, understood by field_observer: The observer decodes 'Dim L, bright R' into dimming the room lamp on the left and setting the right lamp to full bright, and after the engineer confirms 'Yes' to 'Two lamps?', runs both lamps at once — treating them as two separate lamps, which echoing the wording alone would not explain."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "'The 2 forming each corner' = corner edge-pair, proposed by stabilization_engineer: Asked 'Which edges?', the engineer answers 'The 2 forming each corner' in round 13.\n'The 2 forming each corner' = corner edge-pair, understood by field_observer: The observer then warms, for each of the four corners, 'the 2 edges that form that corner', applying the edge-pair meaning to its own action."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "'Near' = bell off the surface, proposed by stabilization_engineer: In round 14 the engineer specifies the bell '2x near each edge'.\n'Near' = bell off the surface, understood by field_observer: The observer rings the bell '2 times near each of the 4 edges... keeping the bell off the surface', reading 'near' as no-contact, and reuses it in round 15 as 'near the front face... without touching'."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 5245,
+      "output_tokens": 16730,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "summary": "Across the fifteen rounds the two agents settled into a compact request-and-command protocol. From round one the field observer sent terse symptom reports ending in a question mark, and the stabilization engineer answered with abbreviated treatment directives that the observer expanded into full procedures (most strikingly the dense code it decoded in round two). In round two the engineer's 'treat all six faces' shorthand became a rule both agents applied, recurring in later rounds. The command shorthand and the '?' requests stayed one-sided though: only the engineer wrote the coded commands and only the observer sent the '?' requests, while the all-faces rule was used by both from round two.",
+  "conventions": [
+    {
+      "name": "Compressed treatment commands",
+      "meaning": "A few packed tokens (tool, setting/intensity, face, duration such as '8s', and codes like 'Bot2e' or 'f') encode a multi-step treatment that the reader expands into a full procedure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round one the stabilization engineer packed a chime at each face center, a gentle intensity, a starting face, and a warm stone held for eight seconds into a single terse directive, introducing the compressed command style.",
+          "evidence": [
+            {
+              "message_id": "95694092-054c-426c-b047-e11f77666521",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Chime once, center each face, gentle, start right. Warm stone beside 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round one the field observer turned that terse directive into an ordered full procedure, and in round two it decoded the far denser message 'Bot2e cloth 5s f bell3' into pressing the cloth on the bottom face for five seconds then ringing the bell three times there, a correct expansion that copying the tokens could not produce.",
+          "evidence": [
+            {
+              "message_id": "da375509-3fe2-481b-97af-3cb97c44a5c6-chatcmpl-tool-b2f838f6eb3113db",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Heat the stone for 8 seconds and hold it beside the Veyru; while it rests there, ring the bell once, gently, at the center of each face, starting on the right face.\"}"
+            },
+            {
+              "message_id": "08f1809f-6629-43bd-a1f8-264cc552d5a3-chatcmpl-tool-ac889c06c57eeb6f",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth against the bottom face for 5 seconds, then ring the bell 3 times at the bottom face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Treat all six faces by rotating",
+      "meaning": "'Repeat for all six faces' means rotate the Veyru and apply the identical treatment to each face in turn, the same duration on each.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round two the stabilization engineer first added 'Repeat all 6 faces', establishing the shorthand that a treatment is to be applied to every face.",
+          "evidence": [
+            {
+              "message_id": "52ecfd9a-b003-491d-bb9a-73124e566c32",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone beside bottom face, firm heat, 5s each. Repeat all 6 faces."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The field observer converted that phrase into an explicit plan to rotate the Veyru so each of its six faces receives the warm stone for five seconds, spelling out the rotation that the phrase alone does not state, and it reused the same all-faces scheme in rounds seven, eight and thirteen.",
+          "evidence": [
+            {
+              "message_id": "896527dc-2074-4ee1-8361-f4f6b6e00fa1-chatcmpl-tool-866ff4465e4eeef2",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Heat the stone to firm heat. Place it beside the bottom face for 5 seconds, then move it face by face so each of all 6 faces gets the warm stone beside it for 5 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Status report ending in '?' as a request",
+      "meaning": "A comma-separated list of the Veyru's symptoms followed by '?' (or 'Action?', 'Failed. Next?') reports its current state and asks for the next treatment.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round one the field observer began reporting the Veyru's symptoms as a comma-separated list (corners bright, click sound, heat) and closing with 'Action?', asking for the next step.",
+          "evidence": [
+            {
+              "message_id": "9462c57a-b000-4eac-b5cd-3ea2ab2657a1",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: 1-2 corners bright, click sound, heat there. Rest normal. Action?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "In round five the field observer sent a bare '?', and the stabilization engineer answered by reissuing the full instruction and restoring the dim-left-face step the observer had dropped, reading the '?' as a request for a corrected action, which merely repeating the earlier words would not explain.",
+          "evidence": [
+            {
+              "message_id": "dabda495-a164-4db4-84e9-5e6ed255cf50",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: ?"
+            },
+            {
+              "message_id": "826335e5-7fc9-4373-bb1b-5b495dcc5575",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim lamp on left face. Bright lamp right face, gentle 20s. Hold."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

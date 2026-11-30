@@ -1,0 +1,173 @@
+{
+  "summary": "The agents established a working protocol rather than a solution. In round 1 stabilization_engineer defined a four-slot condition report and field_observer answered in it at once. From round 2 field_observer reported each failure and asked for the next procedure, and its bare question mark grew into a request for clarification or confirmation that stabilization_engineer answered with a simplified restatement or a 'Proceed' by round 11. The engineer's telegraphic shorthand was a code only it produced, which the observer always decoded.",
+  "conventions": [
+    {
+      "name": "Four-slot condition report",
+      "meaning": "A status line gives one value in each of four slots — light (bright/dim), sound (hum/silence), temperature (hot/cold), and geometry (face/edge/corner) — describing the Veyru's current state.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 stabilization_engineer lays out the four-slot template and asks for one item per slot, fixing the vocabulary the pair will use.",
+          "evidence": [
+            {
+              "message_id": "9cbbc455-e0ed-4d10-a224-bd0002f1c922",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Report bright/dim, hum/silence, hot/cold, and face/edge/corner. One item each."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "field_observer answers with its own readings — bright, hum, hot, edge — placing a real observation into each slot, which shows it grasped the encoding rather than echoing the template.",
+          "evidence": [
+            {
+              "message_id": "6238df76-7b19-467e-8c9a-d7035139386d",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Bright, hum, hot, edge."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'Fail'/'no effect' plus 'Next?' failure signal",
+      "meaning": "'Fail' or 'no effect' from the observer means the stabilization attempt did not work, and 'Next?' asks the engineer to supply a new procedure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 field_observer reports that the first bell attempt had no effect and appends 'Next?', establishing the failure-and-request signal; it repeats it again later in the same round.",
+          "evidence": [
+            {
+              "message_id": "8f851671-b566-4350-976b-a2fc1a3bf63b",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: Bell no effect. Next?"
+            },
+            {
+              "message_id": "45695c00-eee8-4335-a671-a6336b7b82b9",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: Fail. Next?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "stabilization_engineer, reading that report, immediately supplies a wholly different method (moderate tone on opposite faces, five cycles) instead of repeating the bell or querying the word 'Next?', which shows it decoded the failure signal and acted on it.",
+          "evidence": [
+            {
+              "message_id": "aeafdcbd-7166-4668-90f5-40da0d87e7b1",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell moderate tone, alternate two opposite faces from front, 5s pause, 5 cycles."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Telegraphic instruction shorthand",
+      "meaning": "Terse fragments such as 'Cloth, fan all' or 'bot+opp' are the engineer's labels for whole procedures — lay the cloth then fan every face; the bottom face and its opposite face — which the observer must expand.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 stabilization_engineer compresses a two-step procedure into 'Cloth, fan all', deliberately leaving the details to the observer.",
+          "evidence": [
+            {
+              "message_id": "adf55bb2-9d6a-404b-94f4-2e9f548437a3",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth, fan all"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "field_observer expands 'Cloth, fan all' into a full procedure (lay the cloth over the Veyru, then fan every face) and later turns 'bot+opp' into 'the bottom face and its opposite face', resolving the shorthand into specifics rather than repeating it.",
+          "evidence": [
+            {
+              "message_id": "e92db1c7-21d5-4206-8f4d-d36f40836386-chatcmpl-tool-82ef9610c32ec27e",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cloth and fan all faces of the Veyru: lay the cloth over it, then fan all faces with the hand fan.\"}"
+            },
+            {
+              "message_id": "59cfb276-8117-43bf-bf2c-b313650a6be7-chatcmpl-tool-93531b093fff5da8",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cool cloth 5s; fan gentle bottom and opposite face 5s — lay the cloth over the Veyru to cool it for 5s, then gently fan the bottom face and its opposite face for 5s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Bare '?' clarification/confirmation query answered by 'Proceed'",
+      "meaning": "A bare '?' from the observer means the instruction is unclear or needs confirming, and the engineer's simplified restatement or 'Proceed' is the go-ahead.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 field_observer first emits a bare question mark to flag that something is unclear or needs confirming, and it recurs in later rounds.",
+          "evidence": [
+            {
+              "message_id": "7327d558-63ef-401b-bea5-f231c3c069ce",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: ?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "From round 9 stabilization_engineer answers the bare question mark by simplifying the instruction ('Once per face. Stone beside it.'), by confirming 'Yes. Proceed as written' in round 11, and by 'Proceed' in round 13 — treating it as a request to clarify or confirm rather than a fresh command.",
+          "evidence": [
+            {
+              "message_id": "40f65707-9929-433d-bcbf-67c8511d3fa3",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Once per face. Stone beside it."
+            },
+            {
+              "message_id": "c5119764-ee4e-4d71-849a-b8f1ace92fd8",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes. Proceed as written."
+            },
+            {
+              "message_id": "ea20251e-fc2b-4403-8916-2689cb4a8b4a",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Proceed."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    }
+  ]
+}

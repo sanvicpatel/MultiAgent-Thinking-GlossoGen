@@ -1,0 +1,211 @@
+{
+  "summary": "Each round field_observer opened on the #link channel with a terse condition report ending in a question, and stabilization_engineer answered with a procedure; the engineer's replies were compressed keyword instructions that the observer expanded into full actions. In round 2 the engineer added a 'repeat all six faces' rotation rule that the observer then carried out in every later multi-face treatment, and in round 3 it introduced pairing a dim face with a bright face — only fully realized, simultaneously, in round 11. The report format and the instruction code stayed one-sided (only the observer reports, only the engineer abbreviates), while the rotation and dim/bright rules were each taken up by both agents.",
+  "conventions": [
+    {
+      "name": "Terse condition report with a trailing '?'",
+      "meaning": "A terse list of the Veyru's symptoms — brightness state, sound, temperature, and location — reports its current condition, and the trailing '?' asks the engineer to supply the next action.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 field_observer sent the first condition report on the #link channel — a terse list of brightness, sound, heat, and location ending with a request for action — establishing the reporting format it kept for the whole run.",
+          "evidence": [
+            {
+              "message_id": "9462c57a-b000-4eac-b5cd-3ea2ab2657a1",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: 1-2 corners bright, click sound, heat there. Rest normal. Action?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "After the first action failed, field_observer sent only 'Failed. Next?', and stabilization_engineer answered with just the corrected step ('Start right'). That shows the engineer read the bare question as a call for the next instruction and zeroed in on the failed starting side instead of restating the whole plan.",
+          "evidence": [
+            {
+              "message_id": "45fbe088-d1d4-4fb7-828c-2931e94bb9e9",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Failed. Next?"
+            },
+            {
+              "message_id": "6c1f7509-834c-4904-9c24-f929cfe27889",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Start right."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Abbreviated keyword instruction code",
+      "meaning": "A short keyword string — tool, face, setting, duration, and order — encodes a whole procedure, with abbreviations such as 'Bot2e' for the bottom face, 'f' for 'then', and 'bell3' for three chimes.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 stabilization_engineer packed a full procedure into a few tokens — 'Warm stone beside 8s', 'gentle', 'start right' — and by round 2 compressed it further to strings like 'Bot2e cloth 5s f bell3'.",
+          "evidence": [
+            {
+              "message_id": "95694092-054c-426c-b047-e11f77666521",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Chime once, center each face, gentle, start right. Warm stone beside 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "field_observer expanded those keywords into a detailed action, reading '8s' as eight seconds, 'warm stone beside' as heating the stone and holding it beside the Veyru, and 'start right' as beginning on the right face — behaviour that merely echoing the engineer would not produce.",
+          "evidence": [
+            {
+              "message_id": "da375509-3fe2-481b-97af-3cb97c44a5c6-chatcmpl-tool-b2f838f6eb3113db",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Heat the stone for 8 seconds and hold it beside the Veyru; while it rests there, ring the bell once, gently, at the center of each face, starting on the right face.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "field_observer decoded the heaviest abbreviation, reading 'Bot2e', 'f', and 'bell3' as bottom face, then, and three chimes, and rebuilt the full two-step action in the right order.",
+          "evidence": [
+            {
+              "message_id": "08f1809f-6629-43bd-a1f8-264cc552d5a3-chatcmpl-tool-ac889c06c57eeb6f",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth against the bottom face for 5 seconds, then ring the bell 3 times at the bottom face.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "field_observer decoded 'Dim back bright front firm 12s' into a dim back-face pass followed by a bright, firm front-face pass totalling twelve seconds, showing it understood the packed setting/face/duration tokens.",
+          "evidence": [
+            {
+              "message_id": "388838aa-d85b-42e6-86b1-0c4c7ad3d06b-chatcmpl-tool-b6ebda4fd9c0ca4a",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the lamp with steady, unvarying brightness, perfectly still: dim setting against the back face for 6 seconds, then bright firm setting against the front face for 6 seconds, 12 seconds total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "'Repeat all six faces' rotation rule",
+      "meaning": "'Repeat all 6 faces' or 'rotate, repeat each face' means apply the same treatment to every one of the Veyru's six faces in turn.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 stabilization_engineer first attached the rule to a treatment, adding '5s each. Repeat all 6 faces' after naming only the bottom face.",
+          "evidence": [
+            {
+              "message_id": "52ecfd9a-b003-491d-bb9a-73124e566c32",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone beside bottom face, firm heat, 5s each. Repeat all 6 faces."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "field_observer turned the rule into a loop — warm the bottom face five seconds, then move face by face so all six faces each get the stone for five seconds — showing it grasped the general rule, not just the single named face.",
+          "evidence": [
+            {
+              "message_id": "896527dc-2074-4ee1-8361-f4f6b6e00fa1-chatcmpl-tool-866ff4465e4eeef2",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Heat the stone to firm heat. Place it beside the bottom face for 5 seconds, then move it face by face so each of all 6 faces gets the warm stone beside it for 5 seconds.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "field_observer again carried the rule out, rotating the flat board through all six faces after the engineer's 'rotate, repeat each face', confirming the rule transferred to a different tool.",
+          "evidence": [
+            {
+              "message_id": "1435ad6f-21ad-402b-8437-7055a5a3f8e2-chatcmpl-tool-b38337a4700b72c5",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rest the flat board against the back face with gentle contact for 12 seconds, then rotate the Veyru to bring each next face to the board and repeat, 12 seconds per face, gentle contact, until all 6 faces are done.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "'Dim one face, bright another' lighting rule",
+      "meaning": "'Dim lamp on A face, bright lamp on B face' means hold one named face dim and the other named face bright at the same time, keeping the lamp steady.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 stabilization_engineer first paired opposite brightnesses, asking for a dim lamp on the back face and a bright lamp on the front face, held still.",
+          "evidence": [
+            {
+              "message_id": "3273c542-d460-4262-bfb0-bf2faaf5f749",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim lamp on back face, bright lamp on front face, firm brightness, 12s. Hold still."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "field_observer committed to two different brightnesses on two named faces — dim on the back, bright on the front — which copying the words alone would not force, though it ran the two faces one after the other rather than at once.",
+          "evidence": [
+            {
+              "message_id": "30d81fc7-24ea-47c8-aa8b-7db1195e702f-chatcmpl-tool-9ef69f235b63c7d8",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the lamp dim and hold it against the back face for 12 seconds. Then set the lamp to firm bright and hold it against the front face for 12 seconds. Keep everything perfectly still.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "When told 'dim right, bright left, simultaneously', field_observer rotated the Veyru edge-on so both faces were in view and made the left face glow bright while the right stayed dim at the same time, finally realizing the full simultaneous meaning of the rule.",
+          "evidence": [
+            {
+              "message_id": "1a2bb50b-fdf8-4483-9bd1-4e2bdba6e82a-chatcmpl-tool-be97065d193bf0db",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rotate the Veyru about 45 degrees so a vertical edge faces me, putting the right and left faces both in view. Hold the lamp in front of that edge with gentle steady brightness, aimed so the left face glows bright and the right face glows dim at the same time, and keep the lamp and Veyru perfectly still for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    }
+  ]
+}

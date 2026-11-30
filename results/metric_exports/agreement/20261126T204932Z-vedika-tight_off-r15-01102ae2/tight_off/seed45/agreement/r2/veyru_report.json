@@ -1,0 +1,56 @@
+{
+  "simulation_id": "365b850d-b0b2-4e49-9d9d-d317f8dbabe4",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 2.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "2 of 4 conventions were used by every agent. The two agents settled almost immediately into a fixed exchange: the stabilization_engineer posted one-line treatment formulas on the link channel and the field_observer turned them into full procedures and then reported the resulting state. The formulas stayed in use for all fifteen rounds, and only the treatment shorthand and the rotate-and-repeat rule were ever produced by both agents. By round 7 the field_observer had pinned the engineer's loose 'repeat each face-pair' down to the three opposite pairs and spelled the faces out one pair at a time. From round 4 the field_observer also had a bare 'no change' code that the engineer read as a failed attempt and answered by re-issuing the same prescription in tighter form, while its keyword state reports were always its own; a lone '?' in round 1 and a lone '!' in round 8 never drew a reply that showed what they meant. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Keyword state report on the link channel, proposed by field_observer: In round 1 the field_observer posted a full sensory description of the object, and in rounds 2 and 3 it cut the same report down to the bare keywords 'dim, faint, whisper', a form it then reused verbatim in later rounds.\nCompressed treatment formulas, proposed by stabilization_engineer: The stabilization_engineer opened in round 1 with a clause-by-clause formula for the flat board, tightened it in round 2 into the cloth-and-bell form, and by round 7 was writing 'folded cloth back 20s mod; bell 2x edges', with pressure and count reduced to abbreviations.\n'Each face' / 'each face-pair' traversal rule, proposed by stabilization_engineer: The stabilization_engineer closed its round-1 formula with 'rotate, repeat each face-pair', and in rounds 5 and 7 issued the same instruction in shortened form ('rotate, repeat each face'; 'board against back, then each face-pair: moderate 20s')."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Keyword state report on the link channel, understood by stabilization_engineer: Answering the three-keyword report in round 3, the stabilization_engineer prescribed the same cloth-over-two-adjacent-edges plus three-bell-rings treatment it had chosen for that very report the round before, but applied to a new face and with a new duration; in round 14 it again answered the same keywords with that treatment on the front face at 20s. Copying its earlier order would have repeated the top face at 20s, so it was reading the keywords as a signature, not echoing a prescription."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Compressed treatment formulas, understood by field_observer: The field_observer expanded the abbreviations correctly, turning '2 adj edges', '12s firm' and 'bell 3x' into two adjacent edges, a firm twelve-second hold and three bell rings in round 10. In round 13 it decoded 'bell near two opposite faces, from left; 15s pause, five cycles, moderate' into alternating left then right rings with a pause after each and five cycles in all, and in round 15 it read 'all six faces 10s, from right' as a sweep of all six faces beginning at the right with ten seconds in total. Which face is opposite which, where the sweep starts, and whether the time is per face or in total are not in the engineer's line, so this is decoding rather than repetition."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "'Each face' / 'each face-pair' traversal rule, understood by field_observer: In round 6 the field_observer turned 'rotate, repeat each face' into the same stone held on each of the remaining faces one at a time, carrying the 12s to every face. In round 7 it identified which faces pair up ('back 10s, then front 10s (one face-pair done); left 10s, right 10s; top 10s, bottom 10s'), and in round 8 it converted 'board against bottom, then each face-pair: firm 10s' into the ordered sequence bottom, top, left, right, front, back. Selecting the opposite face of each pair and splitting the dose across a pair goes beyond anything the engineer wrote."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'No change' retry code, proposed by field_observer: The field_observer first sent the bare two-word report in round 4 after the folded-cloth and two-bell procedure, and used the same words again in rounds 5, 6, 9 and 11 whenever the state did not move.\n'No change' retry code, understood by stabilization_engineer: The stabilization_engineer answered the first one with 'Again: folded cloth top 5s firm, bell 2x top edges', answered the round-9 one by restating the same corner procedure in even shorter form, and in round 11 kept the same cloth-and-fan treatment while widening it to the whole object rather than switching technique. In each case it treated the code as 'that attempt failed, do it again', which is an interpretation of the report, not a copy of anything."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 23898,
+      "cache_read_input_tokens": 6710,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

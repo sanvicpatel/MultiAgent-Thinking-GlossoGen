@@ -1,0 +1,61 @@
+{
+  "target": "20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60/tight_off/seed45",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 6.0,
+  "summary": "6 of 7 conventions were used by every agent. The two agents settled early on a compressed repair protocol: from round 1 the stabilization_engineer sent clipped instructions naming a tool, a face and a duration, and the field_observer expanded them into full actions, filling in the face-pair rotation the shorthand left implicit. By round 2 the engineer's one-word force qualifiers ('soft' versus firm) and its three-bell closing move were being decoded and reused by the field_observer, which by round 6 was writing its own actions in the same telegram style. The engineer also showed it understood the field_observer's terse sensory symptom readings, naming the light/sound/heat dimensions in round 10 and turning 'frozen' into a cooling routine in round 15. The protocol was refined again in rounds 12 and 13, when 'all 6 faces from right' sweeps and 'alt' opposite-face alternation were introduced and correctly expanded. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 184.5,
+  "conventions": [
+    {
+      "name": "Terse sensory symptom readings on #link",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A #link line reports the Veyru's current state as a few sensory words (light, sound, and feel/heat) plus a short status phrase, rather than a diagnosis."
+    },
+    {
+      "name": "Telegram-style repair instruction (tool, face, duration)",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "A #link instruction names a tool, a target face and a duration (with an optional force word), and means: apply that tool to that face for that length of time."
+    },
+    {
+      "name": "Face-pair rotation rule",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "'Rotate; repeat each face-pair' means repeat the same treatment on the three opposite-face pairs in turn: top/bottom, then front/back, then left/right."
+    },
+    {
+      "name": "'Soft' as a force qualifier overriding firm contact",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "The single word 'soft' (or 'gentle') sets the contact to light and non-firm, overriding any earlier firm instruction for that tool."
+    },
+    {
+      "name": "'Bell 3x near the top face' closing step",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Then bell 3x near the top face' appended to a treatment means finish by ringing the bell three times over the top face."
+    },
+    {
+      "name": "Six-face sweep with a named starting face",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'All 6 faces, 5s, from right face' means work through all six faces at the stated per-face time, beginning at the named face and letting each tone fade before the next."
+    },
+    {
+      "name": "'Alt' opposite-face alternation from a named face",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "'Bell two opposite faces from left; alt 15s; 5 cycles' means alternate 15-second bells between the named left face and its opposite right face for five cycles."
+    }
+  ]
+}

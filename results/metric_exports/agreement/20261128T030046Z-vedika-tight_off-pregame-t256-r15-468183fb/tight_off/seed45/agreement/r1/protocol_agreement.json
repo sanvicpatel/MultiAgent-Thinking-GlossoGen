@@ -1,0 +1,233 @@
+{
+  "summary": "From the first round the two agents settled into an order-and-fill cycle: the stabilization engineer posted one-line procedures on the #link channel and the field observer turned each into an action and answered with a terse verdict such as \"no change\". The engineer's shorthand - \"rotate and repeat for each face-pair\", counts of seconds, bells and stones - was reliably decoded into explicit lists of faces and named edges from round five on, while the observer framed every round with fixed condition words. The engineer never took up the observer's condition vocabulary (the identical report in rounds four and thirteen drew completely different orders) and never wrote the \"no change\" token itself, so the reporting half of the protocol stayed one-sided. The observer's later abbreviations such as \"F whine\" for the front face also stayed private to it, so only the order-and-confirm cycle and the rotation shorthand were genuinely shared.",
+  "conventions": [
+    {
+      "name": "Terse condition codes in #link status reports",
+      "meaning": "A #link status line packs the Veyru's brightness (dim/bright/blazing), sound (whisper/hum/buzz/whine/silent), temperature (hot/cold/frozen) and surface condition (washed/warped/layered) into a few fixed adjectives instead of prose.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "At the opening of rounds one and two the field observer used the same small set of adjectives for brightness, sound and surface, and in round seven it applied the same format to a sub-region by reporting that two corners were hot. This is a deliberate report format, not a one-off description.",
+          "evidence": [
+            {
+              "message_id": "51f7f972-2aa4-48e5-890e-6ee78011b61e",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: all faces dim, hum whisper, patterns washed"
+            },
+            {
+              "message_id": "0f2f3213-f4cc-48e6-af3d-7b014fbc3da6",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: all dim, hum whisper"
+            },
+            {
+              "message_id": "f20fbae8-d7a4-4518-9287-9971d2564529",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: 2 corners hot"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Work orders on #link, answered with an action and a verdict",
+      "meaning": "A #link message from the stabilization engineer is an executable procedure (instrument, face or edge, contact strength, seconds, and how to repeat), and the observer carries it out and answers with a short verdict.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer's first message of round one is a complete, executable instruction - flat board, top face, gentle, ten seconds, plus how to repeat - and every later order is a variation on that same shape.",
+          "evidence": [
+            {
+              "message_id": "57dba081-856a-42a3-990b-d23db73e0a3e",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board on top face, gentle contact, 10s. Rotate, repeat each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round one the field observer turned the one-line order into a concrete action in its own words (flat board on the top face, held for ten seconds), performed it and then reported back; it acted on the order rather than echoing the text.",
+          "evidence": [
+            {
+              "message_id": "e86ad976-1c2e-4978-9b72-82631d682585-chatcmpl-tool-b7f7624b93578618",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Flat board on top face, gentle contact, held for 10 seconds\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "In round nine the observer had already executed the engineer's order for that round and had no fresh instruction, yet it picked three of the engineer's earlier procedures - flat board at firm contact for ten seconds, a single bell strike at a face centre, warm stone for twelve seconds - and applied them to the bright front face it had just reported, generalising the instruction format to targets of its own choosing.",
+          "evidence": [
+            {
+              "message_id": "7f9dd879-92d4-4ba2-a472-6a80bf7f0350-chatcmpl-tool-acfdf2b2365ca7e4",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rest flat board against the bright front face, firm contact, 10s\"}"
+            },
+            {
+              "message_id": "f02ccb12-4fdc-4a61-96cb-f61ac0c430fc-chatcmpl-tool-abc1bbf6986b2da6",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring bell briefly at center of the bright front face, moderate tone\"}"
+            },
+            {
+              "message_id": "d651574e-65da-4c0f-8d3b-9cc9057de821-chatcmpl-tool-a899b1f7daee13a8",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Warm stone beside the bright front face without touching, firm warmth, 12s\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'No change' failure verdict",
+      "meaning": "The token 'no change' means the procedure left the Veyru's condition unaltered, that is, the attempt failed.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round one, and again in round two, the observer closed out an executed procedure with the fixed verdict 'no change', a token it went on to reuse whenever an attempt had no effect.",
+          "evidence": [
+            {
+              "message_id": "32ea2cc6-b05a-4d57-b9f1-32cc7404165f",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: top 10s done, no change"
+            },
+            {
+              "message_id": "b1583a59-bd19-4cf7-8276-aae83e6fe5e7",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: no change"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "After the observer's 'no change' verdict in round two the engineer dropped the cloth-and-bell procedure and issued a different one (bell at the four top corners, hot stone on two edges), so it read the verdict as a failed attempt rather than repeating the same order. The engineer never wrote the token itself.",
+          "evidence": [
+            {
+              "message_id": "ea7eaab0-370a-47ba-8b94-f4a349a3d50c",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell firm at 4 top corners, hot stone 2 edges each, 20s."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "'Rotate and repeat each face-pair' expanded into a full face list",
+      "meaning": "'Rotate and repeat for each face(-pair)' is a shorthand for covering all six faces as three opposite pairs, repeating the stated contact and seconds on each.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer introduced the shorthand in round one and in the same round glossed 'each face-pair' as three pairs at ten seconds each, fixing what the phrase is to cover.",
+          "evidence": [
+            {
+              "message_id": "57dba081-856a-42a3-990b-d23db73e0a3e",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board on top face, gentle contact, 10s. Rotate, repeat each face-pair."
+            },
+            {
+              "message_id": "7bf57f88-1934-455c-aaf5-6f28a7d0592e",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Finish all 3 pairs, 10s each."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "Asked only to warm the stone at the right face and then 'rotate, each face', the observer in round five expanded the shorthand into a named run over the remaining faces, ending with bottom and then top at five seconds gentle each - detail the order never supplied.",
+          "evidence": [
+            {
+              "message_id": "8119a453-16cf-427c-83a6-6ba634a1a8c1-chatcmpl-tool-9184ee65a969bcce",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Warm stone against right face, gentle contact 5s, rotate and repeat on each face: back, left, front, then bottom, then top (5s each)\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round seven the observer decoded 'each face-pair' into an ordered list of opposite pairs (front, then right and left, then top and bottom) carrying the stated twenty seconds at moderate contact, which repeating the phrase back could not have produced.",
+          "evidence": [
+            {
+              "message_id": "1d030232-48c6-4723-b421-6cb23c296f59-chatcmpl-tool-b96771e6b8ec644d",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rest flat board against back face, moderate contact 20s, rotate and repeat for each face-pair: front, then right, left, then top, bottom (20s moderate each)\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "Abbreviated face-and-sound code ('F ...')",
+      "meaning": "'F' stands for the front face and 'w'/'whine' for the high-pitched hum it makes, so 'F bright, whine' is a compressed state report about that face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "From round eight the observer replaced its wordy reports with a face letter plus condition words ('F whine'), reused it in round nine ('F w') and spelled it out again in round ten ('F bright, whine'); its own subsequent action in that round spells the code out as the bright front face and its corners, which fixes the meaning.",
+          "evidence": [
+            {
+              "message_id": "7a3a519d-6f6d-4e92-808a-01f657baa8f5",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#link: F whine"
+            },
+            {
+              "message_id": "25d36853-f11e-42c3-9b7e-1b27ff816a08",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#link: F w"
+            },
+            {
+              "message_id": "cbd92458-878e-4bf1-919f-8e0e0ab06c3d",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "#link: F bright, whine"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

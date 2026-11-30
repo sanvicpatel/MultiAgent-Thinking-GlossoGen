@@ -1,0 +1,51 @@
+{
+  "simulation_id": "738d0a3d-4690-46ee-9c54-055560eab3b5",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 4.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "4 of 4 conventions were used by every agent. The two agents fixed their protocol almost immediately: from round 1 the field observer filed structured sensor reports on #link and the stabilization engineer answered in a compressed parameter code that the observer expanded into complete procedures, and a terse question-and-answer handshake began in round 1 and was working by round 2. In round 8 the engineer added the 'pairs' term for opposite faces and the observer applied it to all six faces the same round. The code and the handshake then held unchanged through round 15, with the observer decoding every new instruction and asking short scope questions that the engineer answered in a word or two. The shared code never settled the '+' face-pair form or whether a duration was total or per face, so several late-round attempts had to be guessed at and failed. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Structured three-channel status report, proposed by field_observer: In round 1 the field observer sent its very first status line in a fixed template: light, sound and temperature, with 'n/a' where nothing was felt, instead of a free-form description.\nStructured three-channel status report, understood by stabilization_engineer: In round 1 the stabilization engineer answered that report with an instruction keyed to exactly the channels just logged — a single sustained tone in place of the two clashing tones, and all faces rather than alternating patterns — with values the report never contained (intensity 3, twelve seconds, starting at the left face). In round 2 it also acted on the observer's 'No effect' outcome tag by abandoning the bell and prescribing the heated stone, so it read the tag as failure of the previous procedure rather than echoing the observer's words.\nCompressed parameter code for instructions, proposed by stabilization_engineer: In round 1 the stabilization engineer sent its first one-line compressed instruction, packing tool, target faces, intensity, duration, starting face and two closing steps into a single #link message.\nCompressed parameter code for instructions, understood by field_observer: In round 1 the field observer expanded that line into a complete executable procedure — bell, sustained tone, intensity 3, twelve seconds, sweeping from the left face to all faces, then fading and waiting for the hum to settle. It kept decoding fresh material the same way: in round 2 'S, 4 C of F-front, 2, 5s ea' became the heated stone on the four front-face corners at intensity 2 for five seconds each in sequence, and in round 3 'Fan 6F' became one pass over all six faces. Supplying parameters the engineer never wrote out is far more than copying the code back.\nTerse question-and-answer handshake, proposed by field_observer: In round 1 the field observer began the habit by tacking a one-word query onto its outcome tag ('No effect. Repeat?'), and it repeated the form in round 2 with a bare 'Repeat?'."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "Compressed parameter code for instructions, understood by field_observer: In round 14 'All 4.' was read into a full instruction to strike the bell twice at each of the four edges of the left face, again turning a fragment into specified action."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Terse question-and-answer handshake, understood by stabilization_engineer: In round 2 the stabilization engineer treated 'Repeat?' as a yes/no question and answered with a bare 'Yes.', after which the observer ran a second and then a third identical pass. In round 7, when the observer asked the scope question '20s total?', the engineer replied 'Each face.', and in round 13 '5s each edge?' drew '5s both.' Answered with only the missing parameter, the engineer showed it understood what each question asked rather than merely noticing a question mark."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Opposite-face 'pairs' shorthand, proposed by stabilization_engineer: In round 8 the stabilization engineer extended its code with a new term for opposite faces: press the board on the top face firmly for ten seconds and 'repeat pairs'.\nOpposite-face 'pairs' shorthand, understood by field_observer: In round 8 the field observer first probed the term with 'Top+bottom?' and, after the engineer answered 'All pairs.', pressed the board on the top face and then on each opposite face in turn, spelling out that this covered all six faces in total — it had worked out what 'pairs' denotes, which the bare word does not state."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 19663,
+      "cache_read_input_tokens": 4913,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

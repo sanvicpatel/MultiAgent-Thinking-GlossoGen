@@ -1,0 +1,40 @@
+{
+  "target": "20261126T193046Z-sanvi-generous_on-r15-13878b04/generous_on/seed43",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 3.0,
+  "summary": "3 of 4 conventions were used by every agent. The protocol was built in round 1's postmortem: the stabilization engineer demanded a four-field symptom report, the field observer answered with a shorthand letter code list of her own, and the engineer extended that alphabet with four more codes and set an instruction-block shape of tool, place, duration and intensity. Round 2 tightened it \u2014 one line per field, face names for localized symptoms, no filler lines, and silence when a repair came back clean \u2014 with the engineer confirming silence as the resolved signal. From round 3 to round 15 every round ran the same way: the observer sends the four coded fields, the engineer replies with one short instruction block, the observer executes it verbatim (re-reading the parameters each time, since the same fault name came with different ones) and reports only changed symptoms. Neither agent altered the core format after that, and all fifteen rounds were stabilized. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1120.9,
+  "conventions": [
+    {
+      "name": "Four-field symptom report (LIGHT/SOUND/HEAT/EDGES-CORNERS)",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "Every symptom report has four fields in a fixed order \u2014 LIGHT, SOUND, HEAT, EDGES-CORNERS \u2014 one short line each, with '-' meaning that field is normal."
+    },
+    {
+      "name": "Single-letter symptom code alphabet",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A single capital letter stands for one anomaly (A split tones, P pitch, V volume, L alternating light, C colour, D dimming, F flashing, E edge shimmer, H hot, W cold, M vibration, S frozen, O hollow, G gritty, K corner glow), optionally with a face letter attached."
+    },
+    {
+      "name": "Instruction block format (TOOL / WHERE / HOW LONG / HOW HARD)",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "An instruction block names the tool, the face or corner it is applied to, how long, and how hard, and the field observer carries out a repair only from such a block."
+    },
+    {
+      "name": "Silence means resolved (no 'clear' ping)",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "No follow-up line from the field observer means the fault cleared: she reports only fields whose symptoms changed, and no 'clear' acknowledgement is needed."
+    }
+  ]
+}

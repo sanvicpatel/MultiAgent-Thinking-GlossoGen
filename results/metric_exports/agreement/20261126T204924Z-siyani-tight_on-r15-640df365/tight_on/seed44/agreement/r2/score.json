@@ -1,0 +1,124 @@
+{
+  "target": "20261126T204924Z-siyani-tight_on-r15-640df365/tight_on/seed44",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 14.0,
+  "summary": "14 of 16 conventions were used by every agent. The agents built a shared shorthand in round 1 and refined it through postmortem negotiation. A round 2 face-code error produced the B/DB correction, and round 3 added literal intensity words; rounds 4-5 added LAMP simultaneity and opposite-face mapping. Rounds 6-9 compressed reports to motif codes and introduced TOTAL-duration, full-verbatim first contacts, and per-pause timing, while rounds 10-15 verified those conventions and added a final verbatim-rescue rule. Some report-side conventions were used mainly by the field observer and only decoded by the engineer. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1190.5,
+  "conventions": [
+    {
+      "name": "Shared symptom, location, action, and status shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "Short tokens name symptoms, faces, tools, intensity, and results: for example BR/DK/CK are symptoms, C/F/DB are locations, BELL/STONE/LAMP are tools, and OK/NE are result signals."
+    },
+    {
+      "name": "K acknowledgment",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "K means the observer has received the engineer's complete instruction and is executing it."
+    },
+    {
+      "name": "Single-parameter fix per NE",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "After a failed attempt, the engineer changes exactly one parameter so the next result can isolate that parameter's effect."
+    },
+    {
+      "name": "B/DB face naming and action-string expansion",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "On the link B denotes the back face and DB the bottom face, while the observer expands each face code into a full English face name in the tool action."
+    },
+    {
+      "name": "Literal intensity words",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "Intensity is sent as the reading's own word, such as GENTLE, FIRM, MODERATE, or STRONG, rather than as a G/M/S letter."
+    },
+    {
+      "name": "LAMP 'at once' simultaneity",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "For a two-face lamp procedure, 'at once' means both faces are lit in one fixed placement at the same time."
+    },
+    {
+      "name": "Opposite face-pair mapping",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "F/B, L/R, and T/DB are the three opposite pairs, so an instruction can name one face and its opposite unambiguously."
+    },
+    {
+      "name": "Fifteen-character code-only reports",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "The observer's link reports are code-only strings of at most fifteen characters, with no questions; the engineer diagnoses from those codes."
+    },
+    {
+      "name": "TOTAL duration for a spanning sweep",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "When one continuous fan sweep spans several faces, the stated seconds are the total for the whole sweep, not a per-face duration."
+    },
+    {
+      "name": "No cross-round procedure references",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "An instruction must spell out the complete procedure; a prior round's procedure name is not acceptable as shorthand."
+    },
+    {
+      "name": "Extended motif codebook",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "Additional codes such as GR/RD/HW/FR/WV/SL/BU and location tokens like cB/2adjE/8C name whole symptom clusters and locations so reports fit in twelve characters."
+    },
+    {
+      "name": "Five-character motif codes",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "Very short pairs such as SP,AL or C,DKE denote an entire motif in no more than five characters."
+    },
+    {
+      "name": "First-contact verbatim instruction",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "The first time a procedure family is attempted, the engineer sends the reading's full natural-language sentence rather than a compressed code form."
+    },
+    {
+      "name": "Per-pause duration",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'N s PAUSE EACH' means a full N-second pause between each chime, not an N-second total window or a short beat."
+    },
+    {
+      "name": "Per-corner binding",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'At each corner' scopes the whole brief chime plus heated-stone-on-the-two-meeting-edges unit, repeated for all four corners with eight seconds per corner."
+    },
+    {
+      "name": "Verbatim rescue for a verified family",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "If a procedure family that has worked before returns NE, the engineer immediately reissues the full verbatim instruction instead of guessing another parameter."
+    }
+  ]
+}

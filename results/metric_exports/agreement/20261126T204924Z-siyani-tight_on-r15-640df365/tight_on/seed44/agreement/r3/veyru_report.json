@@ -1,0 +1,61 @@
+{
+  "simulation_id": "fc52db92-2334-48e2-8ecd-621d715ad392",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 5.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "5 of 6 conventions were used by every agent. In round 1 the field observer laid out a shorthand codebook for the link and the engineer adopted and extended it, so both agents signalled in codes from then on, running every subsequent round on them. Two early faults were converted into explicit rules: the B-versus-DB face confusion and the shift from letter intensities to the reading's literal words, both settled by round 3. Through a running postmortem debrief after each round they later added duration-scope phrases - 'PAUSE EACH' in round 9 and 'Ns TOTAL' in round 11 - giving the recurring procedures fixed shorthand. The protocol itself kept converging, though a string of first-contact procedure families kept the pair to only about two clean wins. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Shorthand codebook on #link, proposed by field_observer: In the round-1 debrief the field observer set out the entire code vocabulary - symptom, location and action codes plus the OK/NE result words - with a worked example report.\nShorthand codebook on #link, understood by stabilization_engineer: The engineer adopted the dictionary, added terms of its own (ROT, TONE, WARM, COOL, OPP, ECH) and restated that NE means re-diagnose and OK means done; it then ran the link with composed instructions rather than repeating the field's wording."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'K' acknowledgement, proposed by stabilization_engineer: The engineer wrote a 'reply K = got it, executing' acknowledgement into the round-3 protocol as one of its rules.\nFace codes expanded to full words (B=back, DB=bottom), proposed by stabilization_engineer: The engineer traced the six round-2 failures to writing 'B' (back) where the bottom face was meant, and laid down that DB means bottom and that face codes are expanded to full words in the action string."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "'K' acknowledgement, understood by field_observer: The field answered the engineer's round-3 instruction with just 'K', using the one-character acknowledgement exactly as the engineer had defined it.\nFace codes expanded to full words (B=back, DB=bottom), understood by field_observer: The field turned the link's 'dim B + bright F' into an action naming the front and back faces, and later rendered 'DB' as the bottom face, applying the disambiguation rather than simply echoing the codes.\nLiteral intensity words instead of G/M/S, proposed by stabilization_engineer: After a letter-'M' lamp attempt failed, the engineer switched its instruction to the word, 'FIRM not M.'.\nLiteral intensity words instead of G/M/S, understood by field_observer: The field rebuilt the failed action using the literal word - 'firm intensity' rather than the letter M - and later decoded the engineer's 'GENTLE' into a 'GENTLE intensity' action, showing it read the word as the intensity value."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'PAUSE EACH' duration phrase, proposed by stabilization_engineer: After the round-9 loss the engineer pinned the missing semantic and coined the link phrase 'BELL LRLRL FIRM, 20s PAUSE EACH.', meaning a 20-second gap after every chime."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'PAUSE EACH' duration phrase, understood by stabilization_engineer: In round 12 the engineer sent '5s PAUSE EACH' with a new figure and start face, and the field expanded it into five chimes each followed by an explicit 5-second pause, a fresh rendering that stabilized the Veyru first try."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'Ns TOTAL' spanning-duration token, proposed by stabilization_engineer: The engineer first used the token as a fix, '8s TOTAL.', to make one 8-second budget span both warmed edges.\n'Ns TOTAL' spanning-duration token, understood by field_observer: The field read '8s TOTAL' as 8 seconds across both edges (4+4), and in round 14 turned the engineer's '12s TOTAL' into one '12 seconds total' sweep over two faces, treating TOTAL as a single spanning duration rather than per-face time."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 26351,
+      "cache_read_input_tokens": 27724,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

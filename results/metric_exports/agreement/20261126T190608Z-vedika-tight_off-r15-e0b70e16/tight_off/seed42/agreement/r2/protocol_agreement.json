@@ -1,0 +1,131 @@
+{
+  "summary": "From round 1 the two agents shared a vocabulary of faces, edges and corners and their light, sound, heat and movement, and the engineer's compressed commands (durations as '8s', counts as 'x5', 'all 8s' for all eight corners, 'Alt bell t/b') were steadily decoded by the observer from round 2 through rounds 4 and 5. By round 7 a second strand appeared: the observer posed clipped questions ('Cloth where?', 'Which edges?', 'Voice? Corners?', 'Lamp both?') that the engineer answered with just the missing target ('All over', 'Front & left bottom', 'Voice; all 8 corners', 'Yes, both'), a pattern reused through round 14. Both agents shared the feature vocabulary from round 1 and the clarification exchange from round 7, but the compact command code stayed the engineer's alone, since the observer only ever expanded it and never emitted it. The engineer's isolated '.' and 'Go.' messages were never clearly taken up by the observer.",
+  "conventions": [
+    {
+      "name": "Faces/edges/corners × light/sound/heat/movement vocabulary",
+      "meaning": "Faces, edges, and corners name the object's parts, and light, sound, heat, and movement name the properties that reports describe and instructions target.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer fixed what every report must cover — faces, edges, corners and their light, sound, heat and movement — establishing the shared vocabulary both agents then used.",
+          "evidence": [
+            {
+              "message_id": "e9523e04-870f-4813-977c-a66681a5c9d6",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Report: faces, edges, corners — light, sound, heat, any movement."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The observer answered in that same scheme with its own readings (faint faces, dim edges and corners, a whisper hum, no heat, no movement), filling each category rather than echoing the instruction, and both agents kept using these terms in later rounds.",
+          "evidence": [
+            {
+              "message_id": "bd05befc-7f73-41a5-828d-819d2ba4feb0",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Faces faint, patterns washed out; edges/corners dim. Hum a whisper. No heat. No movement."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Compact telegram command code (Ns, xN, all 8s, alt, t/b)",
+      "meaning": "Instructions are compressed into a few tokens — '8s'/'12s' mean seconds, 'x5'/'x6' mean repetitions or all six faces, 'all 8s' means all eight corners, 'alt' means alternate, 't/b' means top and bottom faces, and 'firm'/'gentle'/'moderate' set force — which the observer expands into a full procedure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer gave the first compressed, multi-step command — 'Cool cloth over all 8s ... fan ... across all 6 faces 8s, start from rear' — packing corners, seconds, and a starting face into shorthand.",
+          "evidence": [
+            {
+              "message_id": "d70f8f51-b035-4496-b364-d467fa9a2987",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth over all 8s, remove; then fan gentle cool air across all 6 faces 8s, start from rear."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The observer expanded these codes correctly without copying: in round 2 it turned 'all 8s' into 'all 8 corners' and the trailing '8s' into '8 seconds'; in round 4 it turned '5s firm' and '3x' into 'hold for 5 seconds' and 'ring the bell 3 times'; in round 5 it turned 'Alt bell t/bx5' into an explicit top-bottom-top alternation five times.",
+          "evidence": [
+            {
+              "message_id": "ca59cf8f-c5e3-4675-a8d8-1674e8daa6d2-chatcmpl-tool-92cd0eeccc0aac25",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cover all 8 corners with the cold cloth, then remove it; then use the hand fan to blow gentle cool air across all 6 faces for 8 seconds, starting from the rear face.\"}"
+            },
+            {
+              "message_id": "fb420650-4f13-497a-8142-14952e609f08-chatcmpl-tool-ba0baa9997e97a42",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the cloth firmly over two adjacent edges near the bottom of the Veyru and hold for 5 seconds; then ring the bell 3 times at the bottom.\"}"
+            },
+            {
+              "message_id": "66397c45-01d1-454e-bc3a-1c8229056a04-chatcmpl-tool-bc23a471819c0cbe",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell alternately at the top face and the bottom face, 5 times total: top, bottom, top, bottom, top.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Terse clarification exchange (short question, short target answer)",
+      "meaning": "A one- or two-word question names the unclear element — where the cloth goes, which edges, which corners, which tool — and the reply gives the missing target in just a few words that the observer then executes ('All over' means every face; 'Yes, both' means both faces).",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 the observer first posed the clipped question 'Cloth where?' instead of spelling out the ambiguity, opening the terse clarification exchange.",
+          "evidence": [
+            {
+              "message_id": "42ac6bed-62ab-4e02-8360-6b72ce1d905b",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: Cloth where?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer answered in kind — 'All over' in round 7 and 'Voice; all 8 corners' in round 13 to a two-part question — supplying only the missing location or means, which repeating the question could not produce, and the observer then acted on each answer; the same exchange recurred in rounds 12 and 14.",
+          "evidence": [
+            {
+              "message_id": "1f710b4b-7391-4ec2-9ac8-785aaed4b2f1",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: All over."
+            },
+            {
+              "message_id": "c6133613-61ae-4f38-8b0f-7e61527eb52d",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Voice; all 8 corners."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    }
+  ]
+}

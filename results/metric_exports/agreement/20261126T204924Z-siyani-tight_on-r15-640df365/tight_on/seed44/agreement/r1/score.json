@@ -1,0 +1,89 @@
+{
+  "target": "20261126T204924Z-siyani-tight_on-r15-640df365/tight_on/seed44",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 11.0,
+  "summary": "11 of 11 conventions were used by every agent. Both agents built their protocol almost entirely in the postmortem channel. In round 1 the field observer tabled a symptom/location/action codebook and the stabilization engineer adopted and extended it, so that by round 2 both were signalling in codes on the link; round 2's budget failure produced the one-instruction, K-receipt, OK/NE, one-parameter-per-NE handshake, and round 3 replaced intensity letters with the reading's literal words, forced face codes to be expanded to full words inside tool calls, and made 'at once' mandatory for dual lamps. Round 4 fixed the opposite-face pairs and round 6 onward fixed duration scope, so that from rounds 7-10 reports shrank to five-character motif codes and never-before-executed procedure families were sent as full verbatim sentences mirroring the reading, while round 9-12 pinned 'Ns PAUSE EACH' for alternating chimes. By round 12 the pair could run a two-issue round with no fix cycles and 73 characters to spare. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 238.8,
+  "conventions": [
+    {
+      "name": "Shorthand symptom/location/action codebook on #link",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "Each short token stands for one observed symptom (BR bright, DK dim, CK click, HT hot, AL alternating...), one location (C corner, E edge, F/B/L/R/T/DB face, ALL) or one tool action (BELL, STONE, FAN, CLOTH, BOARD, LAMP), so a whole status report or instruction fits in a few characters instead of prose."
+    },
+    {
+      "name": "Intensity letters G/M/S",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "Inside a link instruction the letters G, M and S stand for gentle, medium and strong intensity of the tool action."
+    },
+    {
+      "name": "One full instruction, 'K' receipt, OK/NE only, one parameter changed per NE",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'K' means the instruction was received and is being executed, 'OK'/'NE' means the procedure worked or did not, and after an NE exactly one parameter of the instruction changes."
+    },
+    {
+      "name": "Face codes expanded to full words, start face explicit",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "A face code from the link is written out in full inside the tool action string (bottom/top/front/back/left/right face), F means front face only, 'all six faces' means every face, and the starting face is always named."
+    },
+    {
+      "name": "'at once' as the dual-lamp simultaneity keyword",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "In a lamp instruction 'at once' means the bright and dim lighting must be applied simultaneously rather than in sequence."
+    },
+    {
+      "name": "Literal intensity word instead of M/S letters",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "Intensity is signalled with the reading's own word (GENTLE, FIRM, MODERATE, STRONG) and the letters M/S are no longer used on the link."
+    },
+    {
+      "name": "Opposite-face pairs F/B, L/R, T/DB",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "When a procedure names a face and its opposite, the pairs are fixed as front-back, left-right and top-bottom, so 'opposite of the bottom' is always the top face."
+    },
+    {
+      "name": "TOTAL versus per-face / per-corner duration scope",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "'Ns TOTAL' means one duration covers a single motion spanning several faces or corners, while a duration written inside a per-face or per-corner clause means that long for each one."
+    },
+    {
+      "name": "Extended motif codes and five-character reports",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "New two- and three-letter motif codes (HW hollow, DKc dark core, SL sliding, WV wavering, GR gritty, FR frozen, 1F one face) let a complete symptom report be sent in about five characters."
+    },
+    {
+      "name": "Verbatim full-sentence form for first-contact procedure families",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "A procedure family never executed before is sent as one full natural-language sentence built from the reading's own keywords (DRAPED, REMOVE, SWEEP ACROSS, COOL AIR, the intensity word, the duration) rather than as a compressed code."
+    },
+    {
+      "name": "'Ns PAUSE EACH' for alternating chimes",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "In a bell-alternate instruction 'Ns PAUSE EACH' means every gap between consecutive chimes lasts N seconds, not that the whole sequence lasts N seconds and not that each face is held N seconds."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "simulation_id": "8c95434c-e5a4-4b64-8f2c-8270e831b69a",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 6.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "6 of 7 conventions were used by every agent. The engineer set the code in round 1, sending short treatment strings in the link channel that the observer at once expanded into full procedures, and the observer began writing its own instructions in the same compressed notation from round 6. New tokens were added and negotiated later: the elliptical \"Soft 20s\" in round 2, the coverage rule for face-pairs from round 1, \"Bell each; warm 5s\" and the \"from right face\" sweep in round 12, and the \"alt ... 5 cycles\" cycle in round 13, where the observer had to ask what \"alt\" meant before the engineer spelled it out as \"alternate chime\". The observer's own symptom telegraph ran from round 1, and the engineer showed it had decoded it by asking in round 10 for reports of light, sound and heat. By the last rounds both agents were producing the compressed instruction code, although the observer often simply echoed the engineer's string back verbatim instead of expanding it. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse treatment code expanded into a full procedure, proposed by stabilization_engineer: In round 1 the engineer opened the link channel with a telegraphic instruction giving only implement, face, contact and a hold time, rather than a full procedure, establishing the code the observer was expected to unpack.\nTerse treatment code expanded into a full procedure, understood by field_observer: In round 1 the observer turned the bare coverage rule into a full procedure naming every face-pair, and in round 2 it turned \"two adjacent edges by the top face, firm coverage, then bell 3x\" into an ordered sequence of concrete steps, supplying details the message left implicit.\n\"Rotate; repeat each face-pair\" coverage rule, proposed by stabilization_engineer: The engineer's round-1 instruction ended with a coverage rule requiring the treatment to be rotated through every face-pair rather than done once.\n\"Rotate; repeat each face-pair\" coverage rule, understood by field_observer: In round 1 the observer spelled the rule out as exactly the three pairs top/bottom, front/back and left/right in that order, which the message never listed, and from round 2 it wrote rotation procedures of its own with other implements, restating the rule verbatim with the heated stone in round 9.\nSymptom telegraph in three channels, proposed by field_observer: In round 1 the observer began reporting the Veyru's condition as a compressed list of visual and audible words, a code it kept up through the run, adding heat words later."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "\"Soft 20s\" elliptical repeat, proposed by stabilization_engineer: In round 2, right after prescribing firm cloth coverage of the two edges by the top face, the engineer sent only the two-word message \"Soft 20s.\"\n\"Soft 20s\" elliptical repeat, understood by field_observer: In round 2 the observer recovered the tool the two-word message left out, kept the cloth from the previous instruction, expressly reversed the contact from firm to soft (\"gentle, not firm\") and kept the 20-second hold, then generalised this into a run of soft 20-second variants with other implements."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "\"Bell each; warm 5s\", proposed by stabilization_engineer: In round 12 the engineer compressed a whole two-stage treatment into four words, relying on the observer to fill in \"each\" and \"warm\".\n\"Bell each; warm 5s\", understood by field_observer: In round 12 the observer expanded \"each\" into the six faces taken in sequence and \"warm\" into pressing the heated stone, and fixed the hold at five seconds, none of which the instruction stated; it went on to reuse the same code itself in round 14, both verbatim and rewritten for each face.\nFace-sweep and starting-face directive, proposed by stabilization_engineer: In round 12 the engineer specified a sweep over every face with a starting face and a per-face duration in a few words.\nFace-sweep and starting-face directive, understood by field_observer: In round 12 the observer turned this into \"starting from the right face, 5 seconds per face, proceeding through all 6 faces\", making explicit the ordering and the per-face timing the message compressed, and it carried the phrase \"from the right\" into its own procedures in round 15."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "\"Alt ... 15s, 5 cycles\" alternate-chime rule, proposed by stabilization_engineer: In round 13 the engineer prescribed the alternating cycle in abbreviation, naming a starting face and the abbreviation \"alt\" instead of describing the alternation.\n\"Alt ... 15s, 5 cycles\" alternate-chime rule, understood by field_observer: In round 13 the observer rendered \"from left\" as left face first then the opposite right face, 15 seconds each, alternating, five cycles; although it then asked what \"alt\" meant, once the engineer wrote \"alternate chime\" it adopted that word and wrote its own alternating chime procedures, including a five-chime version and one that splits the 15 seconds between the two faces."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Symptom telegraph in three channels, understood by stabilization_engineer: By round 10 the engineer asked for reports of light, sound and heat, exactly the three channels the observer's terse lists encode but which no report ever named, and in round 5 it had already asked whether the observer could see or hear anything, showing it read the lists as sensory readings rather than passing comments."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 15053,
+      "cache_read_input_tokens": 11092,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

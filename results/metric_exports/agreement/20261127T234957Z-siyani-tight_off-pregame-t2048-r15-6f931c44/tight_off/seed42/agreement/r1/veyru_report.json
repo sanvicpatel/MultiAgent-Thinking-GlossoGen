@@ -1,0 +1,81 @@
+{
+  "simulation_id": "afb8034b-c35d-49f1-8e26-b7fe715f6f64",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 11.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "11 of 12 conventions were used by every agent. From round 1 the two agents settled into a division of labour: the engineer wrote compressed works orders in the link and the field observer expanded them into full stabilization actions, asking about any code it could not decode. That question-and-answer pattern fixed the meanings of 'rotate 20s' and 'cool cloth' in rounds 3 and 4, 'flip' in round 5, 'rotate all 6' in round 6, 'firm' in round 7, 'sustained hum' in round 9 and 'over all' in round 11, and each ruling held for the rest of the run. One meaning was deliberately revised: 'tone' meant a bell tone from round 1, but from round 13 it meant the agent's own voice. The field observer's three-word condition reports were never answered or mirrored, so that habit stayed one-sided to the end. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Three-descriptor condition reports in #link, proposed by field_observer: The field observer opened the link with three words describing the Veyru ('dim, whisper, cool') and repeated the same three-slot format before nearly every instruction it received, right through the final round; the engineer never answered or mirrored it.\nCompressed work orders expanded into full actions, proposed by stabilization_engineer: In round 1 the engineer sent its first compressed order — a starting face, a count per corner, a force ('gentle'), a tool and a duration — instead of a description of the procedure.\nCompressed work orders expanded into full actions, understood by field_observer: In round 1 the field observer expanded the note into a complete action, resolving 'each corner' into four corners and 'two edges at corner' into the two back-face edges that meet at one corner, held eight seconds; in round 13 it read 'Left up' as putting the left face on top and then addressed that face as the top face. Neither reading is a copy of the note.\n'tone' = a bell tone, proposed by stabilization_engineer: In round 1 the engineer wrote the bare code 'tone 6f 8s', using 'tone' as an instruction rather than a description.\n'tone' = a bell tone, understood by field_observer: The field observer decoded '6f' as face 6 and chose the bell as the instrument, ringing it on that face for eight seconds although the note named no instrument; in round 2 it read 'tone opp faces' as ringing the bell on the opposite face."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "'rotate 20s' = step back and one slow full turn, proposed by stabilization_engineer: In round 3 the engineer ordered 'rotate 20s' without saying how, and when the field observer asked, answered that it meant stepping back and making one slow turn in 20 seconds.\n'rotate 20s' = step back and one slow full turn, understood by field_observer: In round 3 the field observer turned the answer into a concrete move — step back, one slow full turn of 360 degrees over 20 seconds — and in round 4 reused the same reading for a new starting orientation (back face on top) without asking again."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'cool cloth' = any room-temperature cloth, proposed by stabilization_engineer: In round 4 the engineer first wrote 'cool cloth' and, when the field observer asked what it meant, ruled that any cloth at room temperature would do.\n'cool cloth' = any room-temperature cloth, understood by field_observer: The field observer restated 'cool cloth' as 'a room-temperature cloth over the entire bottom face' and then applied the ruling on its own in later rounds to a new face and duration — the entire left face for 15 seconds — instead of asking again."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'flip' = turn the Veyru over, proposed by stabilization_engineer: In round 5 the engineer's 'flip, repeat each face-pair' was unclear, and when the field observer asked, the engineer answered 'turn over; board on each face'.\n'flip' = turn the Veyru over, understood by field_observer: In round 5 the field observer converted 'flip' into an explicit procedure — turn the Veyru over, apply the board to the next face, keep turning until all six faces are treated — and later that round wrote in its own words that the board goes on each of the six faces 'turning the Veyru over between faces'."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "'rotate all 6' = treat every face, proposed by stabilization_engineer: In round 6 the engineer ended an order with the bare code 'rotate all 6', leaving the field observer to work out what was to be rotated over.\n'rotate all 6' = treat every face, understood by field_observer: In round 6 the field observer read the code as treating every face in turn, five seconds each, until all six were done; in round 12 it asked the engineer whether that was the right reading, was told yes, and then listed all six faces by name in its action."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'firm' = brisk, proposed by stabilization_engineer: In round 7 the engineer ordered 'fan firm' and, when asked, defined firm as 'brisk fanning'.\n'firm' = brisk, understood by field_observer: In round 7 the field observer translated 'fan firm' into 'briskly fan' the left face and its opposite, and in round 11 carried the same reading into a different order, rendering 'fan all 6 faces firm' as brisk fanning."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "'restate full step?' request, proposed by field_observer: In round 8 the field observer sent the fixed phrase 'restate full step?', which reads as a request rather than a status report.\n'restate full step?' request, understood by stabilization_engineer: The engineer responded by repeating the entire order in compressed form — in round 8, again in round 10 and again in round 15 — and the field observer then executed each restatement, which only makes sense if both treated the phrase as a demand for the full instruction.\n'over all' = drape the cloth over the whole box, proposed by stabilization_engineer: The engineer's round-8 restatement was the first to compress the step to 'cloth over all', and in round 11, when the field observer asked what that phrase meant, the engineer made the scope explicit: drape it over the whole box."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'sustained hum' = the agent's own voice, proposed by stabilization_engineer: In round 9 the engineer ordered a 'sustained hum' without naming an instrument; after the field observer's bell and fan attempts failed and it asked, the engineer ruled 'your voice, one steady note, 10s'.\n'sustained hum' = the agent's own voice, understood by field_observer: Told this, the field observer hummed one steady note with its own voice at moderate volume, moving near all six faces over ten seconds, then let the note fade and waited — keeping the fade-and-wait parts the clarification had not spelled out."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'over all' = drape the cloth over the whole box, understood by field_observer: The field observer then wrote 'drape the cloth over the whole box' with the rest of the order intact, and in round 14 applied the same whole-box reading to a fresh instruction, so the scope rule, not just the wording, had been taken on."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "'tone' revised to mean the voice, proposed by stabilization_engineer: In round 13 the engineer ordered a 'gentle tone near left+right' and, when the field observer asked what tone meant here, answered 'your voice, steady note' — a different instrument from the bell of round 1.\n'tone' revised to mean the voice, understood by field_observer: Before any answer came, the field observer in round 13 sang a steady note with its own voice instead of striking the bell, and after the confirmation it sang near the left and right faces and then struck the bell at each corner; it had carried the round-9 voice ruling over to the older word 'tone'."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 52,
+      "output_tokens": 28444,
+      "cache_read_input_tokens": 7424,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "simulation_id": "2db4444c-3542-4106-a7a0-a9365809c531",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 2.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "2 of 4 conventions were used by every agent. The two agents established a working protocol within the first two rounds. From round 1 the stabilization_engineer defined, and the field_observer adopted, a fixed four-field status report listing brightness, sound, temperature, and geometry, one item each. From round 2 the observer also used single-token status signals — 'Fail' for a failed attempt and a bare '?' to ask for clarification or a go-ahead — while the engineer issued compressed, abbreviated commands that the observer expanded into full procedures, clearly by round 5 and round 13. The report format and the command shorthand were used by both agents; the 'Fail' and '?' tokens came only from the observer, with the engineer answering them. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Four-field observation report, proposed by stabilization_engineer: In round 1 the stabilization_engineer set out the four report categories and the 'one item each' rule that would govern how sightings are written.\nFour-field observation report, understood by field_observer: In round 1 the field_observer replied with its own reading — bright, hum, hot, edge — placing a fresh value in each of the four slots in order, which shows it grasped the schema rather than echoing the engineer's wording.\nAbbreviated command vocabulary expanded into full procedures, proposed by stabilization_engineer: In round 1 the stabilization_engineer issued the first compressed instruction (using 'w/' and a '12s' duration), and in round 2 gave a pattern command ('...5s pause, 5 cycles') whose details the observer had to unpack."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Bare '?' as a clarification / go-ahead request, proposed by field_observer: In round 2 the field_observer sent a bare '?' to the link — the first use of the token on its own to ask how to continue.\n'Fail' as a failure report, proposed by field_observer: In round 2 the field_observer reported 'Fail. Next?' after the moderate-tone chime trial, introducing the shorthand for an unsuccessful attempt.\n'Fail' as a failure report, understood by stabilization_engineer: In round 2 the stabilization_engineer read the failure and dropped the chime to propose 'Cloth, fan all,' and in round 4 it swapped a failed bell pattern for a new one — reacting to the meaning of the token with fresh content rather than repeating it."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Bare '?' as a clarification / go-ahead request, understood by field_observer: In round 9 the stabilization_engineer answered a '?' by supplying the missing specifics ('Once per face. Stone beside it.'), and in round 13 it answered another '?' with a flat 'Proceed.' — it read the bare token as a request it had to resolve, which the character alone does not state."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Abbreviated command vocabulary expanded into full procedures, understood by field_observer: In round 5 the field_observer rendered 'fan gentle bot+opp' as 'the bottom face and its opposite face,' and in round 13 turned 'top+bottom alt ... 5 cycles' into alternate gentle chimes on the top and bottom faces, '5 chimes alternating' — decoding the abbreviations into physical steps, which a verbatim repeat would not."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 102,
+      "output_tokens": 22796,
+      "cache_read_input_tokens": 4608,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

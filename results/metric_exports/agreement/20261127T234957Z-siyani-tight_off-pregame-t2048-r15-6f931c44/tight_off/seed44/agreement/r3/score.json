@@ -1,0 +1,33 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed44",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 1.0,
+  "summary": "1 of 3 conventions were used by every agent. Across the fifteen rounds the two agents settled into a compact request-and-command protocol. From round one the field observer sent terse symptom reports ending in a question mark, and the stabilization engineer answered with abbreviated treatment directives that the observer expanded into full procedures (most strikingly the dense code it decoded in round two). In round two the engineer's 'treat all six faces' shorthand became a rule both agents applied, recurring in later rounds. The command shorthand and the '?' requests stayed one-sided though: only the engineer wrote the coded commands and only the observer sent the '?' requests, while the all-faces rule was used by both from round two. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 324.5,
+  "conventions": [
+    {
+      "name": "Compressed treatment commands",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A few packed tokens (tool, setting/intensity, face, duration such as '8s', and codes like 'Bot2e' or 'f') encode a multi-step treatment that the reader expands into a full procedure."
+    },
+    {
+      "name": "Treat all six faces by rotating",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Repeat for all six faces' means rotate the Veyru and apply the identical treatment to each face in turn, the same duration on each."
+    },
+    {
+      "name": "Status report ending in '?' as a request",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A comma-separated list of the Veyru's symptoms followed by '?' (or 'Action?', 'Failed. Next?') reports its current state and asks for the next treatment."
+    }
+  ]
+}

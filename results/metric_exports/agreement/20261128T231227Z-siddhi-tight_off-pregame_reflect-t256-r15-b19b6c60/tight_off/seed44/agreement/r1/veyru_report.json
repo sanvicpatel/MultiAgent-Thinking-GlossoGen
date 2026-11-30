@@ -1,0 +1,76 @@
+{
+  "simulation_id": "cf7ce8bc-0fb5-4b32-a6b5-46d62b798d99",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 9.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "9 of 9 conventions were used by every agent. Across the run the stabilization_engineer fed the field_observer terse shorthand in the #link channel, and the observer decoded it into detailed tool calls, often trying several readings before the engineer clarified. The orientation and face vocabulary ('rotate each', 'by' a face, '[face] up', 'rest Ns', 'opposite') took hold between rounds 2 and 5. Later shorthand was pinned down only by explicit clarification: the 'Bell Nx' counting around round 7, 'ring once and let fade' in round 10, '5x' as five full rounds in round 12, and 'soft surface' as the folded cloth as late as round 15. By the end both agents shared this compact protocol, though the engineer repeatedly had to restate a code before the observer applied it consistently. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'Rotate each' = treat every remaining face in turn, proposed by stabilization_engineer: In round 2 the stabilization_engineer compressed the instruction to 'Warm stone by bottom face, firm 5s. Rotate each,' introducing the 'rotate each' shorthand.\n'Rotate each' = treat every remaining face in turn, understood by field_observer: In the same round the field_observer expanded it into turning the Veyru so each of the other five faces comes to the bottom and receives the warm stone, adding structure the shorthand did not spell out.\n'By [face]' = beside the face, not touching it, proposed by stabilization_engineer: The stabilization_engineer's 'Warm stone by bottom face' in round 2 introduced 'by,' and after the field_observer asked where the stone goes, the engineer fixed the sense in round 4 with 'Beside it.'"
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "'By [face]' = beside the face, not touching it, understood by field_observer: In round 8 the field_observer turned a fresh instruction, 'Warm stone by right face,' directly into holding the stone beside the right face, firmly near it and not pressed on, with no clarifying question."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "'[Face] up' = that face points upward, proposed by stabilization_engineer: The stabilization_engineer's round-3 line 'Soft surface, bottom up, firm, rest 5s' introduced the orientation shorthand.\n'[Face] up' = that face points upward, understood by field_observer: The field_observer first misread 'bottom up' as moving upward, then corrected in round 3 to turning the Veyru so its bottom face is up, and in round 5 applied it to a new face by resting the object with its left face pointing up under 'left up.'\n'Rest Ns' = leave undisturbed for N seconds, proposed by stabilization_engineer: The stabilization_engineer ended the round-3 instruction with 'rest 5s,' introducing the duration shorthand.\n'Rest Ns' = leave undisturbed for N seconds, understood by field_observer: The field_observer rendered it as leaving the object resting, undisturbed, for five seconds, and in round 5 likewise turned 'rest 20s' into leaving it undisturbed for twenty seconds."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'Opposite' = the face directly across, proposed by stabilization_engineer: The stabilization_engineer first used 'opposite' in round 5, writing 'dim on left, bright on opposite' to name a face by its relation to another.\n'Opposite' = the face directly across, understood by field_observer: The field_observer resolved it to the specific face, aiming the bright side at the 'opposite right face' of the left face, and in round 11 identified the left face as the opposite of the right when told 'bright opposite.'"
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'Bell Nx [feature]' = strike the bell N times at each named feature, proposed by stabilization_engineer: In round 7 the stabilization_engineer wrote 'Bell 2x edges,' compressing a count-per-feature instruction.\n'Bell Nx [feature]' = strike the bell N times at each named feature, understood by field_observer: The field_observer expanded it to tapping every one of the twelve edges twice per edge, and in round 8 turned 'Bell each corner' into tapping each of the eight corners once."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'5x' = five full rounds alternating the two faces, proposed by stabilization_engineer: The stabilization_engineer introduced '5x' in round 9 and in round 12 restated it as '5 full rounds, alternate faces' after the field_observer asked what it meant."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'5x' = five full rounds alternating the two faces, understood by field_observer: After that clarification the field_observer defined one round as tapping the right face then its opposite left face and said to complete five rounds, decoding '5x' into a per-round structure rather than a bare count."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "'Let fade' / 'Ring once, fade' = strike once and let the tone die away, proposed by stabilization_engineer: In round 10 the stabilization_engineer wrote 'Sustained firm tone all faces 8s. Let fade,' and when the field_observer asked how, fixed it with 'Ring once, fade.'\n'Let fade' / 'Ring once, fade' = strike once and let the tone die away, understood by field_observer: The field_observer then executed it as striking the bell once, firmly, and letting the tone ring out and fade naturally."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "'Soft surface' = the folded cloth, proposed by stabilization_engineer: Though 'soft surface' appeared earlier, in round 15 the field_observer asked 'Soft surface = fan?' and the stabilization_engineer fixed the meaning to 'folded cloth,' later repeating 'Fold flat under it.'\n'Soft surface' = the folded cloth, understood by field_observer: The field_observer then folded the cloth and laid it flat as the soft surface, replacing the hand fan it had used before and matching the corrected meaning."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 5870,
+      "output_tokens": 16431,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

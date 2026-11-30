@@ -1,0 +1,103 @@
+{
+  "target": "20261126T190608Z-vedika-tight_off-r15-e0b70e16/tight_off/seed43",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 13.0,
+  "summary": "13 of 13 conventions were used by every agent. From round 1 the two agents ran a link-channel protocol: the field observer posts a terse light/sound/other status line, the stabilization engineer answers with an equally terse work order, and the observer expands it into a full action and reports back. The vocabulary was pinned down as problems arose \u2014 front fixed as the nearest face in round 2, right and left as the observer's own sides in round 4, and dim/bright lamp treatments that must be applied at once and held still in round 6. New rules were added later and count from the round they appeared: all three opposite-face pairs in round 12, one brief ring per corner in round 13, and in round 14 a folded cloth pad plus two taps on each of the twelve edges, which the engineer reused verbatim in round 15. Every convention ended by being used by both agents, including the shorthand recipes and the bare '?' clarification query. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 324.6,
+  "conventions": [
+    {
+      "name": "Status line before each treatment",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "The round opens with a short status line (light, sound, other oddities) plus a prompt for the next order, and the engineer reads it as the diagnosis and answers with a treatment."
+    },
+    {
+      "name": "Terse work orders that the observer expands",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "An engineer's #link line is a compressed work order (tool or action, faces covered, intensity, duration, finish, and starting direction such as 'from left') that the observer must expand into a full physical procedure and then report the result of."
+    },
+    {
+      "name": "Intensity words: moderate, firm, gentle",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Moderate' is the middle of a tool's low-to-high range (heat, pressure, lamp brightness), 'firm' means real pressure, and 'gentle' means light contact."
+    },
+    {
+      "name": "'?' as a clarification request",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A bare question mark on the link channel means 'the last order is ambiguous \u2014 restate just the part I am unsure of'."
+    },
+    {
+      "name": "Front = the nearest face",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Front' names the face nearest the observer (the face facing them), and 'back' names the farthest face."
+    },
+    {
+      "name": "Shorthand tool and face names",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "Compressed names \u2014 Cloth, fan, all, bot, top, L, R, joined by '+' for 'then' \u2014 stand for the cloth, the hand fan and the six faces."
+    },
+    {
+      "name": "Right and left = the observer's own sides",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "'Right' and 'left' refer to the observer's own right and left sides, not to the box's intrinsic sides."
+    },
+    {
+      "name": "Dim and bright lamp settings",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "The lamp has a dim (low) setting and a bright (high) setting, and 'dim X, bright Y' says which face is left dark and which is lit."
+    },
+    {
+      "name": "'At once ... still' = both conditions together, unmoved",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "'At once' means both demanded conditions must hold simultaneously (one setup, not one after the other), and 'still' means the setup must not be moved for the whole duration."
+    },
+    {
+      "name": "'Each pair' of opposite faces",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'Each pair' means all three pairs of opposite faces, worked in turn by turning one face of the pair uppermost."
+    },
+    {
+      "name": "'Brief' = one short strike",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "'Brief' means a single short, quick ring or touch, never a sustained application."
+    },
+    {
+      "name": "'Each edge 2x' = two taps on all twelve edges",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'Each edge 2x' means all twelve edges of the box, with two short bell taps on each."
+    },
+    {
+      "name": "'Folded cloth' = cloth folded into a firm pad",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'Folded cloth' means the cloth is first folded into a firm pad before being pressed against a face."
+    }
+  ]
+}

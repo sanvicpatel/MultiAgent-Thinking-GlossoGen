@@ -1,0 +1,61 @@
+{
+  "simulation_id": "fa8d3f58-120e-4d7f-b1b9-950262dbc905",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 7.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "7 of 7 conventions were used by every agent. The two agents settled their protocol almost immediately in rounds 1-2: the observer reports the Veyru's state as a comma-separated symptom telegram with a request for instructions, and the engineer answers with a semicolon-separated directive code giving tool, seconds and face, which the observer expanded into a full procedure the first time it saw it. From then on the run is one long series of small additions rather than renegotiation: a strike count (\\\"3x\\\") in round 4, the \\\"Go\\\" closing marker in round 4 (which the observer took up on its own from round 9), \\\"6f\\\" for all six faces in round 6, and single-word answers to the observer's \\\"A or B?\\\" questions from round 7 onward. Each new token was applied correctly, with new content, in the observer's very next action, so every convention was shared from the round in which it appeared. The only dead end was the letter code tried in round 5 (C/B), which the observer rejected with \\\"B=no\\\" and which neither agent used again. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Comma-separated symptom telegrams, proposed by field_observer: In round 1 the observer opened the run with a bare list of qualities plus a request for instructions, and in round 2 it repeated the same shape with a tag question; this fixed the reporting format for the whole run."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Comma-separated symptom telegrams, understood by field_observer: In round 7 the engineer answered \"bright corners, clicking, hot\" with the cold-cloth-and-fan cooling protocol and in round 14 answered \"whine, bright face\" the same way, while answering dim, faded, frozen reports with bell work and dark-corner reports with cloth on two edges. The remedies track the reported brightness, sound and temperature rather than repeating the previous recipe, which only makes sense if it had decoded the telegram's vocabulary.\nSingle-word answers to \"A or B?\" questions, proposed by field_observer: In round 7 the observer asked \"Cloth: all or corners?\" and the engineer answered with the single word \"All\", establishing the question-and-one-word-answer exchange.\nSingle-word answers to \"A or B?\" questions, understood by field_observer: In round 7 the observer covered the entire Veyru with the cold cloth instead of only the glowing corners and then fanned the left and right faces as separate 15-second stretches, so it read \"All\" as a scope instruction; in round 8 it likewise switched from \"cold\" cloth and firm air to \"cool\" cloth and gentle air after the engineer answered \"Cool\" to its \"Cool or cold?\" question."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "\"Face-pair\" = opposite faces, proposed by stabilization_engineer: In round 2 the engineer asked for the board press to be rotated and repeated over each face-pair.\n\"Face-pair\" = opposite faces, understood by field_observer: In round 2 the observer turned \"each face-pair\" into an ordered tour of the five remaining faces after the top, and by round 4 it was writing the term itself, spelling out the three pairs as top/bottom, front/back and left/right — the term had become part of its own working vocabulary.\nSemicolon directive code (tool, seconds, face), proposed by stabilization_engineer: In round 2 the engineer sent its first fully coded directive.\nSemicolon directive code (tool, seconds, face), understood by field_observer: In round 2 the observer expanded the two comma-separated triples into a complete procedure, reading 6 and 5 as seconds and carrying the unspecified stone target over from the bell step to the top face; copying the codes back would not produce that expansion."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "\"3x\" / \"2x\" repetition count, proposed by stabilization_engineer: In round 4 the engineer first used the count token alongside an ordinary seconds value in the same instruction.\n\"3x\" / \"2x\" repetition count, understood by field_observer: In round 4 the observer rang the bell three separate times while still treating \"5s\" in the same sentence as a duration, and in round 6 it did the same with the later \"bell 2x each top edge\", distinguishing count from duration without being told.\n\"Go\" as execute-and-close marker, proposed by stabilization_engineer: In round 4 the engineer first ended an instruction with \"Go\", and it then appended it to directives for the rest of the run."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "\"Go\" as execute-and-close marker, understood by field_observer: From round 9 the observer began closing its own turns with \"Go\" after carrying out a procedure, and in round 13 it answered the engineer's final clarification with \"Yes, go\" — using the token as the execution signal on its own side rather than merely repeating a directive."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "\"6f\" for all six faces, proposed by stabilization_engineer: In round 6 the engineer introduced the compact target token \"6f\" in place of naming the six faces.\n\"6f\" for all six faces, understood by field_observer: In round 6 the observer applied the stone to all six faces at five seconds each rather than to the single named face, and in round 12 it read \"Board 6f 5\" the same way with the flat board."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 12193,
+      "output_tokens": 18056,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "target": "20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60/tight_off/seed45",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 6.0,
+  "summary": "6 of 7 conventions were used by every agent. The engineer set the code in round 1, sending short treatment strings in the link channel that the observer at once expanded into full procedures, and the observer began writing its own instructions in the same compressed notation from round 6. New tokens were added and negotiated later: the elliptical \"Soft 20s\" in round 2, the coverage rule for face-pairs from round 1, \"Bell each; warm 5s\" and the \"from right face\" sweep in round 12, and the \"alt ... 5 cycles\" cycle in round 13, where the observer had to ask what \"alt\" meant before the engineer spelled it out as \"alternate chime\". The observer's own symptom telegraph ran from round 1, and the engineer showed it had decoded it by asking in round 10 for reports of light, sound and heat. By the last rounds both agents were producing the compressed instruction code, although the observer often simply echoed the engineer's string back verbatim instead of expanding it. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 708.0,
+  "conventions": [
+    {
+      "name": "Terse treatment code expanded into a full procedure",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "A short string in the link channel that names tool, contact and duration (for example \"Cloth, soft, top face, 20s.\") is an instruction to carry out exactly that procedure."
+    },
+    {
+      "name": "\"Rotate; repeat each face-pair\" coverage rule",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "\"Rotate; repeat each face-pair\" means the treatment must be applied to all three opposite-face pairs, not just the named top face."
+    },
+    {
+      "name": "\"Soft 20s\" elliptical repeat",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "\"Soft 20s\" means: perform the treatment just prescribed again, with gentle contact instead of firm, held for 20 seconds."
+    },
+    {
+      "name": "\"Bell each; warm 5s\"",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "\"Bell each; warm 5s\" means strike the bell once at every one of the six faces, then apply the heated stone for 5 seconds."
+    },
+    {
+      "name": "\"Alt ... 15s, 5 cycles\" alternate-chime rule",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "\"Alt\" or \"alternate\" means chime the bell on one named face and its opposite in turn, 15 seconds per face at moderate volume, repeated for 5 cycles."
+    },
+    {
+      "name": "Symptom telegraph in three channels",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A short link-channel list of visual, audible and thermal words (such as \"Wobble, bulge, muffled hum.\") reports the Veyru's condition in terms of light, sound and heat."
+    },
+    {
+      "name": "Face-sweep and starting-face directive",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "\"All 6 faces ... from right\" means work through every face in order beginning at the right face, with the stated duration applying per face."
+    }
+  ]
+}

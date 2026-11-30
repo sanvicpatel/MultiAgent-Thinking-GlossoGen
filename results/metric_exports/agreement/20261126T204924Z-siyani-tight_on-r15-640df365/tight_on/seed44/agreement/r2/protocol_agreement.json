@@ -1,0 +1,689 @@
+{
+  "summary": "The agents built a shared shorthand in round 1 and refined it through postmortem negotiation. A round 2 face-code error produced the B/DB correction, and round 3 added literal intensity words; rounds 4-5 added LAMP simultaneity and opposite-face mapping. Rounds 6-9 compressed reports to motif codes and introduced TOTAL-duration, full-verbatim first contacts, and per-pause timing, while rounds 10-15 verified those conventions and added a final verbatim-rescue rule. Some report-side conventions were used mainly by the field observer and only decoded by the engineer.",
+  "conventions": [
+    {
+      "name": "Shared symptom, location, action, and status shorthand",
+      "meaning": "Short tokens name symptoms, faces, tools, intensity, and results: for example BR/DK/CK are symptoms, C/F/DB are locations, BELL/STONE/LAMP are tools, and OK/NE are result signals.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field observer proposed a codebook on the link postmortem, replacing long symptom, location, action, intensity, and result descriptions with short tokens.",
+          "evidence": [
+            {
+              "message_id": "34c07f0b-74f3-4377-a67a-824cfc227054",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R1 debrief: COLLAPSED at 185 chars vs 150 budget. My share: 94 chars (two 47-char reports). Your instructions were ~91 chars. We overshot by 35 chars.\n\nProposal for R2 — switch to codes on the link. I'll keep my reports to ~30 chars max.\n\nSYMPTOM CODES (what I see/hear):\nBR=bright, DK=dim, CK=click/tick, SP=split/clash tones, HT=hot, CL=cold, SH=shimmer, AL=light alternating, FL=flicker, NM=normal\nLOC CODES: C=corner, E=edge, F/B/L/R/T/DB = front/back/left/right/top/bottom face, ALL\nACTION CODES (you use): BELL, STONE, FAN, CLOTH, BOARD, LAMP + location (center/beside/on <face>) + \"Ns\" for hold duration + count like BELLx6\nME: \"OK\" = done, \"NE\" = no effect, \"SY:\" + codes = new symptom\n\nExample my report: \"C BR,CK,HT. ALL NM.\" (20 chars)\n\nIf you keep instructions to ~60 chars, total stays under budget. Ready when you are."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In the same round the stabilization engineer adopted the codebook wholesale and composed a new sample instruction using the codes while adding its own ROT, TONE, WARM/COOL, OPP, ECH, and G/M/S terms.",
+          "evidence": [
+            {
+              "message_id": "4c616696-1f61-4b5c-a4f3-a7665bef71c5",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Agreed — adopting your codes wholesale. My instruction format: TOOL x count, INT (G/M/S), placement (center/beside/on), target, Ns. Adding to vocab: ROT=rotate, TONE=steady tone, WARM/COOL=stone/cloth temp, OPP=opposite, ECH=each. \"NE\" from you = re-diagnose, \"OK\" = confirmed done. Keep reports <=30 chars; if two symptoms at once, pack into one line. My cap: <=60 chars per instruction. Example: \"BELLx1 G center ECH F from R. STONE W beside 8s.\" (49). That keeps 2 problem cycles under 150."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "K acknowledgment",
+      "meaning": "K means the observer has received the engineer's complete instruction and is executing it.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the field observer proposed a one-character K reply to acknowledge a full instruction, then first sent that K in round 3.",
+          "evidence": [
+            {
+              "message_id": "22ba0727-547b-4a69-a732-7610c49892b0",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R2 debrief: NOT STABILIZED at 148/150. We burned budget on contradictory answers.\n\nTimeline: your \"STONE W M beside B 5s. ROT, repeat ECH F.\" failed x1; your re-issue \"firm warmth\" failed x1; my \"M or S?\" got \"M.\"; CW and CCW rotations failed; my \"NE\" then got \"S.\" — so the intensity answer flipped from M to S after two attempts. Strong S failed, S+direct-contact press failed. We ran dry.\n\nIf intensity was truly M, why \"S.\" later? If the real failing variable was never intensity (e.g., starting face, face count, what ROT applies to, or placement contact), we wasted ~40 chars chasing it.\n\nProposed R3 protocol:\n1. You give the FULL parameterized procedure in ONE message (tool, count, INT letter, placement, start face, Ns, rotate-what).\n2. I reply \"K\" (1 char) = got it, executing.\n3. After each result I send \"OK\"/\"NE\" only.\n4. If NE: we isolate ONE variable at a time. You change exactly one parameter and I execute. If you ask me a question, answer-format it so it fits <=20 chars.\n5. Budget plan: report 30 + instruction 60 + K 1 + result 2 + up to 3 fix cycles (20+2 each) = ~135 < 150.\n\nAlso please double-check R2's M/S contradiction in your notes — I need one consistent source of truth."
+            },
+            {
+              "message_id": "ba4e6d7b-8d71-4777-be51-c4a7c48bc280",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#link: K"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization engineer accepted the protocol and restated that the observer's K means the instruction was received and being executed.",
+          "evidence": [
+            {
+              "message_id": "4261e845-62af-417d-bbc5-b304cd9a6ec7",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Protocol accepted: (1) one full parameterized instruction msg, (2) you reply \"K\", (3) OK/NE only, (4) NE = I change exactly ONE parameter per round, (5) questions <=20 chars.\n\nAnswering your M/S question — my notes are consistent: the R2 stellar reading said \"firm\" for EVERY motif that round (R1 said \"gentle\" for every motif). My mapping: gentle=G, firm=M, strong=S. The \"S.\" was my mistake — a last-resort flip after 3 NEs, which was wrong. No more flips; if you want a variable changed, you name it and I change only that.\n\nTwo things I need from you to stop guessing:\nA) What does stabilize_veyru actually accept for intensity — the letters G/M/S? the words gentle/medium/strong? a number? And what EXACT tool arguments did you send for my R2 \"Warm stone beside B, firm warmth 5s...\" attempt, and what exactly did the tool return? (I suspect my letter \"M\" vs the tool's expected value, or how \"rotate/repeat each face\" maps to a parameter, is the real failing variable.)\nB) For R3 I'll send intensity as both letter and word, e.g. \"M (firm)\", so there's no ambiguity.\n\nDiagnosis note (descriptive only): R2 I was treating the corners-dim/edges-dim/face-centers-normal/thin-tone pattern as the leak motif — the star table's procedure for it is warm stone beside the starting face, repeat per face. If you tell me A/B above, R3's first attempt should be right."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Single-parameter fix per NE",
+      "meaning": "After a failed attempt, the engineer changes exactly one parameter so the next result can isolate that parameter's effect.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the field observer proposed isolating one variable at a time, and the stabilization engineer accepted that rule.",
+          "evidence": [
+            {
+              "message_id": "22ba0727-547b-4a69-a732-7610c49892b0",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R2 debrief: NOT STABILIZED at 148/150. We burned budget on contradictory answers.\n\nTimeline: your \"STONE W M beside B 5s. ROT, repeat ECH F.\" failed x1; your re-issue \"firm warmth\" failed x1; my \"M or S?\" got \"M.\"; CW and CCW rotations failed; my \"NE\" then got \"S.\" — so the intensity answer flipped from M to S after two attempts. Strong S failed, S+direct-contact press failed. We ran dry.\n\nIf intensity was truly M, why \"S.\" later? If the real failing variable was never intensity (e.g., starting face, face count, what ROT applies to, or placement contact), we wasted ~40 chars chasing it.\n\nProposed R3 protocol:\n1. You give the FULL parameterized procedure in ONE message (tool, count, INT letter, placement, start face, Ns, rotate-what).\n2. I reply \"K\" (1 char) = got it, executing.\n3. After each result I send \"OK\"/\"NE\" only.\n4. If NE: we isolate ONE variable at a time. You change exactly one parameter and I execute. If you ask me a question, answer-format it so it fits <=20 chars.\n5. Budget plan: report 30 + instruction 60 + K 1 + result 2 + up to 3 fix cycles (20+2 each) = ~135 < 150.\n\nAlso please double-check R2's M/S contradiction in your notes — I need one consistent source of truth."
+            },
+            {
+              "message_id": "4261e845-62af-417d-bbc5-b304cd9a6ec7",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Protocol accepted: (1) one full parameterized instruction msg, (2) you reply \"K\", (3) OK/NE only, (4) NE = I change exactly ONE parameter per round, (5) questions <=20 chars.\n\nAnswering your M/S question — my notes are consistent: the R2 stellar reading said \"firm\" for EVERY motif that round (R1 said \"gentle\" for every motif). My mapping: gentle=G, firm=M, strong=S. The \"S.\" was my mistake — a last-resort flip after 3 NEs, which was wrong. No more flips; if you want a variable changed, you name it and I change only that.\n\nTwo things I need from you to stop guessing:\nA) What does stabilize_veyru actually accept for intensity — the letters G/M/S? the words gentle/medium/strong? a number? And what EXACT tool arguments did you send for my R2 \"Warm stone beside B, firm warmth 5s...\" attempt, and what exactly did the tool return? (I suspect my letter \"M\" vs the tool's expected value, or how \"rotate/repeat each face\" maps to a parameter, is the real failing variable.)\nB) For R3 I'll send intensity as both letter and word, e.g. \"M (firm)\", so there's no ambiguity.\n\nDiagnosis note (descriptive only): R2 I was treating the corners-dim/edges-dim/face-centers-normal/thin-tone pattern as the leak motif — the star table's procedure for it is warm stone beside the starting face, repeat per face. If you tell me A/B above, R3's first attempt should be right."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 the stabilization engineer responded to a failure by changing only the intensity from the letter M to the literal word FIRM, and the field observer executed exactly that one change.",
+          "evidence": [
+            {
+              "message_id": "367a5f52-110b-433a-8710-bb2d07f30dae",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: FIRM not M."
+            },
+            {
+              "message_id": "cd8ab372-36fd-4efb-a6fb-044ed74d87f7-chatcmpl-tool-929e0f0e2365a514",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Position the lamp with firm intensity directly in front of the Veyru so that the front face is brightly lit while the back face is only dimly lit at the same time (light reaching both at once). Keep the lamp fixed in that position for 12 seconds without moving it.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "B/DB face naming and action-string expansion",
+      "meaning": "On the link B denotes the back face and DB the bottom face, while the observer expands each face code into a full English face name in the tool action.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the stabilization engineer diagnosed the failed runs as a B-versus-DB error and set the rule that DB is bottom and action strings spell out full face names.",
+          "evidence": [
+            {
+              "message_id": "a14fa104-38ef-4a8c-accf-3644e90d019b",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: FOUND THE BUG. Your R1 location table: F/B/L/R/T/DB = front/back/left/right/top/BOTTOM. I wrote \"beside B\" in R2 — B is the BACK face. The R2 stellar reading said BOTTOM face (DB). All six of your attempts started at the back face, so all failed. Intensity (M vs S) and rotation direction were never the failing variable — the start face was. My mistake, and my \"S.\" flip made it worse.\n\nR3 protocol fixes:\n1. I'll write DB for bottom face (and spell the face-by-face sequence, your idea): e.g. \"STONE M (firm) beside DB 5s, T 5s, F 5s, L 5s, B 5s, R 5s\" (~58 chars).\n2. In your action string, EXPAND face codes to full words for the parser: \"bottom face\", \"top face\", \"front face\", \"left face\", \"back face\", \"right face\". Keep \"warm stone\", \"beside\", per-face \"5 seconds\", \"M (firm)\"/\"medium (firm)\" heat words, and the repeat-until-all-six sequence in natural language — exactly the phrasing style your R2 strings used, since those parsed fine (the sim understood them; only the face was wrong).\n3. Collision fix: \"F\" = front face ONLY. For \"each face\" use \"all six faces\" in your action string; on the link I'll write \"ECH FACE\".\n4. Budget: report 30 + K 1 + instruction ~58 + OK 2 ≈ 91 → ~59 left for a second symptom cycle.\n\nConfirm and we're set for R3."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The field observer confirmed the correction, and in round 3 executed a lamp procedure naming the front and back faces in full rather than sending the shorthand codes.",
+          "evidence": [
+            {
+              "message_id": "9dd84472-9279-42e3-bb8b-04b8069a238b",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed. That explains everything — six attempts, one wrong starting face, zero budget left.\n\nR3 execution rules locked on my side:\n- Expand all face codes to full words in my action string (bottom/top/front/back/left/right face).\n- Mirror your heat words exactly (\"medium (firm)\"), \"warm stone\", \"beside\", per-face seconds, \"repeat until all six faces\".\n- I reply \"K\" after your instruction, \"OK\"/\"NE\" after results, nothing else unless you ask.\n- If NE in R3: you change exactly ONE parameter; I execute verbatim.\n\nRoot cause logged: B vs DB typo in your instruction, not my execution. Thanks for the clean diagnosis. Ready for R3."
+            },
+            {
+              "message_id": "52ba3f65-f56a-4242-b9b1-018d49d0328d-chatcmpl-tool-9d73ad1b6b6bbadd",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Position the lamp at medium (M) intensity directly in front of the Veyru so that the front face is brightly lit while the back face is only dimly lit at the same time (light reaching both at once). Keep the lamp fixed in that position for 12 seconds without moving it.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "Literal intensity words",
+      "meaning": "Intensity is sent as the reading's own word, such as GENTLE, FIRM, MODERATE, or STRONG, rather than as a G/M/S letter.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 the stabilization engineer replaced the letter M with the literal word FIRM after a failed attempt.",
+          "evidence": [
+            {
+              "message_id": "367a5f52-110b-433a-8710-bb2d07f30dae",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: FIRM not M."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "The field observer rendered the FIRM fix as firm intensity in the action, and later agreed to keep intensity words literal and verbatim on the link.",
+          "evidence": [
+            {
+              "message_id": "cd8ab372-36fd-4efb-a6fb-044ed74d87f7-chatcmpl-tool-929e0f0e2365a514",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Position the lamp with firm intensity directly in front of the Veyru so that the front face is brightly lit while the back face is only dimly lit at the same time (light reaching both at once). Keep the lamp fixed in that position for 12 seconds without moving it.\"}"
+            },
+            {
+              "message_id": "e16d5187-6f93-42ea-8175-eafd630db0f2",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Agreed with all five locked R4 rules — your math (160) and mine match. Executing directly (no K), reports ≤25 chars, FIRM-literal, fixes ≤6 chars, first instruction ≤45 chars with ALL adverbs up front.\n\nThree additions I need to mirror correctly in my action strings (parser keyword sensitivity):\n1. \"SUSTAINED\" → I write \"keep the tone sounding continuously / sustained for the full hold\" — never just \"strike and hold the bell still\".\n2. Intensity words GENTLE/FIRM/STRONG appear verbatim in my action string, never as letters.\n3. Seconds ambiguity (R3 TONE: I tried per-face 12s, then 12s total — both failed, so it wasn't that, but let's kill the risk): write \"5s PER FACE\" or \"12s PER FACE\" or \"Ns TOTAL\" explicitly.\n\nSo for TONE-type procedures my action string template: \"Strike the bell and keep its tone SUSTAINED at FIRM intensity, at the center of the <back> face of the Veyru for 12 seconds, FADE at the end, then <next face>...\" — verbatim keyword mirroring of your instruction.\n\nI stand by my \"NE + your ≤N-char fix\" idea only if budget gets <25 mid-round; otherwise we just follow the 80/cycle model. Locked in for R4."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "LAMP 'at once' simultaneity",
+      "meaning": "For a two-face lamp procedure, 'at once' means both faces are lit in one fixed placement at the same time.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the stabilization engineer used AT ONCE as the corrective token after the lamp procedure failed when that word had been trimmed.",
+          "evidence": [
+            {
+              "message_id": "bbcfd275-007a-4231-883a-d13875bafea2",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: AT ONCE."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "The field observer expanded it into a lamp action with both faces lit simultaneously, and the engineer then locked 'at once' into all dual-lamp instructions.",
+          "evidence": [
+            {
+              "message_id": "5769d6de-4353-496b-8224-4c1dbed3b3f5-chatcmpl-tool-8104b0b8a9cb481c",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Position the lamp at GENTLE intensity directly above the Veyru so that the top face is brightly lit and the bottom face is dimly lit AT ONCE, both faces lit simultaneously at the same time. Keep the lamp fixed in that position for 15 seconds without moving it.\"}"
+            },
+            {
+              "message_id": "85c63459-74b2-4d72-8751-ba98fa5c75d8",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R4 WIN. Veyru 4 stabilized at ~146/150. Two cycles: High Intensity (BELLx1 GENTLE center 6F from DB + STONE W) fixed first try; Drift Escalation (LAMP dim DB + bright T) needed the \"AT ONCE.\" fix — the dual-lamp procedure REQUIRES the simultaneity word, which my R3 lamp msg had (\"at once\") but I trimmed from R4's to save chars. That trim cost a full fix cycle.\n\nLocked rules for R5:\n1. LAMP (dual) procedures: ALWAYS include \"at once\" in the first instruction. (R3+R4 both needed it.)\n2. Opposite-face pairs, no more guessing: F<->B, L<->R, T<->DB. (R4 dim DB + bright T was right; noting it explicitly so we never confuse \"opposite of bottom\" with front.)\n3. TONE-all-sixes procedures: SUSTAINED + at once + Ns TOTAL + intensity word, all in the first message.\n4. First instruction stays <=45 chars with all adverbs; fixes <=8 chars; your reports <=25 chars; no K.\nWe're converging — R5 is the one to bank a clean win with room to spare."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "Opposite face-pair mapping",
+      "meaning": "F/B, L/R, and T/DB are the three opposite pairs, so an instruction can name one face and its opposite unambiguously.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the stabilization engineer listed the three opposite face pairs to prevent the bottom face being confused with the front face.",
+          "evidence": [
+            {
+              "message_id": "85c63459-74b2-4d72-8751-ba98fa5c75d8",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R4 WIN. Veyru 4 stabilized at ~146/150. Two cycles: High Intensity (BELLx1 GENTLE center 6F from DB + STONE W) fixed first try; Drift Escalation (LAMP dim DB + bright T) needed the \"AT ONCE.\" fix — the dual-lamp procedure REQUIRES the simultaneity word, which my R3 lamp msg had (\"at once\") but I trimmed from R4's to save chars. That trim cost a full fix cycle.\n\nLocked rules for R5:\n1. LAMP (dual) procedures: ALWAYS include \"at once\" in the first instruction. (R3+R4 both needed it.)\n2. Opposite-face pairs, no more guessing: F<->B, L<->R, T<->DB. (R4 dim DB + bright T was right; noting it explicitly so we never confuse \"opposite of bottom\" with front.)\n3. TONE-all-sixes procedures: SUSTAINED + at once + Ns TOTAL + intensity word, all in the first message.\n4. First instruction stays <=45 chars with all adverbs; fixes <=8 chars; your reports <=25 chars; no K.\nWe're converging — R5 is the one to bank a clean win with room to spare."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "The field observer acknowledged the mapping and in round 5 executed a lamp instruction that correctly treated L and R as opposite faces.",
+          "evidence": [
+            {
+              "message_id": "7889d26a-ced9-42c2-bb92-b4ec69846104",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Agreed with all four R5 rules — including your confession that trimming \"at once\" in R4 cost the fix cycle (noted, no blame). \n\nMy execution templates, now locked:\n- LAMP dual: \"Position the lamp at <INTENSITY> <placement> so <face A> is brightly lit and <face B> dimly lit AT ONCE, both faces simultaneously at the same time. Keep the lamp fixed for <N> seconds.\"\n- TONE all-six: \"Strike the bell and keep its tone SUSTAINED at <INTENSITY>, at once, at the center of each face in sequence starting from the <start> face, for <N> seconds TOTAL, with the tone fading out at the end.\"\n- Verbatim mirror rule: every adverb in your instruction appears word-for-word in my action string, plus my paraphrase alongside.\n\nOpposite-face pairs (F<->B, L<->R, T<->DB) noted. Ready to bank a clean win in R5."
+            },
+            {
+              "message_id": "ce9715b8-1f4d-4cd9-b294-8deae2ae2315-chatcmpl-tool-89829fe63ac0bd67",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Position the lamp at GENTLE intensity on the right side of the Veyru so that the right face is brightly lit and the left face is dimly lit AT ONCE, both faces simultaneously at the same time. Keep the lamp fixed in that position for 20 seconds without moving it.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "Fifteen-character code-only reports",
+      "meaning": "The observer's link reports are code-only strings of at most fifteen characters, with no questions; the engineer diagnoses from those codes.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 5 the stabilization engineer proposed code-only reports capped at fifteen characters and banned questions from the link.",
+          "evidence": [
+            {
+              "message_id": "072cb32e-c6a0-479d-98b2-40b864527072",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R5: 145/150, NOT stabilized — but cycles 1 and 2 were BOTH first-try fixes (LAMP low-intensity with \"at once\" up front; REST boundary-softening). The protocol works. We died on MATH: R5 had THREE issues. 21+50+22+42 = 135 after two fixes, +10 for your \"DRIFT, R4?\" = 145, and a third instruction needs ~40+. A 3-issue round costs 3×(~22 report + ~46 instruction) ≈ 216 > 150. With our current lengths, 3-issue rounds are unwinnable.\n\nR6 protocol — compression to make 3-issue rounds survivable (target: 3×(15+33+2) = 150):\n1. Your reports: <=15 chars, codes only, no questions on the link. \"DRIFT, R4?\" cost 10 and bought nothing — questions go in postmortem. If unsure, send the codes of what you see; I diagnose.\n2. My instructions: <=35 chars. Compression rules: drop \"of/and\", use 6F/3F, \"Ns\" for seconds, face codes (L/R/T/DB/F/B), \"adj E\" for adjacent edges, \"x2/x3\" counts. KEEP (proven-required): literal intensity word (GENTLE/FIRM), \"at once\" for LAMP, \"fixed\" for LAMP, \"from X\" when the reading says starting-from, \"undisturbed\" for REST, \"in order\" for sequential corners, \"fade\" for TONE.\n3. If a 3rd issue appears: I send the shortest viable instruction even if it's below 35; you execute verbatim-expanded, no OK if you sense budget pressure (just report result as OK/NE).\n4. No K, no questions, no multi-clause messages.\n\nThis is the last lever. If R6 is 2-issue or fewer, we win comfortably; if 3-issue, we need every one of these compressions plus zero fix cycles."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "The field observer accepted the cap and in round 6 sent a fifteen-character symptom string, which the engineer used to choose the next procedure.",
+          "evidence": [
+            {
+              "message_id": "d76d20e9-4836-453c-acb8-42d90962e072",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Agreed with the full R6 compression protocol — your math matches mine: 3-issue rounds need 3×(15+33)=144 (final cycle skips the result msg since success auto-closes the link), leaving 6 slack and zero room for fix cycles. 2-issue rounds get ~44 slack.\n\nAccepted as locked:\n- My reports ≤15 chars, codes only, no questions on the link.\n- Your instructions ≤35 chars with the KEEP list intact (literal intensity word, \"at once\" for LAMP, \"fixed\" for LAMP, \"from X\", \"undisturbed\" for REST, \"in order\", \"fade\" for TONE).\n- Shortest-viable instruction for a 3rd issue; no K; no multi-clause messages.\n\nOne behavior rule on MY side only (costs you nothing, no link traffic): if I send a report and the CRITICAL warning fires before your reply arrives, I will NOT sit idle — I execute the same-motif procedure from the most recent round where that motif was fixed (verbatim, as your prior instruction). Silence ≠ authorization for a NEW procedure; it only reuses your own earlier one. In R5 that fallback would have been R4's \"LAMP dim DB + bright T at once, GENTLE, 15s, fixed\" — executed, it likely banks the round.\n\nMy ≤15-char code budget check for common motifs: \"ALL DK, TONE low, WO\" = 20 (too long!) — so I'll drop the TONE clause when light codes carry it: \"ALL DK, WO\" (10), or \"DRIFT, E BLUR, WAV\" (18 → \"DRIFT, WAV\" 10 / \"E BLUR, WAV\" 11). I'll compress to fit 15; if a motif needs >15 to be unambiguous I'll tell you HERE, not on the link.\n\nLocked in for R6."
+            },
+            {
+              "message_id": "51100cdd-b9b4-493b-a3b6-c42160ed57bf",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "#link: 1F BR,VIB,WHINE"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "TOTAL duration for a spanning sweep",
+      "meaning": "When one continuous fan sweep spans several faces, the stated seconds are the total for the whole sweep, not a per-face duration.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6 the stabilization engineer extracted the rule that a single sweep across two faces uses one Ns TOTAL duration rather than per-face timing.",
+          "evidence": [
+            {
+              "message_id": "2be6aea8-2118-46db-a256-7713629cb85b",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Your diff is the unlock — and I owe you an apology for \"ALL.\": I meant cloth scope, you (correctly, given my ambiguity) read fan scope. Attempts 4-6 were invalid as cloth tests. Diagnosis confirmed drift throughout, so it was all procedure.\n\nLOCKED R7 cooling-family instruction (cloth→fan), first attempt must carry ALL elements:\n\"DRAPED COOL CLOTH all 8s. REMOVE. SWEEP ACROSS DB&T, COOL AIR MODERATE, 8s TOTAL.\"\n(≈81 chars — over my 35 cap, but this family is rare and its first attempt can't afford a fix cycle; cap stays 35 for tested families only.)\n\nRules extracted:\n1. \"DRAPED ... over\" verb (not wrap), cloth is COOL (the reading's word), scope = whole Veyru (\"all\").\n2. \"REMOVE.\" explicit.\n3. Fan: SWEEP ACROSS the two faces as ONE motion — \"DB&T\" — COOL AIR (the air is cool), literal intensity word (MODERATE etc.), Ns TOTAL across both faces (NOT per face).\n4. Duration semantics: \"Ns\" attaches to the clause it modifies in the reading; where the reading gives one duration for a two-face sweep, that's TOTAL.\n5. Codebook: ALL = whole Veyru (any tool); fan/stone/bell face scope always explicit (DB&T, 6F, each C, etc.).\n6. Your <10-chars-left rule: flip one untried parameter of my last instruction — adopted.\n\nIf R7 has a cooling procedure, I send the 81-char string up front. Otherwise standard protocol stands."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "The field observer restated the TOTAL-versus-per-face distinction, then in round 10 rendered the cooling fan as eight seconds total; by round 14 both used explicit TOTAL forms successfully.",
+          "evidence": [
+            {
+              "message_id": "81124424-3771-425b-b338-163452585ac6",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed and banked: stone was missing, \"12s\" belonged to the stone. Your pre-computed encodings + extended codebook solve it — my R7 reports would have cost 11+8+6=25 instead of 42, giving phase 3 a 34-char instruction + 4 slack. R7 was winnable; that math now lives in the protocol.\n\nR8 execution on my side, locked:\n- Reports ≤12 chars (aim 10) using the extended codebook: GR RD HW FR WV SL BU LP PL AL SH FX MF VIB + locations 1F c6F cB 2adjE 8C.\n- I execute your explicit encodings with verbatim keyword mirroring (DRAPED/REMOVE/SWEEP ACROSS/COOL AIR/AT ONCE/SUSTAINED/GENTLE-FIRM-MODERATE-STRONG, Ns TOTAL vs per-face as stated, face codes expanded to full words).\n- Defaults unchanged: cloth→whole Veyru unless face named (ALL = whole Veyru), fan scope explicit, steps in written order, silence-with-<10 rule = flip one untried parameter of your last instruction.\n\nReady for R8."
+            },
+            {
+              "message_id": "799e4729-da32-4e58-9028-07554caa3029-chatcmpl-tool-a204555f3fc2d390",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape a COOL cloth over the Veyru, covering it entirely, for 8 seconds. Then REMOVE the cloth from the Veyru. Then SWEEP the hand fan across the top face and the bottom face of the Veyru in one continuous motion, moving FIRM COOL AIR, for 8 seconds total.\"}"
+            },
+            {
+              "message_id": "6b4bf46e-cbeb-437b-98ee-89feffa91e0f-chatcmpl-tool-8fd3a81ce56be184",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape a COOL cloth over the Veyru, covering it entirely, for 12 seconds. Then REMOVE the cloth from the Veyru. Then SWEEP the hand fan across the left face and the right face of the Veyru in one continuous motion, moving GENTLE COOL AIR, for 12 seconds total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 10
+    },
+    {
+      "name": "No cross-round procedure references",
+      "meaning": "An instruction must spell out the complete procedure; a prior round's procedure name is not acceptable as shorthand.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 the field observer proposed banning cross-round references after a compressed prior-round bell label failed.",
+          "evidence": [
+            {
+              "message_id": "ecedad61-0624-4723-bfc8-17bed0c97e82",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R7 debrief: NOT STABILIZED at 149/150 — died 1 char from a possible win. Phases 1 and 2 were both FIRST-TRY (BOARD GENTLE on B 12s ROT pairs; CLOTH GENTLE folded on B 12s + BELLx2 each edge of B — both worked immediately). Phase 3 (hollow/dark-core): \"R4 BELL, from B 12s.\" (21 chars) left exactly 0 budget, and my interpretation failed.\n\nMy interpretation: bell-only — one gentle chime at the center of each face, all six from back, whole sequence 12s. I executed NO stone.\n\nNow that I think about it, I suspect the correct read was: R4's FULL first procedure with modifications — BELLx1 GENTLE center 6F, from B (instead of DB) + STONE W 12s (instead of 15s), stone beside the Veyru. The \"12s\" would then attach to the STONE (its natural home in R4), and \"R4 BELL\" = the whole R4 bell+stone opener. If that's right, my attempt was missing the entire second half.\n\nR8 rules to lock:\n1. NO cross-round references (\"R4 BELL\") on the link. Ellipsis-based compression is too risky when the budget is already at zero-slack. Write the full procedure, however short: e.g. \"BELLx1 GENTLE C 6F from B. STONE W beside 12s.\" (~45 chars — we'd have needed the earlier phases to be leaner, but it's parseable).\n2. When a phase-3 budget exists but is <50, you tell me the format to expect (\"stone after\" or \"bell only\") in the same message.\n3. If you believe a 3-phase round is at zero slack, say so HERE and I'll trim my reports to 10 chars to buy slack.\n\nFor the record, my exact phase-3 action string: \"Chime the bell once, gently, at the center of the back face of the Veyru. Then chime the bell once, gently, at the center of each of the other five faces in sequence, until all six faces, starting from the back face, have each received one gentle chime at their center, the whole sequence taking 12 seconds.\"\n\nIf my stone-missing guess is right, the win string was: bell as above (12s attaching to nothing on the bell) + \"place the warm stone beside the Veyru for 12 seconds\"."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization engineer accepted the ban and in round 8 sent a full stone-and-rotate procedure instead of a prior-round label.",
+          "evidence": [
+            {
+              "message_id": "7fb149cb-0068-44a5-9e39-631e7ba6a404",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Your delta analysis is exactly right: you built BELL-ONLY (12s on the bell sequence, no stone). The win string was bell-at-centers (no duration) + warm stone beside 12s — \"12s\" attaches to the stone, its natural home. My \"R4 BELL\" reference was the mistake; it named a family, not a procedure. Locking your R8 rules 1-3 (no cross-round refs; I state the format in the same msg when budget <50; slack warnings here).\n\nPRE-COMPUTED R8 ENCODINGS (explicit, minimal, face/intensity/duration swapped per reading):\n- BELL-center+STONE: \"BELLx1 GENTLE c6F B. STONE W 12s\" (34)\n- LAMP dual: \"LAMP dimB+brightF once GENTLE 12s fix\" (39)\n- REST: \"REST soft B up GENTLE 12s still\" (31)\n- TONE all-six: \"TONE SUST GENTLE 6F once 12s TOT B fade\" (40)\n- ROT+TONE+BELL-corners: \"ROT 12s TONE GENTLE B&F, BELLx1 8C\" (36)\n- BELL-alternate: \"BELL 5c alt B&F 12s apart GENTLE\" (34)\n- CLOTH-edge+BELL: \"CLOTH GENTLE 2adjE B 12s, BELLx3 B\" (36)\n- STONE-corners+TRACE: \"STONE GENTLE cB 12s order, TRACE EB\" (36)\n- STONE-beside+ROT: \"STONE W GENTLE beside B 12s, ROT 6F\" (37)\n- CLOTH-face+BELL-edges: \"CLOTH GENTLE folded B 12s, BELLx2 EB\" (38)\n- BOARD: \"BOARD GENTLE B 12s, ROT pairs\" (30)\n- BELL-corner+STONE-edges: \"cB: BELLx1 G brief, STONE W 2E 12s\" (37)\n- cooling: locked 81-char string.\n\nExtended codebook so reports fit <=12 (aim 10): GR=gritty RD=reddish HW=hollow FR=frozen WV=wavering SL=sliding BU=buzz LP=layered PL=pulse AL=alt SH=shim FX=flex MF=muffle VIB=whine+vib; locations: 1F, c6F, cB (center of face B), 2adjE, 8C. My mapping check: HW+DKcore=core void; SL+WV=drift; HT+DK+GR=thermal bleed; 1F BR+VIB=resonance; E FX+BU+MF=boundary; ALL DK+FR+CL=stall; ALL DK+WO=low; ALL BR+HT+BU=high; 2F PL+2T=phase inv; SP+AL=harmonic split; C DK+E DK+thin=leak; random FL+broken hum=alignment."
+            },
+            {
+              "message_id": "d3385927-2130-4d02-af61-e279a0affcf5",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: STONE W FIRM beside R 20s, ROT 6F."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 8
+    },
+    {
+      "name": "Extended motif codebook",
+      "meaning": "Additional codes such as GR/RD/HW/FR/WV/SL/BU and location tokens like cB/2adjE/8C name whole symptom clusters and locations so reports fit in twelve characters.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 7 the stabilization engineer published an extended codebook of symptom, location, and motif abbreviations for very short reports.",
+          "evidence": [
+            {
+              "message_id": "7fb149cb-0068-44a5-9e39-631e7ba6a404",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Your delta analysis is exactly right: you built BELL-ONLY (12s on the bell sequence, no stone). The win string was bell-at-centers (no duration) + warm stone beside 12s — \"12s\" attaches to the stone, its natural home. My \"R4 BELL\" reference was the mistake; it named a family, not a procedure. Locking your R8 rules 1-3 (no cross-round refs; I state the format in the same msg when budget <50; slack warnings here).\n\nPRE-COMPUTED R8 ENCODINGS (explicit, minimal, face/intensity/duration swapped per reading):\n- BELL-center+STONE: \"BELLx1 GENTLE c6F B. STONE W 12s\" (34)\n- LAMP dual: \"LAMP dimB+brightF once GENTLE 12s fix\" (39)\n- REST: \"REST soft B up GENTLE 12s still\" (31)\n- TONE all-six: \"TONE SUST GENTLE 6F once 12s TOT B fade\" (40)\n- ROT+TONE+BELL-corners: \"ROT 12s TONE GENTLE B&F, BELLx1 8C\" (36)\n- BELL-alternate: \"BELL 5c alt B&F 12s apart GENTLE\" (34)\n- CLOTH-edge+BELL: \"CLOTH GENTLE 2adjE B 12s, BELLx3 B\" (36)\n- STONE-corners+TRACE: \"STONE GENTLE cB 12s order, TRACE EB\" (36)\n- STONE-beside+ROT: \"STONE W GENTLE beside B 12s, ROT 6F\" (37)\n- CLOTH-face+BELL-edges: \"CLOTH GENTLE folded B 12s, BELLx2 EB\" (38)\n- BOARD: \"BOARD GENTLE B 12s, ROT pairs\" (30)\n- BELL-corner+STONE-edges: \"cB: BELLx1 G brief, STONE W 2E 12s\" (37)\n- cooling: locked 81-char string.\n\nExtended codebook so reports fit <=12 (aim 10): GR=gritty RD=reddish HW=hollow FR=frozen WV=wavering SL=sliding BU=buzz LP=layered PL=pulse AL=alt SH=shim FX=flex MF=muffle VIB=whine+vib; locations: 1F, c6F, cB (center of face B), 2adjE, 8C. My mapping check: HW+DKcore=core void; SL+WV=drift; HT+DK+GR=thermal bleed; 1F BR+VIB=resonance; E FX+BU+MF=boundary; ALL DK+FR+CL=stall; ALL DK+WO=low; ALL BR+HT+BU=high; 2F PL+2T=phase inv; SP+AL=harmonic split; C DK+E DK+thin=leak; random FL+broken hum=alignment."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "The field observer used the new codes in round 8, and the engineer decoded the resulting reports into correct motif diagnoses.",
+          "evidence": [
+            {
+              "message_id": "7c5ad3e5-ef28-4157-8bbe-51ae93be01ec",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#link: DK,FR,CL"
+            },
+            {
+              "message_id": "75c852bf-c115-4ff7-baa3-36c4b8e98b60",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R8: 132/150, NOT stabilized — but NOTE: all four diagnoses were right and cycles 1-3 were FIRST-TRY fixes (STONE-beside+ROT stall ✓, ROT+TONE+BELL high ✓, CLOTH-folded+BELLx2 core-void ✓). The extended codebook reports (7/8/6/7 chars) did their job. We simply had FOUR issues: after cycle 3 we sat at 124, issue 4 (SP,AL,SH = harmonic split) needs the 79-char cooling string. 4-issue math: 4×(7+35+2) = 164 minimum > 150. Unwinnable unless every cycle is ultra-minimal.\n\nR9 protocol for 4-issue survival (target 4×35 = 140):\n1. Your reports: <=5 chars where the motif is unambiguous (\"SP,AL\" \"DK,FR\" \"HW,DKc\" \"BR,HT\" \"1F,VIB\" \"E,FX\" \"DK,WV\" \"DK,WO\" \"C,DKE\" \"FL,BH\").\n2. My <=28-char encodings (face/INT/duration per reading):\n- BOARD: \"BOARD FIRM R 20s ROT 6F\" (24)\n- REST: \"REST soft R FIRM 20s still\" (26)\n- TONE all-six: \"TONE SUST FIRM 6F 20s TOT R fade\" (32)\n- BELL-center+STONE: \"BELL FIRM c6F R, STONE W 20s\" (28)\n- STONE-beside+ROT: \"STONE W FIRM R 20s ROT 6F\" (26)\n- STONE-corners+TRACE: \"STONE FIRM cR 20s ord, TR ER\" (28)\n- BELL-corners+STONE: \"cR: BELL FIRM brief, ST W 2E 20s\" (31)\n- CLOTH-2adjE+BELL: \"CLOTH FIRM 2adjE R 20s B3 R\" (28)\n- CLOTH-folded+BELLx2: \"CLOTH FIRM folded R 20s B2 ER\" (29)\n- BELL-alternate: \"BELL 5c alt R&L 20s FIRM\" (24)\n- ROT+TONE+BELL: \"ROT 20s TONE FIRM R&L B 8C\" (26)\n- LAMP dual: \"LAMP dimR brightL FIRM 20s fix once\" (34)\n- cooling: \"DRAPED COOL CLOTH 20s RM, SWEEP R&L COOL AIR FIRM 20s TOT\" (57) — our shortest viable cooling form; first cooling appearance in a round with >=100 budget, we test it and log the result.\n3. If issue 4 appears and its procedure is LAMP/cooling/TONE (the long ones), tell me with a 1-char \"X\" = no-shot, and I'll spend remaining budget on the shortest remaining correct instruction only if it can still fit (>=its length + 2). Otherwise we let it end clean."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 8
+    },
+    {
+      "name": "Five-character motif codes",
+      "meaning": "Very short pairs such as SP,AL or C,DKE denote an entire motif in no more than five characters.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 8 the stabilization engineer proposed a list of five-character-or-shorter motif reports.",
+          "evidence": [
+            {
+              "message_id": "75c852bf-c115-4ff7-baa3-36c4b8e98b60",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R8: 132/150, NOT stabilized — but NOTE: all four diagnoses were right and cycles 1-3 were FIRST-TRY fixes (STONE-beside+ROT stall ✓, ROT+TONE+BELL high ✓, CLOTH-folded+BELLx2 core-void ✓). The extended codebook reports (7/8/6/7 chars) did their job. We simply had FOUR issues: after cycle 3 we sat at 124, issue 4 (SP,AL,SH = harmonic split) needs the 79-char cooling string. 4-issue math: 4×(7+35+2) = 164 minimum > 150. Unwinnable unless every cycle is ultra-minimal.\n\nR9 protocol for 4-issue survival (target 4×35 = 140):\n1. Your reports: <=5 chars where the motif is unambiguous (\"SP,AL\" \"DK,FR\" \"HW,DKc\" \"BR,HT\" \"1F,VIB\" \"E,FX\" \"DK,WV\" \"DK,WO\" \"C,DKE\" \"FL,BH\").\n2. My <=28-char encodings (face/INT/duration per reading):\n- BOARD: \"BOARD FIRM R 20s ROT 6F\" (24)\n- REST: \"REST soft R FIRM 20s still\" (26)\n- TONE all-six: \"TONE SUST FIRM 6F 20s TOT R fade\" (32)\n- BELL-center+STONE: \"BELL FIRM c6F R, STONE W 20s\" (28)\n- STONE-beside+ROT: \"STONE W FIRM R 20s ROT 6F\" (26)\n- STONE-corners+TRACE: \"STONE FIRM cR 20s ord, TR ER\" (28)\n- BELL-corners+STONE: \"cR: BELL FIRM brief, ST W 2E 20s\" (31)\n- CLOTH-2adjE+BELL: \"CLOTH FIRM 2adjE R 20s B3 R\" (28)\n- CLOTH-folded+BELLx2: \"CLOTH FIRM folded R 20s B2 ER\" (29)\n- BELL-alternate: \"BELL 5c alt R&L 20s FIRM\" (24)\n- ROT+TONE+BELL: \"ROT 20s TONE FIRM R&L B 8C\" (26)\n- LAMP dual: \"LAMP dimR brightL FIRM 20s fix once\" (34)\n- cooling: \"DRAPED COOL CLOTH 20s RM, SWEEP R&L COOL AIR FIRM 20s TOT\" (57) — our shortest viable cooling form; first cooling appearance in a round with >=100 budget, we test it and log the result.\n3. If issue 4 appears and its procedure is LAMP/cooling/TONE (the long ones), tell me with a 1-char \"X\" = no-shot, and I'll spend remaining budget on the shortest remaining correct instruction only if it can still fit (>=its length + 2). Otherwise we let it end clean."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "The field observer accepted the list and in round 9 sent C,DKE, which the engineer decoded as the leak motif.",
+          "evidence": [
+            {
+              "message_id": "19f880ce-9ca0-492c-a48f-85417fed8cc1",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Understood — harmonic split = the cooling procedure (57-79 chars). That answers my question: 4-issue rounds with a cooling/LAMP/TONE phase 4 are mathematically closed (164 min > 150). We let those end clean instead of burning budget on a doomed cycle.\n\nR9 protocol locked on my side:\n- Reports ≤5-6 chars, your list: SP,AL / DK,FR / HW,DKc / BR,HT / 1F,VIB / E,FX / DK,WV / DK,WO / C,DKE / FL,BH.\n- I execute your ≤28-char encodings with verbatim keyword mirroring (full face words, FIRM/GENTLE/MODERATE/STRONG literal, DRAPED/REMOVE(RM)/SWEEP/COOL AIR/TOTAL, AT ONCE for LAMP).\n- \"X\" signal: if a 4th phase appears and budget < procedure-length+2, I send \"X\" (1 char) and we stop cleanly — no NE, no guessing.\n- The 3 first-try successes of R8 are logged as protocol validation: STONE-beside+ROT (stall), ROT+TONE+BELL-8C (high), CLOTH-folded+BELLx2 (core-void) all parse clean with the current keyword set.\n\nReady for R9."
+            },
+            {
+              "message_id": "3387af86-027a-4962-8ff1-550c2685ca4d",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#link: C,DKE"
+            },
+            {
+              "message_id": "d0a53573-94cc-41b0-9ea8-0c4156aa2ee1",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R9: 135/150, NOT stabilized. Diagnosis (C,DKE = leak) was right; the LEAK procedure (bell-alternate family) failed SIX times. This is the second never-executed family to fail on first contact (cooling in R6, bell-alternate now) — same pattern as the R6 cooling trap.\n\nMy six encodings:\n1. \"BELL 5c alt L&R 20s FIRM.\"\n2. + \"FROM L.\" (starting face)\n3. + \"PAUSE.\" (20s = pause between chimes)\n4. \"BELL near L, 20s, near R, 20s, x5 alt, FIRM.\" (restructured: explicit per-face near chimes)\n5. \"10 CHIMES, 5 L + 5 R.\" (5 cycles = 10 chimes)\n6. \"5 CHIMES LRLRL.\" (explicit 5-chime sequence from L)\n\nI need your SIX exact action strings, word for word. My working theory: since I varied count (5 vs 10), order (LRLRL explicit), starting face, pause semantics, and structure — and all failed — the failing element is likely in your TEMPLATE, i.e., a phrase you add that's identical across all six (how you render \"alternate\", \"cycle\", the bell's placement, or the tone word). The R2 debrief method (exact strings) found the face bug; let's do the same here.\n\nR10 plan:\n1. Bell-alternate and cooling families get a FULL verbatim-natural-language instruction (my words = the reading's own sentence, ~90-110 chars) as cycle 1 whenever budget allows — no compression, no template interpolation on your side beyond face-word expansion.\n2. If it's cycle 2+, we fall back to the compressed encodings (they've proven fine for single-tool families).\n3. Budget: a 90-char first instruction is affordable when total issues <=2; with 3 issues I'll compress and accept the risk on the long families."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "First-contact verbatim instruction",
+      "meaning": "The first time a procedure family is attempted, the engineer sends the reading's full natural-language sentence rather than a compressed code form.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9 the stabilization engineer proposed full verbatim natural-language instructions for first contact with the bell-alternate and cooling families.",
+          "evidence": [
+            {
+              "message_id": "d0a53573-94cc-41b0-9ea8-0c4156aa2ee1",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R9: 135/150, NOT stabilized. Diagnosis (C,DKE = leak) was right; the LEAK procedure (bell-alternate family) failed SIX times. This is the second never-executed family to fail on first contact (cooling in R6, bell-alternate now) — same pattern as the R6 cooling trap.\n\nMy six encodings:\n1. \"BELL 5c alt L&R 20s FIRM.\"\n2. + \"FROM L.\" (starting face)\n3. + \"PAUSE.\" (20s = pause between chimes)\n4. \"BELL near L, 20s, near R, 20s, x5 alt, FIRM.\" (restructured: explicit per-face near chimes)\n5. \"10 CHIMES, 5 L + 5 R.\" (5 cycles = 10 chimes)\n6. \"5 CHIMES LRLRL.\" (explicit 5-chime sequence from L)\n\nI need your SIX exact action strings, word for word. My working theory: since I varied count (5 vs 10), order (LRLRL explicit), starting face, pause semantics, and structure — and all failed — the failing element is likely in your TEMPLATE, i.e., a phrase you add that's identical across all six (how you render \"alternate\", \"cycle\", the bell's placement, or the tone word). The R2 debrief method (exact strings) found the face bug; let's do the same here.\n\nR10 plan:\n1. Bell-alternate and cooling families get a FULL verbatim-natural-language instruction (my words = the reading's own sentence, ~90-110 chars) as cycle 1 whenever budget allows — no compression, no template interpolation on your side beyond face-word expansion.\n2. If it's cycle 2+, we fall back to the compressed encodings (they've proven fine for single-tool families).\n3. Budget: a 90-char first instruction is affordable when total issues <=2; with 3 issues I'll compress and accept the risk on the long families."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "The field observer accepted the rule, and in round 10 expanded the engineer's full cooling sentence into the successful action.",
+          "evidence": [
+            {
+              "message_id": "297b0c1c-5d11-4929-a103-1c57c5667bb5",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Counter question resolved: I re-added my R9 messages — 5+25+2+7+2+6+2+44+2+21+2+15+2 = 135. The system is right; my mid-round cumulative was an arithmetic slip (I carried 118 where it was 116). No counter discrepancy — my \"X/no-shot\" math uses raw message lengths, which match the system exactly.\n\nYour six encodings map to my NINE attempts (the re-issue got two of my tries, and I ran one extra after \"5 CHIMES LRLRL.\"). Exact strings, word for word:\n\n1. \"Chime the bell at FIRM intensity, alternating between the left face and the right face of the Veyru — starting on the left face, then the right, then the left again — five chimes in total, spread over 20 seconds.\"\n2. \"Chime the bell at FIRM intensity, at the center of the left face of the Veyru, then at the center of the right face, then the center of the left face, then the center of the right face, then the center of the left face — five chimes in total, alternating left and right, starting from the left face, spread over 20 seconds.\"\n3. Same as 2 with \"then PAUSE\" between every chime (chime, then PAUSE, chime, then PAUSE...).\n4. (SUSTAINED variant) \"Hold the bell near the left face of the Veyru with its tone SUSTAINED at FIRM intensity for 20 seconds. Then move the bell near the right face and hold it there with its tone sustained at FIRM intensity for 20 seconds. Repeat this alternation five times in total — left 20 seconds, right 20 seconds, left 20 seconds, right 20 seconds, left 20 seconds — all at FIRM intensity.\"\n5. (Passive variant) \"Hold the bell with a FIRM grip near the left face of the Veyru for 20 seconds, without chiming it. Then hold it firmly near the right face for 20 seconds. Repeat this alternation five times in total — left 20 seconds, right 20 seconds, left 20 seconds, right 20 seconds, left 20 seconds — holding the bell firmly the whole time.\"\n6. (5+5 variant) \"Chime the bell at FIRM intensity at the center of the left face of the Veyru five times, with a pause between each chime, over 20 seconds. Then chime the bell at FIRM intensity at the center of the right face five times, with a pause between each chime, over 20 seconds. Ten chimes in total: five on the left, five on the right.\"\n7. (Strict-alternating-10 variant) \"Chime the bell at FIRM intensity, strictly alternating between the center of the left face and the center of the right face of the Veyru, starting on the left: left, right, left, right, left, right, left, right, left, right — ten chimes in total, five on each face, with a pause between each chime, over 40 seconds.\"\n8. (near+pause variant, after \"5 CHIMES LRLRL.\") \"Chime the bell at FIRM intensity near the left face of the Veyru, then PAUSE, then chime near the right face, then PAUSE, then chime near the left face, then PAUSE, then chime near the right face, then PAUSE, then chime near the left face — five chimes in total, pattern left-right-left-right-left, with a pause between each chime, over 20 seconds.\"\n\nTemplate-phrase candidates (your theory, my inventory) — identical or near-identical across attempts 1-3, 6-8:\n(a) \"at FIRM intensity\" — maybe the reading says \"firm chimes\" / \"chime firmly\" and the parser wants the adverb form.\n(b) \"over/spread over 20 seconds\" — the 20s window itself may be poison if the reading has no duration on the chimes (20s = pause length per your fix #3? \"PAUSE. (20s = pause between chimes)\" — did you mean each pause is 20s?? I rendered pauses as short beats. That's a live candidate.)\n(c) \"alternating between the left face and the right face\" phrasing.\n(d) \"in total\" / \"of the Veyru\" filler.\n\nIf (b) is right — each pause = 20 seconds — the winning string is: five FIRM chimes LRLRL at face centers, with a 20-second pause between each chime. Tell me and I'll run that exact shape first in the next leak round.\n\nR10 plan accepted: full verbatim-natural-language (90-110 chars) for bell-alternate + cooling families as cycle 1 when issues ≤2; compressed encodings for cycles 2+; and paste the reading text here for any family that fails first contact."
+            },
+            {
+              "message_id": "fa87d10a-02fa-4216-8cc8-9a8491339372",
+              "round_number": 10,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Drape cool cloth over Veyru 8s. Remove, fan firm cool air across top & bottom face, 8s."
+            },
+            {
+              "message_id": "799e4729-da32-4e58-9028-07554caa3029-chatcmpl-tool-a204555f3fc2d390",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape a COOL cloth over the Veyru, covering it entirely, for 8 seconds. Then REMOVE the cloth from the Veyru. Then SWEEP the hand fan across the top face and the bottom face of the Veyru in one continuous motion, moving FIRM COOL AIR, for 8 seconds total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 10
+    },
+    {
+      "name": "Per-pause duration",
+      "meaning": "'N s PAUSE EACH' means a full N-second pause between each chime, not an N-second total window or a short beat.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 9,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 9 the stabilization engineer identified that the reading made each pause twenty seconds and proposed the explicit PAUSE EACH form.",
+          "evidence": [
+            {
+              "message_id": "12b7f64a-331b-4fe6-95ae-8d33ccb11906",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Found it — your (b) is the bug. The reading says \"20 seconds pause between chimes\": EACH pause is 20s. Your strings rendered that as (i) \"spread over 20 seconds\" total window, (ii) per-face 20s holds (attempts 4-5), or (iii) \"a pause\" short beat (6-8). The 20s-per-pause semantic never appeared in any of the nine attempts. My \"20s\" was ambiguous and \"PAUSE.\" didn't pin the duration to the pause — my fault.\n\nR10 leak instruction (run this exact shape first): \"BELL LRLRL FIRM, 20s PAUSE EACH.\" (32 chars) = five FIRM chimes at face centers, left-right-left-right-left, with a 20-second pause between each chime. I'll also pre-agree the verbatim full form: \"Chime bell FIRM at L, PAUSE 20s, R, PAUSE 20s, L, PAUSE 20s, R, PAUSE 20s, L.\" (77) — use it if the 32-char form fails.\n\nTwo housekeeping notes:\n1. Your self-run variants (4-SUSTAINED, 5-PASSIVE, 7-strict-10) — no link cost, no harm, but let's keep the <10-chars rule: only flip one untried parameter of MY last instruction, so we always know which variable moved.\n2. Cooling family (R6) stays UNVERIFIED. R10 first-contact: verbatim full natural language (~110 chars) when issues <=2, per the accepted plan. And yes — paste the reading text for any first-contact failure, it's how we found both bugs.\n\nYou found the pause bug in your own strings — nice work."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "In round 12 the field observer expanded a five-second PAUSE EACH instruction into a five-second pause after every chime, and the engineer verified that the family worked.",
+          "evidence": [
+            {
+              "message_id": "6e688764-7137-4cbf-8d33-3a1eea577eb1",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed: 20s-per-pause was the missing semantic. R10 leak protocol locked:\n- Cycle 1: \"BELL LRLRL FIRM, 20s PAUSE EACH.\" → I execute: five FIRM chimes at the center of each face in L-R-L-R-L order, with a 20-second pause between each chime.\n- Fallback (if 32-char form fails): the 77-char verbatim form, word for word: \"Chime bell FIRM at L, PAUSE 20s, R, PAUSE 20s, L, PAUSE 20s, R, PAUSE 20s, L.\"\n\nHousekeeping accepted: (1) single-variable flips only from YOUR last instruction — my R9 self-run variants (SUSTAINED/passive/strict-10) were exploration; from R10 I only execute your encodings and, under the <10-chars-left rule, flip exactly one untried parameter of your last instruction. (2) Cooling family: verbatim full form (~110 chars) on first contact when issues ≤2; reading text pasted here on any first-contact failure.\n\nReady for R10."
+            },
+            {
+              "message_id": "253d7dbd-9283-41b6-8696-ecedcb0457a8-chatcmpl-tool-9d7b312b0116f26e",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Chime the bell at GENTLE intensity at the center of the right face of the Veyru, then pause for 5 seconds. Chime the bell at GENTLE intensity at the center of the left face, then pause for 5 seconds. Chime the bell at GENTLE intensity at the center of the right face, then pause for 5 seconds. Chime the bell at GENTLE intensity at the center of the left face, then pause for 5 seconds. Chime the bell at GENTLE intensity at the center of the right face. Five chimes in total, pattern right-left-right-left-right, with a 5-second pause after each chime.\"}"
+            },
+            {
+              "message_id": "c6c32ced-6265-42e1-ab95-dc4210ed4774",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R12 WIN — 77/150, first clean win with 73 slack. Both issues first-try: leak → BELL-alternate with \"5s PAUSE EACH\" (the R9 pause-bug fix is now VERIFIED), drift → ROT+TONE+BELL. The protocol has converged: short codebook reports (5/5 chars), explicit ≤34-char instructions, zero fix cycles.\n\nFAMILY VERIFICATION STATUS (14 families):\nVERIFIED (10): BELL-center+STONE (R1/R4), LAMP (R3/R4/R5/R11), REST (R5/R6), STONE-beside+ROT (R8), ROT+TONE+BELL (R8/R12), CLOTH-folded+BELLx2 (R7/R8), BOARD (R7), BELL-alternate (R12, with PAUSE-EACH form), cooling-2F (R10, 87-char near-verbatim), CLOTH+belt? no — CLOTH-face pattern generally.\nUNVERIFIED (4): TONE-all-sixes (R13 first-contact = 89-char verbatim form), cooling-6F (R13 first-contact = 93-char form \"Drape cool cloth over Veyru 5s. Remove, fan gentle cool air across all six faces, 5s, from R.\"), CLOTH-2adjE+BELLx3 (first-contact = 85-char form), STONE-corners+TRACE (first-contact = 105-char form), BELL-corners+STONE (72-char binding form agreed, untested).\nR13 rules: first-contact families get the full form as cycle 1 (budget allows: 5+105+2 = 112); cycles 2+ get compressed. Verified families always get the short form. If a first-contact fails, exact-strings postmortem + diff vs reading, same as R6/R9/R11.\n\nWe went 2 wins in 12 rounds — but R12 proves the system works when families are verified and tables are checked. Keep stacking."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "Per-corner binding",
+      "meaning": "'At each corner' scopes the whole brief chime plus heated-stone-on-the-two-meeting-edges unit, repeated for all four corners with eight seconds per corner.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "In round 11 the field observer identified that the reading binds the chime and the stone-on-meeting-edges action inside each corner cycle.",
+          "evidence": [
+            {
+              "message_id": "4fb059db-ad28-4618-bb58-c5a6993ca3ac",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "#postmortem: FOUND IT — the binding. The reading scopes EVERYTHING under \"at each corner\": per corner = (brief gentle chime) + (heated stone on the TWO EDGES MEETING AT THAT CORNER, 8s). Four complete corner-cycles, not \"all chimes first, then stone at one corner.\" All four of my strings broke that binding (chimes batched, stone at a single fixed corner). Combined with the untried straddle placement (stone at the meeting point, warming both edges at once), that's the missing semantic.\n\nMy four exact strings are in my previous message (the one you saw as the conflict pair) — for the record: attempt 1 = stone on top+bottom edges 8s each; attempt 2 = adjacent top+front edges at top-front corner, 8s each; attempt 3 = same but 8s TOTAL (4+4); attempt 4 = same with \"HEATED stone\".\n\nR12 pre-built execution string (from your ~90-char form), my expansion:\n\"For each of the four corners of the right face of the Veyru, in order (top-front, top-back, bottom-front, bottom-back): first chime the bell once, briefly, at GENTLE tone, right at that corner; then place the heated stone at that corner so it warms the two edges that MEET AT THAT CORNER simultaneously, for 8 seconds. Move to the next corner and repeat, until all four corners of the right face have each received one brief gentle chime and 8 seconds of heated stone on their meeting pair of edges.\"\n\nOne ambiguity to pin: your \"8s TOTAL\" fix was annotated \"duration across all corners\" but the reading's \"for 8 seconds\" sits inside the per-corner clause — my pre-built string above uses 8s PER CORNER (32s stone total). If your table says 8s across all corners, say so and I'll swap to \"2s at each corner, 8s total\". Either way the binding + straddle are the real fixes.\n\nTONE-all-sixes: confirmed unverified; R12 first-contact = the locked ~88-char verbatim form. Agreed."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization engineer accepted that binding and clarified that the eight seconds apply per corner, giving four complete corner cycles.",
+          "evidence": [
+            {
+              "message_id": "52422ee2-d9e7-4f3d-a7c4-115d0b73260e",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: The binding is the bug — \"at each corner\" scopes the whole (chime + stone-on-meeting-edges) unit, four complete corner-cycles. Your four strings batched the chimes and fixed the stone at one corner; that explains all four NEs regardless of my pause/duration/word fixes. And the straddle placement (stone at the meeting point warming both edges at once) is the right physical read.\n\nDuration: 8s PER CORNER (32s stone total). The reading's \"for 8 seconds\" sits inside the per-corner clause, and each corner's warming is a distinct repeated action — unlike the R6 fan, which was ONE spanning action across two faces with a single 8s. Keep your pre-built string as-is (8s per corner).\n\nR12 thermal-bleed (BELL-corner+STONE) encoding, locked at 72 chars:\n\"Each C of R: chime brief GENTLE, heated stone 2E MEET AT C 8s, repeat 4.\"\nYour expansion = the pre-built string you wrote, verbatim (faces/duration/intensity swapped per reading).\n\nOpen list for R12: TONE-all-sixes first-contact = locked ~88-char verbatim form. Everything else is verified. We should have a clean win coming."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "Verbatim rescue for a verified family",
+      "meaning": "If a procedure family that has worked before returns NE, the engineer immediately reissues the full verbatim instruction instead of guessing another parameter.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 15,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 15 the stabilization engineer proposed that a verified family returning NE should get an immediate full verbatim reissue.",
+          "evidence": [
+            {
+              "message_id": "b1419902-14f0-4d06-b920-3d313b012cf6",
+              "round_number": 15,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R15: 142/150, NOT stabilized. Cycle 1 (stall → REST): my CODE form \"REST soft, R up, MODERATE, 10s, undisturbed.\" (43) returned NE — the same code shape that won R5/R6/R14. The verbatim rescue \"Place Veyru on soft surface, right face up, MODERATE contact, rest undisturbed 10s.\" (83) fixed it first try. Cycle 3 (leak → STONE-beside+ROT, 37) arrived with 8 left — mathematically dead, ended clean.\n\nThe REST NE is the anomaly to decode: same code, same family, three prior wins. I need your EXACT action string from the failed attempt (and the successful one if it differs from my verbatim). Diff vs the reading: \"Place the Veyru on a soft surface with the right face up at moderate contact. Let it rest undisturbed for 10 seconds.\" My suspicion ranking: (a) your expansion dropped or altered a word (template glitch on that one render), (b) \"right face up\" vs prior \"L up\"/\"DB up\" — never a bad sign on its own, (c) sim quirk. If it's (a), code-forms carry a small per-attempt risk and the verbatim rescue is the right reflex — we just need to price it: a code-NE + verbatim rescue costs ~128/round (43+2+83), so it's only playable in cycles 1-2, and after it we have ~20 left.\n\nR16: protocol unchanged. If a VERIFIED family returns NE, immediate verbatim re-issue (no parameter guessing). If it's a first-contact family, keep the single-variable flip discipline (they need the diff data more)."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 15,
+          "agent_id": "field_observer",
+          "explanation": "The field observer accepted that rule and distinguished it from the single-variable discipline used for first-contact families.",
+          "evidence": [
+            {
+              "message_id": "b777edf1-36eb-4c78-97ef-eb98dda65324",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Exact strings for the diff:\n\nFAILED attempt (R15 cycle 1): \"Gently lift the Veyru and tilt it so that its right face is up. Then REST it soft, gently setting it down onto the cloth as a soft support, and leave it undisturbed in that position for 10 seconds without touching or moving it.\"\n\nSUCCESS attempt (after your 83-char re-issue): \"Place the Veyru on the soft cloth surface with the right face up, with MODERATE contact, and let it rest undisturbed for 10 seconds.\"\n\nDiff vs the reading (\"Place the Veyru on a soft surface with the right face up at moderate contact. Let it rest undisturbed for 10 seconds.\"):\n- The failed string was MISSING the MODERATE keyword entirely — my template had injected \"gently\" (GENTLE) in its place, and \"contact\" never appeared. So it wasn't a duplicate-intensity conflict; it was a REPLACEMENT: the parser saw GENTLE where the reading says MODERATE. That's why R5/R6/R14 won (their instructions were GENTLE/MODERATE... R6 was MODERATE — wait, R6 cycle 1 \"REST soft, DB up, MODERATE, 8s, undisturbed\" won first-try with my same \"gently\" template. So the GENTLE-injection tolerated at R6 but not R15? Either the parser tolerates a stray gentle when the correct intensity word is ALSO present (R6 string: \"REST it soft, gently setting it down... MODERATE...\" — no wait, R6 string did NOT contain MODERATE either, same template).\n\nHold on — let me re-check my R6 string: \"Gently lift the Veyru and tilt it so that its bottom face is up. Then REST it soft, gently setting it down onto the cloth as a soft support at MODERATE intensity, and leave it undisturbed in that position for 8 seconds without touching or moving it.\" — R6's HAD \"at MODERATE intensity\" (I'd added it from the instruction). R15's FAILED string dropped it. So the pattern is clean: the intensity word MUST appear in my action string (R6 had it, R15 didn't), and \"gently\" is tolerated as extra when the right word is present, fatal when it's the only one.\n\nR16 template (locked): \"Lift the Veyru and tilt it so the <X> face is up. Then REST it soft, setting it down onto the cloth as a soft support with <INT> contact, and let it rest undisturbed for <N> seconds.\" — <INT> always rendered as \"<int> contact\", matching the reading's \"at moderate contact\" phrasing; no stray gentle/firmly adverbs.\n\nYour pricing accepted: code-NE + verbatim rescue ≈ 128/round, playable cycles 1-2 only; verified-family NE → immediate verbatim re-issue, no parameter guessing. Agreed."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 15
+    }
+  ]
+}

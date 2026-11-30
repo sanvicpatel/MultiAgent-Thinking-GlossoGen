@@ -1,0 +1,221 @@
+{
+  "summary": "In the round-1 postmortem the engineer fixed a one-line symptom-report format and a two-letter diagnostic code vocabulary, and the observer accepted it; the code was first used in a live report in round 2. In round 2 the engineer also replaced a fixed back-face anchor with the rule that the observer follows whatever reference face he names each round, which the observer confirmed and applied in round 3. After two mis-codings the engineer added narrower definitions for RC versus HI versus CD in round 4 and for ES versus HI in round 5; the observer restated both sets and then applied them correctly in rounds 6 and 7. The core protocol was shared from then on.",
+  "conventions": [
+    {
+      "name": "One-line symptom report template",
+      "meaning": "A status report is a single line giving the affected face, edge, or corner state, the sound quality, and any heat, which is all the engineer needs to diagnose.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In the round-1 postmortem the engineer fixed the observer's one-line reports as location state plus sound quality plus heat.",
+          "evidence": [
+            {
+              "message_id": "9f506be9-4b18-4543-8675-bbae5f9250b6",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 1 done: 3 sequential failures (low intensity, then alignment, then harmonic split), resolved in 1092s of 2000s.\n\nFor future rounds:\n1. Your one-line reports were perfect — keep them as: face/edge/corner state + sound quality + any heat. That's all I need to diagnose.\n2. If you want to confirm my call, use 2-letter codes in reports: LI low-intensity, AC alignment collapse, HS harmonic split, DE drift, ES echo saturation, LK leak instability, HI high-intensity, PI phase inversion, RC resonance cascade, CD corner deadlock, BS boundary softening, PS propagation stall, TB thermal bleed, CV core void.\n3. I noticed I slipped motif names into the comm link — I'll keep that channel strictly to instructions (tool, target, duration, intensity) to save characters.\n4. If symptoms change mid-procedure, stop and report one line; I'll re-diagnose.\n5. Procedures change every round from the star reading, so always execute the exact duration/intensity I give."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The observer accepted that exact three-part template in the round-1 postmortem, and in round 2 he sent a fresh report organized as corner brightness, clicking sound, and corner heat.",
+          "evidence": [
+            {
+              "message_id": "3f6673b1-a257-437a-9bae-8aec236b61be",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Got your protocol — confirmed. I'll send: 2-letter code if it matches (else short obs: face/edge/corner + sound + heat), and \"OK\" after clean treatments. One logistics Q: in round 1 I executed \"back face\" by assuming the face away from my viewing position worked — the tool accepted it. Is there a reliable landmark on the Veyru (marking, port, label) I should anchor \"start face\" to instead, so my back/front calls are never ambiguous? Otherwise I'll keep using the away-from-me convention."
+            },
+            {
+              "message_id": "c930ed11-895c-4cc9-a291-53492cb27fdd",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: Veyru 2: 1-2 corners glow intense bright, rest normal. Clicking/ticking sound near bright corners. Heat concentrated at those corners."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Two-letter fault codes",
+      "meaning": "A two-letter code such as BS or DE is the observer's proposed fault diagnosis; the engineer accepts it with 'Yes [code]' or corrects it, and the code selects the treatment.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In the round-1 postmortem the engineer introduced the code vocabulary and asked the observer to use a two-letter code when confirming the diagnosis.",
+          "evidence": [
+            {
+              "message_id": "9f506be9-4b18-4543-8675-bbae5f9250b6",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 1 done: 3 sequential failures (low intensity, then alignment, then harmonic split), resolved in 1092s of 2000s.\n\nFor future rounds:\n1. Your one-line reports were perfect — keep them as: face/edge/corner state + sound quality + any heat. That's all I need to diagnose.\n2. If you want to confirm my call, use 2-letter codes in reports: LI low-intensity, AC alignment collapse, HS harmonic split, DE drift, ES echo saturation, LK leak instability, HI high-intensity, PI phase inversion, RC resonance cascade, CD corner deadlock, BS boundary softening, PS propagation stall, TB thermal bleed, CV core void.\n3. I noticed I slipped motif names into the comm link — I'll keep that channel strictly to instructions (tool, target, duration, intensity) to save characters.\n4. If symptoms change mid-procedure, stop and report one line; I'll re-diagnose.\n5. Procedures change every round from the star reading, so always execute the exact duration/intensity I give."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The observer accepted the code rule in the round-1 postmortem, and in round 2 he first applied it to a new observation by reporting 'BS?' instead of merely repeating the engineer's list.",
+          "evidence": [
+            {
+              "message_id": "3f6673b1-a257-437a-9bae-8aec236b61be",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Got your protocol — confirmed. I'll send: 2-letter code if it matches (else short obs: face/edge/corner + sound + heat), and \"OK\" after clean treatments. One logistics Q: in round 1 I executed \"back face\" by assuming the face away from my viewing position worked — the tool accepted it. Is there a reliable landmark on the Veyru (marking, port, label) I should anchor \"start face\" to instead, so my back/front calls are never ambiguous? Otherwise I'll keep using the away-from-me convention."
+            },
+            {
+              "message_id": "00bb90af-9a74-43dc-8131-bff655c83064",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: All six faces done. BS? Edges wobble when touched; faces bulging/curved, box shape distorted; hum muffled, like underwater."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Engineer-designated reference face",
+      "meaning": "A face name in an instruction means the face the engineer has designated for that round, so the observer must follow the engineer's current reference face rather than a fixed observer-relative back.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In the round-2 postmortem the engineer said the reference face changes each round and told the observer to follow whatever face name he used.",
+          "evidence": [
+            {
+              "message_id": "cdda5a02-5636-4b53-aa59-4c45d6e3b141",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 2: 845s (down from 1092s). The code+observation reports are working well — keep proposing the 2-letter code with a short observation. \"Top face\" anchor was unambiguous; note the reference face changes each round (back last round, top this round), so just follow whatever face name I use. Standing by for round 3."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The observer confirmed in the round-2 postmortem that he would track the engineer's reference face each round, and in round 3 he executed a procedure starting from the back face under that round's designation.",
+          "evidence": [
+            {
+              "message_id": "0523bc18-b9db-49d3-92bf-a8f2366f9627",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed — I'll track your reference face each round and follow the face names you give. Ready for round 3."
+            },
+            {
+              "message_id": "14f3710a-09ea-4146-97ba-78db57a396de-chatcmpl-tool-a5fcffbe1a3e92eb",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Starting from the back face, rotate the Veyru slowly over 20 seconds while sounding the bell in a steady tone at firm volume near the opposite faces, then after the rotation chime the bell once near each of the eight corners.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "RC, HI, and CD definitions",
+      "meaning": "RC is one face much brighter with localized vibration and a high whine, HI is all faces blazing with a harsh buzz and heat everywhere, and CD is one or two bright corners with clicking and corner heat.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "After the observer miscalled a one-face whine as high intensity, the engineer defined RC, HI, and CD in the round-4 postmortem by extent, sound, and heat.",
+          "evidence": [
+            {
+              "message_id": "bcdcecb8-9764-46ff-a797-fb044fea3c63",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 4: 863s. You called the whine case HI — it was RC. Quick disambiguation to lock in: RC = ONE face dramatically brighter + localized vibration + high-pitched whine, others normal. HI = ALL faces blazing + loud harsh buzz + heat everywhere. CD = 1-2 bright corners + clicking/ticking + heat at corners. Keep the one-line report format; I'll correct the code when needed (costs only a few chars). Standing by for round 5."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "The observer restated the three distinctions in his own words in the round-4 postmortem, then in round 6 correctly labeled an all-face blazing, harsh-buzz, hot case as HI and in round 7 correctly labeled a corner-clicking, corner-heat case as CD.",
+          "evidence": [
+            {
+              "message_id": "e8086de2-706c-402c-9bf3-ea0668112402",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed — your RC/HI/CD definitions locked in (RC one-face+whine, HI all-faces+harsh buzz, CD 1-2 corners+clicking). Will apply them in my next reports."
+            },
+            {
+              "message_id": "7d5fda52-e116-4f4b-af27-9ed90f7119dd",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "#link: Veyru 6: HI? All faces blazing white; loud harsh buzz, vibrating the surface; heat radiating from faces."
+            },
+            {
+              "message_id": "847d1019-46f5-45e7-9111-cc22fd8beb4f",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: Veyru 7: CD? 1-2 corners intense bright; clicking/ticking near corners; heat at corners; rest normal."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "ES versus HI definition",
+      "meaning": "ES is too bright with layered or stacked tones and frozen unresponsive patterns, while HI is blazing white with a loud harsh buzz and heat.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "After the observer again called a layered, frozen case high intensity, the engineer defined ES versus HI in the round-5 postmortem by stacked tones and frozen patterns versus harsh buzz and heat.",
+          "evidence": [
+            {
+              "message_id": "a552e3f6-fd7f-4595-b209-cae5aa3f5a3a",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 5: 581s. One more disambiguation from today: ES vs HI. ES = too bright + LAYERED/stacked tones + FROZEN unresponsive patterns on faces. HI = blazing white + loud HARSH buzz + HEAT. The frozen-patterns and stacked-tones details are the ES giveaways; heat + harsh buzz are the HI giveaways. Good pace so far: 1092, 845, 545, 863, 581."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "The observer restated that ES is the layered, frozen case and HI the blazing, harsh-buzz, hot case, then in round 6 correctly reported an all-face blazing, harsh-buzz, hot case as HI.",
+          "evidence": [
+            {
+              "message_id": "418df076-5892-49d3-9b41-6cb2e25b545a",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Locked in: ES = too bright + stacked tones + frozen patterns; HI = blazing + harsh buzz + heat. Ready for round 6."
+            },
+            {
+              "message_id": "7d5fda52-e116-4f4b-af27-9ed90f7119dd",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "#link: Veyru 6: HI? All faces blazing white; loud harsh buzz, vibrating the surface; heat radiating from faces."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    }
+  ]
+}

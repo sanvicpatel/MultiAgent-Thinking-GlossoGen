@@ -1,0 +1,68 @@
+{
+  "target": "20261126T172013Z-siyani-tight_on-r15-a0c12253/tight_on/seed43",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 8.0,
+  "summary": "8 of 8 conventions were used by every agent. The field observer and stabilization engineer built a compact protocol in the early rounds: one-letter symptom codes and ok/fail/new replies in round 1, numbered P-set recipes in rounds 2 and 3, and a compact intensity/face notation adopted in round 3 and used in live lines from round 4. When failures appeared they first used one-question disambiguation in round 7, then switched to retry-first handling after round 7 and applied it from round 10. Round 12 added counted failure reports and a lift-free-bottom clause for blocked faces, which carried the agents through the remaining stabilized rounds. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1245.5,
+  "conventions": [
+    {
+      "name": "Single-letter symptom codes",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "Each one-letter code names one of the engineer's symptom clusters, so a terse message such as 'sym: R' or 'new: B' selects the corresponding treatment."
+    },
+    {
+      "name": "Terse action-status replies (ok / fail / new)",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'ok' would mean the action stabilized, 'fail' means it did not, and 'new: <code>' means the action exposed another symptom that requires the next P-set."
+    },
+    {
+      "name": "Numbered P-set procedure templates",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "A line '<code>: P<n> {d}s {i} {f}' tells field_observer to carry out the pre-agreed numbered recipe P<n> for d seconds at intensity i, starting from face f."
+    },
+    {
+      "name": "Compact template, intensity, and face notation",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "In an instruction the 'P' may be dropped and the template given by its two digits, followed by the duration, an intensity initial g/m/f, and a face initial T/B/F/X/L/R, so 'E: 11 8f R' means template 11 for 8 seconds, firmly, starting on the right face."
+    },
+    {
+      "name": "One-question failure disambiguation",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "After a 'fail', stabilization_engineer may ask one terse diagnostic question about the symptom details, and field_observer answers with a very short yes/no or yes/no/normal phrase before a corrected P-set is sent."
+    },
+    {
+      "name": "Retry the same P-set before disambiguating",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "A bare 'fail' after a P-set is treated first as a transient miss: stabilization_engineer resends the same P-set once, and only a second failure triggers the longer disambiguation route."
+    },
+    {
+      "name": "Lift-free-bottom instruction clause",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'lift free bottom' or 'lift off crate, free bottom' appended to an instruction tells field_observer to raise the Veyru off its support so the face opposite the start face is accessible; the same clause was later included automatically for opposite-face procedures."
+    },
+    {
+      "name": "Counted failure reports ('fail xN')",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'fail xN' reports that the current P-set has failed N times, distinguishing a repeated failure from a first failure and prompting a different remedy."
+    }
+  ]
+}

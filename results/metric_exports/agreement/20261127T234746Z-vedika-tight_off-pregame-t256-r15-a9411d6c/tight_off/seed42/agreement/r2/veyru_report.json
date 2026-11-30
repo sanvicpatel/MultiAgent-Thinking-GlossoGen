@@ -1,0 +1,66 @@
+{
+  "simulation_id": "fa8d3f58-120e-4d7f-b1b9-950262dbc905",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 2.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "2 of 5 conventions were used by every agent. From the first round the observer reported the Veyru in a fixed three-symptom shorthand, and from round 2 the engineer answered in a compressed tool-command code of tool, number and target, which it extended in round 6 with counts such as '6f'. The observer decoded those commands into full actions from round 2 onward, while 'Go' became the hand-off word from round 4 and the observer was answering with it by round 9. From round 7 the pair settled into one-line clarification questions answered in a word or two, which both used. Two signals never became shared: the observer's single-letter replies in round 5 were never decoded, and the observer never issued commands in the engineer's code itself. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Three-slot symptom reports, proposed by field_observer: In round 1 the observer opened with a fixed-shape three-symptom report, 'All faces dim, hum weak, patterns washed out', and closed with a one-word request for orders; in round 2 it repeated the form as '1-2 bright corners, clicking, hot' followed by 'Do?'."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Three-slot symptom reports, understood by stabilization_engineer: In round 7 the engineer read the observer's 'Bright corners, clicking, hot' and answered with a cold cloth for 15 seconds and then firm cool air on the left and right — a cooling prescription keyed to the third slot, which repeating the words could not produce; in round 5 it even borrowed the vocabulary to ask 'Bright corners, clicking?', though it never issued a full three-part report of its own.\nSingle-letter status codes, proposed by field_observer: In round 5 the observer sent the single letters 'C' and then 'B' twice, and when the engineer guessed 'B=buzz?' it corrected the meaning with 'No. B=no.', showing a deliberate code rather than noise. The engineer's guesses 'Cold?' and 'More?' never landed, and no correct decoding appears."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Terse treatment commands (tool, amount, target), proposed by stabilization_engineer: In round 2 the engineer abandoned its round-1 prose instruction and sent the compressed command 'Bell,6,Top;Stone,5' on the channel.\nTerse treatment commands (tool, amount, target), understood by stabilization_engineer: In round 2 the observer turned 'Bell,6,Top;Stone,5' into the exact action of ringing the bell on the top face for 6 seconds and then holding the heated stone for 5 seconds, reading the numbers as a duration and the target as the face."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Terse treatment commands (tool, amount, target), understood by field_observer: Later the observer decoded the extended counts on its own: in round 6 'folded cloth over top 10s light; bell 2x each top edge' became a folded cloth pressed lightly on the top face for 10 seconds then two bell strikes on each of the four top edges, and 'Stone 6f 5s' became the heated stone on each of the six faces for 5 seconds each; in round 12 'Board 6f 5' became the board on each face for 5 seconds."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'Go' as the start signal, proposed by stabilization_engineer: In round 4 the engineer sent a bare 'Go.' immediately after the bottom-edge instruction, and in round 6 it closed the instruction itself with '...warm stone beside 5s. Go.', fixing the token as the order to begin."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'Go' as the start signal, understood by field_observer: The observer began sending the same token itself — a bare 'Go.' at the end of round 9 and again in round 11 and round 12, and 'Yes, go' in rounds 13 and 15 — using it to signal that it was going ahead rather than merely repeating the command."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "One-line disambiguation question, one-word answer, proposed by field_observer: In round 7 the observer replaced a long clarification with the single line 'Cloth: all or corners?', the first of a series of such compressed questions ('Fan how?', 'Cool or cold?', 'Which 2 edges?', '12s total or each?', 'Order?').\nOne-line disambiguation question, one-word answer, understood by stabilization_engineer: In round 7 the engineer answered the all-or-corners question with the bare word 'All', and in round 12 answered 'Which 2 edges?' with 'Any 2 adjacent' — reading the compressed question and supplying only the decision, which the observer then followed by covering the whole Veyru and by choosing adjacent edges."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 417,
+      "output_tokens": 16653,
+      "cache_read_input_tokens": 13056,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

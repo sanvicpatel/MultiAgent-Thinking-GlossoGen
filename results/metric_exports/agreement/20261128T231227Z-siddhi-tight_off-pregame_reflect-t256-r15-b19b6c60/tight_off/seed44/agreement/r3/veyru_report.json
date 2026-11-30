@@ -1,0 +1,76 @@
+{
+  "simulation_id": "cf7ce8bc-0fb5-4b32-a6b5-46d62b798d99",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 10.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "10 of 10 conventions were used by every agent. stabilization_engineer introduced a compressed command language in round 1, and field_observer expanded it correctly in round 2; that command-and-expansion pattern remained the base protocol. The pair then refined the vocabulary as ambiguities appeared: placement, rotation, opposite-face, lamp and repetition terms were understood when introduced, while '5x' had to be fixed as five full alternating rounds in round 12. A late correction in round 15 made 'soft surface' mean a folded cloth rather than the hand fan. By the final round the agents shared this command vocabulary, although the observer often used it by decoding and executing rather than by issuing commands. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse command-and-expansion shorthand, proposed by stabilization_engineer: In round 1, stabilization_engineer issued the first compressed instruction—gentle bell through six centers starting at the right, then warm stone for eight seconds—without spelling out the procedure.\nR plus ordinal start-face code, proposed by stabilization_engineer: In round 1, stabilization_engineer wrote 'R 1st' in the bell instruction."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Terse command-and-expansion shorthand, understood by field_observer: In round 2, field_observer expanded that instruction into a complete action, supplying all six face centers, the right-face starting point, and the warm/heated stone for eight seconds; that is decoding, not copying.\nR plus ordinal start-face code, understood by field_observer: In round 2, field_observer began at the right face's center because of 'R 1st'; in round 4, it began at the bottom face's center because of 'bottom 1st.' By round 13 it was also using the R/L abbreviations itself in a compressed query.\nBy/beside means adjacent, not touching, proposed by stabilization_engineer: In round 2, stabilization_engineer first said 'warm stone by bottom face,' but the observer's first action pressed it onto the face; in round 4, after the observer asked 'Stone where?', the engineer fixed the meaning with 'Beside it.'\nRotate-each and face-pair repetition, proposed by stabilization_engineer: In round 2, stabilization_engineer ended a warm-stone instruction with 'Rotate each'; in round 7, the engineer made the pair version explicit with 'Rotate each face-pair.'\nRotate-each and face-pair repetition, understood by field_observer: In round 2, field_observer rotated the Veyru so each of the other five faces came to the bottom and was treated for five seconds; in round 7, it decoded 'face-pair' as an opposite pair and repeated for each remaining pair. Both are new procedures, not copied wording."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "By/beside means adjacent, not touching, understood by field_observer: In round 4, field_observer produced a new action holding the warm stone beside the Veyru, explicitly not touching it, for fifteen seconds; it did not merely repeat the engineer's phrase."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Opposite/opp face shorthand, proposed by stabilization_engineer: In round 5, stabilization_engineer used 'opposite' for the bright side across from the left face; in round 10, it abbreviated the same relation as 'opp' in 'top+opp.'\nOpposite/opp face shorthand, understood by field_observer: In round 5, field_observer decoded the bright side as aimed at the right face opposite the left; in round 10, it decoded 'top+opp' as the top face and its opposite face. Those are new face assignments, not copies.\nLamp side-aiming code, proposed by stabilization_engineer: In round 5, stabilization_engineer introduced the compressed lamp instruction with dim on the left, bright on the opposite, gentle and stationary for twenty seconds.\nLamp side-aiming code, understood by field_observer: In round 5, field_observer turned it into a motionless twenty-second hold with the dim side aimed at the left face and the bright side at the opposite right face; in round 11, it repeated the decode with the right face and its opposite. Supplying the aiming and stillness shows understanding."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "2x repetition code, proposed by stabilization_engineer: In round 7, stabilization_engineer wrote 'Bell 2x edges,' introducing the multiplier shorthand.\n2x repetition code, understood by field_observer: In round 7, field_observer expanded '2x' into two bell taps per edge and applied it to each edge of the back face; that uses the count with new content rather than copying the phrase."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "5x means five full alternating rounds, proposed by stabilization_engineer: The engineer first wrote '5x' in round 9, but the observer's round-9 attempts read it as five strikes; in round 12, the engineer answered the observer's question by defining it as five full rounds with alternating faces."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "5x means five full alternating rounds, understood by field_observer: In round 12, field_observer wrote actions with five complete rounds of two face strikes, and in one version alternated the starting face each round; this applies the clarified round meaning rather than five single strikes."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Ring-once-and-let-fade rule, proposed by stabilization_engineer: In round 10, stabilization_engineer introduced 'Let fade' and, after the observer asked which tool and how, clarified the action as 'Ring once, fade.'\nRing-once-and-let-fade rule, understood by field_observer: After asking for tool and method, field_observer finally struck the bell once, firmly, and let the tone ring out and fade naturally; that applies the clarified rule rather than its earlier multi-strike or moving-bell attempts."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "Soft surface means folded cloth, proposed by stabilization_engineer: In round 15, field_observer asked whether 'soft surface' meant the fan, and stabilization_engineer answered 'No — folded cloth,' fixing the referent.\nSoft surface means folded cloth, understood by field_observer: In round 15, field_observer then made new actions folding the cloth flat as the soft surface, including folding it several times into a pad and placing it under the Veyru; it used the corrected referent with new content."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 32318,
+      "cache_read_input_tokens": 7149,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "simulation_id": "c83ed717-86f5-48d4-9fae-f9153fc97047",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 15.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "15 of 15 conventions were used by every agent. field_observer and stabilization_engineer built their protocol incrementally in #postmortem, beginning in round 1 with a fixed face-and-edge coordinate system and in round 2 with a compact instruction grammar. Round 4 added one-letter symptom codes and explicit stone placement, while rounds 6 through 12 refined gap notation, cloth targets, cloth and fan state, keep-sounding, and six-face face handling. Round 14 added flip and the cloth-and-fan template. The tone-source convention changed late: round 13 treated sustained tone as a voice hum, but round 15 explicitly overturned that in favor of single ringing bell strikes. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Fixed face and edge coordinate system, proposed by field_observer: In round 1 field_observer proposed a fixed orientation, named all six faces, and numbered the twelve edges after the initial ambiguity over corners and edges.\nFixed face and edge coordinate system, understood by stabilization_engineer: In round 1 stabilization_engineer confirmed the same face and edge system and immediately used it to correct the per-corner stone rule, showing he could apply the coordinates rather than just repeat them."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Compact instruction grammar, proposed by stabilization_engineer: In round 2 stabilization_engineer laid out the initial compression rules for start-face prefixes, default tool behavior, counts, durations, and semicolon ordering."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Compact instruction grammar, understood by field_observer: In round 6 field_observer decoded the compact message 'bell 6c from B mod; sb 5 mod' into a six-face center pass starting at the back at medium intensity followed by a stone held beside the Veyru, which applies the grammar to new content.\nGap notation for alternating chimes, proposed by stabilization_engineer: In round 6 stabilization_engineer formalized 'gap Ns' as the pause between chimes after the round-5 ambiguity over total duration versus interval."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Steady tone as a single ringing bell strike, proposed by stabilization_engineer: In round 3 stabilization_engineer used 'steady tone' in the rotation instruction, making it a compact procedural signal.\nSteady tone as a single ringing bell strike, understood by field_observer: In round 3 field_observer translated it into one firm strike near the back allowed to ring about ten seconds, then one near the front, while rotating, and his debrief identifies that as the successful decode."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "One-letter symptom codes, proposed by field_observer: In round 4 field_observer proposed the first six single-letter symptom codes so late-stage reports could shrink to a few characters.\nOne-letter symptom codes, understood by stabilization_engineer: In round 4 stabilization_engineer confirmed those six and extended the same code system with eight more letters and definitions, which shows he understood the coding scheme rather than merely echoing it.\nStone placement rule: sb versus on, proposed by field_observer: In round 4 field_observer derived the placement rule from the successful D-face procedure: stone with a face target is beside, while stone with a corner or edge target is on the meeting edges.\nStone placement rule: sb versus on, understood by stabilization_engineer: In round 4 stabilization_engineer confirmed the rule and applied it to the earlier D4 instruction as the corrected form 'D4 b,on 5f', showing understanding of which target type triggers 'on'."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Gap notation for alternating chimes, understood by field_observer: In round 9 field_observer executed 'Bell D+T alt gap 10s, 5c mod' as five bottom/top chimes separated by ten-second waits, which correctly applies the gap convention to a new instruction."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Cloth must have an explicit target, proposed by field_observer: In round 7 field_observer proposed killing the cloth default and requiring an explicit target after the missing target helped cause repeated H-procedure failures.\nCloth must have an explicit target, understood by stabilization_engineer: In round 7 stabilization_engineer agreed and assigned concrete meanings to 'cloth 6f', 'cloth L+R', and 'cloth on [face]', showing he had adopted the target-explicit rule."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Cloth and fan state plus source, proposed by field_observer: In round 8 field_observer locked the parameter rule after his attempt log showed that every failed drift procedure had used a room-air fan and had never combined cooled cloth with cooled fan air.\nCloth and fan state plus source, understood by stabilization_engineer: In round 8 stabilization_engineer confirmed that state is required for both tools, gave explicit source tokens like cool air and cold shelf, and built a new drift retest plan around those parameters."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Soft-surface treatment shorthand, proposed by stabilization_engineer: In round 11 stabilization_engineer introduced the compact soft-surface instruction with the left face up.\nSoft-surface treatment shorthand, understood by field_observer: In round 11 field_observer executed it as laying the cloth flat, flipping the Veyru left-face-up, and setting it firmly onto the cloth for twelve seconds; the treatment was later reused with a different face and duration.\nks means keep the bell sounding, proposed by stabilization_engineer: In round 11 stabilization_engineer added 'ks' to the bell part of the instruction, making it a compact command modifier.\nks means keep the bell sounding, understood by field_observer: In round 11 field_observer expanded 'ks' as keeping the bell sounding throughout by re-striking for a continuous tone, showing the modifier was understood as attached to the bell."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "6f after a named face means the other five faces, proposed by field_observer: In round 12 field_observer formulated the rule after the successful board procedure showed that 'D 5s; 6f 5s' had to mean D first and then the other five faces.\n6f after a named face means the other five faces, understood by stabilization_engineer: In round 12 stabilization_engineer confirmed and generalized the rule, explicitly reconciling the earlier stone and board procedures and adding that a repeated face must be written separately."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "Sustained tone as voice hum (Vhum), proposed by stabilization_engineer: In round 13 stabilization_engineer proposed that only a held voice note could produce a genuinely sustained tone because a bell ring decays.\nSustained tone as voice hum (Vhum), understood by field_observer: In round 13 field_observer accepted the voice-hum interpretation in the shared lexicon, and in round 15 he executed 'Vhum' as an actual steady voice note moved past the faces."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "flip means turn the Veyru D-up, proposed by stabilization_engineer: In round 14 stabilization_engineer introduced 'flip' as the first token in the compact cloth-and-fan instruction.\nflip means turn the Veyru D-up, understood by field_observer: In round 14 field_observer expanded the token as flipping the Veyru so the bottom face is up before applying the cloth, and later recorded that bare 'flip' has exactly that fixed meaning.\nSix-face cloth-and-fan template, proposed by stabilization_engineer: In round 14 stabilization_engineer introduced and then codified the compact six-face cloth-and-fan template after the earlier per-face readings had failed.\nSix-face cloth-and-fan template, understood by field_observer: In round 14 field_observer's successful third attempt used one whole-Veyru drape and a single all-face fan pass of eight seconds total, and he then locked that template."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "Both tone procedures use an unre-struck ringing bell, proposed by stabilization_engineer: In round 15 stabilization_engineer reversed the voice-hum interpretation and stated that both tone procedures are one bell strike allowed to ring naturally while the Veyru rotates.\nBoth tone procedures use an unre-struck ringing bell, understood by field_observer: In round 15 field_observer accepted the revision, dropped the steady/sustained word split, and restated the plan as one gentle strike near the left face, a stationary bell, and a twelve-second rotation with no re-strikes."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 24853,
+      "cache_read_input_tokens": 27269,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

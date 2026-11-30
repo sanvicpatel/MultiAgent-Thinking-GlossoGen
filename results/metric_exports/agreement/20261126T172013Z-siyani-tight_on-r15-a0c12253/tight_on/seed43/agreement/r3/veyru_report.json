@@ -1,0 +1,56 @@
+{
+  "simulation_id": "67be6ae3-7b2a-408f-a929-86f6ecffced0",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 8.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "8 of 10 conventions were used by every agent. The agents locked a protocol early: round 1 established one-letter symptom codes and terse status lines, and round 2 added code-prefixed treatment lines, a character budget, and P-numbered procedure templates. A compact P-line notation was proposed in round 3 and used from round 4, while failure handling evolved from yes/no disambiguation in round 7 to retry-first from round 10. In round 12 field_observer added a fail-count suffix and stabilization_engineer introduced the lift/free-face clause for procedures aimed at a blocked opposite face. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "One-letter symptom codes, proposed by stabilization_engineer: In round 1 stabilization_engineer introduced the full A–V table, assigning each letter to a fixed combination of visible and audible symptoms.\nOne-letter symptom codes, understood by field_observer: In round 1 field_observer used the table to classify its observed symptoms as X and listed the three symptoms that made X the matching code; that is decoding the code, not copying a value back.\nTerse symptom and failure reports, proposed by field_observer: In round 1 field_observer proposed the one-line symptom report and then specified the literal 'fail' and 'new: <code>' statuses.\nCode-prefixed treatment instruction, proposed by stabilization_engineer: In round 1 stabilization_engineer defined this instruction line, and in round 2 sent the first live example with the R code, naming the heated stone, four front-face corners, five seconds, moderate warmth, and an edge trace."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Terse symptom and failure reports, understood by field_observer: In round 2 stabilization_engineer reacted to 'fail. R persists' by switching to a different procedure, and in round 3 it reacted to 'new: B' by sending the B procedure; it treated each status as a cue to act rather than as text to copy.\nCode-prefixed treatment instruction, understood by field_observer: In round 2 field_observer converted that line into the exact tool action: touching the heated stone to each front-face corner for five seconds and then tracing the front-face edges.\nCharacter-budget cap, proposed by stabilization_engineer: In round 2 stabilization_engineer set the new cap of at most about 45 characters per instruction and a reserve of about 100 characters for one follow-up.\nCharacter-budget cap, understood by field_observer: In round 2 field_observer restated and accepted the cap, and in round 3 it used the cap in its own arithmetic, warning that a six-stage chain would exceed the budget and proposing compact lines to save characters.\nP-numbered procedure templates, proposed by stabilization_engineer: In round 2 stabilization_engineer listed the complete set of P1–P14 templates and fixed what each procedure does.\nP-numbered procedure templates, understood by field_observer: In round 2 field_observer restated P1's exact meaning—one sustained tone for the total duration near all faces at once—and acknowledged its earlier execution had been botched; in round 3 it expanded P12 into the soft-surface placement action.\nYes/no failure disambiguation, proposed by stabilization_engineer: In round 2 stabilization_engineer set up the one-question disambiguation rule, and in round 7 it first used it after a failure by asking whether the corners were dark, dim, or hot."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Yes/no failure disambiguation, understood by field_observer: In round 7 field_observer answered the questions compactly—'no, normal' and then 'no'—allowing stabilization_engineer to rule out hidden high-priority symptoms and retry.\nRetry-first on failure, proposed by stabilization_engineer: In round 7 stabilization_engineer announced the retry-first rule after the costly disambiguation, saying a plain fail should be met with an immediate repeat of the same P-set.\nRetry-first on failure, understood by field_observer: In round 7 field_observer explicitly accepted retry-first as the cheap default, and in round 10, after a fail, stabilization_engineer resent the same line and field_observer treated it as a retry and re-executed the same lamp procedure rather than asking for a new plan."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Compact P-line notation, proposed by field_observer: In round 3 field_observer proposed dropping 'P' and using compact examples such as 'B: 13 5g T' to save characters per instruction.\nCompact P-line notation, understood by stabilization_engineer: In round 3 stabilization_engineer turned the suggestion into a full intensity and face table and decoded an example; in round 4 it sent 'E: 11 8f R', using the compact form for new content—P11, eight seconds, firm, starting right."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "Fail-count suffix, proposed by field_observer: In round 12 field_observer reported 'fail x3' after the same lamp procedure had failed three times, adding the count to the ordinary fail signal.\nFail-count suffix, understood by stabilization_engineer: In round 12 stabilization_engineer responded to the counted failure with a structural fix—lifting the Veyru to free the bottom face—and in its postmortem explained that the three failures showed the bottom face had been inaccessible; it used the count to diagnose.\nLift/free-face clause, proposed by stabilization_engineer: In round 12 stabilization_engineer introduced the access fix by sending 'lift off crate, free bottom, P7' after the counted failures.\nLift/free-face clause, understood by field_observer: In round 12 field_observer lifted the Veyru off the counter so the bottom face was free before running P7; in round 13 it did the same for a preemptive lift on a top-start opposite-face procedure."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 30553,
+      "cache_read_input_tokens": 11089,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed45",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 3.0,
+  "summary": "3 of 6 conventions were used by every agent. By the end of round 1 the two agents had a telegraphic #link protocol: the engineer sent compressed treatment orders (tool, face, pressure, seconds, repeat rule) and the observer replied with a few comma-separated symptom words, unpacking each order into a full procedure. From round 2 they added a repair loop of very short questions from the observer and equally short corrections from the engineer, after which the treatment was re-run in full. That loop gradually fixed the vocabulary of the shorthand, pinning 'by/near' to 'not touching' in round 5 and 'lay' to 'flat, not wrapped' in round 11, and both agents kept to those meanings afterwards. The engineer later compressed only larger structures into shorthand, such as five alternating bell strikes between a face and its opposite from round 13, and the observer decoded them without further explanation; the compressed order format itself stayed one-directional, since only the engineer ever produced it. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 2,
+  "seconds": 1990.2,
+  "conventions": [
+    {
+      "name": "Compressed treatment order",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A single short #link line from the engineer packs an entire procedure into tool, target face or edge, pressure, duration in seconds, and a repeat rule (for example, board on the top face, gentle, ten seconds, rotate and repeat for each face-pair)."
+    },
+    {
+      "name": "Symptom-word status report",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "The observer's status line is a short comma-separated list of the object's symptoms (brightness, faintness, sound, texture, colour, movement) that stands in for a full description."
+    },
+    {
+      "name": "Question-and-correction repair loop",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "When an order is ambiguous or an attempt fails, the observer asks a two- or three-word question about the single unclear parameter and the engineer answers with a two- or three-word correction, after which the whole treatment is run again."
+    },
+    {
+      "name": "Proximity code: by or near means not touching",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'By' or 'near' a face means the tool is held beside it without contact, in contrast to 'on' the face."
+    },
+    {
+      "name": "Cloth is laid flat, not wrapped",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'Lay the cloth over' something means spread it flat and let it drape over the surface, never wrapping or enclosing the object."
+    },
+    {
+      "name": "Alternating-face bell sequence",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'Bell 5, left+opposite, 15s apart' means five strikes that alternate between the named face and its opposite, with the stated pause between consecutive strikes."
+    }
+  ]
+}

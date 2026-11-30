@@ -1,0 +1,51 @@
+{
+  "simulation_id": "c251c36a-aba6-4a1d-9348-1db4175e18bf",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 4.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "4 of 5 conventions were used by every agent. Through round 1 the two agents settled a compressed shorthand — keyword-phrase reports and numbered orders — which they kept using every round after. In round 3, after a failed attempt, they added a fixed re-observe battery, and around round 5-6 they upgraded the field observer's opening report to a full structured snapshot that the engineer diagnoses from in one shot. After the round-11 near-collapse they added two more rules, face-anchoring before face-targeted actions and a verify-once-then-retry failure rule. By round 15 both agents were operating the whole protocol, and the failure rule was applied cleanly in a single verified retry in the final round. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Compressed shorthand protocol (keyword reports + numbered tool|target|duration|intensity orders), proposed by stabilization_engineer: In round 1 the stabilization engineer first lays out the shorthand: keyword phrases for reports, numbered orders in a tool | target | duration | intensity format, and tight character counting.\nCompressed shorthand protocol (keyword reports + numbered tool|target|duration|intensity orders), understood by field_observer: In round 1 the field observer accepts it in his own words, committing to keyword reports and the numbered format and adding that he will re-check and report new symptoms each time; in round 2 he then sends a bare keyword report with fresh observations of his own rather than echoing the engineer."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Re-observe battery after an ineffective attempt, proposed by stabilization_engineer: In round 3, after the field observer reports the first treatment ineffective, the stabilization engineer for the first time fires a fixed set of re-diagnosis questions about heat, tap, faces, hum and motion.\nRe-observe battery after an ineffective attempt, understood by field_observer: In round 3 the field observer answers every battery question in order with real readings (cold, no tap response, uniformly dim, silent, frozen), showing he grasped what each question asked, and later that round he agrees to make the battery the standing default after any ineffective attempt."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Full up-front state snapshot for the opening report, proposed by field_observer: In round 5, after the budget overrun, the field observer proposes a complete up-front snapshot covering brightness, motion, hum, heat, tap, touch, edges, shape and faces, and in round 6 he transmits the first real one.\nFull up-front state snapshot for the opening report, understood by stabilization_engineer: In round 5 the stabilization engineer adopts the snapshot as the default opening and spells out how he will read it (a 'frozen + whisper' snapshot means stall plus low intensity, so he issues both procedures back-to-back); in round 6 he converts the actual snapshot into a one-shot diagnosis and order, which simple copying could not produce."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Failure rule: one verified retry before switching hypotheses, proposed by stabilization_engineer: In round 11 the stabilization engineer proposes the failure rule: after a critical-priority treatment fails, do one quick execution-verify exchange and retry the same treatment once before trying combination hypotheses.\nFailure rule: one verified retry before switching hypotheses, understood by field_observer: In round 11 the field observer agrees and restates his half of the rule in his own words, and in round 15 he actually performs the single verified retry (sustained, moderate, all six faces, ten seconds) after the tone pass failed, which is the rule in action rather than a copy.\nFace-anchoring before face-targeted actions, proposed by field_observer: In round 11, answering the engineer's question about the failed lamp passes, the field observer proposes that before any face-targeted action he will explicitly identify the target face from his own position, and in round 12 he does exactly that in his first face-targeted tool call.\nFace-anchoring before face-targeted actions, understood by stabilization_engineer: In round 11 the stabilization engineer shows he understands the rule, stating that 'right face = the face on my right' anchoring is now part of the standard, and in round 12 he notes the explicit anchoring made the bell pass work cleanly."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 16061,
+      "cache_read_input_tokens": 13228,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 1800.0,
+      "max_tokens": 65536
+    }
+  }
+}

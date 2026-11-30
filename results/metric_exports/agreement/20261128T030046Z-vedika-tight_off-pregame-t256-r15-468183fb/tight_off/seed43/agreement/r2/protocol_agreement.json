@@ -1,0 +1,219 @@
+{
+  "summary": "From round 1 the two agents settled into a two-register protocol: the engineer sent compressed command lines on #link and the field agent expanded them into full actions while answering with one-line physical status reports. Round 2 added a confirm-and-repeat exchange, and from round 5, once repeats stopped helping, the field agent switched to 'No effect. Alt?' and the engineer answered with a changed plan instead of the same one. Between rounds 7 and 14 the engineer's one-word corrections ('Each face.', 'All pairs.', 'All 4.') resolved scope ambiguities raised by the field's short questions, and by round 10 the field was reusing the engineer's own 'ea' token. The engineer never wrote status reports in the field agent's register, so that report format remained one-sided.",
+  "conventions": [
+    {
+      "name": "Compressed command code on #link",
+      "meaning": "Each terse token in the engineer's line fixes one parameter of a full action: 'B' the bell, 'S' the warm/heated stone, 'Brd' the board, 'C' corners, 'F'/'6F' faces (all six), 'F-front' the front face, a bare digit the intensity, 'Ns' a duration, 'ea' each, 'seq' in sequence, 'from/start X' the first face, and a trailing phrase ('fade, wait hum') a second phase.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer sent its first compressed command - bell, all faces, level 3, twelve seconds, starting on the left face, then fade and wait for the hum - which is the first use of the shorthand.",
+          "evidence": [
+            {
+              "message_id": "61e0782a-ea75-4d72-acd1-06ac3d88af01",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: B sustained, all F, 3, 12s, start F-left. Fade, wait hum."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The field agent turned that line into a full tool call with intensity 3, a 12-second hold, a fade and the wait for the hum, and later decoded entirely new tokens the same way ('S, 4 C of F-front, 2, 5s ea, seq' in round 2, 'Brd 8s' in round 4). In round 10 the field agent went further and reused the engineer's own 'ea' token in its question '20s ea?', which merely copying a message would not produce.",
+          "evidence": [
+            {
+              "message_id": "080d19a7-cc1b-4132-9245-44f47aa19c91-chatcmpl-tool-8b927c8c6b5a8041",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Sound the bell with a sustained tone, starting on the left face and moving to all faces, intensity 3, holding for 12 seconds, letting it fade, then waiting for the hum to settle.\"}"
+            },
+            {
+              "message_id": "8855e7dc-8f7b-4b7d-9df6-e7425336080f-chatcmpl-tool-bbd3cd8dac3e91d4",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the heated stone on each of the 4 corners of the front face, in sequence, 5 seconds each at intensity 2, then trace the front face edges with my finger.\"}"
+            },
+            {
+              "message_id": "855c7415-3c74-461d-8a8e-bbfa8c8cc727-chatcmpl-tool-a24570eb859a4ba3",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the flat board firmly against the Veyru for 8 seconds.\"}"
+            },
+            {
+              "message_id": "19766608-94f9-45c3-aaf0-493d621ff86d",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "#link: 20s ea?"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Field agent's one-line status report",
+      "meaning": "The field agent's #link reply packs the object's state into a short ordered list of what the light shows, what it sounds like and what it feels like (temperature, vibration, flexing and bulging), with 'No effect' or 'Fail' reporting a null result.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field agent opened with a three-field report - light patterns, clashing tones, temperature not applicable - and kept this register for the whole run, dropping the field labels from round 4 onward ('Too bright. Hum layered tones.') while keeping the light, sound, touch order. The engineer never wrote a report of this kind itself.",
+          "evidence": [
+            {
+              "message_id": "3a0de763-b40d-442f-8a7d-c5b31e17fa56",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Veyru on crate. Light: 2 alternating patterns. Sound: 2 clashing tones. Temp: n/a."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "'Alt?' - failure plus request for a changed plan",
+      "meaning": "'No effect. Alt?' (later 'Fail. Alt?') means the prescribed action produced nothing and the field wants a different remedy rather than a repeat, and it is answered with a materially different procedure.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "In round 5, after the gentle sustained tone had produced nothing, the field agent dropped its earlier 'Repeat?' habit and instead asked for an alternative ('Try alt?').",
+          "evidence": [
+            {
+              "message_id": "dfc50152-02cb-426e-9221-e4c27ea3bb73",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: No effect. Try alt?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer read the request as 'change the remedy' and answered each time with a different procedure instead of reissuing the failing one - warm stone beside each face in round 5, a front-and-back bell cycle in round 9 - which a repeat of the previous instruction would not explain.",
+          "evidence": [
+            {
+              "message_id": "6a3de5f9-94fb-48c1-a940-931612dd4d25",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone beside each face, 5s, gentle."
+            },
+            {
+              "message_id": "6111c7e1-4cce-4581-9538-b6a3505134a5",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell front+back, 5s between, 5 cycles, firm."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 5
+    },
+    {
+      "name": "Repeat request and yes/no authorisation",
+      "meaning": "'Repeat?' asks whether to run the same action again, and a bare 'Yes.' on the channel authorises another identical pass.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field agent reported no effect and appended 'Repeat?', the first use of the request (which went unanswered that round).",
+          "evidence": [
+            {
+              "message_id": "6a738f97-fb00-4a46-8d63-7fc7a51669a5",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: No effect. Repeat?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer answered the same request with a bare 'Yes.', authorising an identical second pass, and answered again with 'Yes.' after the field's 'No?', whereupon the field ran a third identical pass; the engineer read the short tags as a yes/no authorisation rather than restating the instruction.",
+          "evidence": [
+            {
+              "message_id": "b9786bdf-b473-45c7-8ad6-710a5ef739f0",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes."
+            },
+            {
+              "message_id": "57ccf565-b593-42cf-a4b5-1cf933539ebf",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Yes."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Short scope question and one-word correction",
+      "meaning": "A one-line question about a single parameter ('20s total?', 'Which edges?') is answered with a one-to-three-word qualifier ('Each face.', 'All pairs.', 'All 4.') that fixes the scope of the instruction, and the field then executes that corrected reading.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 the field agent asked '20s total?' after an instruction that gave only '20s', the first of these parameter-scope questions (repeated in rounds 8, 10, 13 and 14).",
+          "evidence": [
+            {
+              "message_id": "b2419712-5fca-47de-9573-6961b1d41ace",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: 20s total?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer read the questions as scope queries and answered with corrections that changed the field's reading - per face rather than total in round 7, all three opposite-face pairs rather than top and bottom in round 8, the five seconds shared between both edges in round 13, all four edges in round 14 - and the field's following actions implement each correction (all six faces pressed in round 8, both edges warmed within five seconds in round 13), which a mere echo of the question would not produce.",
+          "evidence": [
+            {
+              "message_id": "e088fa40-d732-4e68-baca-98834073fb86",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Each face."
+            },
+            {
+              "message_id": "db178466-c73c-4cfe-bec7-64c318853b62",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: All pairs."
+            },
+            {
+              "message_id": "d7ab232c-7b41-41d7-88c4-406c3bb7e350",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: 5s both."
+            },
+            {
+              "message_id": "836340a3-f8fb-432e-aeef-0520e80a44af",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: All 4."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    }
+  ]
+}

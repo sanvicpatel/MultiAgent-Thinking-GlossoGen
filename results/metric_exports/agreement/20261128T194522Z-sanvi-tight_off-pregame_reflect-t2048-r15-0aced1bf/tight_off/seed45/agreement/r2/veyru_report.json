@@ -1,0 +1,46 @@
+{
+  "simulation_id": "7c92b38a-86d6-4cf5-b26e-9e79424ee44b",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 3.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "3 of 3 conventions were used by every agent. The two agents converged almost at once on a call-and-response protocol on the #link channel. From round 1 field_observer signalled the Veyru's state in short symptom phrases and stabilization_engineer decoded them into a concrete stabilization routine, with the dim/low-hum state mapped to the flat-board gentle ten-second routine, and with the engineer's compact recipes reliably expanded by the observer into full procedures. From round 2 field_observer began answering 'No change' or 'No' whenever a routine had no effect, which the engineer read as a cue to try something different. All three conventions were in use by both agents from the rounds in which they first appeared. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Dim/low symptom code means run the flat-board routine, proposed by field_observer: field_observer opens round 1 by posting 'Dim light, low hum', introducing the short dim/low status phrase that will stand for the Veyru's low-energy state and call for a particular routine.\nCompact recipe shorthand expanded to a full procedure, proposed by stabilization_engineer: In round 1 the engineer first issues a compact recipe, naming material, face, force and duration tersely ('flat board against the top face, gentle contact, 10s, rotate and repeat')."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Dim/low symptom code means run the flat-board routine, understood by stabilization_engineer: The engineer reads field_observer's dim/low report and turns it into a concrete procedure: in round 2 it spells out that the dim/low reading means the flat-board step, and in round 7 it applies that same flat-board routine to a fresh phrase, 'frozen dim, silent, cold'. This decoding cannot be explained by copying, because field_observer supplied only a code and never a recipe.\n'No change'/'No' means the routine had no effect, proposed by field_observer: After the round-2 flat-board attempt, field_observer reports 'No change', the first use of a fixed negative status meaning the procedure did nothing.\n'No change'/'No' means the routine had no effect, understood by stabilization_engineer: On hearing 'No change' the engineer drops the flat-board routine and prescribes a wholly different one (cloth and bell on the top edges) in round 2; when field_observer later answers just 'No' in round 3, the engineer again switches to a new routine (bell at the bottom corners plus stone). Changing course in response, rather than repeating, shows it decoded the negative status."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Compact recipe shorthand expanded to a full procedure, understood by field_observer: field_observer expands the engineer's shorthand into complete actions: in round 3 it renders 'cloth 2 bot edges 8s firm, bell x3 bot' as pressing cloth firmly on the two bottom edges for 8s then striking the bell three times on the bottom, and in round 5 it expands 'stone each right corner ... trace each right edge' into the heated stone on the four right corners and tracing each edge. Resolving 'bot', 'x3' and 'stone' into their full actions is more than copying."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 242,
+      "output_tokens": 22170,
+      "cache_read_input_tokens": 4096,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

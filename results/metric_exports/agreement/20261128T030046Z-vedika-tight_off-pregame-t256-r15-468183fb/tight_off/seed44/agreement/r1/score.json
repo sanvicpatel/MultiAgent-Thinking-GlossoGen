@@ -1,0 +1,89 @@
+{
+  "target": "20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed44",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 11.0,
+  "summary": "11 of 11 conventions were used by every agent. In round one the stabilization_engineer set up a compressed #link shorthand \u2014 an operation plus an intensity word, a duration like '8s', and an 'F=<face>' anchor \u2014 and the field_observer immediately proved it could expand these telegraphic lines into full physical actions. Across the following rounds the engineer kept adding codes (repeat across faces, rest-on-cloth with a face up, an 'xN' multiplier, an alternating two-face schedule, 'cover all', 'at once', 'near faces', and 'tone'), and each time the observer decoded the fragment into a concrete procedure rather than echoing it. From round eight the observer began probing confusion with one-word '?' questions such as 'Rotate?' and 'Cloth how?', which the engineer met with terse clarifications like 'Cover all' or 'At once, hold.' The two never repeated each other's exact wording but converged, by the late rounds, on a dense working shorthand where the engineer sends codes and the observer turns them into actions. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 175.4,
+  "conventions": [
+    {
+      "name": "Terse command template (intensity + 'Ns' duration)",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A #link line that lists an operation, an intensity word (gentle/firm/moderate), and a duration written like '8s' orders that physical action, at that intensity, for that many seconds."
+    },
+    {
+      "name": "'F=<face>' face-anchor tag",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "The tag F=<face> binds the operation just before it to that face, e.g. 'F=right' means start or aim at the right face."
+    },
+    {
+      "name": "'repeat each face / face-pairs' = run it on all faces",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "The add-on 'repeat each face' (or 'repeat face-pairs') means carry the same treatment around the remaining or all faces."
+    },
+    {
+      "name": "'Rest on cloth, <face> up'",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "An instruction to lay the Veyru on the cloth so the named face points up."
+    },
+    {
+      "name": "'xN' repeat multiplier",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "A factor like 'x2' or 'x1' means perform the action that many times per target."
+    },
+    {
+      "name": "'<topic>?' clarification request",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "A one-word question such as 'Rotate?' signals the observer did not understand that part of the order and needs it spelled out."
+    },
+    {
+      "name": "'alt 2 faces ... x5' alternating schedule",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "An instruction to ring the bell alternating between two named faces, with a pause, repeated N times."
+    },
+    {
+      "name": "'Cover all' = drape cloth over every face",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "'Cover all' means put the cool cloth over the whole Veyru so every face is covered at once."
+    },
+    {
+      "name": "'At once' = do the steps simultaneously",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "'At once, hold' means perform the paired actions simultaneously and keep them in place."
+    },
+    {
+      "name": "'Near faces' = ring in the air, not touching",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'Near faces' means ring the bell in the air close to the named faces without touching them."
+    },
+    {
+      "name": "'Tone' = sound/hold a sustained bell tone",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "'Tone all 10s' means ring the bell to make a sustained tone and hold it near all faces for the duration."
+    }
+  ]
+}

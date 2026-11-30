@@ -1,0 +1,68 @@
+{
+  "target": "20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60/tight_off/seed44",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 8.0,
+  "summary": "8 of 8 conventions were used by every agent. The stabilization_engineer drove a top-down protocol from the outset: it sent terse one-line directives in the #link channel and the field_observer expanded each into a full multi-step action, shown from rounds 1\u20132. Through the middle rounds the pair locked down recurring tokens\u2014'rotate each' and the opposite-face reference by round 5, the edge and corner counts by rounds 7\u20138, and 'let fade' by round 10\u2014with the observer each time computing the implied faces, counts, or actions. Two meanings were only settled after the observer asked for clarification: '5x' was redefined in round 12 as five full alternating rounds, and 'soft surface' was corrected in round 15 to mean a folded cloth rather than the hand fan. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 207.7,
+  "conventions": [
+    {
+      "name": "Compressed #link directive lines",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A terse #link line naming a tool, target feature(s), intensity and duration is a complete stabilization instruction that the field_observer expands into full action steps."
+    },
+    {
+      "name": "'Rotate each' face-iteration",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Rotate each' tells the observer to bring every remaining face into the working position in turn and repeat the same treatment on each."
+    },
+    {
+      "name": "'Opposite'/'opp' face reference",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'Opposite'/'opp' denotes the face across the solid from the named face, which the observer must identify for itself."
+    },
+    {
+      "name": "'2x edges' two taps per edge",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "'Bell 2x edges' means tap the bell twice on each edge of the Veyru."
+    },
+    {
+      "name": "'each corner' eight-corner tapping",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "'Bell each corner' means tap the bell once on each of the eight corners of the Veyru."
+    },
+    {
+      "name": "'Let fade' natural bell decay",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "'Let fade' means produce a sustained bell tone and then let it ring out and decay on its own rather than stopping it."
+    },
+    {
+      "name": "'5x' = five full alternating rounds",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'5x' means five full rounds, where one round is one strike on the named face then one on its opposite (ten strikes total); this corrected an earlier reading of '5x' as five strikes total."
+    },
+    {
+      "name": "'Soft surface' = folded cloth pad",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "'Soft surface' names the folded cloth laid under the Veyru as a resting pad, not the hand fan."
+    }
+  ]
+}

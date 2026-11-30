@@ -1,0 +1,66 @@
+{
+  "simulation_id": "f8e99a9c-2e21-4181-87b1-970057ed49ca",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 11.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "11 of 12 conventions were used by every agent. The engineer never touched the Veyru itself: from round one it sent compressed instructions down the link and the observer expanded them into actions. The core code was in place by rounds one and two - trailing times in seconds, strength qualifiers, per-face and per-corner counts, opposite-face pairing - and round three settled the bell step at the eight corners after the observer queried a six-face reading, which also established the question-and-answer habit used again in rounds thirteen and fifteen. Rounds eleven and fourteen added set-up and cooling packages ('soft surface and leave undisturbed', 'cool cloth', 'cycles apart'), and round fifteen confirmed the sustained-tone-with-fade line the engineer first floated in round twelve. The observer's own three-slot condition reports were used consistently, but the engineer never showed in the transcript that it had decoded them. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Three-slot condition report, proposed by field_observer: In round one the observer opened the link with a report in three fixed slots - appearance, sound, texture - and from round two onward it kept exactly those slots, compressed to single words such as 'bright, buzz, hot' and later 'frozen, silent, cold'. The engineer never restated or acted on this form in the transcript, so no understanding step is shown.\nStrength qualifiers ('brief soft', 'gentle', 'firm'), proposed by stabilization_engineer: In round one the engineer wrote 'bell brief soft' and 'hot stone' with no qualifier on the stone phase.\nStrength qualifiers ('brief soft', 'gentle', 'firm'), understood by field_observer: In round one the observer rendered 'brief soft' as a bell rung 'briefly and softly' while leaving the stone step unqualified, and in round fourteen it carried the engineer's single 'firm' across both ends of the bottom/top cycle as 'firmly', showing the word is read as a strength cue rather than a fixed phrase.\nDurations written as 'Ns', proposed by stabilization_engineer: In round one the engineer ended its corner procedure with '8s'.\nDurations written as 'Ns', understood by field_observer: In round one the observer turned the '8s' into an explicit eight-second hold and attached it only to the stone-on-edges phase, not to the bell; by round ten the observer was writing the shorthand itself, sending an action that reads simply 'Stone 20s'."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Opposite-face pairing, proposed by stabilization_engineer: In round two the engineer wrote 'Rotate, repeat each face-pair' as the whole instruction.\nOpposite-face pairing, understood by field_observer: In round two the observer spelled the code out as the three pairs top/bottom, front/back, left/right and applied the time to every face of every pair; in round thirteen it decoded the elliptical engineer message 'Left+opposite' into rotating to the right face.\nPer-element counts and rates ('1x', '/face', 'each corner'), proposed by stabilization_engineer: In round two the engineer sent the fully compressed line '1x bell/face, stone 5s'.\nPer-element counts and rates ('1x', '/face', 'each corner'), understood by field_observer: In round two the observer expanded the line into a single bell ring on each of the six faces and a five-second stone hold on each face, reading the single '5s' as per face rather than in total; in round one it had likewise supplied 'each of its 4 corners' for a face when the engineer said only 'each corner'."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Clarification queries in shorthand, proposed by field_observer: In round three the observer asked the engineer a one-line yes/no question about whether the bell went on six faces.\nClarification queries in shorthand, understood by stabilization_engineer: In round three the engineer answered with 'No' plus the corrected rule instead of prose, and in round thirteen it answered a two-part question by giving both missing values in two compressed phrases, showing it treats the query as a request for specific parameters.\nBell counted at the eight corners, proposed by stabilization_engineer: In round three, after the observer's question, the engineer fixed the rule in one line, rejecting the six-face reading and setting the bell at eight corners.\nBell counted at the eight corners, understood by field_observer: In round three the observer executed 'ring the bell once at each of the 8 corners' exactly, and in round fourteen it used the eight-corner bell on its own initiative as the closing step of a new bell-only procedure directed at the left and right faces.\nUnnamed face defaults to the top, proposed by stabilization_engineer: In round three the engineer sent the bare line 'Stone 20s' with no face named.\nUnnamed face defaults to the top, understood by field_observer: In round three the observer supplied the missing target as the top face and held there for twenty seconds, an inference the raw message does not contain; it later dropped the face itself when writing shorthand ('stone on top face', 'stone, 20 seconds')."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Set-up package: soft surface, named face up, leave undisturbed, proposed by stabilization_engineer: In round eleven the engineer sent the package 'Soft surface, left face up, firm contact, 12s. Leave undisturbed.'\nSet-up package: soft surface, named face up, leave undisturbed, understood by field_observer: In round eleven the observer resolved 'soft surface' into laying the cloth on the table, turned the Veyru so the left face was up, pressed on that up-facing face with firm contact for twelve seconds, and then left it alone - content that the engineer's line only implied.\nCooling pack ('cool cloth', 'fan all 6 faces Ns'), proposed by stabilization_engineer: In round eleven the engineer introduced the pair 'Cool cloth 12s, fan all faces 12s', restating it with an eight-second timing in round fourteen."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "Cooling pack ('cool cloth', 'fan all 6 faces Ns'), understood by field_observer: In round fourteen the observer turned 'cool cloth' into a cloth that had been cooled and chose the bright face as its target from its own report, and read 'fan all 6 faces firm 8s' as eight seconds on each of the six faces.\nRepeat-and-interval code ('N cycles, Ns apart'), proposed by stabilization_engineer: In round fourteen the engineer sent 'Bell bottom + opposite, 5 cycles, 8s apart, firm'.\nRepeat-and-interval code ('N cycles, Ns apart'), understood by field_observer: In round fourteen the observer expanded it into a bottom-then-top bell cycle repeated five times total with eight seconds between each ring, recovering both the repetition count and the spacing that the compressed line only codes."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'Sustained/steady tone, 6 faces, fade', proposed by stabilization_engineer: In round twelve the engineer sent the code line 'Sustained tone, 6 faces, 5s, fade', repeated with new values in rounds fifteen."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "'Sustained/steady tone, 6 faces, fade', understood by field_observer: In round fifteen the observer decoded the line into a single gentle tone swept across all six faces while rotating the Veyru for twelve seconds in total and fading out at the end, and decoded 'steady tone near all faces' as a constant-volume tone held close enough to reach all six faces before fading."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 9827,
+      "output_tokens": 23519,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 1800.0,
+      "max_tokens": 65536
+    }
+  }
+}

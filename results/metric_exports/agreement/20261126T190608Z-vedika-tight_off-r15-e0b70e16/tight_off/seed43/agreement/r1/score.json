@@ -1,0 +1,103 @@
+{
+  "target": "20261126T190608Z-vedika-tight_off-r15-e0b70e16/tight_off/seed43",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 10.0,
+  "summary": "10 of 13 conventions were used by every agent. The two agents settled into a terse #link protocol almost at once: the field_observer reported the Veyru's state as a short symptom list and the stabilization_engineer answered with a compressed recipe that the observer expanded into a full procedure. Whenever a term was ambiguous the observer sent a bare question mark and the engineer defined the term \u2014 'front' as the nearest face in round 2, 'right' as the observer's own right in round 4, and 'at once' as both conditions simultaneously in round 6. From round 8 the engineer could request the readout with the single word 'Symptoms?', and later rounds added shared rules: numbered two-step recipes in round 9, 'each pair' meaning the three opposite-face pairs in round 12, 'brief' meaning one short strike in round 13, and 'each edge 2x' plus 'folded cloth' in round 14. By the final rounds both agents used the same shorthand with only occasional one-word clarification. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 252.8,
+  "conventions": [
+    {
+      "name": "'Hum' as the Veyru's own standing tone",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "'Hum' names the Veyru's own continuous tone, and 'wait for hum' means stay still until that tone comes back."
+    },
+    {
+      "name": "Compact symptom readout, requested by 'Symptoms?'",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "The field_observer reports the Veyru's state as a short list of symptom slots (visible condition, sound, motion/edges), and the engineer's single word 'Symptoms?' asks for that list."
+    },
+    {
+      "name": "Telegraphic recipe code",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A short channel line naming device, scope, duration, direction and manner is a complete instruction that the observer must turn into a step-by-step procedure."
+    },
+    {
+      "name": "'Front' = the face nearest the observer",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'Front' (later 'facing you') is the face of the Veyru nearest the field_observer, not a face fixed to the Veyru's own frame."
+    },
+    {
+      "name": "Bare question mark as a clarification request",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A lone '?' in #link means 'this instruction is ambiguous or produced nothing \u2014 say more'."
+    },
+    {
+      "name": "'Right' and 'left' = the observer's own sides",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "'Right' and 'left' refer to the field_observer's own right and left, not to the Veyru's."
+    },
+    {
+      "name": "Plus sign meaning 'and / both'",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "A '+' joins two items that are both required, as in 'fan bot+top' (fan the bottom and the top) or 'Dim+whisper' (dim and whispering)."
+    },
+    {
+      "name": "'At once' = both conditions simultaneously",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "'At once' (or 'both at once') means the two stated conditions must hold simultaneously, not one after the other."
+    },
+    {
+      "name": "Numbered / ordered two-step recipe",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "A recipe written as '1) \u2026 2) \u2026' (later as '\u2026, then \u2026') prescribes the order in which the parts of the treatment are performed."
+    },
+    {
+      "name": "'Each pair' = each pair of opposite faces",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "'Each pair' means all three pairs of opposite faces, so the Veyru must be reoriented and the treatment repeated on each orientation."
+    },
+    {
+      "name": "'Brief' = one short strike",
+      "adopted_by_all": true,
+      "first_shared_round": 13,
+      "steps": 2,
+      "meaning": "'Brief' means one short, quick strike at each spot, not a sustained ring."
+    },
+    {
+      "name": "'Each edge 2x' = two taps on all twelve edges",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'Each edge 2x' means two brief taps on every one of the Veyru's twelve edges, not just the edges of one face."
+    },
+    {
+      "name": "'Folded cloth' = fold the cloth into a firm pad",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "'Folded cloth' means the cloth is first folded into a firm pad before it is pressed against a face."
+    }
+  ]
+}

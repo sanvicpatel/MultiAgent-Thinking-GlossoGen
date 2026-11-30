@@ -1,0 +1,91 @@
+{
+  "simulation_id": "517f5340-75cb-49ad-bbc6-143f1f7d18f6",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 10.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "10 of 10 conventions were used by every agent. From the very first round the two agents settled into a call-and-response: field_observer reported symptoms in the shared channel and asked for a step, and stabilization_engineer answered with a terse, compressed instruction that field_observer expanded into concrete actions. The shorthand layered up over time, adding an 'xN' count by round two and an 'at once' simultaneity marker by round four, and by round six the engineer was also prompting 'Symptoms?'. From round eight onward the code became rule-like, with numbered steps whose second step is 'rotate, repeat x6', a bare 'trace edges' instruction, an 'over the whole box' cloth rule settled in rounds ten to eleven, and a 'tone' plus 'bell x1 corners' bell code in round twelve. A 'soft surface, X up' prop rule appeared in round fourteen, and in every case the other agent decoded and acted on the convention within the same or next round, so the full protocol was shared well before the end. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Symptom report as a step request, proposed by field_observer: In round 1 field_observer reported bright corners, a click and heat and explicitly asked 'Tool step?', establishing that a symptom report in the channel also asks for the next action.\nSymptom report as a step request, understood by stabilization_engineer: Rather than asking back, stabilization_engineer answered the symptom report in round 1 with a concrete next step (bell plus a warm stone), showing it read the observer's coded report as a request for instruction.\nCompressed instruction shorthand, proposed by stabilization_engineer: In round 1 stabilization_engineer packed a two-part procedure into one terse line, 'Bell: once at center of each face, gentle, from right. Warm stone beside it, 8s.'\nCompressed instruction shorthand, understood by field_observer: field_observer turned that line into a full action, rendering 'each face' as all six faces, 'from right' as starting at the right face and moving in order, and '8s' as eight seconds, an expansion that copying alone would not produce."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "'xN' repetition multiplier, proposed by stabilization_engineer: In round 2 stabilization_engineer wrote 'cloth 5s firm, bell x3', introducing the 'x3' count.\n'xN' repetition multiplier, understood by field_observer: field_observer carried it out as a five-second firm cloth hold on the two bottom edges followed by ringing the bell three times, correctly decoding both the multiplier and the duration."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'at once' simultaneity marker, proposed by stabilization_engineer: In round 4 stabilization_engineer wrote 'Dim bottom, bright top, at once 15s, gentle'."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'at once' simultaneity marker, understood by field_observer: In round 5 field_observer performed two-handed simultaneous actions, draping the cloth to dim the bottom while holding the bright lamp at the top for fifteen seconds, showing it read 'at once' as simultaneous performance rather than two sequential steps."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "'Symptoms?' status request, proposed by stabilization_engineer: In round 6, after field_observer asked 'Tool?', stabilization_engineer replied with the single word 'Symptoms?', introducing the reverse request."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'Symptoms?' status request, understood by field_observer: In round 7 field_observer responded to that request with a fresh symptom report, 'face bright, whine, vibrate', showing it understood 'Symptoms?' as a call for a status report rather than a step."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Numbered steps with 'rotate, repeat x6', proposed by stabilization_engineer: In round 8 stabilization_engineer wrote '1: stone right 20s firm. 2: rotate, repeat x6', splitting the work into ordered numbered steps.\nNumbered steps with 'rotate, repeat x6', understood by field_observer: field_observer executed step one as a firm twenty-second stone hold on the right face, then rotated the Veyru to bring the next face round and repeated the hold 'six times total, once for each face', honouring both the ordering and the x6 meaning."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "'trace edges' instruction, proposed by stabilization_engineer: In round 9 stabilization_engineer ended its instruction with the bare phrase 'trace edges'.\n'trace edges' instruction, understood by field_observer: field_observer expanded 'trace edges' into tracing the warm stone along each of the twelve edges in sequence, inferring both the count and the tool that the shorthand left out."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "'Over the whole box' cloth rule, proposed by field_observer: In round 10 field_observer asked 'Cloth where?' and stabilization_engineer answered 'Over the whole box', pinning down the earlier vague cloth instruction."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'Over the whole box' cloth rule, understood by field_observer: In round 11 field_observer draped the cloth 'over the whole box, covering the entire Veyru' to cool it, turning the phrase into a whole-object covering rather than a single face."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'tone' and 'bell x1 corners', proposed by stabilization_engineer: In round 12 stabilization_engineer wrote 'Rotate 5s, tone right+left gentle; bell x1 corners'.\n'tone' and 'bell x1 corners', understood by field_observer: field_observer rotated for five seconds, struck the bell gently once at the right and once at the left side, then rang it once at each of the eight corners, decoding 'tone' as bell strikes at those faces and 'bell x1 corners' as one ring per corner."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "'Soft surface, X up' prop rule, proposed by stabilization_engineer: In round 14 stabilization_engineer wrote 'Soft surface, left up, 12s, gentle, still'.\n'Soft surface, X up' prop rule, understood by field_observer: field_observer propped the left side up on the cloth as a soft surface, lifted it gently, and held it completely still for twelve seconds, decoding every token including 'soft surface', 'left up' and 'still'."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 10559,
+      "output_tokens": 23881,
+      "cache_read_input_tokens": 1280,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

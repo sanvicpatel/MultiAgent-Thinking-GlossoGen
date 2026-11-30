@@ -1,0 +1,81 @@
+{
+  "summary": "By round 1 the two agents had settled into a stable reporting-and-prescription protocol: the field_observer sent compressed status reports and the stabilization_engineer answered with terse treatment prescriptions. The field_observer showed it had decoded the prescription code by round 3, expanding shorthand for alternating faces, pauses, and repeat counts into explicit action sequences. By rounds 14–15 the field_observer was recombining earlier prescriptions in the same terse notation on its own, confirming it had absorbed the convention. Its own status shorthand, including the single-letter 'F' for the front face, was never visibly taken up by the engineer, so the genuinely shared part of the protocol was the plan-and-execute convention rather than the reporting code.",
+  "conventions": [
+    {
+      "name": "Compressed status reports with single-letter face codes",
+      "meaning": "A status report packs the Veyru's brightness, sound, and surface/temperature into a few words, and a lone letter abbreviates a face ('F' = front face).",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field_observer opened the run with a terse three-part condition ('all faces dim, hum whisper, patterns washed'), and from round 8 it compressed reports further into coded fragments such as 'F whine' and 'F w' for a whining front face.",
+          "evidence": [
+            {
+              "message_id": "51f7f972-2aa4-48e5-890e-6ee78011b61e",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: all faces dim, hum whisper, patterns washed"
+            },
+            {
+              "message_id": "7a3a519d-6f6d-4e92-808a-01f657baa8f5",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#link: F whine"
+            },
+            {
+              "message_id": "25d36853-f11e-42c3-9b7e-1b27ff816a08",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#link: F w"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Terse treatment prescription (material, face, seconds, pressure, count)",
+      "meaning": "A prescription names the material or technique plus the target face, gives a hold time in seconds, an intensity such as gentle/moderate/firm, and a repeat count such as x3 or 5x, all in one compressed line.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization_engineer set the format with 'Flat board on top face, gentle contact, 10s. Rotate, repeat each face-pair,' packing material, target face, a ten-second hold, and gentle pressure into a single line.",
+          "evidence": [
+            {
+              "message_id": "57dba081-856a-42a3-990b-d23db73e0a3e",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board on top face, gentle contact, 10s. Rotate, repeat each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 the field_observer took the engineer's 'two opposite faces, start bottom, alt, 8s gap, 5x, firm' and produced an explicit five-ring sequence alternating bottom and top with eight-second waits, showing it grasped the alternating, gap, and repeat-count tokens rather than merely echoing them.",
+          "evidence": [
+            {
+              "message_id": "4f1893b9-8c94-41f8-97cf-5478f9828951",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell 2 opposite faces, start bottom, alt, 8s gap, 5x, firm."
+            },
+            {
+              "message_id": "97047ec5-679b-47f2-88ad-545794348ff1-chatcmpl-tool-bfd08f94ac1b54c3",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring bell firmly on bottom face, wait 8s, ring bell firmly on top face, wait 8s, bottom, wait 8s, top, wait 8s, bottom — 5 rings total, alternating, starting bottom\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    }
+  ]
+}

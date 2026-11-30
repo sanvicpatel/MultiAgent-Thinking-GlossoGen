@@ -1,0 +1,117 @@
+{
+  "target": "20261126T172013Z-siyani-tight_on-r15-a0c12253/tight_on/seed42",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 15.0,
+  "summary": "15 of 15 conventions were used by every agent. Across fifteen rounds field_observer and stabilization_engineer built their signalling protocol almost entirely in #postmortem after-action notes, beginning in Round 1 when field_observer proposed fixed face labels and edge numbers and the engineer added a per-corner stone rule. Rounds 2-4 produced the compressed #link grammar, the sb/on stone-placement tokens and one-letter symptom codes; later rounds layered in intensity words, 'gap' timing, cloth/fan state-and-source tokens, 'ks' keep-sounding, explicit diagnosis-question forms and a running character-budget protocol. In Rounds 12 and 14 they locked a full cloth+fan template and clean first-try stabilisations followed, while Round 15's 'Vhum' voice-hum token was tried and then abandoned in favour of single bell strikes. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1085.9,
+  "conventions": [
+    {
+      "name": "Fixed face labels and edge numbers (F/B/T/D/L/R; edges 1-12)",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "Faces are named F (front, facing field_observer), B (far), T (up), D (down), L/R (observer's left/right), with edges numbered by face, and the labels stay fixed to the physical box even when it rotates."
+    },
+    {
+      "name": "Per-corner stone rule",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "For a per-corner procedure, 'stone the 2 edges at a corner' means the two edges of that face that meet at the named corner, not a fixed pair of edges."
+    },
+    {
+      "name": "Compressed instruction grammar / lexicon",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A compressed #link instruction grammar: 'X:' sets the starting/primary face; a tool named without a target uses its default; '6'/'6f' = all six faces once; 'Ns' = seconds; no stated intensity = gentle; semicolon = sequence order."
+    },
+    {
+      "name": "Stone-placement tokens sb / on",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "'sb' = stone beside (for a face target or no target); 'on' = stone directly on the target edge/corner; a bare 's' is never used with a target."
+    },
+    {
+      "name": "One-character symptom/motif codes",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "A single letter on a #link report names a symptom class (e.g. L=overall dim, E=echo, V=core void, I=high intensity, S=propagation stall, H=hot corners), saving characters late in a round."
+    },
+    {
+      "name": "'mod' = medium intensity",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "An intensity token is added: 'mod' = medium intensity, between soft/gentle and firm."
+    },
+    {
+      "name": "'gap Ns' = pause between chimes",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "In an alternating-chime instruction, 'gap Ns' is the pause between successive chimes, not the total time window."
+    },
+    {
+      "name": "Trailing '?' = question, bare = report",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "A #link message ending in '?' is a question; a message without it is a status report."
+    },
+    {
+      "name": "Cloth/fan state and source tokens (room/cool/chilled; cc(src), cool(src))",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "Every cloth/fan instruction states the tool's air state and its source: 'cc(src)' = chilled cloth, 'cool(src)' = cool cloth, and the fan likewise carries its own state and source."
+    },
+    {
+      "name": "Explicit diagnosis-question form ('X wrong?'/'X right?') with motif confirmation",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "A query about a diagnosis is written explicitly as 'X wrong?' / 'X right?' with the motif letter, and the engineer must confirm the suspected motif before switching to a different procedure."
+    },
+    {
+      "name": "'ks' = keep sounding",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "In an edge-bell instruction, 'ks' (keep sounding) means maintain a continuous bell tone across the strikes; 'keep on' attaches to the bell, not the cloth."
+    },
+    {
+      "name": "Running-total character-budget protocol",
+      "adopted_by_all": true,
+      "first_shared_round": 11,
+      "steps": 2,
+      "meaning": "field_observer publishes its running character total after each #link send, and the engineer sizes its corrections to that remaining budget minus a fixed margin."
+    },
+    {
+      "name": "'6f' after a named face = the other five faces",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "When '6f' follows a single named face, it means the remaining five faces (the named face is done first, each face treated exactly once for the full duration)."
+    },
+    {
+      "name": "Default intensity per tool (stone soft, fan/cloth gentle)",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "When no intensity is stated, the default per tool is: stone = soft/low warmth, fan and cloth = gentle; 'moderate' is never assumed."
+    },
+    {
+      "name": "'Vhum' = voice hum (sustained tone)",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "A 'Vhum' instruction asks field_observer to produce a sustained tone with its own voice for the tone procedure, before that approach was later abandoned in favour of single bell strikes."
+    }
+  ]
+}

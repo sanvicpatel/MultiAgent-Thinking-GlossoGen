@@ -1,0 +1,66 @@
+{
+  "simulation_id": "2db4444c-3542-4106-a7a0-a9365809c531",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 4.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "4 of 5 conventions were used by every agent. The two agents had a working protocol from the first round: the stabilization_engineer dictated a four-slot status line (light, sound, warmth, feature), and the field_observer used it in its very first reply and in nearly every round afterwards. From round four the engineer compressed face relations into shorthand ('opp', 'alt'), which the observer unpacked into concrete faces from round five on, while its terse no-result reports ('Fail', later a bare '?') drew fresh instructions each time. In round eleven the engineer added a new brief rule, answering a bare '?' with 'Proceed as written', and by round thirteen the observer was acting on that contentless 'Proceed' by re-running the standing instruction in its own words, so the loop was fully shared. Only the observer's own 'flex/bulge/muffled' additions were never taken up by the engineer. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Four-slot status line (light, sound, temperature, feature), proposed by stabilization_engineer: In round 1 the stabilization_engineer fixes the reporting scheme itself, naming the four slots and requiring one item each, so this is where the convention is put into use.\nFour-slot status line (light, sound, temperature, feature), understood by field_observer: In round 1 the field_observer answers in exactly those four slots with readings of its own, including a feature word ('edge') the engineer never supplied; by round 5 it fills every slot with fresh values (dim, cold), so it is generating reports in the format rather than echoing anything back."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Compact face-relation shorthand ('opp', 'alt'), proposed by stabilization_engineer: In round 4 the stabilization_engineer first writes 'right+opp faces', and in round 8 'top+bottom alt', squeezing 'the face opposite the named one' and 'alternate between the two faces' into single tokens."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Compact face-relation shorthand ('opp', 'alt'), understood by field_observer: In round 5, handed 'bot+opp', the field_observer's own tool call fans 'the bottom face and the top face', i.e. it resolved the opposite of the bottom as the top; in round 13 it renders 'top+bottom alt ... 5 cycles' as chimes on the top face then the bottom face, five chimes alternating, and turns 'bright opposite' under a top-face lamp into the bright bottom face. None of those concrete faces were in the engineer's words."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Terse no-result report ('Fail', then bare '?'), proposed by field_observer: In round 2 the field_observer first reports 'Bell no effect. Next?', compresses the same signal to 'Fail. Next?', and by the end of the round sends it as a bare '?', which it keeps using through to round 15."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Terse no-result report ('Fail', then bare '?'), understood by stabilization_engineer: In round 11 the stabilization_engineer answers a bare '?' with 'Yes. Proceed as written.', reading the question mark as a request for a go-ahead and re-affirming its standing instruction instead of treating it as a new result to be interpreted.\nOne-word go-ahead 'Proceed', proposed by stabilization_engineer: In round 11 the stabilization_engineer first uses the terse confirmation 'Yes. Proceed as written.' as the reply to a bare '?', making it a rule that a repeated '?' is answered by re-affirming the instruction."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "One-word go-ahead 'Proceed', understood by stabilization_engineer: In round 13 the engineer's 'Proceed.' carries no procedure at all, yet the field_observer re-runs the earlier instruction and spells out 'top+bottom alt, 5s pause, 5 cycles' as gentle bells on the top face then the bottom face, five chimes alternating, and later turns 'bright opposite' into the bottom face; that decoding of what to repeat is its own, not something the engineer wrote."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Observer's shape/sound anomaly words ('Flex, bulge, muffled'), proposed by field_observer: In rounds 3 and 5 the field_observer adds 'Flex, bulge, muffled' to its reports, terms neither agent had agreed on beforehand; the stabilization_engineer never used or clearly decoded them, so no understanding step is shown."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 102,
+      "output_tokens": 22783,
+      "cache_read_input_tokens": 4608,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 480.0,
+      "max_tokens": 65536
+    }
+  }
+}

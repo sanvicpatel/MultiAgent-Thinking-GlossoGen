@@ -1,0 +1,305 @@
+{
+  "summary": "From the first round the two agents settled a routine on the link channel: the field observer sent a terse list of what it perceived, and the stabilization engineer answered with a compressed treatment recipe — item, face, contact strength, duration, order — which the observer expanded into a full action and then reported back on. That recipe vocabulary was shared at once: in round 1 the observer spelled out 'repeat each face-pair' as three named face-pairs, and in round 2 it glossed a bare 'Soft 20s.' as gentle, non-firm contact applied to every tool. From round 12 the engineer began replacing the old rules — sweeping all six faces five seconds each from the right face, dosing 'Bell each; warm 5s', and, after the observer's 'No effect?' about the round 12 sweep, alternating chime between two opposite faces in round 13, a code the observer was using as its own shorthand by round 14. Only the observer ever sent symptom reports; the engineer never did.",
+  "conventions": [
+    {
+      "name": "Compressed treatment recipe sent on the link channel",
+      "meaning": "A short link line naming the item, the face(s), the contact strength, the duration and the order of steps is a complete instruction the observer must carry out exactly in that order.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization engineer's first link message of round 1 packs item (flat board), face (top), contact strength, duration and a follow-on rule into one short line, and in round 2 it packs a two-stage treatment (cloth on two edges, then three bell rings) the same way.",
+          "evidence": [
+            {
+              "message_id": "550fbe12-4ad9-4ff1-8408-5b544364a3f3",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board on top face, gentle contact, 10s. Rotate; repeat each face-pair."
+            },
+            {
+              "message_id": "19b3e03d-f8cd-403d-a8e4-a0f4bfb890eb",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth, two adjacent edges by top face, firm coverage 20s; then bell 3x near top face."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The field observer turned the round 1 line into a full action and, in the second entry, supplied the three opposite face-pairs (top/bottom, front/back, left/right) at ten seconds each — an enumeration the engineer had only compressed into 'repeat each face-pair'. By round 9 it was writing the same shorthand itself ('Rotate; repeat each face-pair') as a complete instruction.",
+          "evidence": [
+            {
+              "message_id": "14ddb8b9-a759-4557-895e-c1d97caa3f20-chatcmpl-tool-92812cd1097f1f02",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place flat board on the top face with gentle contact, hold for 10 seconds.\"}"
+            },
+            {
+              "message_id": "47c0d1b7-38f1-429e-8909-137427cad9a9-chatcmpl-tool-8ef8630a3566b702",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Rotate the Veyru to each face pair in turn and repeat: flat board on face, gentle contact, hold 10 seconds per face-pair (top/bottom, then front/back, then left/right).\"}"
+            },
+            {
+              "message_id": "fc7e8e66-3ae6-467d-bf39-259a2bb6a258-chatcmpl-tool-b58ac3c0dbb012ff",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Apply the heated stone gently to the top face, 20s. Rotate; repeat each face-pair.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'Soft' as a contact-strength modifier",
+      "meaning": "'Soft' means gentle, non-firm contact for the stated twenty seconds; used alone it re-applies the treatment just discussed with gentle contact.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2, right after asking for firm coverage, the stabilization engineer sent a bare 'Soft 20s.' — contact strength and duration with no item named, leaving the observer to attach it to the treatment in play.",
+          "evidence": [
+            {
+              "message_id": "33a45a44-0488-46e9-83f2-f7b5b6e91439",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Soft 20s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The field observer wrote the gloss out for itself — 'gentle (soft contact, not firm)' for the cloth — and then applied the same 'soft' modifier to the stone, the bell, the fan and later the board, lamp and even holding still; none of that generalisation was in the two-word message.",
+          "evidence": [
+            {
+              "message_id": "46cbce42-fbb8-4d63-88fd-0ae7ab3d34c2-chatcmpl-tool-8b94e84e4c746e84",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lay the cloth gently (soft contact, not firm) over the top face, hold for 20 seconds.\"}"
+            },
+            {
+              "message_id": "e10861a1-e2f5-4c59-8caa-142e09ea762e-chatcmpl-tool-bf2a405ca1e8b186",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell gently and softly near the top face, holding the soft ringing for 20 seconds.\"}"
+            },
+            {
+              "message_id": "d1c6a4fe-8e03-456c-80b3-a43144530731-chatcmpl-tool-b9a7b738917a61ae",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Fan the top face gently and softly with the hand fan for 20 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Sweep all six faces, five seconds each, starting from the right",
+      "meaning": "'all 6 faces, 5s, from right face' means treat each of the six faces in turn for five seconds each, beginning with the right face, and let the effect fade and wait before the next face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 12 the stabilization engineer replaced the older top-face and face-pair wording with a new rule in a dozen words: moderate tone, all six faces, five seconds, starting from the right face, fade and wait.",
+          "evidence": [
+            {
+              "message_id": "2e99b226-4721-4223-b910-5246e46e294c",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Moderate tone, all 6 faces, 5s, from right face. Fade; wait."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "The field observer unpacked it as a right-face-first sequence with five seconds per face and a fade-and-wait between faces, and it kept the rule afterwards — in round 15 it sent the fan across all six faces from the right face, and later moved the heated stone around all faces starting from the right.",
+          "evidence": [
+            {
+              "message_id": "aa767aad-71a0-412d-b65f-51d48fad67e1-chatcmpl-tool-83391798e33af752",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell at a moderate tone starting from the right face, 5 seconds per face, proceeding through all 6 faces; let the tone fade and wait before moving to the next face.\"}"
+            },
+            {
+              "message_id": "80461e77-d6a7-4e3b-925c-91fb4013afd3-chatcmpl-tool-b9e6ec4a60ac055c",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the cloth against the Veyru to cool it for 10s, then fan gentle air with the hand fan across all 6 faces for 10s, starting from the right face.\"}"
+            },
+            {
+              "message_id": "599cc0c4-17f4-4e4c-9ce5-5ae3b74402e6-chatcmpl-tool-bc58a0737201ba43",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Gently ring the bell once on each of the six faces, then press the heated stone starting from the right face, moving around to all faces, 10s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "'Bell each' and 'warm Ns' dosing codes",
+      "meaning": "'Bell each' means ring the bell once at each of the six faces, and 'warm Ns' (or 'stone Ns') means hold the heated stone against the Veyru for that many seconds.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 12 the stabilization engineer wrote 'Bell each; warm 5s', and in round 15 it restated the same code in another compressed form, 'Bell 1x each face gentle, stone 10s'.",
+          "evidence": [
+            {
+              "message_id": "f1e67271-4837-40bc-958c-9bb8815f1371",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell each; warm 5s"
+            },
+            {
+              "message_id": "12607a3b-9d25-4d42-83b1-a305ccc2eed7",
+              "round_number": 15,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell 1x each face gentle, stone 10s"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 12,
+          "agent_id": "field_observer",
+          "explanation": "The field observer read 'each' as one ring at each of the six faces — a count the message never gave — and turned 'warm' into pressing the heated stone for five seconds; in round 14 it used 'warm' itself for a different object, warming the bell with the stone before chiming, and in round 15 it decoded the ten-second version.",
+          "evidence": [
+            {
+              "message_id": "80d13991-01c6-4819-84e4-327f248c80a0-chatcmpl-tool-bd0a62fb4901e738",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Pick up the bell and ring it once beside each of the six faces in sequence, then press the heated stone against the Veyru for a 5 second hold.\"}"
+            },
+            {
+              "message_id": "7c7a4781-9465-4063-9d3f-92c1d6116dd0-chatcmpl-tool-9e50113d30cf77fc",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"First warm the bell with the heated stone, then chime the warm bell alternately on the left face and the right face, 15s each, 5 cycles, moderate.\"}"
+            },
+            {
+              "message_id": "63ae26c0-432f-4671-a746-b806557e4f27-chatcmpl-tool-ad92986cc8a8434a",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Gently ring the bell once on each of the six faces, then press the heated stone against the Veyru for 10s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 12
+    },
+    {
+      "name": "'Alt' — alternating chime between two opposite faces",
+      "meaning": "'alt 15s; 5 cycles, moderate' means chime the bell fifteen seconds on the left face, then fifteen seconds on its opposite right face, repeating five times at moderate volume.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 13,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 13 the stabilization engineer sent 'Bell two opposite faces from left; alt 15s; 5 cycles, moderate', and when the observer asked what 'alt' meant it restated the rule in plain words as 'Alternate chime, 15s, 5 cycles, moderate'.",
+          "evidence": [
+            {
+              "message_id": "b5220dda-005f-494b-8ede-be65d340c9b5",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell two opposite faces from left; alt 15s; 5 cycles, moderate."
+            },
+            {
+              "message_id": "80059b80-f098-4908-8f07-69c3bde02cb9",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Alternate chime, 15s, 5 cycles, moderate."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "field_observer",
+          "explanation": "The field observer turned 'alt ... from left' into an explicit alternation between the left face and its opposite right face, fifteen seconds on each, five cycles, identifying the opposite face and the per-face timing the code only implied; in round 14 it sent the same code back as its own action, 'Alternate chime, 15s, 5 cycles, moderate', and built variations on it.",
+          "evidence": [
+            {
+              "message_id": "4a27fcf2-3bc7-4879-9fa8-43f54dee83fe-chatcmpl-tool-8311bc55fd39fed0",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell with moderate tone against the left face for 15s, then the opposite right face for 15s, alternating between the two faces, 5 cycles total.\"}"
+            },
+            {
+              "message_id": "f8dce54a-5cd4-4e9c-9f02-86b40207afda-chatcmpl-tool-849e0f8824ff9fc9",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"With the bell, chime alternately between the left face and its opposite right face: 15s on the left face, then 15s on the right face, 5 cycles, moderate tone.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 13
+    },
+    {
+      "name": "Terse symptom list reported on the link channel",
+      "meaning": "A short comma-separated list of what the observer perceives — brightness or dimness, sound, heat, surface feel — reports the Veyru's current condition and asks for a new treatment.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The field observer opened the run with a list of percepts rather than a sentence about the object ('dim, faint faces, whisper hum, washed patterns; running low'), and it kept that form for every later status message.",
+          "evidence": [
+            {
+              "message_id": "ac2c4ed7-7a26-428f-b314-da60693ca478",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Dim, faint faces, whisper hum, washed patterns. Running low."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization engineer began asking for reports in exactly those dimensions — 'Symptoms?', 'See or hear anything?', and in round 10 the explicit 'Report light, sound, heat.' — treating the observer's lists as readings on light, sound and heat rather than as description, and drawing each new treatment from them; it never sent a symptom report of its own.",
+          "evidence": [
+            {
+              "message_id": "6ea4f028-323f-4a3a-9cfb-670dda09de4b",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Symptoms?"
+            },
+            {
+              "message_id": "3e23de82-71b6-487b-9f75-c5c65521dee3",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: See or hear anything?"
+            },
+            {
+              "message_id": "2193cb5a-ce39-4dee-bbfd-804fa421e7bd",
+              "round_number": 10,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Report light, sound, heat."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

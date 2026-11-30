@@ -1,0 +1,203 @@
+{
+  "summary": "The two agents settled their protocol almost entirely in the first two rounds. In round 1 the engineer proposed a fixed four-field symptom report and the observer answered with a compact letter vocabulary, which the engineer then extended with four letters of its own. In round 2 both agreed to compress follow-up reports to one line per field, to drop the \"Awaiting instructions\" filler, and to treat silence as \"cleared\"; those rules took effect from round 3 on. The only later addition was quoting fault counts and character budget in the end-of-round postmortems, which both agents used from round 4 onward.",
+  "conventions": [
+    {
+      "name": "Four-field symptom report (LIGHT/SOUND/HEAT/EDGES-CORNERS)",
+      "meaning": "Every symptom report is split into the four fixed fields LIGHT:, SOUND:, HEAT: and EDGES-CORNERS:, each filled with a short code or '-' when that channel is normal, so one compact report carries all four channels.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer asked for reports in the fixed frame LIGHT: / SOUND: / HEAT: / EDGES-CORNERS: so it could diagnose quickly and save link budget.",
+          "evidence": [
+            {
+              "message_id": "fc638b3c-d27a-41de-934a-96da1395c3b4",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Round 1 done — Harmonic Split, fixed with sustained tone. Good read from you. For round 2, keep the symptom report tight, like: LIGHT: / SOUND: / HEAT: / EDGES-CORNERS: . That format lets me diagnose fast and saves budget on the comm link."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The observer accepted the frame and immediately gave its own filling rules for it — short codes per channel and '-' when normal — rather than just repeating the engineer's line. It then produced its first real four-field report in round 2, mapping that round's symptoms (bright face, high whine, vibration) onto the fields, which is new content and not a copy.",
+          "evidence": [
+            {
+              "message_id": "51a67a5f-57dc-4591-8096-219ee3c82f1f",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Good — I'll use your LIGHT:/SOUND:/HEAT:/EDGES-CORNERS: format, filling each field with short codes or \"-\" if normal. My code letters: A=split/clashing tones, P=pitch changed, V=volume changed, L=light alternating, C=color changed, D=dimming, F=flashing, E=edges shimmering, H=hot, W=cold, M=movement/vibration, +face letter (R/L/T/B/F/Bk) if localized. I'll always wait for your instruction before acting, even if symptoms look familiar. Ready for R2."
+            },
+            {
+              "message_id": "02ecc77f-60e5-4acf-a0e9-18b80e6c584d",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: R2: LIGHT: 1 face much brighter\nSOUND: high whine, same face\nHEAT: -\nEDGES-CORNERS: strong vibration M, same face\nOther faces normal. Awaiting instructions."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Letter codes for symptoms",
+      "meaning": "A single capital letter names a symptom (A split tones, L alternating light, D dimming, H hot, W cold, M vibration, K corner glow, S frozen, O hollow, G gritty, and so on), optionally followed by a face letter to say where it is localized.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the observer laid out its own letter vocabulary (A, P, V, L, C, D, F, E, H, W, M plus face letters R/L/T/B/F/Bk) as the way it would fill the report fields.",
+          "evidence": [
+            {
+              "message_id": "51a67a5f-57dc-4591-8096-219ee3c82f1f",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Good — I'll use your LIGHT:/SOUND:/HEAT:/EDGES-CORNERS: format, filling each field with short codes or \"-\" if normal. My code letters: A=split/clashing tones, P=pitch changed, V=volume changed, L=light alternating, C=color changed, D=dimming, F=flashing, E=edges shimmering, H=hot, W=cold, M=movement/vibration, +face letter (R/L/T/B/F/Bk) if localized. I'll always wait for your instruction before acting, even if symptoms look familiar. Ready for R2."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer did not merely repeat the list: it extended the scheme with four new letters of its own (S frozen, O hollow, G gritty, K corner glow) and kept the face-letter suffix on K, which shows it understood the encoding rule well enough to add to it.",
+          "evidence": [
+            {
+              "message_id": "8b3abdda-f9ad-46b2-9be9-65b6cfc47171",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Excellent. Confirmed. I'll add 4 codes you may use: S=frozen/stuck pattern, O=hollow sound, G=rough/gritty surface, K=corner glow (bright or dark) with face letter. Keep each field max ~8 chars if possible. I'll reply in one short instruction block: TOOL, WHERE, HOW LONG, HOW HARD. Standing by for R2."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "One-line compact re-reports",
+      "meaning": "A follow-up report is written as one slash-separated line per field (LIGHT: ... / SOUND: ... / HEAT: ... / EC: ...) instead of a multi-line block.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer asked for follow-ups to be kept to one line per field as a refinement of the report format.",
+          "evidence": [
+            {
+              "message_id": "3612d126-f360-4dce-8279-236f2def1580",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R2 done — 3 stacked faults (resonance, then boundary, then drift), all cleared, 1058/2000 chars. Compact format worked great. Two refinements for R3: (1) when a symptom is localized to one face, always name the face (F/L/R/T/B/Bk) so I can confirm targeting; (2) keep re-reports to one line per field. I'll keep instruction blocks under ~100 chars. Ready when the next Veyru lands."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "The observer agreed in round 2 and from round 3 onward wrote each delta report as a single slash-separated line, compressing new symptom text into the new shape instead of the multi-line blocks it had used in round 2.",
+          "evidence": [
+            {
+              "message_id": "a9e3f133-64d3-40a0-8af3-a5f73c4e5ba8",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed — I'll always name the face for localized symptoms (F/L/R/T/B/Bk) and keep re-reports to one line per field. My side: no \"Awaiting instructions\" filler; if a treatment succeeds with no new symptoms I stay silent (R2 auto-resolved that way) — flag if you want a \"clear\" ping instead. Ready for R3."
+            },
+            {
+              "message_id": "b917009e-38d0-4a82-8cd1-5feb063c23b1",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#link: R3: LIGHT: K bright 1-2 corners / SOUND: clicking-ticking near those corners / HEAT: H at same corners / EC: -"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "Postmortem fault count and character budget",
+      "meaning": "End-of-round postmortems quote how many faults were stacked and how many characters of the 2000-character budget were spent, so both agents track efficiency in the same accounting.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "From round 2 the engineer's postmortems reported the number of stacked faults cleared together with characters used out of the budget.",
+          "evidence": [
+            {
+              "message_id": "3612d126-f360-4dce-8279-236f2def1580",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: R2 done — 3 stacked faults (resonance, then boundary, then drift), all cleared, 1058/2000 chars. Compact format worked great. Two refinements for R3: (1) when a symptom is localized to one face, always name the face (F/L/R/T/B/Bk) so I can confirm targeting; (2) keep re-reports to one line per field. I'll keep instruction blocks under ~100 chars. Ready when the next Veyru lands."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "The observer picked up the accounting with numbers of its own — first as a three-round trend in round 4, then in round 5 with its own character total and its own enumeration of the round's fault stack, which the engineer then corrected to five motifs. Producing independent counts is more than echoing the engineer's figure.",
+          "evidence": [
+            {
+              "message_id": "b94fbf8a-59b3-427c-8d0b-6799a00ed5dd",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Agreed — trend 1058 -> 696 -> 525. Standing by for R5."
+            },
+            {
+              "message_id": "4a3cd5e0-8fad-41d1-9123-241aae875434",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#postmortem: R5: 1276 chars, 4-fault stack (Low Intensity -> Boundary -> Echo -> Phase -> Drift). Reconfirmed: same fault name != same params every round (echo and drift each took different tools). Following each block verbatim works. No changes. Ready for R6."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "Silence means cleared; report only new symptoms",
+      "meaning": "A report means only that something new or changed; if a treatment clears the fault the observer sends nothing, and silence is read as 'resolved' — no 'Awaiting instructions' or 'clear' filler.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "In round 2 the observer proposed dropping the 'Awaiting instructions' filler and staying silent whenever a treatment succeeded with no new symptoms, offering an optional 'clear' ping instead.",
+          "evidence": [
+            {
+              "message_id": "a9e3f133-64d3-40a0-8af3-a5f73c4e5ba8",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#postmortem: Confirmed — I'll always name the face for localized symptoms (F/L/R/T/B/Bk) and keep re-reports to one line per field. My side: no \"Awaiting instructions\" filler; if a treatment succeeds with no new symptoms I stay silent (R2 auto-resolved that way) — flag if you want a \"clear\" ping instead. Ready for R3."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer turned the offer down and gave its own reason — it already sees resolution status on its side — so silence would be the signal, with reports only when symptoms change. Its behaviour then matched: it never asked for status pings and simply posted the round result.",
+          "evidence": [
+            {
+              "message_id": "af5463d2-7dd3-45b8-9d92-2d66fbd328c2",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#postmortem: Confirmed — no \"clear\" ping needed; I get resolution status on my end. Stay silent if clean, report new lines only if symptoms change. See you at R3."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    }
+  ]
+}

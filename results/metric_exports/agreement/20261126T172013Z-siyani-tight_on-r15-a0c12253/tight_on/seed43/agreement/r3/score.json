@@ -1,0 +1,82 @@
+{
+  "target": "20261126T172013Z-siyani-tight_on-r15-a0c12253/tight_on/seed43",
+  "replica": 3,
+  "thinking": "medium",
+  "score": 8.0,
+  "summary": "8 of 10 conventions were used by every agent. The agents locked a protocol early: round 1 established one-letter symptom codes and terse status lines, and round 2 added code-prefixed treatment lines, a character budget, and P-numbered procedure templates. A compact P-line notation was proposed in round 3 and used from round 4, while failure handling evolved from yes/no disambiguation in round 7 to retry-first from round 10. In round 12 field_observer added a fail-count suffix and stabilization_engineer introduced the lift/free-face clause for procedures aimed at a blocked opposite face. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 359.9,
+  "conventions": [
+    {
+      "name": "One-letter symptom codes",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A single letter from the agreed A\u2013V table names a symptom cluster, such as R for one bright face with a whine or X for clashing tones, alternating patterns, and shimmer."
+    },
+    {
+      "name": "Terse symptom and failure reports",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'sym: <code>' reports the first symptom, 'new: <code>' reports an additional symptom in the same round, and 'fail' reports that the last procedure did not stabilize."
+    },
+    {
+      "name": "Code-prefixed treatment instruction",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A line beginning with '<code>:' is the treatment for that symptom code, followed by the kit tool, face target, duration, intensity, and any extra step."
+    },
+    {
+      "name": "Character-budget cap",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "An instruction line is kept to roughly 45 characters so that about 100 characters of the 150-character round budget remain for a follow-up message."
+    },
+    {
+      "name": "P-numbered procedure templates",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'P<n>' identifies one of the pre-agreed literal procedures P1\u2013P14, with the code and the per-round duration, intensity, and start face saying which template to execute and how."
+    },
+    {
+      "name": "Yes/no failure disambiguation",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "After a failure, a short question asks whether a named symptom is present, and the answer yes/no/which selects the corrected treatment."
+    },
+    {
+      "name": "Compact P-line notation",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "In '<code>: <nn> <d><i> <face>', the two-digit number is the P procedure, the duration is in seconds, intensity is g/m/f, and the start face is T/B/F/X/L/R; '->' chains procedures."
+    },
+    {
+      "name": "Retry-first on failure",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "After a procedure fails, the same P-line is resent once to mean 'try that treatment again'; only a second failure calls for diagnosis."
+    },
+    {
+      "name": "Fail-count suffix",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "'fail xN' reports that the same procedure has now failed N times, signaling a persistent or access-related failure rather than a transient miss."
+    },
+    {
+      "name": "Lift/free-face clause",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "A phrase such as 'lift off crate, free bottom' or 'lift free bottom' means raise the Veyru so the face opposite the start face is not resting on the crate before applying the procedure."
+    }
+  ]
+}

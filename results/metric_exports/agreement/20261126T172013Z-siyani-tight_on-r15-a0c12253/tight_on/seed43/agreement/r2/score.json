@@ -1,0 +1,68 @@
+{
+  "target": "20261126T172013Z-siyani-tight_on-r15-a0c12253/tight_on/seed43",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 8.0,
+  "summary": "8 of 8 conventions were used by every agent. field_observer and stabilization_engineer built almost their whole protocol in the postmortem channel. In round 1 the observer proposed terse coded reports and the engineer supplied a one-letter symptom table plus reply syntax, both used in-round from round 2; round 2 added the numbered P-templates and a short fail-disambiguation Q&A, round 3 compressed the line notation, and from round 4 every instruction used the compact form. Round 7 replaced disambiguation with retry-first, and round 12 added a fail-count flag and a 'lift free bottom' clause after the lamp procedure failed three times on a crate. Every convention was adopted by both agents, so from round 2 onward they shared one stable, steadily refined protocol. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1150.1,
+  "conventions": [
+    {
+      "name": "Single-letter symptom codes",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "Each single letter (A, B, C, D, E, H, L, l, P, R, S, T, V, X) denotes a fixed cluster of symptoms, so 'sym: <code>' is a complete one-line report and the engineer prefixes the same code on its reply."
+    },
+    {
+      "name": "Terse status replies (ok / fail / new)",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "'ok' means stabilized, 'fail' means the procedure did not stabilize, and 'new: <code>' means a further symptom has surfaced, each driving the engineer's next line."
+    },
+    {
+      "name": "P-numbered procedure templates",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "'P<n>' names one of fourteen pre-agreed verbatim kit procedures with duration/intensity/start-face slots, so a short line fully specifies an action sequence."
+    },
+    {
+      "name": "Disambiguation Q&A on failure",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "On a failed procedure the engineer may send one short yes/no diagnostic question that the observer answers in a few characters before a corrected line is sent."
+    },
+    {
+      "name": "Compact line notation (letters for P, intensity, face)",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "'<code>: <nn> <d><i> <face>' compresses an instruction, using intensity letters g/m/f and face letters T/B/F/X/L/R, so 'R: 11 5g T' means P11, 5 seconds, gentle, starting top."
+    },
+    {
+      "name": "Retry-first failure playbook",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "On 'fail' the engineer resends the identical procedure once as a retry before any disambiguation, and only disambiguates if the retry also fails."
+    },
+    {
+      "name": "Fail-count flag (fail, fail x2, fail x3)",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "Appending a count to 'fail' ('fail x3') tells the engineer how many attempts a procedure has failed, flagging likely structural rather than transient trouble."
+    },
+    {
+      "name": "Preemptive 'lift free bottom' clause",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "When a procedure targets the face resting on the crate, the line carries 'lift free <face>' (or the observer frees it unasked), meaning that face must be freed before the procedure runs."
+    }
+  ]
+}

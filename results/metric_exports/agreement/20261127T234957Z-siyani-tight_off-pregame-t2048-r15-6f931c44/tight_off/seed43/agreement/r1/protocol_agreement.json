@@ -1,0 +1,511 @@
+{
+  "summary": "From round 1 the two agents settled a working protocol: stabilization_engineer issues face-specific commands about the bell, stone, lamp, cloth, fan and board, and field_observer turns them into actions on the six faces of the Veyru and reports the outcome, opening with a clear starting face and asking for re-instructions whenever a try failed. From round 4 the engineer's commands turned telegraphic (\\\"Board right firm 8s\\\", \\\"Bell 2 face alt 5x\\\", \\\"rotate, pairs\\\") and the observer reliably decoded them, while adding one-word placement questions such as \\\"Lamp where?\\\" and \\\"Cloth how?\\\" that the engineer answered with precise re-specifications in rounds 10 and 14. The \\\"Status?\\\" query with clipped replies including \\\"Same\\\" was in place by round 6, the opposite-beam lamp form also by round 6, opposite-face \\\"pairs\\\" by round 8, and the standing \\\"Be brief\\\" request from round 8 was being met with ever shorter commands by rounds 11 and 15. In round 13 a corner-chime-and-two-edge rule appeared and was immediately refined into a per-corner version, and every convention listed was used by both agents.",
+  "conventions": [
+    {
+      "name": "Six-face sweep from a named starting face",
+      "meaning": "\"All faces, start X\" means apply the treatment to each of the Veyru's six faces one after another, beginning at the named face and going around.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 stabilization_engineer gives its first command as a treatment plus a duration plus a starting face, with \"all faces\" naming the scope.",
+          "evidence": [
+            {
+              "message_id": "163e68e3-9f25-452b-8377-abb209fb018a",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Firm sustained tone, all faces, 12s, start left."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 field_observer turns \"all faces, start left\" into a bell sweep over all six faces beginning at the left face, and in round 3 expands the compressed \"rotate, repeat all faces\" into the remaining five faces in turn; in both cases it produces the face sequence itself rather than echoing the words.",
+          "evidence": [
+            {
+              "message_id": "afa30a3d-097d-4a0f-b120-123b03662d9e-chatcmpl-tool-b10de5db621ee618",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell firmly to produce a sustained tone, starting at the Veyru's left face and moving the bell to cover all six faces, holding the sustained tone for a total of 12 seconds.\"}"
+            },
+            {
+              "message_id": "b9cce2c9-afa6-4302-97a1-80ebdfef38a3-chatcmpl-tool-802b2ab3fc95c0ce",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Set the heated stone to moderate heat. Place it beside the front face for 5 seconds, then rotate to the next face and place it beside each of the remaining five faces for 5 seconds each, completing all six faces.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Terse failure reports and one-word placement questions",
+      "meaning": "A terse outcome report (\"Failed\", \"No change\", \"Same\") plus a one-word question such as \"Lamp where?\" or \"Cloth how?\" asks the engineer for a re-specified instruction that names the missing detail.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 field_observer reports that the ring had no effect and ends with \"Re-instruct?\", establishing the short failure-plus-request form.",
+          "evidence": [
+            {
+              "message_id": "ab32ed72-720b-4ab8-9a48-9dc9debe31c0",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Ring had no effect. No change. Re-instruct?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 stabilization_engineer answers the round-1 request not by repeating the sustained tone but with a wholly new procedure, chiming at each face centre then warming beside it.",
+          "evidence": [
+            {
+              "message_id": "7e6fc314-e17e-4d77-afe0-fa94ebfe3de1",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Chime bell once at each face center, firm, start left. Then warm stone beside it, 12s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 10,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 10, after field_observer asks \"Fail. Lamp where?\", the engineer replies with exactly the missing information, naming a dim lamp on the left and a bright lamp on the right at once.",
+          "evidence": [
+            {
+              "message_id": "c4a04904-91bc-4757-b82f-787c9122104c",
+              "round_number": 10,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Lamp: dim on left, bright on right, at once."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 14, after field_observer asks \"Cloth how?\", the engineer answers with the folding and full-face coverage that the original cloth command had left out.",
+          "evidence": [
+            {
+              "message_id": "85a78d99-2b0f-401e-90c5-8a73fa8a5958",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Fold it, cover whole left face, 12s."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    },
+    {
+      "name": "Telegraphic object-face-force-time commands",
+      "meaning": "A compressed line naming an object, a face, a force and a number of seconds (e.g. \"Board right firm 8s\") is read as a complete instruction: use that object on that face, at that force, for that long.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 stabilization_engineer first drops verbs and articles, writing \"Board right firm 8s\".",
+          "evidence": [
+            {
+              "message_id": "9f4eb256-6cb5-4891-a3f7-207202ba88cd",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Board right firm 8s"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "In round 4 field_observer expands the line into pressing the flat board firmly against the right face for eight seconds, resolving both the unheard-of noun \"board\" and the force word on its own.",
+          "evidence": [
+            {
+              "message_id": "2311da7f-385e-4154-a1d1-923c00c71384-chatcmpl-tool-ba083aa3f85c7299",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the flat board firmly against the Veyru's right face and hold it there, steady and firm, for 8 seconds.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "In round 9 field_observer works out that \"Cool cloth 5s\" means the cloth itself must first be cooled in the cool air for five seconds before it is used.",
+          "evidence": [
+            {
+              "message_id": "c97003a0-82c1-43e3-98ea-ba70238523ec-chatcmpl-tool-8ab4c5499b976ea6",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cool the cloth by holding it in the cool air for 5 seconds. Then fan all six faces firmly with the hand fan, starting at the front face, 5 seconds on each face.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "In round 11 field_observer renders \"Cloth 5s; fan left 5\" as covering the whole Veyru with the cloth for five seconds and then fanning the left face for five seconds.",
+          "evidence": [
+            {
+              "message_id": "0af3f5a0-7aa2-4c7f-972a-dfdfd88536e3-chatcmpl-tool-baf4d32bd7124a29",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Cover the entire Veyru with the cloth for 5 seconds. Then fan the left face with the hand fan for 5 seconds.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 14,
+          "agent_id": "field_observer",
+          "explanation": "In round 14 field_observer expands \"Folded cloth on left, firm, 12s; bell 2x left edges\" into folding the cloth, pressing it on the left face for twelve seconds, then two chimes on the left vertical edges.",
+          "evidence": [
+            {
+              "message_id": "3a3a6a6e-f247-443f-9fd9-49d0af75965e-chatcmpl-tool-a9a02ece32933814",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Fold the cloth and press it firmly onto the left face for 12 seconds. Then chime the bell twice on the left vertical edges of the Veyru.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 4
+    },
+    {
+      "name": "Dim beam on one face, bright beam on the opposite face at once",
+      "meaning": "\"Dim lamp on X, bright lamp opposite, at once, still\" means hold the lamp motionless with its dim beam on the named face and its bright beam on the face directly opposite it, both beams on simultaneously.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6 stabilization_engineer first introduces the two-beam form, naming one face and using \"opposite\" for the other with \"at once\" and \"still\".",
+          "evidence": [
+            {
+              "message_id": "bcd24387-8488-49e2-92dd-e270aee49fea",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim lamp back face, bright lamp opposite, at once, firm, 15s, still."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "In round 6 field_observer resolves \"opposite\" relative to the back face and keeps the simultaneity, writing that both faces are lit at once.",
+          "evidence": [
+            {
+              "message_id": "9622b807-e8e9-4ade-b80f-6333d6e5b84a-chatcmpl-tool-96a20b3ac68a507f",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the lamp firmly and completely still for 15 seconds, positioned so its dim light falls on the back face and its bright light falls on the opposite face, both at once.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 field_observer decodes the much shorter \"Dim left, bright right 20s\" into a right face brightly lit while the left receives only dim light.",
+          "evidence": [
+            {
+              "message_id": "15ab702c-93a7-409c-9eaa-fd18d139d0eb-chatcmpl-tool-9d4144ee0e7fbcaa",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the lamp still near the right face for 20 seconds, so the right face is brightly lit and the left face receives only dim light.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 10,
+          "agent_id": "field_observer",
+          "explanation": "In round 10 field_observer resolves \"opposite\" for a named left face explicitly as the right face, showing it holds the mapping rather than the word.",
+          "evidence": [
+            {
+              "message_id": "c2401abb-1ceb-4da1-8b36-6000de80555e-chatcmpl-tool-8a4045120be6be1c",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the lamp firmly and completely still near the right face, the face opposite the left, for 20 seconds, so the right face is brightly lit while the left face receives only dim light.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "field_observer",
+          "explanation": "In round 11 field_observer carries the full convention over to a new gentle five-second variant with both beams aimed simultaneously at left and right.",
+          "evidence": [
+            {
+              "message_id": "8162acae-b659-476c-8ae3-f36ac5f6b899-chatcmpl-tool-8d26152d8a291faf",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the lamp gently and completely still for 5 seconds, aimed so its dim light falls on the left face and its bright light falls on the right face, both at once.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    },
+    {
+      "name": "\"Status?\" request and clipped state reply",
+      "meaning": "\"Status?\" asks for a one-line description of the Veyru's current state, answered in the same clipped style, with \"Same\" meaning nothing has changed.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6 stabilization_engineer first sends the bare query \"Status?\".",
+          "evidence": [
+            {
+              "message_id": "983c45ff-d15e-4055-ba4e-634cbcc6dfbe",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Status?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "In round 6 field_observer answers with a fresh three-part description of the current state rather than a copy of the query.",
+          "evidence": [
+            {
+              "message_id": "7a70e0a4-40f2-4a9a-9aab-8a9ca6176dd2",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "#link: Hollow, dark core, thin hum."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "In round 8 field_observer compresses \"unchanged\" into the single word \"Same\", treating the query as satisfied by a maximal abbreviation.",
+          "evidence": [
+            {
+              "message_id": "e35b8756-f1e6-499f-b241-e87d52d8bb3d",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#link: Same"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    },
+    {
+      "name": "\"alt\" alternating over a pair of opposite faces",
+      "meaning": "\"Bell 2 face alt 5x\" means chime alternately on a pair of opposite faces, five chimes in total.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 6,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 6 stabilization_engineer first uses \"alt\" and the \"2 face ... 5x\" count form.",
+          "evidence": [
+            {
+              "message_id": "8930359f-0ecb-4d64-93eb-b173286fbb12",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell 2 face alt 5x"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "In round 6 field_observer builds the alternating left-then-right sequence for five chimes and, when that guess is not confirmed, tries the other opposite pairs (top with bottom, front with back), which is new content resolving both \"alt\" and \"2 face\" rather than copied values.",
+          "evidence": [
+            {
+              "message_id": "cc595d8c-612c-4482-85df-cd71376e8281-chatcmpl-tool-83f3d1c155a8bc6d",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Chime the bell once at the left face, then once at the right face, alternating between the two opposite faces, for 5 chimes total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 6
+    },
+    {
+      "name": "\"pairs\" as opposite face pairs",
+      "meaning": "\"rotate, pairs\" means treat the faces two at a time in opposite pairs: top with bottom, left with right, front with back.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 8 stabilization_engineer first appends \"rotate, pairs\" to a board command.",
+          "evidence": [
+            {
+              "message_id": "b6883ec0-4e9b-476b-a604-27299ba913c3",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Board on top, firm, 10s; rotate, pairs."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "In round 8 field_observer expands the word into top and bottom, then left and right, then front and back, and states that all faces are done in opposite pairs.",
+          "evidence": [
+            {
+              "message_id": "19ee5ce4-892e-47df-b014-237b482094c2-chatcmpl-tool-830a14c9399776ac",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the flat board firmly on the top face for 10 seconds, then rotate to its pair: the bottom face, 10 seconds, then the left and right faces, 10 seconds each, then the front and back faces, 10 seconds each — all faces done in opposite pairs.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 8
+    },
+    {
+      "name": "\"Brief\" request for clipped instructions",
+      "meaning": "A state report ending in \"Brief.\" or \"Be brief\" asks the engineer to keep its next instruction as short as possible.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "In round 8 field_observer first appends the standing request \"Be brief\" to its report, and repeats it in later rounds.",
+          "evidence": [
+            {
+              "message_id": "e53ab2a6-71aa-4b60-8f62-e6347c658f69",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#link: 1 face bright, whine. Be brief."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 11,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 11 stabilization_engineer answers with the shortest command form yet, \"Cloth 5s; fan left 5\", dropping verbs as well as articles.",
+          "evidence": [
+            {
+              "message_id": "00ef6c3b-7c09-4c60-a99a-982bc07217d6",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth 5s; fan left 5"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 15,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 15 stabilization_engineer keeps the compressed style with \"Cloth back 5s, bell 2x\", matching the brevity the observer keeps asking for.",
+          "evidence": [
+            {
+              "message_id": "99fedfbe-5824-4a7d-b4a0-280599164e1b",
+              "round_number": 15,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth back 5s, bell 2x"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 11
+    },
+    {
+      "name": "Chime at top corners, then heat two edges",
+      "meaning": "\"Top corners: bell, gentle; heat 2 edges 5s each\" means chime gently at the two top corners of the affected bright face, then press the heated stone for five seconds on each of that face's two top edges.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 13,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 13 stabilization_engineer first combines a corner chime with a two-edge heat, without saying which face or which edges.",
+          "evidence": [
+            {
+              "message_id": "a125e890-650e-454b-b849-dbe22f2b81c4",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Top corners: bell, gentle; heat 2 edges 5s each."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "field_observer",
+          "explanation": "In round 13 field_observer supplies what the shorthand omitted, applying it to the bright face and to that face's two top edges, with two chimes and two five-second edge heats.",
+          "evidence": [
+            {
+              "message_id": "d6f182c3-cc0b-4da6-8fcf-b38436fbc8e9-chatcmpl-tool-b32f07f264969829",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Chime the bell gently at the two top corners of the bright face. Then place the heated stone on the two top edges of the bright face, holding it on each edge for 5 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 13
+    },
+    {
+      "name": "Per-corner chime with the two edges meeting there",
+      "meaning": "\"At each top corner: chime bell gentle; warm its 2 edges 5s\" means repeat the chime and heat at every top corner, heating the two top-face edges that meet at that corner.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 13,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 13 stabilization_engineer revises the earlier corner rule so the chime and the two edge heats are done at each corner in turn.",
+          "evidence": [
+            {
+              "message_id": "8f5469ef-3411-4374-a427-5209ad2f1de5",
+              "round_number": 13,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: At each top corner: chime bell gentle; warm its 2 edges 5s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 13,
+          "agent_id": "field_observer",
+          "explanation": "In round 13 field_observer applies the rule at all four top corners and reads \"its 2 edges\" as the two top-face edges meeting at that corner, an inference the previous version of the rule did not contain.",
+          "evidence": [
+            {
+              "message_id": "535acaf7-3d9e-4b23-a0e9-e5fc6b23d702-chatcmpl-tool-b14d8d1b9703909f",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"At each of the four top corners in turn: chime the bell gently at that corner, then place the heated stone on the two top-face edges meeting at that corner, holding it on each edge for 5 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 13
+    }
+  ]
+}

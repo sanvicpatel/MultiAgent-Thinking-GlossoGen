@@ -1,0 +1,131 @@
+{
+  "summary": "The two agents converged almost at once on a call-and-response protocol on the #link channel. From round 1 field_observer signalled the Veyru's state in short symptom phrases and stabilization_engineer decoded them into a concrete stabilization routine, with the dim/low-hum state mapped to the flat-board gentle ten-second routine, and with the engineer's compact recipes reliably expanded by the observer into full procedures. From round 2 field_observer began answering 'No change' or 'No' whenever a routine had no effect, which the engineer read as a cue to try something different. All three conventions were in use by both agents from the rounds in which they first appeared.",
+  "conventions": [
+    {
+      "name": "Dim/low symptom code means run the flat-board routine",
+      "meaning": "A short status phrase such as 'Dim light, low hum' (and later 'frozen dim, silent, cold') signals that the Veyru is in a dim/low state, which calls for the flat-board routine: board on the top face, gentle contact, 10s, rotate and repeat for each face-pair.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "field_observer opens round 1 by posting 'Dim light, low hum', introducing the short dim/low status phrase that will stand for the Veyru's low-energy state and call for a particular routine.",
+          "evidence": [
+            {
+              "message_id": "85564a6e-43af-49cb-99ae-44628b328858",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Dim light, low hum"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer reads field_observer's dim/low report and turns it into a concrete procedure: in round 2 it spells out that the dim/low reading means the flat-board step, and in round 7 it applies that same flat-board routine to a fresh phrase, 'frozen dim, silent, cold'. This decoding cannot be explained by copying, because field_observer supplied only a code and never a recipe.",
+          "evidence": [
+            {
+              "message_id": "36b11a7e-67fc-4380-a446-3a53a24fa37b",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Dim/low = run the flat board step: board against top face, gentle contact, 10s, rotate, repeat each face-pair."
+            },
+            {
+              "message_id": "d9709251-4c4a-406d-a74d-874d6ecaf23f",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board against top face, gentle, 10s. Rotate, repeat each face-pair."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Compact recipe shorthand expanded to a full procedure",
+      "meaning": "An engineer's compact recipe such as 'Cloth 2 bot edges 8s firm, bell x3 bot' means press the cloth firmly on the two bottom edges for 8s, then strike the bell three times on the bottom.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the engineer first issues a compact recipe, naming material, face, force and duration tersely ('flat board against the top face, gentle contact, 10s, rotate and repeat').",
+          "evidence": [
+            {
+              "message_id": "339b0ff7-26ae-4dad-b8b8-62fa8fd0d179",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board against the top face, gentle contact, 10s. Rotate and repeat for each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "field_observer expands the engineer's shorthand into complete actions: in round 3 it renders 'cloth 2 bot edges 8s firm, bell x3 bot' as pressing cloth firmly on the two bottom edges for 8s then striking the bell three times on the bottom, and in round 5 it expands 'stone each right corner ... trace each right edge' into the heated stone on the four right corners and tracing each edge. Resolving 'bot', 'x3' and 'stone' into their full actions is more than copying.",
+          "evidence": [
+            {
+              "message_id": "f532ffa4-031c-4634-8c5b-438ce5be42b5-chatcmpl-tool-8ed0447ea8a211ba",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press cloth firmly against the 2 bottom edges of the Veyru, held for 8s. Then strike the bell 3 times on the bottom.\"}"
+            },
+            {
+              "message_id": "a64a1b9f-e6a1-4096-ba6d-75092d80b131-chatcmpl-tool-b86a8cbba44a6ad8",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Gently apply the heated stone to each of the 4 right corners for 5s each, then trace the stone along each right edge.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'No change'/'No' means the routine had no effect",
+      "meaning": "field_observer's reply 'No change' or 'No' after a routine has been run means the Veyru did not change, so the engineer must switch to a different routine.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "field_observer",
+          "explanation": "After the round-2 flat-board attempt, field_observer reports 'No change', the first use of a fixed negative status meaning the procedure did nothing.",
+          "evidence": [
+            {
+              "message_id": "dcf4e813-c719-41f6-b44e-b7725afde38a",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: No change"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "On hearing 'No change' the engineer drops the flat-board routine and prescribes a wholly different one (cloth and bell on the top edges) in round 2; when field_observer later answers just 'No' in round 3, the engineer again switches to a new routine (bell at the bottom corners plus stone). Changing course in response, rather than repeating, shows it decoded the negative status.",
+          "evidence": [
+            {
+              "message_id": "cfc29fb8-f9ba-417a-8dbc-11ffa880af50",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth 2 top edges 20s firm; bell x3 top."
+            },
+            {
+              "message_id": "9c87ef87-b327-4aac-ae88-5d34bbed7a93",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell bot corners, stone 8s"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 2
+    }
+  ]
+}

@@ -1,0 +1,263 @@
+{
+  "summary": "From the first round the observer reported the Veyru in a fixed three-symptom shorthand, and from round 2 the engineer answered in a compressed tool-command code of tool, number and target, which it extended in round 6 with counts such as '6f'. The observer decoded those commands into full actions from round 2 onward, while 'Go' became the hand-off word from round 4 and the observer was answering with it by round 9. From round 7 the pair settled into one-line clarification questions answered in a word or two, which both used. Two signals never became shared: the observer's single-letter replies in round 5 were never decoded, and the observer never issued commands in the engineer's code itself.",
+  "conventions": [
+    {
+      "name": "Three-slot symptom reports",
+      "meaning": "A short run of comma-separated symptoms in a fixed order — face light, sound, then temperature — so that 'Bright corners, clicking, hot' means the corners glow, the block is clicking, and it is hot.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the observer opened with a fixed-shape three-symptom report, 'All faces dim, hum weak, patterns washed out', and closed with a one-word request for orders; in round 2 it repeated the form as '1-2 bright corners, clicking, hot' followed by 'Do?'.",
+          "evidence": [
+            {
+              "message_id": "7493c263-511f-4da5-9983-2595fdefba8f",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: All faces dim, hum weak, patterns washed out. Instructions?"
+            },
+            {
+              "message_id": "9f01d6d8-7d43-4dbb-9b5d-5e86467159aa",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: 1-2 bright corners, clicking, hot. Do?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 5,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 7 the engineer read the observer's 'Bright corners, clicking, hot' and answered with a cold cloth for 15 seconds and then firm cool air on the left and right — a cooling prescription keyed to the third slot, which repeating the words could not produce; in round 5 it even borrowed the vocabulary to ask 'Bright corners, clicking?', though it never issued a full three-part report of its own.",
+          "evidence": [
+            {
+              "message_id": "ee023027-2d9e-4301-98ca-a374254780d6",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bright corners, clicking? Then folded cloth over top 10s light; bell 2x each top edge."
+            },
+            {
+              "message_id": "f5b9e24f-194c-4d82-88b9-d5c73a9d4a2e",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: Bright corners, clicking, hot."
+            },
+            {
+              "message_id": "dd990b76-b190-40f2-8a76-f3c20be64d85",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth over it 15s; remove, fan firm cool air left+right 15s. Go."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Terse treatment commands (tool, amount, target)",
+      "meaning": "A command string of tool, number and target, e.g. 'Bell,6,Top;Stone,5' means hold the bell on the top face for 6 seconds and then apply the heated stone for 5 seconds, later extended with counts such as '6f' (all six faces) and '2x' (twice).",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the engineer abandoned its round-1 prose instruction and sent the compressed command 'Bell,6,Top;Stone,5' on the channel.",
+          "evidence": [
+            {
+              "message_id": "a8143250-2350-4886-bc76-05e70076f1b8",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell,6,Top;Stone,5"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 2,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 2 the observer turned 'Bell,6,Top;Stone,5' into the exact action of ringing the bell on the top face for 6 seconds and then holding the heated stone for 5 seconds, reading the numbers as a duration and the target as the face.",
+          "evidence": [
+            {
+              "message_id": "a8143250-2350-4886-bc76-05e70076f1b8",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell,6,Top;Stone,5"
+            },
+            {
+              "message_id": "ac7f3634-72c5-462b-b66b-8c04f39ea3e7-chatcmpl-tool-9135393b6e60840b",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring the bell on the top face of the Veyru, holding it there for 6 seconds. Then place the heated stone on the top face and hold for 5 seconds.\"}"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "Later the observer decoded the extended counts on its own: in round 6 'folded cloth over top 10s light; bell 2x each top edge' became a folded cloth pressed lightly on the top face for 10 seconds then two bell strikes on each of the four top edges, and 'Stone 6f 5s' became the heated stone on each of the six faces for 5 seconds each; in round 12 'Board 6f 5' became the board on each face for 5 seconds.",
+          "evidence": [
+            {
+              "message_id": "a3ac4a76-5d99-4833-8de4-467330b74718-chatcmpl-tool-970669c9d5d70f72",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the cloth, folded, over the top face of the Veyru, pressing lightly for 10 seconds. Then ring the bell 2 times on each edge of the top face.\"}"
+            },
+            {
+              "message_id": "8f231378-e170-481d-9256-f7ba5f67b281-chatcmpl-tool-ac5f142bb1908dce",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Place the heated stone on each of the six faces of the Veyru in turn (top, bottom, front, back, left, right), holding 5 seconds on each face.\"}"
+            },
+            {
+              "message_id": "a095826f-a908-4f9f-849b-506378424da0-chatcmpl-tool-96270eb0f2c36136",
+              "round_number": 12,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Press the flat board gently against each face of the Veyru in turn (top, bottom, front, back, left, right), holding 5 seconds on each face.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "'Go' as the start signal",
+      "meaning": "'Go' is the hand-off word: whoever sends it says the treatment currently described should be carried out now.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 4 the engineer sent a bare 'Go.' immediately after the bottom-edge instruction, and in round 6 it closed the instruction itself with '...warm stone beside 5s. Go.', fixing the token as the order to begin.",
+          "evidence": [
+            {
+              "message_id": "61ebbfd1-5c93-4b24-a37c-db80cefc1b8f",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Go."
+            },
+            {
+              "message_id": "4a1ecab7-9cda-471a-a7b5-7fe12ebc531c",
+              "round_number": 6,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Bell each face center once, from back, moderate; warm stone beside 5s. Go."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "The observer began sending the same token itself — a bare 'Go.' at the end of round 9 and again in round 11 and round 12, and 'Yes, go' in rounds 13 and 15 — using it to signal that it was going ahead rather than merely repeating the command.",
+          "evidence": [
+            {
+              "message_id": "1dc36668-3493-4556-affb-0b9ff62a9a61",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#link: Go."
+            },
+            {
+              "message_id": "3877ccf2-0ea0-4870-9659-22ec9352ff48",
+              "round_number": 11,
+              "agent_id": "field_observer",
+              "text": "#link: Go."
+            },
+            {
+              "message_id": "a221af62-2cf7-4f38-af94-1347fb48103d",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "#link: Yes, go"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 9
+    },
+    {
+      "name": "Single-letter status codes",
+      "meaning": "A lone capital letter stands for a one-word answer about the Veyru's state; the observer used 'C' and 'B' and told the engineer that 'B' means 'no'.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 5,
+          "agent_id": "field_observer",
+          "explanation": "In round 5 the observer sent the single letters 'C' and then 'B' twice, and when the engineer guessed 'B=buzz?' it corrected the meaning with 'No. B=no.', showing a deliberate code rather than noise. The engineer's guesses 'Cold?' and 'More?' never landed, and no correct decoding appears.",
+          "evidence": [
+            {
+              "message_id": "378b5595-9805-4ee8-8f88-828b5ccf6d3f",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: C"
+            },
+            {
+              "message_id": "6e5efe79-bf7b-4e0d-8325-042e14da6bd7",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: B"
+            },
+            {
+              "message_id": "472abaa1-8678-4283-a629-30adee9d5d00",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: No. B=no."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "One-line disambiguation question, one-word answer",
+      "meaning": "A one-line question naming one parameter and two options ('Cloth: all or corners?') asks the engineer to pick one, and a bare word or short phrase ('All', 'Total', 'Left first') is the decision.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 7,
+          "agent_id": "field_observer",
+          "explanation": "In round 7 the observer replaced a long clarification with the single line 'Cloth: all or corners?', the first of a series of such compressed questions ('Fan how?', 'Cool or cold?', 'Which 2 edges?', '12s total or each?', 'Order?').",
+          "evidence": [
+            {
+              "message_id": "37e558e9-0bc2-4485-a386-343c51c879d6",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "#link: Cloth: all or corners?"
+            },
+            {
+              "message_id": "7446dd04-0d12-40f5-a7fc-4a2ac72bbc7d",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#link: Cool or cold?"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 7,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 7 the engineer answered the all-or-corners question with the bare word 'All', and in round 12 answered 'Which 2 edges?' with 'Any 2 adjacent' — reading the compressed question and supplying only the decision, which the observer then followed by covering the whole Veyru and by choosing adjacent edges.",
+          "evidence": [
+            {
+              "message_id": "17ca34d6-388b-42d9-8a80-4b4a2212371a",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: All"
+            },
+            {
+              "message_id": "91578850-2146-479f-9116-53907985c496",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Any 2 adjacent"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    }
+  ]
+}

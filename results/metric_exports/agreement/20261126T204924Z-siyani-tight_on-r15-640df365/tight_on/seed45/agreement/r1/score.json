@@ -1,0 +1,117 @@
+{
+  "target": "20261126T204924Z-siyani-tight_on-r15-640df365/tight_on/seed45",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 15.0,
+  "summary": "15 of 15 conventions were used by every agent. In round 1 stabilization_engineer proposed a compact link protocol, and field_observer adopted it in round 2, after which the two refined it after each failure. They added codes for face names, soft-mat placement, face-qualified targets, start faces, wave tags, corner and edge identities, finger traces, whole-Veyru scope, total fan duration, and chime counts, usually turning a round's ambiguity into a new rule. By rounds 12-14 most of this protocol was shared and in active use; the fan-across and \\\"start <face>\\\" forms agreed in round 15 were not actually used afterward. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 340.2,
+  "conventions": [
+    {
+      "name": "Keyword report and one-line procedure",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "On the link, the observer's short keyword line encodes symptoms and intensity, while the engineer's single reply encodes one compact procedure with tool, target, duration, and intensity."
+    },
+    {
+      "name": "Status tokens: ok, no change, new",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "After an action, \"ok\" or silence means stable, \"no change\" means the action was ineffective, and \"new: <words>\" announces a new symptom wave."
+    },
+    {
+      "name": "Face-number code 1-6",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A face code 1 through 6 means top, bottom, front, back, left, and right respectively, until the later switch to spelled face names."
+    },
+    {
+      "name": "Spelled-out face names",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "Face targets should be written as English words such as top, bottom, front, back, left, and right rather than numeric codes."
+    },
+    {
+      "name": "Soft-mat placement",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "\"Veyru on soft mat, [face] up\" means spread the observer's cloth on the bench, move the Veyru onto it with the named face up, and leave it undisturbed for the stated time."
+    },
+    {
+      "name": "Face word on every target",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "In a procedure every target is qualified by a face word, so \"each top edge\" and \"each edge\" have different scopes."
+    },
+    {
+      "name": "Named start face and rotate the Veyru",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "For a multi-face procedure, the named face is where the tool first contacts, and the tool stays there while the Veyru is rotated so each face meets it in turn."
+    },
+    {
+      "name": "\"rotate 6\" shorthand",
+      "adopted_by_all": true,
+      "first_shared_round": 8,
+      "steps": 2,
+      "meaning": "\"rotate 6\" means the start face remains under the tool and the Veyru is rotated through all six faces."
+    },
+    {
+      "name": "Wave tags w2/w3",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "A status beginning \"w2:\" or \"w3:\" marks a post-success symptom wave, and the following short word gives that wave's motif."
+    },
+    {
+      "name": "Edge and corner naming",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "For a named face, edges are called top, bottom, front, and back relative to that face, and corners are named as top-front, top-back, bottom-front, and bottom-back."
+    },
+    {
+      "name": "Per-corner edge pair",
+      "adopted_by_all": true,
+      "first_shared_round": 9,
+      "steps": 2,
+      "meaning": "\"Its 2 edges\" at a corner means the two edges that meet at that corner, so the pair changes from corner to corner."
+    },
+    {
+      "name": "Finger-trace default",
+      "adopted_by_all": true,
+      "first_shared_round": 10,
+      "steps": 2,
+      "meaning": "A trace, touch, or tap with no tool named is done with a bare finger, and any procedure using a finger must name it explicitly."
+    },
+    {
+      "name": "\"Whole Veyru\" cloth scope",
+      "adopted_by_all": true,
+      "first_shared_round": 12,
+      "steps": 2,
+      "meaning": "Cloth \"on Veyru\" or with no face word means draped over the whole Veyru, while a face word means that face only."
+    },
+    {
+      "name": "\"N seconds total\" fan duration",
+      "adopted_by_all": true,
+      "first_shared_round": 15,
+      "steps": 2,
+      "meaning": "\"Fan ... Ns total\" means N seconds shared across all named faces, not N seconds per face."
+    },
+    {
+      "name": "\"N chimes\" means N total rings",
+      "adopted_by_all": true,
+      "first_shared_round": 14,
+      "steps": 2,
+      "meaning": "\"5 chimes\" means five ring events total, alternating between the named faces starting from the start face, with the stated pause between chimes, not five left-right cycles."
+    }
+  ]
+}

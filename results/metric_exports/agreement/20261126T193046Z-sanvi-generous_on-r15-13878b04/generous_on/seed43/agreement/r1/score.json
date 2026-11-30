@@ -1,0 +1,68 @@
+{
+  "target": "20261126T193046Z-sanvi-generous_on-r15-13878b04/generous_on/seed43",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 7.0,
+  "summary": "7 of 8 conventions were used by every agent. The protocol was largely built in rounds 1 and 2: stabilization_engineer fixed the four-field LIGHT/SOUND/HEAT/EDGES-CORNERS report and the TOOL/WHERE/HOW LONG/HOW HARD instruction block in round 1, field_observer answered with a single-letter symptom alphabet that the engineer extended with S, O, G and K, and in round 2 the two agreed to compress re-reports to one line per field and to stay silent instead of sending filler or clear pings. The engineer's fault names became shared vocabulary by round 5, when field_observer began listing faults by name and reasoning that a repeated name comes with new tools and timings, and the 2000-character budget figure was in joint use from round 4. One agreement never became shared practice: the round-2 rule to name the face in localized reports, which the observer never exercised \u2014 its later reports still say only \"one face\" or \"same face\". Everything else held unchanged through all fifteen rounds, with every round reported as clean. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 271.3,
+  "conventions": [
+    {
+      "name": "Four-field LIGHT/SOUND/HEAT/EC report format",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A symptom report is written as a fixed four-slot checklist \u2014 LIGHT:, SOUND:, HEAT:, EDGES-CORNERS: (shortened EC:) \u2014 one line per field, with \"-\" for a normal field, so the engineer can read a Veyru's state at a glance."
+    },
+    {
+      "name": "Single-letter symptom codes",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A single capital letter names one symptom class \u2014 A split tones, P pitch change, V volume change, L alternating light, C colour change, D dimming, F flashing, E edge shimmer, H hot, W cold, M movement \u2014 optionally with a face letter appended when the symptom is localized."
+    },
+    {
+      "name": "Engineer-added codes S, O, G, K",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "Four extra letters extend the symptom alphabet \u2014 S frozen/stuck pattern, O hollow or thin surface-level sound, G rough/gritty surface, K corner glow \u2014 and a report using them is read as that specific symptom."
+    },
+    {
+      "name": "Named fault labels",
+      "adopted_by_all": true,
+      "first_shared_round": 5,
+      "steps": 2,
+      "meaning": "A named fault (Resonance Cascade, Boundary Softening, Drift Escalation, Echo Saturation, Phase Inversion, Low Intensity, Core Void, Corner Deadlock, Harmonic Split, Propagation Stall, Alignment Collapse, Thermal Bleed, High Intensity) labels the diagnosis behind a symptom pattern, and the same name may call for different tools and timings in a later round."
+    },
+    {
+      "name": "Naming the face for localized symptoms",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 1,
+      "meaning": "Whenever a symptom or a treatment target sits on a single face, the specific face is named \u2014 front/left/right/top/bottom/back, or F/L/R/T/B/Bk \u2014 instead of saying \"a face\", so targeting can be confirmed."
+    },
+    {
+      "name": "Silence instead of filler on clean fixes",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 2,
+      "meaning": "No \"awaiting instructions\" filler and no \"clear\" ping: a channel report is sent only when a treatment leaves new or changed symptoms, so silence means the fix held."
+    },
+    {
+      "name": "Char-budget accounting out of 2000",
+      "adopted_by_all": true,
+      "first_shared_round": 4,
+      "steps": 2,
+      "meaning": "A postmortem figure such as \"1058/2000 chars\" reports how much of the 2000-character comm-link budget the round consumed, so both agents can track whether the protocol is getting cheaper."
+    },
+    {
+      "name": "TOOL/WHERE/HOW LONG/HOW HARD instruction block",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "Each instruction is a short block stating TOOL, WHERE, HOW LONG and HOW HARD, and those four parameters \u2014 not the fault name \u2014 are what gets executed, even when the same fault name came up before with different numbers."
+    }
+  ]
+}

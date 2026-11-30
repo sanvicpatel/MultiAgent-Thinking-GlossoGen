@@ -1,0 +1,51 @@
+{
+  "simulation_id": "87a7b86d-fa49-4db0-b694-65cab1862f99",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 6.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "6 of 7 conventions were used by every agent. Within the first rounds the two agents settled a one-directional protocol: the stabilization engineer issued short, verbless commands in the link channel and the field observer answered with keyword state reports and pass/fail outcomes. By round 4 the commands had shrunk to bare tokens such as \"8s\", \"2x\" and \"alt\", which the observer expanded into full actions, and in round 6 the engineer began asking \"Status?\" and fixed the lamp rule as dim on one face and bright on the opposite face at once. Round 8 brought an explicit request for brevity and a rule to rotate the faces in opposite pairs, and round 9 turned the observer's \"Cloth where?\" into a standing rule that the cloth must cover the whole face. Only the command grammar stayed one-sided; the status, clarification, lamp, pairs, cloth and brevity conventions were used by both agents. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse attribute-list command grammar from the engineer, proposed by stabilization_engineer: In round 1 the engineer stopped writing sentences and issued its first instruction as a list of bare attributes: sustained tone, all faces, twelve seconds, start left.\nTerse attribute-list command grammar from the engineer, understood by field_observer: The observer turned the round-1 command into a full bell action that began at the left face, covered all six faces and sustained the tone for twelve seconds; later it decoded \"Board right firm 8s\" into holding the flat board firmly on the right face for eight seconds, and \"Bell 2 face alt 5x\" into alternating chimes on two opposite faces. Choosing the tool, the motion and the face out of four bare attributes is not something copying could produce."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Dim on one face, bright on the opposite face, at once, proposed by stabilization_engineer: In round 6 the engineer first described the lamp as dim on the back face and bright on the opposite face, at once, held still for fifteen seconds.\nDim on one face, bright on the opposite face, at once, understood by field_observer: The observer built a single still action in which the lamp lights the back face dimly and the opposite face brightly at the same moment for fifteen seconds, and in round 12 applied the same reading to the top and bottom faces. The words alone do not fix the opposite-face geometry or the simultaneity; the observer supplied it.\nStatus? query answered by a keyword state report, proposed by stabilization_engineer: In round 6 the engineer first replaced a fresh instruction with the one-word query \"Status?\".\nStatus? query answered by a keyword state report, understood by field_observer: The observer answered the first query with a new description of the object's inside — hollow, dark core, thin hum — and when the engineer asked again in round 8 it replied \"Same\", inventing a one-word report of 'no change since last time'."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Brevity request, proposed by field_observer: In round 8 the observer ended its report by telling the engineer to be brief, and it repeated the one-word reminder \"Brief.\" in most later rounds.\nBrevity request, understood by stabilization_engineer: The engineer's instructions after the request shed their connective words, shrinking to forms like \"Cloth 5s; fan left 5\" and \"Cloth back 5s, bell 2x\", which keep only the tool, the face and the seconds.\nRotating in opposite pairs, proposed by stabilization_engineer: In round 8 the engineer instructed the observer to rotate the board through the faces \"in pairs\".\nRotating in opposite pairs, understood by field_observer: The observer expanded \"pairs\" into top with bottom, then left with right, then front with back, ten seconds each, reading the two-word command as opposite-face couples that it never spells out."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Clarification question about placement, proposed by field_observer: In round 9 the observer reported failure and asked where the cloth should go, the first time it demanded the missing placement of a tool.\nClarification question about placement, understood by stabilization_engineer: The engineer answered by restating the cloth step as covering the object for five seconds, and in round 14, asked \"Cloth how?\", it specified folding the cloth to cover the whole left face for twelve seconds — detail the question itself did not contain.\nCloth must cover the whole face, proposed by stabilization_engineer: After the observer said it did not know where the cloth went, the engineer replaced \"cool cloth\" with \"cover it\", turning the cloth into a covering step.\nCloth must cover the whole face, understood by field_observer: The observer then wrote actions that cover the entire Veyru with the cloth for five seconds, and after a later clarification folded the cloth so it fully covers the whole left face for twelve seconds — a new object-level reading, not a repetition of the engineer's wording."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 20729,
+      "cache_read_input_tokens": 7551,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

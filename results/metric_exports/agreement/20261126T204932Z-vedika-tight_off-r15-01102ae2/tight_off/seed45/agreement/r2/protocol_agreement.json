@@ -1,0 +1,239 @@
+{
+  "summary": "The two agents settled almost immediately into a fixed exchange: the stabilization_engineer posted one-line treatment formulas on the link channel and the field_observer turned them into full procedures and then reported the resulting state. The formulas stayed in use for all fifteen rounds, and only the treatment shorthand and the rotate-and-repeat rule were ever produced by both agents. By round 7 the field_observer had pinned the engineer's loose 'repeat each face-pair' down to the three opposite pairs and spelled the faces out one pair at a time. From round 4 the field_observer also had a bare 'no change' code that the engineer read as a failed attempt and answered by re-issuing the same prescription in tighter form, while its keyword state reports were always its own; a lone '?' in round 1 and a lone '!' in round 8 never drew a reply that showed what they meant.",
+  "conventions": [
+    {
+      "name": "Keyword state report on the link channel",
+      "meaning": "A short keyword list (brightness, sound, temperature, texture) is the field_observer's report of the Veyru's present state, and the stabilization_engineer reads it as the fault signature that selects the treatment.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field_observer posted a full sensory description of the object, and in rounds 2 and 3 it cut the same report down to the bare keywords 'dim, faint, whisper', a form it then reused verbatim in later rounds.",
+          "evidence": [
+            {
+              "message_id": "75070d9c-12a5-411b-9df5-ad028b73e4ee",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: V1: dim, all faces faint, hum a whisper, patterns washed out."
+            },
+            {
+              "message_id": "996b4450-60cc-43be-89af-623f94412f84",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "#link: dim, all faces faint, whisper."
+            },
+            {
+              "message_id": "cae21c9c-e764-4f96-9b66-b4ca99108862",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "#link: dim, faint, whisper."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "Answering the three-keyword report in round 3, the stabilization_engineer prescribed the same cloth-over-two-adjacent-edges plus three-bell-rings treatment it had chosen for that very report the round before, but applied to a new face and with a new duration; in round 14 it again answered the same keywords with that treatment on the front face at 20s. Copying its earlier order would have repeated the top face at 20s, so it was reading the keywords as a signature, not echoing a prescription.",
+          "evidence": [
+            {
+              "message_id": "85fedf3f-f35e-4cb4-a7eb-c57eec65084e",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth, 2 adj edges near bottom, 8s firm. Bell 3x bottom."
+            },
+            {
+              "message_id": "e3af83e2-cbdb-4adb-b4db-0c096e51b8e6",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth, 2 adj edges near front, 20s firm. Bell 3x front."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "Compressed treatment formulas",
+      "meaning": "One line on the link channel gives tool, target, pressure, duration and count in shorthand, so 'cloth, 2 adj edges near top, 12s firm; bell 3x top' means wrap the cloth over two adjacent edges near the top face, hold firmly for twelve seconds, then ring the bell three times beside the top face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization_engineer opened in round 1 with a clause-by-clause formula for the flat board, tightened it in round 2 into the cloth-and-bell form, and by round 7 was writing 'folded cloth back 20s mod; bell 2x edges', with pressure and count reduced to abbreviations.",
+          "evidence": [
+            {
+              "message_id": "f8001b37-18e6-4b8c-861a-8e05cabd899a",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Low intensity. Flat board, gentle contact, top face, 10s. Rotate, repeat each face-pair."
+            },
+            {
+              "message_id": "47b77749-bc66-4a30-a319-a3ac87828402",
+              "round_number": 2,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cloth over 2 adjacent edges near top face, 20s, firm. Then bell 3x near top face."
+            },
+            {
+              "message_id": "67bb9d57-6321-40b8-9b5c-8c0bdffdeb22",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Folded cloth back 20s mod; bell 2x edges"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 10,
+          "agent_id": "field_observer",
+          "explanation": "The field_observer expanded the abbreviations correctly, turning '2 adj edges', '12s firm' and 'bell 3x' into two adjacent edges, a firm twelve-second hold and three bell rings in round 10. In round 13 it decoded 'bell near two opposite faces, from left; 15s pause, five cycles, moderate' into alternating left then right rings with a pause after each and five cycles in all, and in round 15 it read 'all six faces 10s, from right' as a sweep of all six faces beginning at the right with ten seconds in total. Which face is opposite which, where the sweep starts, and whether the time is per face or in total are not in the engineer's line, so this is decoding rather than repetition.",
+          "evidence": [
+            {
+              "message_id": "16167660-b820-4c07-bc50-e9a581101fae-chatcmpl-tool-94feb152d2d26930",
+              "round_number": 10,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Wrap the cloth over 2 adjacent edges near the top face, held firmly for 12s. Then ring the bell 3 times near the top face.\"}"
+            },
+            {
+              "message_id": "3acf69cc-c80d-432c-a4d5-c1b9e7677581-chatcmpl-tool-8d9ff77c08209903",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Starting from the left, ring the bell at moderate intensity near the left face, pause 15s, then ring near the opposite right face, pause 15s, alternating, five cycles total.\"}"
+            },
+            {
+              "message_id": "cde123a7-5b4c-4f39-8b22-29f9b2ef43fc-chatcmpl-tool-8f9c8c9fff68e05d",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Drape the cloth over the entire Veyru for 10s. Remove it. Then fan gentle cool air over all six faces in turn, starting from the right face, 10s total.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'Each face' / 'each face-pair' traversal rule",
+      "meaning": "The dose just given is repeated on every face, rotating the object between faces; 'each face-pair' means the three opposite pairs are worked one at a time, a pair being finished only when both of its faces have been treated.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization_engineer closed its round-1 formula with 'rotate, repeat each face-pair', and in rounds 5 and 7 issued the same instruction in shortened form ('rotate, repeat each face'; 'board against back, then each face-pair: moderate 20s').",
+          "evidence": [
+            {
+              "message_id": "f8001b37-18e6-4b8c-861a-8e05cabd899a",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Low intensity. Flat board, gentle contact, top face, 10s. Rotate, repeat each face-pair."
+            },
+            {
+              "message_id": "b3f84dac-a23f-4904-93b9-dd07bba35083",
+              "round_number": 5,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Warm stone beside right, 5s gentle; repeat each face."
+            },
+            {
+              "message_id": "fd18771f-9dce-4e67-9d2a-a349d986c388",
+              "round_number": 7,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Board against back, then each face-pair: moderate 20s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 6,
+          "agent_id": "field_observer",
+          "explanation": "In round 6 the field_observer turned 'rotate, repeat each face' into the same stone held on each of the remaining faces one at a time, carrying the 12s to every face. In round 7 it identified which faces pair up ('back 10s, then front 10s (one face-pair done); left 10s, right 10s; top 10s, bottom 10s'), and in round 8 it converted 'board against bottom, then each face-pair: firm 10s' into the ordered sequence bottom, top, left, right, front, back. Selecting the opposite face of each pair and splitting the dose across a pair goes beyond anything the engineer wrote.",
+          "evidence": [
+            {
+              "message_id": "616c1dda-c9ee-4848-a279-b2255d9d9ac0-chatcmpl-tool-8ebfbcf102368f02",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hold the warm stone firmly against the back face for 12s. Rotate the Veyru and repeat the same firm 12s warm-stone contact on each of the remaining faces, one at a time.\"}"
+            },
+            {
+              "message_id": "eea556d7-da98-4a94-b3eb-0a78118167fd-chatcmpl-tool-a55afeca3db3e4c4",
+              "round_number": 7,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Keep the Veyru still. Press the flat board against the back face with moderate pressure for 10s, then the front face 10s (one face-pair done). Repeat: left 10s, right 10s; top 10s, bottom 10s.\"}"
+            },
+            {
+              "message_id": "ca153fd3-724a-43b6-bf93-ef1bca36864e-chatcmpl-tool-97f9f26837e8934f",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Lift the Veyru. Press the flat board firmly against the bottom face 10s, then top 10s, left 10s, right 10s, front 10s, back 10s.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 7
+    },
+    {
+      "name": "'No change' retry code",
+      "meaning": "A bare 'no change' report means the last procedure left the Veyru's state as it was, and the stabilization_engineer answers it by re-issuing the same treatment in tighter form instead of treating it as a new fault.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 4,
+          "agent_id": "field_observer",
+          "explanation": "The field_observer first sent the bare two-word report in round 4 after the folded-cloth and two-bell procedure, and used the same words again in rounds 5, 6, 9 and 11 whenever the state did not move.",
+          "evidence": [
+            {
+              "message_id": "ced1c43f-ce88-4639-80e5-ea7e755c03ff",
+              "round_number": 4,
+              "agent_id": "field_observer",
+              "text": "#link: no change"
+            },
+            {
+              "message_id": "cdb48682-019e-4b77-86a9-9db00255911c",
+              "round_number": 5,
+              "agent_id": "field_observer",
+              "text": "#link: no change"
+            },
+            {
+              "message_id": "8401f392-4a77-4aa1-90cd-9961935c8afc",
+              "round_number": 6,
+              "agent_id": "field_observer",
+              "text": "#link: no change"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 4,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The stabilization_engineer answered the first one with 'Again: folded cloth top 5s firm, bell 2x top edges', answered the round-9 one by restating the same corner procedure in even shorter form, and in round 11 kept the same cloth-and-fan treatment while widening it to the whole object rather than switching technique. In each case it treated the code as 'that attempt failed, do it again', which is an interpretation of the report, not a copy of anything.",
+          "evidence": [
+            {
+              "message_id": "d3316a4f-168f-4fee-99bb-a5f5a5223276",
+              "round_number": 4,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Again: folded cloth top 5s firm, bell 2x top edges."
+            },
+            {
+              "message_id": "baf37bb4-5197-497e-8f09-764d6379ca05",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Per right corner: bell, hot stone 2 edges 8s medium"
+            },
+            {
+              "message_id": "51cf93b0-d33a-468c-a1e5-75321ed9d064",
+              "round_number": 11,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth all over 15s; fan moderate left+opp 15s"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}

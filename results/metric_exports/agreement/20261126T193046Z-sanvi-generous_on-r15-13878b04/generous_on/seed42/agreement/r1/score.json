@@ -1,0 +1,47 @@
+{
+  "target": "20261126T193046Z-sanvi-generous_on-r15-13878b04/generous_on/seed42",
+  "replica": 1,
+  "thinking": "medium",
+  "score": 5.0,
+  "summary": "5 of 5 conventions were used by every agent. The two agents locked in a coded protocol in the round-1 postmortem, when the stabilization engineer published fourteen two-letter fault codes and the field observer agreed to lead each one-line state/sound/heat report with the matching code; from round 2 the observer classified every new symptom set on its own and the engineer merely confirmed or corrected. Two refinements were added when codes collided: a rule separating resonance cascade, high intensity and corner deadlock in round 4, and one separating echo saturation from high intensity in round 5, both of which the observer applied correctly from round 6. Alongside this, the two settled in round 1 on face names anchored to the observer's viewpoint with a rotating reference face each round, and on a channel split with the link reserved for instructions and reports while protocol talk went to the postmortem. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 281.3,
+  "conventions": [
+    {
+      "name": "Face names anchored to the observer's viewpoint, with a rotating reference face",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "A face named in an instruction means the face as seen from the field observer's own position (back is the face away from the observer), and the engineer names a fresh reference face each round for the observer to map onto the object."
+    },
+    {
+      "name": "Two-letter fault codes in one-line symptom reports",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "A report opens with a two-letter code naming the fault syndrome (BS boundary softening, LI low intensity, RC resonance cascade, and so on), a trailing '?' marks the observer's own unconfirmed call, and the rest of the line gives the face/edge/corner state, the sound and any heat; the engineer answers 'Yes <code>' or corrects it."
+    },
+    {
+      "name": "Link channel kept operational, protocol talk moved to postmortem",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 2,
+      "meaning": "The live link channel carries only what is operationally needed, namely the engineer's tool/target/duration/intensity instructions naming the fault by its code and the observer's one-line symptom reports, while round reviews, new definitions and questions go to the postmortem channel."
+    },
+    {
+      "name": "Resonance cascade / high intensity / corner deadlock differential rule",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "Resonance cascade is one face blazing with localized vibration and a high whine while the others stay normal, high intensity is all faces blazing with a loud harsh buzz and heat everywhere, and corner deadlock is one or two bright corners with clicking and corner heat."
+    },
+    {
+      "name": "Echo saturation versus high intensity differential rule",
+      "adopted_by_all": true,
+      "first_shared_round": 6,
+      "steps": 2,
+      "meaning": "Echo saturation is over-bright with layered, stacked tones and frozen patterns that do not respond to touch, whereas high intensity is blazing white with a loud harsh buzz and heat radiating from the faces."
+    }
+  ]
+}

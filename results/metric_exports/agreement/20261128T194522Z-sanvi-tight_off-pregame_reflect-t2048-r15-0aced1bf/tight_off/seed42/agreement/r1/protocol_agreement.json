@@ -1,0 +1,221 @@
+{
+  "summary": "The field observer and the stabilization engineer built a two-way protocol on the #link channel. From the first round the field observer posted terse condition reports and the engineer answered with compact treatment recipes that the field observer expanded into full actions on the Veyru. In the third round the engineer pinned down two specific codes — ringing the bell once at each of the eight corners, and sweeping the opposite-face order back-to-front-left-right-top-bottom — which the field observer executed correctly after an initial misread and reused on fresh content in round thirteen. A 'fade' suffix for sustained tones, first used by the engineer in round twelve, was implemented by the field observer in round fifteen.",
+  "conventions": [
+    {
+      "name": "Terse #link treatment recipes",
+      "meaning": "A short recipe message from the stabilization engineer names a treatment on the Veyru (which parts, which actions, what durations), and the field observer reads it as a complete, executable procedure rather than a suggestion.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 1 the stabilization engineer sent the first compact recipe on the #link channel: a brief, soft bell ring at each back-face corner, then the hot stone on the corner's two meeting edges for 8 seconds. This established the terse instruction style.",
+          "evidence": [
+            {
+              "message_id": "cb599984-f600-4dc2-ae41-823fa027f2fe",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Back face, each corner: bell brief soft, then hot stone on its two meeting edges 8s."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field observer turned that shorthand into a full action, resolving 'each corner' into the back face's four corners, 'two meeting edges' into that corner's pair of edges, and spelling out the eight-second hold — an expansion that merely repeating the words could not produce.",
+          "evidence": [
+            {
+              "message_id": "e66aa3aa-1d72-48d2-b9f3-6115f7805b27-chatcmpl-tool-a86f9f4dcced3662",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"On the back face, at each of its 4 corners in turn: ring the bell briefly and softly at the corner, then press the hot stone on the two edges that meet at that corner and hold for 8 seconds.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "Terse condition reports in #link",
+      "meaning": "A short triple of sensory descriptors from the field observer (brightness of faces, quality of the hum, surface patterns) reports the Veyru's current physical state and prompts the engineer's treatment reply.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "In round 1 the field observer opened the channel with the first compact state report — dim faces, faint hum, washed-out patterns — establishing the reporting vocabulary.",
+          "evidence": [
+            {
+              "message_id": "9d98f4b8-f70c-460e-9b7a-b29889f22ebd",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: Faces dim, hum faint, patterns washed out."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 8,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer showed it treats these lines as status: in round 8 it explicitly asked 'Status?', and in round 14 it read the field observer's 'one face bright, whine' report as an overheating signal and prescribed a cooled cloth and fanning instead of echoing the words.",
+          "evidence": [
+            {
+              "message_id": "4b0626eb-e6cf-4e7c-aaf2-046caee07f4a",
+              "round_number": 8,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Status?"
+            },
+            {
+              "message_id": "ee3c4afb-1c25-48a1-b134-c1471448588c",
+              "round_number": 14,
+              "agent_id": "field_observer",
+              "text": "#link: One face bright, whine."
+            },
+            {
+              "message_id": "74e4b3db-f2fd-43f9-84af-058e65496a16",
+              "round_number": 14,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Cool cloth 8s; fan all 6 faces firm 8s."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'Bell 1x each corner' — ring once at every corner",
+      "meaning": "'Bell 1x [each] corner' means strike the bell once at each of the Veyru's eight corners, not once per face.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 the engineer first wrote 'Bell 1x each corner' and, after the field observer guessed the bell went on the six faces, restated it as 'bell 1x at 8 corners', fixing the meaning.",
+          "evidence": [
+            {
+              "message_id": "7450c9d9-7104-44b0-a5de-d65e483d0e19",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Rotate 20s, firm tone opposite faces, from back. Bell 1x each corner."
+            },
+            {
+              "message_id": "03b1ed3a-d3bc-4693-92e3-4dcbf3e41114",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: No — bell 1x at 8 corners."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round 3 the field observer acted on the corrected meaning by ringing the bell once at each of the eight corners (its earlier guess had been the six faces), and it reused the code with fresh content in round 13, again ringing once at all eight corners.",
+          "evidence": [
+            {
+              "message_id": "424166e2-50d8-4701-8f2d-631f5ad2c33b-chatcmpl-tool-97c3a7d35dc23d55",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Starting from the back face, hum a firm tone at each face in turn, rotating the Veyru to each face's opposite (back, front, left, right, top, bottom), for 20 seconds total; then ring the bell once at each of the 8 corners.\"}"
+            },
+            {
+              "message_id": "0d292cfd-8bcf-49d5-a447-63b349f251ff-chatcmpl-tool-b3a40bb4f214ef66",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Starting from the back face, hum a tone at each face in turn, rotating the Veyru to each face's opposite (back, front, left, right, top, bottom), for 20 seconds total; then ring the bell once at each of the 8 corners.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "'Opposite faces' rotation order",
+      "meaning": "'Opposite faces' (or 'opp faces') means visit all six faces as three opposite pairs in the order back, front, left, right, top, bottom, rotating the Veyru to each face's opposite.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 3,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 3 the engineer's recipe said 'tone opposite faces, from back', introducing the opposite-face visiting order.",
+          "evidence": [
+            {
+              "message_id": "7450c9d9-7104-44b0-a5de-d65e483d0e19",
+              "round_number": 3,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Rotate 20s, firm tone opposite faces, from back. Bell 1x each corner."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "In round 3 the field observer expanded the phrase into humming at each face in the order back, front, left, right, top, bottom, rotating to each opposite, an ordering it supplied itself; in round 13 it decoded the engineer's 'Left+opposite' on fresh material as the left face and its opposite, the right face.",
+          "evidence": [
+            {
+              "message_id": "424166e2-50d8-4701-8f2d-631f5ad2c33b-chatcmpl-tool-97c3a7d35dc23d55",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Starting from the back face, hum a firm tone at each face in turn, rotating the Veyru to each face's opposite (back, front, left, right, top, bottom), for 20 seconds total; then ring the bell once at each of the 8 corners.\"}"
+            },
+            {
+              "message_id": "717c60e1-d3e0-496d-89fd-5ff5b30fa737-chatcmpl-tool-a28c222eb5cf5d86",
+              "round_number": 13,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Starting from the left face, hum a tone at it, then rotate the Veyru to its opposite (the right face) and hum a tone there, 20 seconds total; then ring the bell once at each of the 8 corners.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 3
+    },
+    {
+      "name": "'fade' tone-out instruction",
+      "meaning": "The suffix 'fade' on a sustained-tone recipe means gradually reduce the tone's volume to nothing at the end of the sustained interval.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 12,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 12 the engineer first appended 'fade' to a sustained-tone recipe ('Sustained tone, 6 faces, 5s, fade').",
+          "evidence": [
+            {
+              "message_id": "4e90acc9-6c52-4090-9e25-5d0e47b29594",
+              "round_number": 12,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Sustained tone, 6 faces, 5s, fade"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 15,
+          "agent_id": "stabilization_engineer",
+          "explanation": "In round 15, given a sustained-tone recipe ending in 'fade', the field observer carried out the tone and added that it faded the tone out at the end, decoding the suffix into an explicit end-of-interval taper.",
+          "evidence": [
+            {
+              "message_id": "45ab9e31-d1b3-48af-8beb-71c406c579a2",
+              "round_number": 15,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Sustained tone, 6 faces, gentle, 12s, fade"
+            },
+            {
+              "message_id": "95c17f51-cedb-4df1-9c87-37f666104cf8-chatcmpl-tool-843d4fb6e3548933",
+              "round_number": 15,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Hum a gentle sustained tone, carrying it across all 6 faces as I rotate the Veyru (back, front, left, right, top, bottom), for 12 seconds total, fading the tone out at the end.\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 15
+    }
+  ]
+}

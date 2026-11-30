@@ -1,0 +1,51 @@
+{
+  "simulation_id": "738d0a3d-4690-46ee-9c54-055560eab3b5",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 4.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "4 of 5 conventions were used by every agent. From round 1 the two agents settled into a two-register protocol: the engineer sent compressed command lines on #link and the field agent expanded them into full actions while answering with one-line physical status reports. Round 2 added a confirm-and-repeat exchange, and from round 5, once repeats stopped helping, the field agent switched to 'No effect. Alt?' and the engineer answered with a changed plan instead of the same one. Between rounds 7 and 14 the engineer's one-word corrections ('Each face.', 'All pairs.', 'All 4.') resolved scope ambiguities raised by the field's short questions, and by round 10 the field was reusing the engineer's own 'ea' token. The engineer never wrote status reports in the field agent's register, so that report format remained one-sided. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Compressed command code on #link, proposed by stabilization_engineer: In round 1 the engineer sent its first compressed command - bell, all faces, level 3, twelve seconds, starting on the left face, then fade and wait for the hum - which is the first use of the shorthand.\nCompressed command code on #link, understood by field_observer: The field agent turned that line into a full tool call with intensity 3, a 12-second hold, a fade and the wait for the hum, and later decoded entirely new tokens the same way ('S, 4 C of F-front, 2, 5s ea, seq' in round 2, 'Brd 8s' in round 4). In round 10 the field agent went further and reused the engineer's own 'ea' token in its question '20s ea?', which merely copying a message would not produce.\nField agent's one-line status report, proposed by field_observer: In round 1 the field agent opened with a three-field report - light patterns, clashing tones, temperature not applicable - and kept this register for the whole run, dropping the field labels from round 4 onward ('Too bright. Hum layered tones.') while keeping the light, sound, touch order. The engineer never wrote a report of this kind itself.\nRepeat request and yes/no authorisation, proposed by field_observer: In round 1 the field agent reported no effect and appended 'Repeat?', the first use of the request (which went unanswered that round)."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'Alt?' - failure plus request for a changed plan, proposed by field_observer: In round 5, after the gentle sustained tone had produced nothing, the field agent dropped its earlier 'Repeat?' habit and instead asked for an alternative ('Try alt?').\n'Alt?' - failure plus request for a changed plan, understood by stabilization_engineer: The engineer read the request as 'change the remedy' and answered each time with a different procedure instead of reissuing the failing one - warm stone beside each face in round 5, a front-and-back bell cycle in round 9 - which a repeat of the previous instruction would not explain."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Repeat request and yes/no authorisation, understood by stabilization_engineer: In round 2 the engineer answered the same request with a bare 'Yes.', authorising an identical second pass, and answered again with 'Yes.' after the field's 'No?', whereupon the field ran a third identical pass; the engineer read the short tags as a yes/no authorisation rather than restating the instruction."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Short scope question and one-word correction, proposed by field_observer: In round 7 the field agent asked '20s total?' after an instruction that gave only '20s', the first of these parameter-scope questions (repeated in rounds 8, 10, 13 and 14).\nShort scope question and one-word correction, understood by stabilization_engineer: The engineer read the questions as scope queries and answered with corrections that changed the field's reading - per face rather than total in round 7, all three opposite-face pairs rather than top and bottom in round 8, the five seconds shared between both edges in round 13, all four edges in round 14 - and the field's following actions implement each correction (all six faces pressed in round 8, both edges warmed within five seconds in round 13), which a mere echo of the question would not produce."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 22030,
+      "cache_read_input_tokens": 4913,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

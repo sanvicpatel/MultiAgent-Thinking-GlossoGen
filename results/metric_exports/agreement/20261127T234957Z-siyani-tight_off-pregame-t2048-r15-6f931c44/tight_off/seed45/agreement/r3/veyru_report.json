@@ -1,0 +1,76 @@
+{
+  "simulation_id": "d0092428-8dcb-4140-8d20-8d06d7873a53",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_agreement",
+      "score": 10.0,
+      "score_unit": "conventions used by every agent",
+      "summary": "10 of 11 conventions were used by every agent. From round 1 the agents established a compressed command protocol: stabilization_engineer sent short tool-face-pressure-duration recipes and field_observer expanded them into full actions, including the rotate-and-repeat-over-all-faces rule. Later clarifications fixed the meanings of 'by' and 'near' as no-contact placement, 'mod' as moderate, 'X+opposite' as the named face plus its opposite, cloth coverage as laid rather than wrapped, and 'All 4' as the four edges around a face. In round 13 the engineer's counted bell shorthand became an alternating strike sequence, and in round 15 'sweep' was added and understood. The final 'In order' reply was not followed by an action, so its meaning was stated but not demonstrated by the observer. Steps and their messages are in protocol_agreement.json.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Terse treatment recipe with face/pair repetition, proposed by stabilization_engineer: In round 1 stabilization_engineer first sent a semicolon-separated board recipe with a face, gentle pressure, ten-second duration, and a repeat instruction.\nTerse treatment recipe with face/pair repetition, understood by field_observer: field_observer expanded that line into a full ordered action naming the board, top face, gentle ten-second hold, and all face-pairs, showing it decoded the compressed recipe rather than merely echoing it."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Count suffix Nx, proposed by stabilization_engineer: In round 2 stabilization_engineer first used 'bell top 3x' inside a treatment recipe.\nCount suffix Nx, understood by field_observer: field_observer rendered 'bell top 3x' as ringing the bell on the top face three times while carrying out the rest of the recipe."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "'By' means beside, not touching, proposed by stabilization_engineer: In round 5 stabilization_engineer first instructed 'Warm stone by right' rather than placing the stone on the face.\n'By' means beside, not touching, understood by field_observer: field_observer asked whether 'by' meant not 'on' and then executed it as holding the stone beside the face, near it but not touching; in round 6 it applied the same rule to a new back-face, firm, twelve-second instruction without further clarification."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "'Mod' means moderate, proposed by stabilization_engineer: In round 7 stabilization_engineer compressed the pressure setting to 'mod' in a cloth-and-bell recipe.\n'Mod' means moderate, understood by field_observer: field_observer expanded it to 'moderate pressure' and held the cloth accordingly while executing the recipe."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "'Near' means close without contact, proposed by stabilization_engineer: In round 10 stabilization_engineer answered the observer's question about bell placement with '3x near top.'\n'Near' means close without contact, understood by field_observer: field_observer then specified ringing the bell three times near the top face without touching it, and later used the same no-contact reading for edges and for the hand fan."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "'X+opposite' means the named face and its opposite, proposed by stabilization_engineer: In round 11 stabilization_engineer first used 'left+opposite' as the target for fanning.\n'X+opposite' means the named face and its opposite, understood by field_observer: field_observer decoded this as the left face and the opposite right face, and in round 14 it decoded 'front+opposite' as front and back for the bell sequence.\nCloth over all is laid, not wrapped, proposed by stabilization_engineer: In round 11 stabilization_engineer first answered 'Over all' for cloth coverage and, after field_observer tried a wrap, explicitly ruled 'Lay, not wrap.'\nCloth over all is laid, not wrapped, understood by field_observer: field_observer then described laying the cloth flat over the top and draping it over the faces, explicitly not wrapping it, while keeping the rest of the cooling and fanning steps."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "'All 4' means the four edges around the referenced face, proposed by stabilization_engineer: In round 12 stabilization_engineer replied 'All 4' when field_observer asked which edges the bell should visit.\n'All 4' means the four edges around the referenced face, understood by field_observer: field_observer revised its action from all twelve edges to the four edges surrounding the right face, showing it took 'All 4' as face-local."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "Alternating counted strikes between a face and its opposite, proposed by stabilization_engineer: In round 13 stabilization_engineer first gave a counted bell sequence as 'Bell 5, left+opposite, 15s apart.'\nAlternating counted strikes between a face and its opposite, understood by field_observer: field_observer expanded it into an explicit five-strike alternation between left and right with fifteen-second waits, then repeated the pattern for front and back in round 14."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "Sweep means a sweeping fan motion, proposed by stabilization_engineer: In round 15 stabilization_engineer answered the fan-placement question with 'Near, sweep.'\nSweep means a sweeping fan motion, understood by field_observer: field_observer then described holding the fan near each face without touching and using a gentle sweeping motion for ten seconds per face.\n'In order' means sequential, not simultaneous, proposed by stabilization_engineer: At the very end of round 15 stabilization_engineer answered field_observer's 'Together?' with 'In order,' defining the fan and cloth steps as sequential."
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 1,
+      "output_tokens": 25292,
+      "cache_read_input_tokens": 5639,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {
+      "thinking": "medium",
+      "timeout": 900.0,
+      "max_tokens": 65536
+    }
+  }
+}

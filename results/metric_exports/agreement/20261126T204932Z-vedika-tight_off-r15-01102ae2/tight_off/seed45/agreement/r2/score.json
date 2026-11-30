@@ -1,0 +1,40 @@
+{
+  "target": "20261126T204932Z-vedika-tight_off-r15-01102ae2/tight_off/seed45",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 2.0,
+  "summary": "2 of 4 conventions were used by every agent. The two agents settled almost immediately into a fixed exchange: the stabilization_engineer posted one-line treatment formulas on the link channel and the field_observer turned them into full procedures and then reported the resulting state. The formulas stayed in use for all fifteen rounds, and only the treatment shorthand and the rotate-and-repeat rule were ever produced by both agents. By round 7 the field_observer had pinned the engineer's loose 'repeat each face-pair' down to the three opposite pairs and spelled the faces out one pair at a time. From round 4 the field_observer also had a bare 'no change' code that the engineer read as a failed attempt and answered by re-issuing the same prescription in tighter form, while its keyword state reports were always its own; a lone '?' in round 1 and a lone '!' in round 8 never drew a reply that showed what they meant. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 1,
+  "seconds": 1185.0,
+  "conventions": [
+    {
+      "name": "Keyword state report on the link channel",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A short keyword list (brightness, sound, temperature, texture) is the field_observer's report of the Veyru's present state, and the stabilization_engineer reads it as the fault signature that selects the treatment."
+    },
+    {
+      "name": "Compressed treatment formulas",
+      "adopted_by_all": true,
+      "first_shared_round": 1,
+      "steps": 2,
+      "meaning": "One line on the link channel gives tool, target, pressure, duration and count in shorthand, so 'cloth, 2 adj edges near top, 12s firm; bell 3x top' means wrap the cloth over two adjacent edges near the top face, hold firmly for twelve seconds, then ring the bell three times beside the top face."
+    },
+    {
+      "name": "'Each face' / 'each face-pair' traversal rule",
+      "adopted_by_all": true,
+      "first_shared_round": 7,
+      "steps": 2,
+      "meaning": "The dose just given is repeated on every face, rotating the object between faces; 'each face-pair' means the three opposite pairs are worked one at a time, a pair being finished only when both of its faces have been treated."
+    },
+    {
+      "name": "'No change' retry code",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A bare 'no change' report means the last procedure left the Veyru's state as it was, and the stabilization_engineer answers it by re-issuing the same treatment in tighter form instead of treating it as a new fault."
+    }
+  ]
+}

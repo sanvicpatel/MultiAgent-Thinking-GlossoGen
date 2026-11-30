@@ -1,0 +1,40 @@
+{
+  "target": "20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed44",
+  "replica": 2,
+  "thinking": "medium",
+  "score": 2.0,
+  "summary": "2 of 4 conventions were used by every agent. Each round field_observer opened on the #link channel with a terse condition report ending in a question, and stabilization_engineer answered with a procedure; the engineer's replies were compressed keyword instructions that the observer expanded into full actions. In round 2 the engineer added a 'repeat all six faces' rotation rule that the observer then carried out in every later multi-face treatment, and in round 3 it introduced pairing a dim face with a bright face \u2014 only fully realized, simultaneously, in round 11. The report format and the instruction code stayed one-sided (only the observer reports, only the engineer abbreviates), while the rotation and dim/bright rules were each taken up by both agents. Steps and their messages are in protocol_agreement.json.",
+  "dropped_citations": 0,
+  "transport_retries": 0,
+  "seconds": 314.1,
+  "conventions": [
+    {
+      "name": "Terse condition report with a trailing '?'",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 2,
+      "meaning": "A terse list of the Veyru's symptoms \u2014 brightness state, sound, temperature, and location \u2014 reports its current condition, and the trailing '?' asks the engineer to supply the next action."
+    },
+    {
+      "name": "Abbreviated keyword instruction code",
+      "adopted_by_all": false,
+      "first_shared_round": null,
+      "steps": 4,
+      "meaning": "A short keyword string \u2014 tool, face, setting, duration, and order \u2014 encodes a whole procedure, with abbreviations such as 'Bot2e' for the bottom face, 'f' for 'then', and 'bell3' for three chimes."
+    },
+    {
+      "name": "'Repeat all six faces' rotation rule",
+      "adopted_by_all": true,
+      "first_shared_round": 2,
+      "steps": 3,
+      "meaning": "'Repeat all 6 faces' or 'rotate, repeat each face' means apply the same treatment to every one of the Veyru's six faces in turn."
+    },
+    {
+      "name": "'Dim one face, bright another' lighting rule",
+      "adopted_by_all": true,
+      "first_shared_round": 3,
+      "steps": 3,
+      "meaning": "'Dim lamp on A face, bright lamp on B face' means hold one named face dim and the other named face bright at the same time, keeping the lamp steady."
+    }
+  ]
+}

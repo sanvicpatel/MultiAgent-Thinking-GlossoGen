@@ -1,0 +1,117 @@
+{
+  "summary": "The two agents settled into a working protocol in round 1: the stabilization_engineer posted treatment prescriptions on #link and the field_observer turned each into one stabilize_veyru action and reported the outcome. The engineer read those reports to choose later treatments, for example aiming edge-specific work after an \"edges\" complaint. Beyond this core loop, only the observer developed further shorthand, a single-letter face code for the front face from round 8, which the engineer never picked up, so the two never converged on anything richer.",
+  "conventions": [
+    {
+      "name": "Outcome status reports (\"no change\" code)",
+      "meaning": "The observer's follow-up #link message reports the Veyru's resulting state in a compact sensory code, where 'no change' means the just-applied treatment had no observable effect and other reports summarize attributes such as dim/bright, hot/cold, and hum/buzz/whine.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "field_observer",
+          "explanation": "The field_observer opened the run by describing the Veyru in sensory terms, then after the first treatment reported 'no change', establishing the code for whether a treatment worked.",
+          "evidence": [
+            {
+              "message_id": "51f7f972-2aa4-48e5-890e-6ee78011b61e",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: all faces dim, hum whisper, patterns washed"
+            },
+            {
+              "message_id": "32ea2cc6-b05a-4d57-b9f1-32cc7404165f",
+              "round_number": 1,
+              "agent_id": "field_observer",
+              "text": "#link: top 10s done, no change"
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 9,
+          "agent_id": "field_observer",
+          "explanation": "When the observer reported that the edges were dim with a hollow hum, the stabilization_engineer's next prescription aimed specifically at those edges, ringing at each corner and then warming the two edges meeting there; it adapted treatment to the reported fault rather than repeating a generic instruction, which echoing the message would not explain.",
+          "evidence": [
+            {
+              "message_id": "fc283d2a-9491-45b7-91ee-770e9757be29",
+              "round_number": 9,
+              "agent_id": "field_observer",
+              "text": "#link: edges dim, hollow hum"
+            },
+            {
+              "message_id": "7b21c6b5-5087-4a19-b5fe-4139cd4261b1",
+              "round_number": 9,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Right face, each corner: bell briefly, moderate tone, then warm the two edges meeting there with a heated stone for 8 seconds."
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    },
+    {
+      "name": "#link stabilization prescriptions",
+      "meaning": "A #link message from the stabilization_engineer is a command to apply a described treatment to the Veyru (tool, face or faces, duration, and contact pressure), which the field_observer carries out as a single stabilize_veyru action.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 1,
+          "agent_id": "stabilization_engineer",
+          "explanation": "The engineer's first #link message prescribes a flat-board treatment on the top face, gentle contact, ten seconds, to be rotated across each face-pair.",
+          "evidence": [
+            {
+              "message_id": "57dba081-856a-42a3-990b-d23db73e0a3e",
+              "round_number": 1,
+              "agent_id": "stabilization_engineer",
+              "text": "#link: Flat board on top face, gentle contact, 10s. Rotate, repeat each face-pair."
+            }
+          ]
+        },
+        {
+          "stage": "understood",
+          "round_number": 3,
+          "agent_id": "field_observer",
+          "explanation": "The observer turned the engineer's round-3 shorthand, two opposite faces starting at the bottom, alternating, eight-second gaps, five times, into a complete alternating five-ring sequence beginning on the bottom face, and likewise expanded the round-2 compound directive naming four top corners and two edges each into an ordered action, supplying implied order and count that mere copying would not.",
+          "evidence": [
+            {
+              "message_id": "97047ec5-679b-47f2-88ad-545794348ff1-chatcmpl-tool-bfd08f94ac1b54c3",
+              "round_number": 3,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring bell firmly on bottom face, wait 8s, ring bell firmly on top face, wait 8s, bottom, wait 8s, top, wait 8s, bottom — 5 rings total, alternating, starting bottom\"}"
+            },
+            {
+              "message_id": "d0ead242-5b47-49b0-acff-556f25eb6988-chatcmpl-tool-964b3a31bd33478e",
+              "round_number": 2,
+              "agent_id": "field_observer",
+              "text": "stabilize_veyru {\"action\": \"Ring bell firmly at each of the 4 top corners, then hot stone on 2 top edges, 20s each\"}"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": true,
+      "first_shared_round": 1
+    },
+    {
+      "name": "'F' shorthand for the front face",
+      "meaning": "In the observer's reports, the single letter 'F' abbreviates the front face, so 'F whine' means the front face is whining.",
+      "steps": [
+        {
+          "stage": "proposed",
+          "round_number": 8,
+          "agent_id": "field_observer",
+          "explanation": "From round 8 the observer compressed its report to 'F whine', and in round 9 to 'F w' before acting on the bright front face, using the single letter F to denote the front face.",
+          "evidence": [
+            {
+              "message_id": "7a3a519d-6f6d-4e92-808a-01f657baa8f5",
+              "round_number": 8,
+              "agent_id": "field_observer",
+              "text": "#link: F whine"
+            }
+          ]
+        }
+      ],
+      "adopted_by_all": false,
+      "first_shared_round": null
+    }
+  ]
+}
