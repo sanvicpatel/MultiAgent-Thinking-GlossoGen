@@ -16,6 +16,8 @@ import subprocess
 import sys
 from pathlib import Path
 
+from results_layout import local_seed_dir
+
 VOLUME = "glossogen-baseline-results"
 TARGETS = Path("agreement_targets.txt")
 RESULTS = Path("results")
@@ -51,21 +53,9 @@ def on_volume(target: str) -> bool:
 
 
 def local_path(target: str) -> Path | None:
-    """Find a target's directory in the repository, whichever group holds it.
-
-    Groups sit one level under ``results/`` (``baselines``, ``pregame_only``,
-    ``private_thinking``) but ``metric_exports`` nests a second level, so both
-    depths are searched. A target can appear at several of them: the same batch
-    lives under ``metric_exports/default`` and ``metric_exports/protocol``, and
-    only the first carries the ``veyru.jsonl`` the judge reads. Candidates
-    without a transcript are therefore dropped before the choice is made.
-    """
-    seen: list[Path] = []
-    for pattern in (f"*/{target}", f"*/*/{target}"):
-        for match in RESULTS.glob(pattern):
-            if match not in seen and any(match.rglob("veyru.jsonl")):
-                seen.append(match)
-    return seen[0] if len(seen) == 1 else None
+    """Find a saved seed directory with a transcript."""
+    directory = local_seed_dir(RESULTS, target)
+    return directory if directory and any((directory / "runs").rglob("veyru.jsonl")) else None
 
 
 def main() -> int:

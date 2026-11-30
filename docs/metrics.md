@@ -24,6 +24,20 @@ already complete for the steps below.
 Protocol agreement is being run centrally. Feature presence waits for the
 shared ontology. Both are outside this teammate checklist.
 
+## Local results layout
+
+Use [RESULTS.md](../RESULTS.md#metric-coverage) to see which seeds have each
+pass. The production layout is `results/<setting>/seed<N>/`. Each setting
+has a `sources.json` mapping its seeds and alternate attempts to Modal targets.
+
+Download to a temporary staging folder using the commands below. Copy the
+seed's default report into its production folder as `metrics-default.json`
+and its probe report as `metrics-probes.json`. Keep an original 12-field
+report as `metrics-original.json` when the expanded export is an add-on
+only. Copy sidecars into the corresponding `runs/veyru/<timestamp>/` directory
+and keep agreement replicas under the seed's `agreement/` directory.
+Preserve the original batch manifest under `batches/<short-id>/`.
+
 ## Results
 
 Twelve baseline runs: three conditions x seeds 42-45, 15 rounds each. Every
@@ -235,7 +249,7 @@ Use a separate output folder per pass to avoid replacing a local copy:
 
 ```sh
 MODAL_ENVIRONMENT=main uv run --no-project --with-requirements requirements.txt \
-  python download_results.py "$batch" --output results/metric_exports/default
+  python download_results.py "$batch" --output /tmp/saveveyru-downloads/default
 ```
 
 The download includes metric sidecars, private notes, and run logs. Probe and
@@ -266,7 +280,7 @@ there. After the pass completes, download each batch to a separate folder:
 
 ```sh
 MODAL_ENVIRONMENT=main uv run --no-project --with-requirements requirements.txt \
-  python download_results.py "$batch" --output results/metric_exports/add_on
+  python download_results.py "$batch" --output /tmp/saveveyru-downloads/add-on
 ```
 
 Share the original and add-on reports together. The add-on export contains
@@ -294,7 +308,7 @@ uv run --no-project --with-requirements requirements.txt modal run --detach --en
 ```
 
 The last command scores only feature presence. Download it to a separate
-`results/metric_exports/feature_presence` folder using the usual download
+`/tmp/saveveyru-downloads/feature-presence` folder using the usual download
 command. Consolidation and feature-presence scoring use the same configured
 Sail judge as open coding.
 
@@ -372,7 +386,7 @@ After both probe passes finish, download the probe outputs:
 
 ```sh
 MODAL_ENVIRONMENT=main uv run --no-project --with-requirements requirements.txt \
-  python download_results.py "$batch" --output results/metric_exports/protocol
+  python download_results.py "$batch" --output /tmp/saveveyru-downloads/protocol
 ```
 
 If your seeds span multiple batches, repeat the download for each batch ID

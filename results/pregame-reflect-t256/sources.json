@@ -1,0 +1,27 @@
+{
+  "attempts/seed44-siddhi-76eed862": {
+    "batch_id": "20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862",
+    "modal_target": "20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862/tight_off/seed44",
+    "owner": "siddhi"
+  },
+  "seed42": {
+    "batch_id": "20261128T203551Z-siddhi-tight_off-pregame_reflect-t256-r15-fd98fe1a",
+    "modal_target": "20261128T203551Z-siddhi-tight_off-pregame_reflect-t256-r15-fd98fe1a/tight_off/seed42",
+    "owner": "siddhi"
+  },
+  "seed43": {
+    "batch_id": "20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862",
+    "modal_target": "20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862/tight_off/seed43",
+    "owner": "siddhi"
+  },
+  "seed44": {
+    "batch_id": "20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60",
+    "modal_target": "20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60/tight_off/seed44",
+    "owner": "siddhi"
+  },
+  "seed45": {
+    "batch_id": "20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60",
+    "modal_target": "20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60/tight_off/seed45",
+    "owner": "siddhi"
+  }
+}

@@ -13,7 +13,9 @@ from pathlib import Path
 
 import modal
 
-DEST = Path("results/metric_exports/agreement")
+from results_layout import local_seed_dir
+
+RESULTS = Path("results")
 targets = [t.split("#", 1)[0].strip()
            for t in Path(sys.argv[1]).read_text().splitlines()]
 targets = [t for t in targets if t]
@@ -22,6 +24,10 @@ vol = modal.Volume.from_name("glossogen-baseline-results")
 files = scores = 0
 absent = []
 for target in targets:
+    destination = local_seed_dir(RESULTS, target)
+    if destination is None:
+        absent.append(target)
+        continue
     remote = f"{target}/agreement"
     try:
         entries = list(vol.listdir(remote, recursive=True))
@@ -32,7 +38,7 @@ for target in targets:
     for entry in entries:
         if getattr(entry, "type", None) != 1:      # 1 == file
             continue
-        local = DEST / entry.path
+        local = destination / Path(entry.path.lstrip("/")).relative_to(target)
         local.parent.mkdir(parents=True, exist_ok=True)
         with local.open("wb") as fh:
             for chunk in vol.read_file(entry.path):

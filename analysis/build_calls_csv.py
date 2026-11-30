@@ -10,7 +10,9 @@ import csv, json, sys
 from pathlib import Path
 
 S = Path(sys.argv[1])
-REPO = Path(".")
+REPO = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(REPO))
+from results_layout import local_seed_dir
 
 OWNER = {("generous_on", None): "Sanvi", ("tight_on", None): "Siyani",
          ("tight_off", None): "Vedika", ("pregame", 256): "Vedika",
@@ -30,21 +32,15 @@ def arm(batch: str):
     raise ValueError(batch)
 
 
-def transcript(batch: str, seed: str):
-    """Bytes and event count for a run, or (None, None) if not in the repo.
-
-    A batch can appear under several export groups; only the copy carrying the
-    event log counts, and any copy of it is byte identical to the volume's.
-    """
-    for p in REPO.glob(f"results/*/{batch}/*/{seed}") or []:
-        hits = list(p.rglob("veyru.jsonl"))
-        if hits:
-            return hits[0].stat().st_size, sum(1 for _ in hits[0].open())
-    for p in REPO.glob(f"results/*/*/{batch}/*/{seed}"):
-        hits = list(p.rglob("veyru.jsonl"))
-        if hits:
-            return hits[0].stat().st_size, sum(1 for _ in hits[0].open())
-    return None, None
+def transcript(batch: str, condition: str, seed: str):
+    """Return the transcript size and event count for a known Modal target."""
+    directory = local_seed_dir(REPO / "results", f"{batch}/{condition}/{seed}")
+    if directory is None:
+        return None, None
+    hits = list((directory / "runs").rglob("veyru.jsonl"))
+    if len(hits) != 1:
+        return None, None
+    return hits[0].stat().st_size, sum(1 for _ in hits[0].open())
 
 
 rows = []
@@ -55,9 +51,9 @@ for name in ("det_main.json", "det_b.json", "det_d.json"):
         if target in seen:
             continue
         seen.add(target)
-        batch, _, seed = target.split("/")
+        batch, condition, seed = target.split("/")
         cond, cap = arm(batch)
-        size, events = transcript(batch, seed)
+        size, events = transcript(batch, condition, seed)
         for rep in run["replicas"]:
             rows.append({
                 "owner": OWNER[(cond, cap)], "condition": cond,

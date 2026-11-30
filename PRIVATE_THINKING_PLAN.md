@@ -105,7 +105,9 @@ uv run --no-project --with-requirements requirements.txt modal app logs \
 ### Download artifacts
 
 Use the batch ID printed by Modal. Set the output folder to `results/smokes`
-for one- and two-round checks, or `results/private_thinking` for full runs.
+for one- and two-round checks. Stage full batches in `/tmp/saveveyru-downloads/runs`,
+then put seed folders under `results/<setting>/` and record the original
+Modal targets in that setting’s `sources.json`. See [RESULTS.md](RESULTS.md).
 
 ```sh
 batch=BATCH_ID

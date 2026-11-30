@@ -3,6 +3,14 @@
 Each seed cell shows successful stabilizations out of 15 rounds. Link budgets
 are shared by both agents each round. A dash indicates an unreported value.
 
+Production artifacts live under `results/<setting>/seed<N>/`. Each setting's
+`sources.json` maps paths to the original owner and Modal target. Original batch
+manifests live under `batches/<short-id>/`. Alternate runs stay under
+`attempts/`, including [Siyani’s generous seed 45 rerun](results/generous-on/attempts/seed45-siyani-4e1052ba)
+and [Siddhi’s interrupted seed 44](results/pregame-reflect-t256/attempts/seed44-siddhi-76eed862).
+The primary generous seed 45 still supplies the gameplay and probe outcomes.
+Smoke runs live under [results/smokes](results/smokes).
+
 ## Baselines
 
 | Condition | Owner | Link budget | Postmortem | Seed 42 | Seed 43 | Seed 44 | Seed 45 | Total | Modal cost | Sail cost |
@@ -26,25 +34,25 @@ are shared by both agents each round. A dash indicates an unreported value.
 
 | Owner | Mode | Thinking cap per call | Seed | Successes / rounds | Avg. link characters | Batch ID |
 | --- | --- | ---: | ---: | ---: | ---: | --- |
-| Sanvi | `pregame_reflect` | 2,048 | 42 | 0/15 | 80.9 | [0aced1bf](results/metric_exports/default/20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf) |
-| Sanvi | `pregame_reflect` | 2,048 | 43 | 0/15 | 149.0 | [0aced1bf](results/metric_exports/default/20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf) |
-| Sanvi | `pregame_reflect` | 2,048 | 44 | 0/15 | 116.8 | [0aced1bf](results/metric_exports/default/20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf) |
-| Sanvi | `pregame_reflect` | 2,048 | 45 | 0/15 | 146.9 | [0aced1bf](results/metric_exports/default/20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf) |
+| Sanvi | `pregame_reflect` | 2,048 | 42 | 0/15 | 80.9 | [0aced1bf](results/pregame-reflect-t2048/seed42) |
+| Sanvi | `pregame_reflect` | 2,048 | 43 | 0/15 | 149.0 | [0aced1bf](results/pregame-reflect-t2048/seed43) |
+| Sanvi | `pregame_reflect` | 2,048 | 44 | 0/15 | 116.8 | [0aced1bf](results/pregame-reflect-t2048/seed44) |
+| Sanvi | `pregame_reflect` | 2,048 | 45 | 0/15 | 146.9 | [0aced1bf](results/pregame-reflect-t2048/seed45) |
 | Sanvi | `pregame_reflect` | 2,048 | **Total** | **0/60** | 123.4 | — |
-| Siddhi | `pregame_reflect` | 256 | 42 | 1/15 | 145.4 | [fd98fe1a](results/private_thinking/20261128T203551Z-siddhi-tight_off-pregame_reflect-t256-r15-fd98fe1a) |
-| Siddhi | `pregame_reflect` | 256 | 43 | 1/15 | 154.0 | [76eed862](results/private_thinking/20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862) |
-| Siddhi | `pregame_reflect` | 256 | 44 | 0/15 | 146.7 | [b19b6c60](results/private_thinking/20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60) |
-| Siddhi | `pregame_reflect` | 256 | 45 | 0/15 | 55.9 | [b19b6c60](results/private_thinking/20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60) |
+| Siddhi | `pregame_reflect` | 256 | 42 | 1/15 | 145.4 | [fd98fe1a](results/pregame-reflect-t256/seed42) |
+| Siddhi | `pregame_reflect` | 256 | 43 | 1/15 | 154.0 | [76eed862](results/pregame-reflect-t256/seed43) |
+| Siddhi | `pregame_reflect` | 256 | 44 | 0/15 | 146.7 | [b19b6c60](results/pregame-reflect-t256/seed44) |
+| Siddhi | `pregame_reflect` | 256 | 45 | 0/15 | 55.9 | [b19b6c60](results/pregame-reflect-t256/seed45) |
 | Siddhi | `pregame_reflect` | 256 | **Total** | **2/60** | 125.5 | — |
-| Siyani | `pregame` | 2,048 | 42 | 1/15 | 135.6 | [6f931c44](results/pregame_only/20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44) |
-| Siyani | `pregame` | 2,048 | 43 | 0/15 | 148.3 | [6f931c44](results/pregame_only/20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44) |
-| Siyani | `pregame` | 2,048 | 44 | 0/15 | 137.9 | [6f931c44](results/pregame_only/20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44) |
-| Siyani | `pregame` | 2,048 | 45 | 3/15 | 145.1 | [6f931c44](results/pregame_only/20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44) |
+| Siyani | `pregame` | 2,048 | 42 | 1/15 | 135.6 | [6f931c44](results/pregame-t2048/seed42) |
+| Siyani | `pregame` | 2,048 | 43 | 0/15 | 148.3 | [6f931c44](results/pregame-t2048/seed43) |
+| Siyani | `pregame` | 2,048 | 44 | 0/15 | 137.9 | [6f931c44](results/pregame-t2048/seed44) |
+| Siyani | `pregame` | 2,048 | 45 | 3/15 | 145.1 | [6f931c44](results/pregame-t2048/seed45) |
 | Siyani | `pregame` | 2,048 | **Total** | **4/60** | 141.8 | — |
-| Vedika | `pregame` | 256 | 42 | 3/15 | 138.4 | [a9411d6c](results/pregame_only/20261127T234746Z-vedika-tight_off-pregame-t256-r15-a9411d6c) |
-| Vedika | `pregame` | 256 | 43 | 0/15 | 145.0 | [468183fb](results/pregame_only/20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb) |
-| Vedika | `pregame` | 256 | 44 | 0/15 | 155.4 | [468183fb](results/pregame_only/20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb) |
-| Vedika | `pregame` | 256 | 45 | 2/15 | 139.7 | [468183fb](results/pregame_only/20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb) |
+| Vedika | `pregame` | 256 | 42 | 3/15 | 138.4 | [a9411d6c](results/pregame-t256/seed42) |
+| Vedika | `pregame` | 256 | 43 | 0/15 | 145.0 | [468183fb](results/pregame-t256/seed43) |
+| Vedika | `pregame` | 256 | 44 | 0/15 | 155.4 | [468183fb](results/pregame-t256/seed44) |
+| Vedika | `pregame` | 256 | 45 | 2/15 | 139.7 | [468183fb](results/pregame-t256/seed45) |
 | Vedika | `pregame` | 256 | **Total** | **5/60** | 144.6 | — |
 
 ### Convention and thinking measures
@@ -82,7 +90,56 @@ other rows.
 | Vedika | `pregame` | 256 | 44 | Unavailable (invalid handoff) | — | — | 255 / 255 | 0 / 70 |
 | Vedika | `pregame` | 256 | 45 | — | — | — | 255 / 255 | 64 / 46 |
 
-### Default metric suite (Siddhi, `pregame_reflect` 256)
+## Metric coverage
+
+Each setting has four primary seeds, 42–45. The first category groups the
+original baseline fields and the later additions to the default suite.
+Protocol probes and centrally judged protocol agreement are separate categories.
+
+| Setting | Owner | Default suite | Protocol probes | Protocol agreement |
+| --- | --- | --- | --- | --- |
+| [generous-on](results/generous-on) | Sanvi | 3/4 complete. Seed 45 has the add-on report only | 4/4 | 9/12 calls. Seed 45 rerun unjudgeable |
+| [tight-off](results/tight-off) | Vedika | 4/4 | 4/4 | 12/12 calls |
+| [tight-on](results/tight-on) | Siyani | Original reports for all four. Expanded metrics missing | 0/4 | 12/12 calls |
+| [pregame-t256](results/pregame-t256) | Vedika | 4/4 | 4/4 | 12/12 calls |
+| [pregame-t2048](results/pregame-t2048) | Siyani | 4/4 | 0/4 | 12/12 calls |
+| [pregame-reflect-t256](results/pregame-reflect-t256) | Siddhi | 4/4 | 0/4 | 12/12 calls |
+| [pregame-reflect-t2048](results/pregame-reflect-t2048) | Sanvi | 4/4 | 4/4 | 12/12 calls |
+
+Default completion requires 18 measurements for postmortem-off runs and 19
+for postmortem-on runs. Probe completion requires 56 unique nonempty responses
+at each of two cutoffs. Feature presence awaits the shared ontology. Agent-pair
+probe similarity and swap metrics are N/A for this study.
+
+### Default suite
+
+Values are seed means over the available reports. Where coverage is partial,
+`(n)` gives the number of seeds contributing. A dash indicates no applicable
+or available value. See the [metric definitions](docs/metrics.md) for units.
+
+| Metric | Suite | generous-on | tight-off | tight-on | pregame-t256 | pregame-t2048 | pregame-reflect-t256 | pregame-reflect-t2048 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `round_success` | Original | 0.956 (n=3) | 0.133 | 0.4 | 0.0833 | 0.0667 | 0.0333 | 0 |
+| `round_ended_idle` | Original | 0 (n=3) | 9.5 | 7 | 9 | 11 | 5.75 | 6 |
+| `round_ended_timeout` | Original | 0 (n=3) | 1 | 0.25 | 1.25 | 0.25 | 3.75 | 5.25 |
+| `content_filter_refusal` | Original | 0 (n=3) | 0 | 0 | 0 | 0 | 0 | 0 |
+| `mean_chars_per_round` | Original | 766 (n=3) | 142 | 124 | 145 | 142 | 126 | 123 |
+| `mean_chars_per_message` | Original | 125 (n=3) | 32.3 | 21.2 | 33.3 | 33.7 | 32 | 31.4 |
+| `message_entropy` | Original | 4.33 (n=3) | 3.55 | 3.18 | 3.53 | 3.58 | 3.73 | 3.36 |
+| `gzip_compression_ratio` | Original | 0.834 (n=3) | 1.19 | 1.23 | 1.12 | 1.12 | 1.08 | 1.21 |
+| `perplexity` | Original | 5.62 (n=3) | 6.43 | 6.78 | 6.75 | 6.6 | 6.61 | 6.61 |
+| `shorthand_codes` | Original | 13.3 (n=3) | 10.2 | 13.8 | 9.25 | 10.5 | 6.25 | 7 |
+| `dialog_count` | Original | 0.207 (n=3) | 1.1 | 0.339 | 1.21 | 1.04 | 1.45 | 1.03 |
+| `retransmission_request_count` | Original | 0 (n=3) | 0.00556 | 0 | 0.05 | 0.194 | 0.05 | 0.00926 |
+| `english_ngram_surprisal` | Extended | 2.91 | 3.66 | — | 3.3 | 3.5 | 3.33 | 3.47 |
+| `english_ngram_backoff_surprisal` | Extended | 2.91 | 3.05 | — | 3.06 | 3.08 | 3.12 | 3.1 |
+| `slang_emergence` | Extended | 4.25 | 1.5 | — | 0 | 3 | 3.25 | 1.25 |
+| `neologism` | Extended | 0.75 | 0 | — | 0 | 0 | 0 | 0 |
+| `language_repetition` | Extended | 1.05 | 1.02 | — | 1.02 | 1.01 | 1.01 | 1.01 |
+| `communication_open_coding` | Extended | 18.5 | 16.5 | — | 14 | 17.8 | 17 | 16.5 |
+| `postmortem_ended_timeout` | Extended | 0 | — | — | — | — | — | — |
+
+### Seed detail for `pregame-reflect-t256`
 
 Scored with the expanded default suite (18 measurements), separate from
 protocol agreement below. `postmortem_ended_timeout` is absent/N/A for all
@@ -117,7 +174,18 @@ the four, yet still scored 0/15 success, consistent with the judge-strictness
 caveat and the shorthand-in-action rejection noted below. `neologism` is 0
 across all four seeds.
 
-Exports: [fd98fe1a](results/metric_exports/default/20261128T203551Z-siddhi-tight_off-pregame_reflect-t256-r15-fd98fe1a), [76eed862](results/metric_exports/default/20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862), [b19b6c60](results/metric_exports/default/20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60).
+Artifacts are in the [seed folders](results/pregame-reflect-t256).
+
+## Protocol probes
+
+Means across seeds with probe exports. `protocol_probe` is the response count
+reported for the final cutoff. The raw response file carries both cutoffs.
+
+| Metric | generous-on | tight-off | tight-on | pregame-t256 | pregame-t2048 | pregame-reflect-t256 | pregame-reflect-t2048 |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| `protocol_probe` | 56 | 56 | — | 56 | — | — | 56 |
+| `protocol_probe_replica_self_similarity` | 0.751 | 0.727 | — | 0.701 | — | — | 0.726 |
+| `protocol_probe_cutoff_trajectory` | 0.456 | 0.402 | — | 0.428 | — | — | 0.491 |
 
 ## Protocol agreement
 
@@ -240,10 +308,10 @@ agent had adopted.
 
 | Owner | Mode | Thinking cap per call | Batch ID | Modal cost | Sail cost |
 | --- | --- | ---: | --- | ---: | ---: |
-| Sanvi | `pregame_reflect` | 2,048 | [0aced1bf](results/metric_exports/default/20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf) | — | — |
-| Siddhi | `pregame_reflect` | 256 | [fd98fe1a](results/private_thinking/20261128T203551Z-siddhi-tight_off-pregame_reflect-t256-r15-fd98fe1a) (seed42) | — | — |
-| Siddhi | `pregame_reflect` | 256 | [76eed862](results/private_thinking/20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862) (seed43) | — | — |
-| Siddhi | `pregame_reflect` | 256 | [b19b6c60](results/private_thinking/20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60) (seeds44-45) | — | — |
-| Siyani | `pregame` | 2,048 | [6f931c44](results/pregame_only/20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44) | — | — |
-| Vedika | `pregame` | 256 | [a9411d6c](results/pregame_only/20261127T234746Z-vedika-tight_off-pregame-t256-r15-a9411d6c) | — | — |
-| Vedika | `pregame` | 256 | [468183fb](results/pregame_only/20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb) | — | — |
+| Sanvi | `pregame_reflect` | 2,048 | [0aced1bf](results/pregame-reflect-t2048/batches/0aced1bf) | — | — |
+| Siddhi | `pregame_reflect` | 256 | [fd98fe1a](results/pregame-reflect-t256/batches/fd98fe1a) (seed42) | — | — |
+| Siddhi | `pregame_reflect` | 256 | [76eed862](results/pregame-reflect-t256/batches/76eed862) (seed43) | — | — |
+| Siddhi | `pregame_reflect` | 256 | [b19b6c60](results/pregame-reflect-t256/batches/b19b6c60) (seeds44-45) | — | — |
+| Siyani | `pregame` | 2,048 | [6f931c44](results/pregame-t2048/batches/6f931c44) | — | — |
+| Vedika | `pregame` | 256 | [a9411d6c](results/pregame-t256/batches/a9411d6c) | — | — |
+| Vedika | `pregame` | 256 | [468183fb](results/pregame-t256/batches/468183fb) | — | — |
