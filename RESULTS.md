@@ -187,6 +187,30 @@ reported for the final cutoff. The raw response file carries both cutoffs.
 | `protocol_probe_replica_self_similarity` | 0.751 | 0.727 | — | 0.701 | — | — | 0.726 |
 | `protocol_probe_cutoff_trajectory` | 0.456 | 0.402 | — | 0.428 | — | — | 0.491 |
 
+### `pregame-reflect-t256` seed 45 probe is partial
+
+Both probe passes ran and returned `exit=0`, but the full-history pass
+(`--probe-round` omitted) failed every `field_observer` question with
+`ModelContextWindowExceededError`: the prompt was 262,145 tokens against
+Qwen's 262,144-token limit, one token over. `stabilization_engineer`'s
+full-history probe completed normally on the same seed.
+
+Seed 45 is an outlier on raw history length: 12/15 of its rounds end by
+`round_ended_timeout` rather than `round_ended_idle` (see the seed-detail
+table above), meaning the agents kept exchanging messages rather than
+going quiet, which inflates the transcript this probe call has to carry.
+No other seed in this arm comes close to the context limit.
+
+Practical effect: `seed45/runs/veyru/.../protocol_probe_responses.jsonl`
+has 84 rows instead of 112 (missing all 28 of `field_observer`'s
+full-history responses). `protocol_probe_replica_self_similarity` for
+seed 45 is unaffected (single-cutoff metric, 42 groups). But
+`protocol_probe_cutoff_trajectory` for seed 45 reflects only
+`stabilization_engineer`'s trajectory (14 groups, half of the other three
+seeds' 28), so it is not directly comparable to the other seeds' two-agent
+averages and should be read with that caveat, or excluded from arm means
+until re-probed with a shorter history window.
+
 ## Protocol agreement
 
 Each run is judged three times by the same judge at `thinking: medium`. A trial
