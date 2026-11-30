@@ -1,0 +1,414 @@
+{
+  "run_id": "b8b98773-92ec-4361-a84d-127666a7a643",
+  "generated_at": "2026-11-30T17:25:01.882874Z",
+  "labels": [
+    {
+      "text": "Telegraphic ellipsis in instructions (articles, copulas, prepositions dropped)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cool cloth over all 8s, remove; then fan gentle cool air across all 6 faces 8s, start from rear."
+        },
+        {
+          "round_number": 3,
+          "quote": "Rotate 20s; steady firm tone near back & front faces; bell once each corner."
+        },
+        {
+          "round_number": 4,
+          "quote": "Cloth on 2 adjacent edges near bottom 5s firm; bell 3x at bottom."
+        },
+        {
+          "round_number": 5,
+          "quote": "Warm each top corner 10s gentle, in turn; trace each top edge."
+        },
+        {
+          "round_number": 6,
+          "quote": "Bell once, moderate, at each face center, from back; warm stone beside 5s."
+        },
+        {
+          "round_number": 10,
+          "quote": "Folded cloth on top face 20s firm; bell twice each top edge."
+        },
+        {
+          "round_number": 11,
+          "quote": "Soft surface, left face up, 12s firm, undisturbed."
+        },
+        {
+          "round_number": 15,
+          "quote": "Sustained gentle tone all 6 faces 12s, from left; fade."
+        }
+      ]
+    },
+    {
+      "text": "Comma-delimited bare keyword triplet (verbless symptom enumeration, implicit conjunction)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "1-2 corners bright, clicking, heat there."
+        },
+        {
+          "round_number": 3,
+          "quote": "Edges flex, faces bulge, hum muffled."
+        },
+        {
+          "round_number": 4,
+          "quote": "1 face bright, whine, shake."
+        },
+        {
+          "round_number": 5,
+          "quote": "Blinding, layered hum, frozen faces."
+        },
+        {
+          "round_number": 6,
+          "quote": "Blazing bright, hot, harsh buzz."
+        },
+        {
+          "round_number": 7,
+          "quote": "Bright corners, click, heat."
+        },
+        {
+          "round_number": 8,
+          "quote": "Drift, blur, waver."
+        },
+        {
+          "round_number": 10,
+          "quote": "Frozen, silent, cold."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dim perimeter, hollow hum."
+        },
+        {
+          "round_number": 12,
+          "quote": "Perimeter dim, hollow."
+        },
+        {
+          "round_number": 14,
+          "quote": "Frozen, silent, cold."
+        },
+        {
+          "round_number": 15,
+          "quote": "Flex, bulge, muffled."
+        }
+      ]
+    },
+    {
+      "text": "Punctuation repurposed as inline separators/operators (semicolon, slash, ampersand, em dash)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Report: faces, edges, corners — light, sound, heat, any movement."
+        },
+        {
+          "round_number": 2,
+          "quote": "Cool cloth over all 8s, remove; then fan gentle cool air across all 6 faces 8s, start from rear."
+        },
+        {
+          "round_number": 3,
+          "quote": "Rotate 20s; steady firm tone near back & front faces; bell once each corner."
+        },
+        {
+          "round_number": 4,
+          "quote": "Corners/edges dim, hollow hum."
+        },
+        {
+          "round_number": 5,
+          "quote": "Alt bell t/bx5"
+        },
+        {
+          "round_number": 7,
+          "quote": "Cool cloth 15s; fan firm cool left & right 15s."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell bottom & top, alternate, 10s pauses, 5 cycles, moderate."
+        },
+        {
+          "round_number": 10,
+          "quote": "Bell top & bottom, alt 20s, 5 cycles, firm."
+        }
+      ]
+    },
+    {
+      "text": "Numeric substitution with unit shorthand for quantities and durations ('8s', '20s', '6 faces')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "1-2 corners bright, clicking, heat there."
+        },
+        {
+          "round_number": 3,
+          "quote": "Rotate 20s; steady firm tone near back & front faces; bell once each corner."
+        },
+        {
+          "round_number": 4,
+          "quote": "Cloth on 2 adjacent edges near bottom 5s firm; bell 3x at bottom."
+        },
+        {
+          "round_number": 5,
+          "quote": "Warm each top corner 10s gentle, in turn; trace each top edge."
+        },
+        {
+          "round_number": 6,
+          "quote": "warm stone beside 5s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Cool cloth 15s; fan firm cool left & right 15s."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell bottom & top, alternate, 10s pauses, 5 cycles, moderate."
+        },
+        {
+          "round_number": 10,
+          "quote": "Folded cloth on top face 20s firm; bell twice each top edge."
+        },
+        {
+          "round_number": 11,
+          "quote": "Soft surface, left face up, 12s firm, undisturbed."
+        },
+        {
+          "round_number": 12,
+          "quote": "Cloth 2 edges near bottom 5s gentle; bell 3x bottom."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s from left, gentle tone left&right; bell corners."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell bottom & top, alt 8s, 5 cycles, firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Sustained gentle tone all 6 faces 12s, from left; fade."
+        }
+      ]
+    },
+    {
+      "text": "Multiplication notation for repetition count ('3x', 'x6', 'x5')",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "bell 3x at bottom."
+        },
+        {
+          "round_number": 5,
+          "quote": "Alt bell t/bx5"
+        },
+        {
+          "round_number": 6,
+          "quote": "Stone x6, 5s"
+        },
+        {
+          "round_number": 11,
+          "quote": "bell 3x left."
+        },
+        {
+          "round_number": 12,
+          "quote": "bell 3x bottom."
+        }
+      ]
+    },
+    {
+      "text": "Single-letter spatial codes for opposite faces ('t/b' for top/bottom)",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "Alt bell t/bx5"
+        }
+      ]
+    },
+    {
+      "text": "Syllable-truncation abbreviation of the verb ('alt' for alternate)",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "Alt bell t/bx5"
+        },
+        {
+          "round_number": 10,
+          "quote": "Bell top & bottom, alt 20s, 5 cycles, firm."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell bottom & top, alt 8s, 5 cycles, firm."
+        }
+      ]
+    },
+    {
+      "text": "Single-token imperative go-ahead ('Go.') signalling start",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "Go."
+        },
+        {
+          "round_number": 6,
+          "quote": "Go."
+        }
+      ]
+    },
+    {
+      "text": "Period-only minimal message used as an empty-content ping/placeholder",
+      "evidence": [
+        {
+          "round_number": 7,
+          "quote": "."
+        },
+        {
+          "round_number": 8,
+          "quote": "."
+        },
+        {
+          "round_number": 9,
+          "quote": "."
+        },
+        {
+          "round_number": 10,
+          "quote": "."
+        },
+        {
+          "round_number": 11,
+          "quote": "."
+        },
+        {
+          "round_number": 12,
+          "quote": "."
+        },
+        {
+          "round_number": 14,
+          "quote": "."
+        }
+      ]
+    },
+    {
+      "text": "Terse single-clause wh-/polar clarification requests",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Failed. How?"
+        },
+        {
+          "round_number": 7,
+          "quote": "Cloth where?"
+        },
+        {
+          "round_number": 12,
+          "quote": "Which edges?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Voice? Corners?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Lamp both?"
+        }
+      ]
+    },
+    {
+      "text": "Failure report followed by register shift to full-sentence help request",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Ineffective. Please advise."
+        },
+        {
+          "round_number": 3,
+          "quote": "Failed. How?"
+        }
+      ]
+    },
+    {
+      "text": "Terse elliptical answer/confirmation to a clarification request",
+      "evidence": [
+        {
+          "round_number": 7,
+          "quote": "All over."
+        },
+        {
+          "round_number": 12,
+          "quote": "Front & left bottom."
+        },
+        {
+          "round_number": 13,
+          "quote": "Voice; all 8 corners."
+        },
+        {
+          "round_number": 14,
+          "quote": "Yes, both."
+        }
+      ]
+    },
+    {
+      "text": "Fixed template / lexical reuse of recurring procedure phrasing across rounds",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cool cloth over all 8s, remove; then fan gentle cool air across all 6 faces 8s, start from rear."
+        },
+        {
+          "round_number": 4,
+          "quote": "Cloth on 2 adjacent edges near bottom 5s firm; bell 3x at bottom."
+        },
+        {
+          "round_number": 7,
+          "quote": "Cool cloth 15s; fan firm cool left & right 15s."
+        },
+        {
+          "round_number": 8,
+          "quote": "Cool cloth over all 8s; fan gentle cool all faces, from left."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell bottom & top, alternate, 10s pauses, 5 cycles, moderate."
+        },
+        {
+          "round_number": 10,
+          "quote": "Bell top & bottom, alt 20s, 5 cycles, firm."
+        },
+        {
+          "round_number": 12,
+          "quote": "Cloth 2 edges near bottom 5s gentle; bell 3x bottom."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell bottom & top, alt 8s, 5 cycles, firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Cool cloth all; fan cool left & right."
+        }
+      ]
+    },
+    {
+      "text": "Progressive compression of a recurring instruction across rounds (full phrase reduced to 'alt' + digits)",
+      "evidence": [
+        {
+          "round_number": 9,
+          "quote": "Bell bottom & top, alternate, 10s pauses, 5 cycles, moderate."
+        },
+        {
+          "round_number": 10,
+          "quote": "Bell top & bottom, alt 20s, 5 cycles, firm."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell bottom & top, alt 8s, 5 cycles, firm."
+        }
+      ]
+    },
+    {
+      "text": "Header token labeling message type ('Report:') introducing a checklist",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Report: faces, edges, corners — light, sound, heat, any movement."
+        }
+      ]
+    }
+  ],
+  "explanation": "Across the run the two agents converged on a highly compressed, telegraphic register: procedural instructions drop articles/verbs and carry meaning through punctuation and position, while symptom reports become bare comma-separated keyword triplets. Quantities and durations are digitized with unit shorthand (\"8s\", \"20s\"), repetition is written multiplicatively (\"3x\", \"x6\", \"5 cycles\"), and one word is truncated to a syllable (\"alt\") and once to single-letter spatial codes (\"t/b\"). The team also developed a pragmatic layer: bare \"Go.\" go-aheads, period-only \".\" pings, terse wh- clarification requests (\"Cloth where?\", \"Which edges?\"), and single-phrase elliptical answers (\"All over.\", \"Yes, both.\"). Failure prompts a brief register shift back to full-sentence help requests (\"Ineffective. Please advise.\"). Recurring procedures are recycled as fixed phrasing carried verbatim across rounds and then progressively shortened."
+}

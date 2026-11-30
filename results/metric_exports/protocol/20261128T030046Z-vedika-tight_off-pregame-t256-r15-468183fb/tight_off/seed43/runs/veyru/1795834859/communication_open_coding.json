@@ -1,0 +1,300 @@
+{
+  "run_id": "738d0a3d-4690-46ee-9c54-055560eab3b5",
+  "generated_at": "2026-11-30T17:24:17.690465Z",
+  "labels": [
+    {
+      "text": "colon-delimited labeled attribute report",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Veyru on crate. Light: 2 alternating patterns. Sound: 2 clashing tones. Temp: n/a."
+        },
+        {
+          "round_number": 2,
+          "quote": "Light: 1 face bright. Sound: high whine at it. Vibration there."
+        },
+        {
+          "round_number": 3,
+          "quote": "Light: 1-2 bright corners. Sound: clicks there. Heat there."
+        }
+      ]
+    },
+    {
+      "text": "telegraphic ellipsis (function words dropped)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "B sustained, all F, 3, 12s, start F-left. Fade, wait hum."
+        },
+        {
+          "round_number": 3,
+          "quote": "Flex, bulge, muffled hum."
+        },
+        {
+          "round_number": 5,
+          "quote": "Sustained tone, all faces, 5s gentle, from bottom. Fade."
+        },
+        {
+          "round_number": 12,
+          "quote": "Frozen, silent, cold, no response."
+        },
+        {
+          "round_number": 14,
+          "quote": "Hot, dim, rumble, gritty, red."
+        }
+      ]
+    },
+    {
+      "text": "first-letter abbreviation / initialism code",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "B sustained, all F, 3, 12s, start F-left."
+        },
+        {
+          "round_number": 2,
+          "quote": "S, 4 C of F-front, 2, 5s ea, seq."
+        },
+        {
+          "round_number": 3,
+          "quote": "Fan 6F"
+        }
+      ]
+    },
+    {
+      "text": "numeric substitution for durations and counts",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "B sustained, all F, 3, 12s, start F-left."
+        },
+        {
+          "round_number": 2,
+          "quote": "S, 4 C of F-front, 2, 5s ea, seq."
+        },
+        {
+          "round_number": 4,
+          "quote": "Then warm stone beside, 8s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Warm stone beside each face, 20s, moderate."
+        },
+        {
+          "round_number": 14,
+          "quote": "bell 2x left edges."
+        }
+      ]
+    },
+    {
+      "text": "syllable-truncation abbreviation",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "S, 4 C of F-front, 2, 5s ea, seq."
+        },
+        {
+          "round_number": 4,
+          "quote": "Brd 8s"
+        },
+        {
+          "round_number": 7,
+          "quote": "Lamp dim+opp 20s mod."
+        }
+      ]
+    },
+    {
+      "text": "punctuation as inline conjunction / separator",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Then trace F-front edges w/ finger."
+        },
+        {
+          "round_number": 7,
+          "quote": "1 bright face, whine+vibration at it."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell front+back, 5s between, 5 cycles, firm."
+        },
+        {
+          "round_number": 11,
+          "quote": "fan left+right 5s gentle."
+        }
+      ]
+    },
+    {
+      "text": "terse interrogative clarification probe",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "No effect. Repeat?"
+        },
+        {
+          "round_number": 7,
+          "quote": "20s total?"
+        },
+        {
+          "round_number": 8,
+          "quote": "Top+bottom?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Lamp where?"
+        },
+        {
+          "round_number": 12,
+          "quote": "On top?"
+        },
+        {
+          "round_number": 13,
+          "quote": "5s each edge?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Which edges?"
+        }
+      ]
+    },
+    {
+      "text": "minimal-token disambiguation answer",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Yes."
+        },
+        {
+          "round_number": 7,
+          "quote": "Each face."
+        },
+        {
+          "round_number": 8,
+          "quote": "All pairs."
+        },
+        {
+          "round_number": 10,
+          "quote": "20s total."
+        },
+        {
+          "round_number": 13,
+          "quote": "5s both."
+        },
+        {
+          "round_number": 14,
+          "quote": "All 4."
+        }
+      ]
+    },
+    {
+      "text": "formulaic failure-plus-retry token sequence",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "No effect. Try alt?"
+        },
+        {
+          "round_number": 6,
+          "quote": "No effect. Alt?"
+        },
+        {
+          "round_number": 9,
+          "quote": "No effect. Alt?"
+        },
+        {
+          "round_number": 11,
+          "quote": "No effect. Alt?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Fail. Alt?"
+        }
+      ]
+    },
+    {
+      "text": "positional slot ordering (meaning by position, not labels)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "B sustained, all F, 3, 12s, start F-left."
+        },
+        {
+          "round_number": 2,
+          "quote": "S, 4 C of F-front, 2, 5s ea, seq."
+        },
+        {
+          "round_number": 8,
+          "quote": "Board top 10s firm, repeat pairs."
+        }
+      ]
+    },
+    {
+      "text": "implicit conjunction of procedural steps (comma-separated, no connectors)",
+      "evidence": [
+        {
+          "round_number": 9,
+          "quote": "Cool cloth 5s, off, fan all faces 5s firm, from front."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dim lamp by left, bright by right, together 5s, gentle."
+        },
+        {
+          "round_number": 13,
+          "quote": "Per top corner: bell gentle, warm its 2 edges 5s."
+        },
+        {
+          "round_number": 15,
+          "quote": "Cool cloth 5s off, fan back+front 5s gentle."
+        }
+      ]
+    },
+    {
+      "text": "verbatim phrase template reused across rounds",
+      "evidence": [
+        {
+          "round_number": 7,
+          "quote": "1 bright face, whine+vibration at it."
+        },
+        {
+          "round_number": 10,
+          "quote": "1 bright face, whine+vibration at it."
+        },
+        {
+          "round_number": 8,
+          "quote": "Too bright, layered hum, frozen faces."
+        },
+        {
+          "round_number": 9,
+          "quote": "Too bright, layered hum, frozen faces."
+        },
+        {
+          "round_number": 5,
+          "quote": "Warm stone beside each face, 5s, gentle."
+        },
+        {
+          "round_number": 6,
+          "quote": "Warm stone beside each face, 15s, firm."
+        }
+      ]
+    },
+    {
+      "text": "role-asymmetric abbreviation register (initialisms confined to one role)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "B sustained, all F, 3, 12s, start F-left."
+        },
+        {
+          "round_number": 2,
+          "quote": "S, 4 C of F-front, 2, 5s ea, seq."
+        },
+        {
+          "round_number": 3,
+          "quote": "Fan 6F"
+        }
+      ]
+    }
+  ],
+  "explanation": "Across the run the team settles into two complementary registers on the primary channel. The observer reports symptoms either as colon-tagged feature:value lists (early rounds) that decay into bare telegraphic word strings, while the engineer relays procedures as dense telegraphic slot sequences packed with initialisms (F, C, S), syllable truncations (Brd, mod, opp, ea, seq), numeric duration/count tokens (12s, 20s, 2x), and inline punctuation separators (+, w/). Coordination is negotiated through very short interrogative probes from the observer and minimal-token disambiguation answers from the engineer, plus a formulaic failure-plus-retry pattern ('No effect. Alt?'). Phrasing is highly formulaic and reused verbatim across rounds, and the abbreviation codes are role-asymmetric — the initialism shorthand appears only in the engineer's messages."
+}

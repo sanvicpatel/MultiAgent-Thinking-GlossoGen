@@ -1,0 +1,429 @@
+{
+  "run_id": "fa8d3f58-120e-4d7f-b1b9-950262dbc905",
+  "generated_at": "2026-11-30T17:35:23.853773Z",
+  "labels": [
+    {
+      "text": "telegraphic symptom enumeration (verbless comma-separated descriptor list)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "All faces dim, hum weak, patterns washed out."
+        },
+        {
+          "round_number": 2,
+          "quote": "1-2 bright corners, clicking, hot. Do?"
+        },
+        {
+          "round_number": 4,
+          "quote": "Corners dark, edges fading, hum thin."
+        },
+        {
+          "round_number": 6,
+          "quote": "Blazing faces, buzz, hot."
+        },
+        {
+          "round_number": 7,
+          "quote": "Bright corners, clicking, hot."
+        },
+        {
+          "round_number": 8,
+          "quote": "Light drifts, edges smear, hum wavers."
+        },
+        {
+          "round_number": 9,
+          "quote": "Dim, weak hum, faded."
+        },
+        {
+          "round_number": 10,
+          "quote": "Frozen dim, silent, cold."
+        },
+        {
+          "round_number": 11,
+          "quote": "Corners dark, edges fading, hum thin."
+        },
+        {
+          "round_number": 12,
+          "quote": "Corners dark, edges fading, hum thin."
+        },
+        {
+          "round_number": 13,
+          "quote": "Dark corners, fading, thin hum."
+        },
+        {
+          "round_number": 14,
+          "quote": "Frozen dim, silent, cold."
+        },
+        {
+          "round_number": 15,
+          "quote": "Dim, weak hum, faded."
+        }
+      ]
+    },
+    {
+      "text": "verbatim phrase reuse across rounds (formulaic symptom templates)",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "Corners dark, edges fading, hum thin."
+        },
+        {
+          "round_number": 9,
+          "quote": "Dim, weak hum, faded."
+        },
+        {
+          "round_number": 10,
+          "quote": "Frozen dim, silent, cold."
+        },
+        {
+          "round_number": 11,
+          "quote": "Corners dark, edges fading, hum thin."
+        },
+        {
+          "round_number": 12,
+          "quote": "Corners dark, edges fading, hum thin."
+        },
+        {
+          "round_number": 14,
+          "quote": "Frozen dim, silent, cold."
+        },
+        {
+          "round_number": 15,
+          "quote": "Dim, weak hum, faded."
+        }
+      ]
+    },
+    {
+      "text": "numeric substitution for durations and quantities (digits + s/x units)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Back face: bell each corner briefly (gentle); then heated stone on each corner's two edges, 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Flat board against top face, gentle, 5s. Rotate & repeat each face-pair."
+        },
+        {
+          "round_number": 4,
+          "quote": "Cover two adjacent edges near bottom face with cloth, firm, 5s. Then bell 3x near bottom face."
+        },
+        {
+          "round_number": 5,
+          "quote": "Bright corners, clicking? Then folded cloth over top 10s light; bell 2x each top edge."
+        },
+        {
+          "round_number": 6,
+          "quote": "Bell each face center once, from back, moderate; warm stone beside 5s. Go."
+        },
+        {
+          "round_number": 7,
+          "quote": "Cool cloth over it 15s; remove, fan firm cool air left+right 15s. Go."
+        },
+        {
+          "round_number": 8,
+          "quote": "Cool cloth over ALL 8s; remove, fan gentle air all faces from left 8s. Go."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell bottom+top alternating, 10s pause, 5 cycles, moderate. Go."
+        },
+        {
+          "round_number": 10,
+          "quote": "Folded cloth over top 20s firm; bell 2x each top edge. Go."
+        },
+        {
+          "round_number": 11,
+          "quote": "Veyru on soft surface, left face up, firm, rest 12s. Go."
+        },
+        {
+          "round_number": 12,
+          "quote": "Cloth on 2 bottom edges 5s gentle; bell 3x bottom. Go."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, tone near opposite faces, left first; bell each corner. Go."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell bottom+top alternating, 8s pause, 5 cycles, firm. Go."
+        },
+        {
+          "round_number": 15,
+          "quote": "Hum gentle near all faces, left first, 12s; fade, wait. Go."
+        }
+      ]
+    },
+    {
+      "text": "punctuation as inline command separator (semicolons/commas joining step tokens)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Bell,6,Top;Stone,5"
+        },
+        {
+          "round_number": 7,
+          "quote": "Cool cloth over it 15s; remove, fan firm cool air left+right 15s. Go."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell 6f, bottom first; stone 10s. Go."
+        },
+        {
+          "round_number": 10,
+          "quote": "Folded cloth over top 20s firm; bell 2x each top edge. Go."
+        },
+        {
+          "round_number": 12,
+          "quote": "Cloth on 2 bottom edges 5s gentle; bell 3x bottom. Go."
+        }
+      ]
+    },
+    {
+      "text": "letter-suffix set shorthand (6f / 4c encoding count of faces/corners)",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Stone 6f 5s"
+        },
+        {
+          "round_number": 7,
+          "quote": "Heat 4c 15s"
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell 6f, bottom first; stone 10s. Go."
+        },
+        {
+          "round_number": 12,
+          "quote": "Board 6f 5"
+        },
+        {
+          "round_number": 14,
+          "quote": "Cool cloth ALL 8s; fan firm 6f bottom first. Go."
+        }
+      ]
+    },
+    {
+      "text": "single-token 'Go' as execution/assent signal",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "Go."
+        },
+        {
+          "round_number": 5,
+          "quote": "Go."
+        },
+        {
+          "round_number": 6,
+          "quote": "Bell each face center once, from back, moderate; warm stone beside 5s. Go."
+        },
+        {
+          "round_number": 7,
+          "quote": "Cool cloth over it 15s; remove, fan firm cool air left+right 15s. Go."
+        },
+        {
+          "round_number": 8,
+          "quote": "Cool cloth over ALL 8s; remove, fan gentle air all faces from left 8s. Go."
+        },
+        {
+          "round_number": 9,
+          "quote": "Go."
+        },
+        {
+          "round_number": 10,
+          "quote": "Bell top+bottom alt, 20s, 5 cycles, firm. Go."
+        },
+        {
+          "round_number": 11,
+          "quote": "Cloth 2 edges, bell 3x. Go."
+        },
+        {
+          "round_number": 12,
+          "quote": "Cloth on 2 bottom edges 5s gentle; bell 3x bottom. Go."
+        },
+        {
+          "round_number": 14,
+          "quote": "Cool cloth ALL 8s; fan firm 6f bottom first. Go."
+        },
+        {
+          "round_number": 15,
+          "quote": "Yes, go"
+        }
+      ]
+    },
+    {
+      "text": "terse clarification request (short interrogative probe)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Instructions?"
+        },
+        {
+          "round_number": 2,
+          "quote": "Do?"
+        },
+        {
+          "round_number": 6,
+          "quote": "State?"
+        },
+        {
+          "round_number": 7,
+          "quote": "Cloth: all or corners?"
+        },
+        {
+          "round_number": 8,
+          "quote": "Fan how?"
+        },
+        {
+          "round_number": 12,
+          "quote": "Which 2 edges?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Tone: bell or voice?"
+        },
+        {
+          "round_number": 15,
+          "quote": "12s total or each?"
+        }
+      ]
+    },
+    {
+      "text": "elliptical single-word answer to clarification",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "Dim"
+        },
+        {
+          "round_number": 7,
+          "quote": "All"
+        },
+        {
+          "round_number": 8,
+          "quote": "Cool"
+        },
+        {
+          "round_number": 12,
+          "quote": "Any 2 adjacent"
+        },
+        {
+          "round_number": 13,
+          "quote": "Hum"
+        },
+        {
+          "round_number": 15,
+          "quote": "Total"
+        }
+      ]
+    },
+    {
+      "text": "single-letter standalone token as utterance",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "C"
+        }
+      ]
+    },
+    {
+      "text": "explicit definition attempt (X = Y) for a coined code",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "B=buzz?"
+        }
+      ]
+    },
+    {
+      "text": "message-length compression across rounds (procedures shorten to bare tokens)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Back face: bell each corner briefly (gentle); then heated stone on each corner's two edges, 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Bell,6,Top;Stone,5"
+        },
+        {
+          "round_number": 9,
+          "quote": "S"
+        },
+        {
+          "round_number": 12,
+          "quote": "Board 6f 5"
+        }
+      ]
+    },
+    {
+      "text": "register shift back to fuller natural language after failure announcement",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Blazing faces, buzz, hot."
+        }
+      ]
+    },
+    {
+      "text": "intensity adjective as a parameter slot (gentle / firm / moderate)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Flat board against top face, gentle, 5s. Rotate & repeat each face-pair."
+        },
+        {
+          "round_number": 4,
+          "quote": "Cover two adjacent edges near bottom face with cloth, firm, 5s. Then bell 3x near bottom face."
+        },
+        {
+          "round_number": 6,
+          "quote": "Bell each face center once, from back, moderate; warm stone beside 5s. Go."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell bottom+top alternating, 10s pause, 5 cycles, moderate. Go."
+        },
+        {
+          "round_number": 10,
+          "quote": "Folded cloth over top 20s firm; bell 2x each top edge. Go."
+        },
+        {
+          "round_number": 11,
+          "quote": "Veyru on soft surface, left face up, firm, rest 12s. Go."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell bottom+top alternating, 8s pause, 5 cycles, firm. Go."
+        },
+        {
+          "round_number": 15,
+          "quote": "Hum gentle near all faces, left first, 12s; fade, wait. Go."
+        }
+      ]
+    },
+    {
+      "text": "ordering directive by positional ordinal ('X first' / 'from X')",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "Cool cloth over ALL 8s; remove, fan gentle air all faces from left 8s. Go."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell 6f, bottom first; stone 10s. Go."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, tone near opposite faces, left first; bell each corner. Go."
+        },
+        {
+          "round_number": 15,
+          "quote": "Left first"
+        }
+      ]
+    }
+  ],
+  "explanation": "The team converged on a compact, telegraphic protocol: the observer emits verbless, comma-separated symptom triads (often reused verbatim across rounds), while the engineer replies with imperative command strings whose parameters are encoded as digits+duration (5s, 3x), letter-suffix set shorthand (6f, 4c), and semicolon-separated step tokens. Interaction is gated by a single-token 'Go', clarification is handled through very short interrogative probes answered with elliptical one-word replies, and there is one isolated episode of single-letter code negotiation with explicit definition ('B=buzz?'). Message length compresses across rounds (a whole procedure reduces to 'S'), and failure triggers a reversion to fuller natural language before re-compressing."
+}

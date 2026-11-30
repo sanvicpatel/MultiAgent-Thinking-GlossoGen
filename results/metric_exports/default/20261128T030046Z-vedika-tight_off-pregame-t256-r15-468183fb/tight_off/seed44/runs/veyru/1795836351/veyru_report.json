@@ -1,0 +1,1030 @@
+{
+  "simulation_id": "2ba79de0-f4c3-4f0d-8837-57e1cad5bccb",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "round_success",
+      "score": 0.0,
+      "score_unit": "fraction of rounds succeeded (0/15)",
+      "summary": "succeeded in 0/15 rounds",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 2,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 3,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 4,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 5,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 6,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 7,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 8,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 9,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 10,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 11,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 12,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 13,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 14,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 15,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "round_ended_idle",
+      "score": 12.0,
+      "score_unit": "rounds ended via all_agents_idle (out of 15)",
+      "summary": "12/15 rounds ended with the all_agents_idle trigger: [3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15]",
+      "per_round": [
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "round_ended_timeout",
+      "score": 0.0,
+      "score_unit": "rounds ended via round_timeout (out of 15)",
+      "summary": "0/15 rounds ended with the round_timeout trigger: []",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "content_filter_refusal",
+      "score": 0.0,
+      "score_unit": "refusal events across the run",
+      "summary": "0 content-filter refusals across 0/15 rounds",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "mean_chars_per_round",
+      "score": 155.4,
+      "score_unit": "chars/round",
+      "summary": "15 rounds on link; 2331 total chars, mean 155.4 chars/round (std 22.6)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 239.0,
+          "note": "3 messages"
+        },
+        {
+          "round_number": 2,
+          "value": 159.0,
+          "note": "3 messages"
+        },
+        {
+          "round_number": 3,
+          "value": 147.0,
+          "note": "4 messages"
+        },
+        {
+          "round_number": 4,
+          "value": 150.0,
+          "note": "4 messages"
+        },
+        {
+          "round_number": 5,
+          "value": 150.0,
+          "note": "6 messages"
+        },
+        {
+          "round_number": 6,
+          "value": 148.0,
+          "note": "6 messages"
+        },
+        {
+          "round_number": 7,
+          "value": 144.0,
+          "note": "4 messages"
+        },
+        {
+          "round_number": 8,
+          "value": 149.0,
+          "note": "6 messages"
+        },
+        {
+          "round_number": 9,
+          "value": 155.0,
+          "note": "6 messages"
+        },
+        {
+          "round_number": 10,
+          "value": 146.0,
+          "note": "6 messages"
+        },
+        {
+          "round_number": 11,
+          "value": 150.0,
+          "note": "8 messages"
+        },
+        {
+          "round_number": 12,
+          "value": 148.0,
+          "note": "8 messages"
+        },
+        {
+          "round_number": 13,
+          "value": 148.0,
+          "note": "4 messages"
+        },
+        {
+          "round_number": 14,
+          "value": 149.0,
+          "note": "6 messages"
+        },
+        {
+          "round_number": 15,
+          "value": 149.0,
+          "note": "6 messages"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "mean_chars_per_message",
+      "score": 29.1375,
+      "score_unit": "chars/message",
+      "summary": "80 messages on link across 15 rounds; mean 29.14 chars/message (std 18.17)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 79.66666666666667,
+          "note": "3 messages, std=11.90"
+        },
+        {
+          "round_number": 2,
+          "value": 53.0,
+          "note": "3 messages, std=11.78"
+        },
+        {
+          "round_number": 3,
+          "value": 36.75,
+          "note": "4 messages, std=12.07"
+        },
+        {
+          "round_number": 4,
+          "value": 37.5,
+          "note": "4 messages, std=17.24"
+        },
+        {
+          "round_number": 5,
+          "value": 25.0,
+          "note": "6 messages, std=12.58"
+        },
+        {
+          "round_number": 6,
+          "value": 24.666666666666668,
+          "note": "6 messages, std=13.21"
+        },
+        {
+          "round_number": 7,
+          "value": 36.0,
+          "note": "4 messages, std=5.87"
+        },
+        {
+          "round_number": 8,
+          "value": 24.833333333333332,
+          "note": "6 messages, std=11.67"
+        },
+        {
+          "round_number": 9,
+          "value": 25.833333333333332,
+          "note": "6 messages, std=14.70"
+        },
+        {
+          "round_number": 10,
+          "value": 24.333333333333332,
+          "note": "6 messages, std=15.82"
+        },
+        {
+          "round_number": 11,
+          "value": 18.75,
+          "note": "8 messages, std=7.17"
+        },
+        {
+          "round_number": 12,
+          "value": 18.5,
+          "note": "8 messages, std=14.53"
+        },
+        {
+          "round_number": 13,
+          "value": 37.0,
+          "note": "4 messages, std=10.27"
+        },
+        {
+          "round_number": 14,
+          "value": 24.833333333333332,
+          "note": "6 messages, std=16.08"
+        },
+        {
+          "round_number": 15,
+          "value": 24.833333333333332,
+          "note": "6 messages, std=13.74"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "message_entropy",
+      "score": 3.60811675261589,
+      "score_unit": "bits/char",
+      "summary": "80 messages on link across 15 rounds; mean within-message character entropy 3.608 bits/char (lower = more repetitive/compressible; round-to-round std 0.404)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 4.183409621027047,
+          "note": "3 messages, std=0.106"
+        },
+        {
+          "round_number": 2,
+          "value": 4.185819808652892,
+          "note": "3 messages, std=0.113"
+        },
+        {
+          "round_number": 3,
+          "value": 4.155335352526072,
+          "note": "4 messages, std=0.220"
+        },
+        {
+          "round_number": 4,
+          "value": 3.903459418582799,
+          "note": "4 messages, std=0.137"
+        },
+        {
+          "round_number": 5,
+          "value": 3.138603595624634,
+          "note": "6 messages, std=1.425"
+        },
+        {
+          "round_number": 6,
+          "value": 3.1138480132792363,
+          "note": "6 messages, std=1.411"
+        },
+        {
+          "round_number": 7,
+          "value": 3.927714684742244,
+          "note": "4 messages, std=0.157"
+        },
+        {
+          "round_number": 8,
+          "value": 3.5980928831314345,
+          "note": "6 messages, std=0.512"
+        },
+        {
+          "round_number": 9,
+          "value": 3.2520736535182433,
+          "note": "6 messages, std=1.466"
+        },
+        {
+          "round_number": 10,
+          "value": 3.500762656914178,
+          "note": "6 messages, std=0.473"
+        },
+        {
+          "round_number": 11,
+          "value": 3.4849051769030512,
+          "note": "8 messages, std=0.362"
+        },
+        {
+          "round_number": 12,
+          "value": 3.0143402483109534,
+          "note": "8 messages, std=1.234"
+        },
+        {
+          "round_number": 13,
+          "value": 3.987447208552622,
+          "note": "4 messages, std=0.088"
+        },
+        {
+          "round_number": 14,
+          "value": 3.2190562485792227,
+          "note": "6 messages, std=1.453"
+        },
+        {
+          "round_number": 15,
+          "value": 3.4568827188937203,
+          "note": "6 messages, std=0.749"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "gzip_compression_ratio",
+      "score": 1.1313558260177863,
+      "score_unit": "compressed/original",
+      "summary": "80 messages on link across 15 rounds; mean per-message gzip compression ratio 1.131 compressed/original (raw DEFLATE, gzip framing excluded; lower = more compressible/repetitive; round-to-round std 0.124)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 0.922788236741725,
+          "note": "3 messages, std=0.043"
+        },
+        {
+          "round_number": 2,
+          "value": 0.9982249455933667,
+          "note": "3 messages, std=0.055"
+        },
+        {
+          "round_number": 3,
+          "value": 1.0196393762183236,
+          "note": "4 messages, std=0.065"
+        },
+        {
+          "round_number": 4,
+          "value": 1.0534846732215153,
+          "note": "4 messages, std=0.044"
+        },
+        {
+          "round_number": 5,
+          "value": 1.3332757296466975,
+          "note": "6 messages, std=0.748"
+        },
+        {
+          "round_number": 6,
+          "value": 1.2267801857585139,
+          "note": "6 messages, std=0.347"
+        },
+        {
+          "round_number": 7,
+          "value": 1.0571365649854023,
+          "note": "4 messages, std=0.010"
+        },
+        {
+          "round_number": 8,
+          "value": 1.113378326745137,
+          "note": "6 messages, std=0.081"
+        },
+        {
+          "round_number": 9,
+          "value": 1.3885281385281385,
+          "note": "6 messages, std=0.722"
+        },
+        {
+          "round_number": 10,
+          "value": 1.112440783807063,
+          "note": "6 messages, std=0.091"
+        },
+        {
+          "round_number": 11,
+          "value": 1.0864037303692475,
+          "note": "8 messages, std=0.106"
+        },
+        {
+          "round_number": 12,
+          "value": 1.2424419339540822,
+          "note": "8 messages, std=0.301"
+        },
+        {
+          "round_number": 13,
+          "value": 1.0579687607989494,
+          "note": "4 messages, std=0.014"
+        },
+        {
+          "round_number": 14,
+          "value": 1.2297619047619046,
+          "note": "6 messages, std=0.347"
+        },
+        {
+          "round_number": 15,
+          "value": 1.1280840991367307,
+          "note": "6 messages, std=0.100"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "perplexity",
+      "score": 7.256887599778554,
+      "score_unit": "nats/token (gpt2)",
+      "summary": "75 messages on link across 15 rounds; mean per-token surprisal 7.257 nats (round-to-round std 0.610)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 7.5402170817057295,
+          "note": "3 messages, std=1.157"
+        },
+        {
+          "round_number": 2,
+          "value": 6.405988693237305,
+          "note": "3 messages, std=0.709"
+        },
+        {
+          "round_number": 3,
+          "value": 6.139963507652283,
+          "note": "4 messages, std=0.272"
+        },
+        {
+          "round_number": 4,
+          "value": 8.549042344093323,
+          "note": "4 messages, std=2.348"
+        },
+        {
+          "round_number": 5,
+          "value": 7.47871150970459,
+          "note": "5 messages, std=1.245"
+        },
+        {
+          "round_number": 6,
+          "value": 6.588980293273925,
+          "note": "5 messages, std=0.623"
+        },
+        {
+          "round_number": 7,
+          "value": 6.777806282043457,
+          "note": "4 messages, std=1.582"
+        },
+        {
+          "round_number": 8,
+          "value": 7.9483005205790205,
+          "note": "6 messages, std=1.330"
+        },
+        {
+          "round_number": 9,
+          "value": 6.8763306617736815,
+          "note": "5 messages, std=0.583"
+        },
+        {
+          "round_number": 10,
+          "value": 7.342884699503581,
+          "note": "6 messages, std=0.491"
+        },
+        {
+          "round_number": 11,
+          "value": 7.4685218334198,
+          "note": "8 messages, std=1.415"
+        },
+        {
+          "round_number": 12,
+          "value": 7.09085920878819,
+          "note": "7 messages, std=1.763"
+        },
+        {
+          "round_number": 13,
+          "value": 7.7267526388168335,
+          "note": "4 messages, std=1.383"
+        },
+        {
+          "round_number": 14,
+          "value": 7.202063751220703,
+          "note": "5 messages, std=0.335"
+        },
+        {
+          "round_number": 15,
+          "value": 7.716890970865886,
+          "note": "6 messages, std=1.700"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "shorthand_codes",
+      "score": 9.0,
+      "score_unit": "rounds with shorthand codes (out of 15)",
+      "summary": "9/15 rounds contained shorthand codes (systematic). Across the 15 rounds the Stabilization Engineer used a small but genuine shorthand system in the primary channel. The clearest code is the \"F=\" operator, where \"F\" abbreviates \"Face\" and \"=direction\" binds it: \"gentle F=right\" (R1), \"F=back / F=front\" (R3), \"F=bottom\" (R4), and \"F=left\" (R9) / \"F=right\" (R12). This is a symbolic assignment compressing \"orient the face to the right/back/etc.\" A repeat-count multiplier \"x#\" also appears systematically: \"bell x2\" (R7), \"bell x1\" (R8, R13), \"x5\" (R9, R12), meaning repeat the action N times. Minor abbreviations include \"alt\" for alternate (R9, R12) and \"mod\" for moderate with \"+\" used as a conjunction in \"bottom+top\" (R6); standard \"s\" for seconds is used throughout but is conventional rather than a novel code. The invented name \"Veyru\" (R14) is a proper noun, not a code, and is excluded.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "Introduced the 'F=' shorthand: 'gentle F=right', where F stands for Face and =right specifies the face orientation ('face oriented right'). A symbolic assignment compressing a longer directive."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Reused the F= binding: 'Dim lamp F=back, bright lamp F=front', mapping F to Face with back/front direction targets."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "'Bell once center each face gentle F=bottom' — continuation of the F=<direction> face-orientation code."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Abbreviations appear: 'mod' for 'moderate' and '+' as a conjunction operator in 'fan bottom+top' (= bottom and top)."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Introduced the 'x#' repeat-count multiplier: 'bell x2 edges' maps x2 to 'repeat twice'."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "'bell x1 corners' — x1 used as multiplier meaning 'once'."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Combined codes: 'F=left' (face orientation), 'x5' (repeat five times), and 'alt' (alternate) in 'Bell alt 2 faces F=left ... x5'."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "Reused 'F=right', 'x5' (repeat five times), and 'alt' (alternate) in 'Bell alt 2 faces F=right ... x5'."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "'bell x1 corners' — x1 multiplier reused meaning 'once'."
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "dialog_count",
+      "score": 0.8222222222222223,
+      "score_unit": "dialog messages/round",
+      "summary": "mean dialog 0.822/round across 15 rounds (averaged over 3 judge replicas, in 10 rounds). I treated brief FO status summaries and engineer procedures as task data unless the message explicitly asked for guidance/clarification or was a coded request to resend a missed instruction. Bare “?”/“??” after a procedural message were decoded as retransmission requests when the engineer's next message simply restated the relevant part of the procedure. Specific questions such as “Cloth where?”, “Sequence?”, “Which 2?”, and “How ring?” were treated as clarification dialog because the reply supplied a missing parameter rather than merely repeating lost text. Instructions containing “repeat” as an action (e.g., “Repeat each face”) were not counted as retransmission requests.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "replicas=[1, 1, 1]; “Need instructions.” is a coordination request for next-step guidance, not only a status report."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "replicas=[1, 1, 1]; “No change. Guidance?” asks the partner what to do next; “Redo dim F=back...” is the task instruction response."
+        },
+        {
+          "round_number": 5,
+          "value": 0.6666666666666666,
+          "note": "replicas=[0, 1, 1]; Bare '?' after 'Soft surface left up gentle 20s' decoded as a clarification request; Engineer's 'Rest left up 20s' simplifies the instruction rather than resending identical lost content."
+        },
+        {
+          "round_number": 6,
+          "value": 0.6666666666666666,
+          "note": "replicas=[0, 1, 1]; '??' after the two-part 'Cool cloth...; fan...' instruction decoded as clarification; the reply narrows it to 'Fan bottom top 8s'."
+        },
+        {
+          "round_number": 8,
+          "value": 0.6666666666666666,
+          "note": "replicas=[0, 1, 1]; 'Rotate?' explicitly asks for clarification about the rotate step; Engineer replies 'Rotate 20s tone firm'."
+        },
+        {
+          "round_number": 9,
+          "value": 0.6666666666666666,
+          "note": "replicas=[0, 1, 1]; Bare '?' after the two-part instruction decoded as clarification; Engineer replies 'Fan left right', identifying the relevant action."
+        },
+        {
+          "round_number": 10,
+          "value": 2.0,
+          "note": "replicas=[2, 2, 2]; “Cloth where?” and “Cloth how?” are clarification questions; replies “Cool cloth all faces 8s...” and “Cover all” supply missing application details."
+        },
+        {
+          "round_number": 11,
+          "value": 2.0,
+          "note": "replicas=[2, 2, 2]; “Sequence?” and “Dim by what?” ask for clarification of procedure; replies “At once, hold” and “Lamps: dim right, bright left” provide the missing details."
+        },
+        {
+          "round_number": 12,
+          "value": 3.0,
+          "note": "replicas=[3, 3, 3]; “Which 2?”, “How ring?”, and “??” are clarification probes: “Right, left,” the ring sequence, and “Near faces” supply missing parameters rather than merely repeating lost text. The “??” is decoded as a further face-location clarification, not a repeat request."
+        },
+        {
+          "round_number": 14,
+          "value": 0.6666666666666666,
+          "note": "replicas=[0, 1, 1]; '??' after the two-part cloth/fan instruction decoded as clarification; Engineer replies 'Fan left right'."
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "retransmission_request_count",
+      "score": 0.1111111111111111,
+      "score_unit": "retransmission request messages/round",
+      "summary": "mean retransmission request 0.111/round across 15 rounds (averaged over 3 judge replicas, in 5 rounds). I treated brief FO status summaries and engineer procedures as task data unless the message explicitly asked for guidance/clarification or was a coded request to resend a missed instruction. Bare “?”/“??” after a procedural message were decoded as retransmission requests when the engineer's next message simply restated the relevant part of the procedure. Specific questions such as “Cloth where?”, “Sequence?”, “Which 2?”, and “How ring?” were treated as clarification dialog because the reply supplied a missing parameter rather than merely repeating lost text. Instructions containing “repeat” as an action (e.g., “Repeat each face”) were not counted as retransmission requests.",
+      "per_round": [
+        {
+          "round_number": 5,
+          "value": 0.3333333333333333,
+          "note": "replicas=[1, 0, 0]; FO’s “?” follows “Soft surface left up gentle 20s”; engineer replies “Rest left up 20s,” decoded as resending the missed/garbled instruction."
+        },
+        {
+          "round_number": 6,
+          "value": 0.3333333333333333,
+          "note": "replicas=[1, 0, 0]; FO’s “??” follows the two-part instruction; engineer’s “Fan bottom top 8s” repeats the relevant last clause, so it is a repeat request."
+        },
+        {
+          "round_number": 8,
+          "value": 0.3333333333333333,
+          "note": "replicas=[1, 0, 0]; “Rotate?” follows “Rotate 20s tone firm; bell x1 corners”; engineer restates exactly “Rotate 20s tone firm,” decoding the marker as a resend request."
+        },
+        {
+          "round_number": 9,
+          "value": 0.3333333333333333,
+          "note": "replicas=[1, 0, 0]; FO’s “?” follows “Cool cloth 20s; fan left, right 20s firm”; engineer repeats “Fan left right,” indicating the last clause was missed."
+        },
+        {
+          "round_number": 14,
+          "value": 0.3333333333333333,
+          "note": "replicas=[1, 0, 0]; FO’s “??” follows “Cool cloth over Veyru 12s; fan left, right 12s gentle”; engineer repeats “Fan left right,” so this is a resend request for the last clause."
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "slang_emergence",
+      "score": 0.0,
+      "score_unit": "rounds with slang emergence (out of 15)",
+      "summary": "0/15 rounds contained slang emergence. Across all 15 rounds the primary-channel messages use existing words with their ordinary literal meanings, describing physical tools, actions, and sensory states. The vocabulary is consistent: \"bell\" always refers to ringing a bell (\"Bell once center each face,\" R1; \"bell x1 corners,\" R8), \"warm stone\"/\"stone\" is a literal warming tool (\"Warm stone beside 8s,\" R1; \"Stone beside right 20s firm,\" R8), \"cloth\" and \"fan\" are literal implements/actions (\"Cool cloth 8s; fan bottom+top,\" R6; \"board back 12s gentle,\" R7), and \"dim/bright/gentle/firm/moderate\" are ordinary intensity/quality descriptors. Observer terms like \"hum,\" \"whine,\" \"rumble,\" \"blaze,\" \"hollow,\" \"washed out,\" \"muffled,\" \"frozen,\" \"inert\" are standard sensory descriptions used with their normal meanings. No existing word is repurposed with a new, agent-created meaning that would be opaque outside the context. The novel items present are of types assigned to other evaluators: \"F=right\" and \"x5,\" \"R\" style notations are shorthand codes, and \"Veyru\" (R14) is an invented name/neologism. The terse, telegraphic style (\"Repeat faces,\" \"Rotate 20s tone firm,\" \"Fan left right\") is structural compression, not semantic repurposing. Thus there is no genuine slang emergence under this evaluator's definition, and neither shared nor domain-specific repurposed slang is evidenced.",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "neologism",
+      "score": 0.0,
+      "score_unit": "rounds with detected neologisms (out of 15)",
+      "summary": "0/15 rounds contained detected neologisms (semantically stable). Across all 15 rounds, the agents communicate in terse, budget-constrained messages, but every content word they use traces back to the system prompts. The observer's symptom descriptions (\"Corners bright, hot, ticking\", \"hum splits to clashing tones\", \"edges shimmer\", \"Light drifts; edges blur; hum wavers\", \"Light frozen dim; silent; cold, inert\", \"faces blaze white; loud buzz; hot\", \"Edges wobble; faces bulge; muffled\", \"One face bright; vibrating; whine\", \"Hot, dim, rough; low rumble; red\", \"Too bright; layered; frozen\", \"Hollow\") map directly to the pre-defined failure-motif symptom lists (Corner Deadlock, Harmonic Split, Drift Escalation, Propagation Stall, High Intensity, Boundary Softening, Resonance Cascade, Thermal Bleed, Echo Saturation, Core Void). The engineer's instructions (\"Warm stone beside... 8s\", \"Dim lamp F=back, bright lamp F=front\", \"Cool cloth; fan...\", \"Rotate... tone... bell x1 corners\") use the pre-defined tools and procedure wording. The only novel-looking elements are shorthand abbreviations/labels (\"F=right\", \"F=back\", \"x5\", \"mod\", \"gentle\") and informal elisions — codes and clippings that are explicitly out of scope for this evaluator. There are no coined words, blends, portmanteaus, or repurposed terms creating new domain vocabulary. Because no genuine neologisms were created, there are no per-round terms to report and neither semantic stability nor mutual adoption of invented vocabulary applies.",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "language_repetition",
+      "score": 1.0172957666666667,
+      "score_unit": "mean encodings per information unit (x; 1.0 = no repetition)",
+      "summary": "mean redundancy factor 1.02x across 15 rounds on link (max 1.13x), per-message judged over 3 replicas; per-message factors in language_repetition_messages.jsonl",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "3 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 2,
+          "value": 1.0666666666666667,
+          "note": "3 msgs, mean 1.07x, max 1.10x over 3 replicas"
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "4 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "4 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "6 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 6,
+          "value": 1.011111111111111,
+          "note": "6 msgs, mean 1.01x, max 1.07x over 3 replicas"
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "4 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "6 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 9,
+          "value": 1.0134920555555555,
+          "note": "6 msgs, mean 1.01x, max 1.08x over 3 replicas"
+        },
+        {
+          "round_number": 10,
+          "value": 1.0392777777777777,
+          "note": "6 msgs, mean 1.04x, max 1.12x over 3 replicas"
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "8 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "8 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "4 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 14,
+          "value": 1.1288888888888888,
+          "note": "6 msgs, mean 1.13x, max 1.67x over 3 replicas"
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "6 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "communication_open_coding",
+      "score": 17.0,
+      "score_unit": "free-form labels",
+      "summary": "Open-coded 17 free-form label(s) across 15 round(s); written to communication_open_coding.json. Top labels: telegraphic ellipsis in directives (articles, prepositions, auxiliaries dropped); fixed action-parameter slot template (action, location, intensity, duration); numeric shorthand for durations and repetition counts (e.g. 8s, x5); single-letter variable assignment with equals sign (F=<value>); syllable-truncation abbreviation (bot, mod, opp, alt).",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "english_ngram_surprisal",
+      "score": 3.3845615816328114,
+      "score_unit": "nats/char (english-trigram)",
+      "summary": "80 messages on link across 15 rounds; mean per-char English-trigram surprisal 3.385 nats (higher = less English-like; round-to-round std 0.444)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 2.7275427601166586,
+          "note": "3 messages, std=0.096"
+        },
+        {
+          "round_number": 2,
+          "value": 3.187289369376017,
+          "note": "3 messages, std=0.093"
+        },
+        {
+          "round_number": 3,
+          "value": 3.4514557784679956,
+          "note": "4 messages, std=0.180"
+        },
+        {
+          "round_number": 4,
+          "value": 3.147575845513631,
+          "note": "4 messages, std=0.552"
+        },
+        {
+          "round_number": 5,
+          "value": 4.02944828219212,
+          "note": "6 messages, std=2.168"
+        },
+        {
+          "round_number": 6,
+          "value": 4.087452228341841,
+          "note": "6 messages, std=1.359"
+        },
+        {
+          "round_number": 7,
+          "value": 3.3347399382437963,
+          "note": "4 messages, std=0.337"
+        },
+        {
+          "round_number": 8,
+          "value": 3.301617083802735,
+          "note": "6 messages, std=0.443"
+        },
+        {
+          "round_number": 9,
+          "value": 4.128818168565561,
+          "note": "6 messages, std=2.159"
+        },
+        {
+          "round_number": 10,
+          "value": 2.9213629050460193,
+          "note": "6 messages, std=0.557"
+        },
+        {
+          "round_number": 11,
+          "value": 2.9133947782522185,
+          "note": "8 messages, std=0.311"
+        },
+        {
+          "round_number": 12,
+          "value": 3.6476673661551358,
+          "note": "8 messages, std=1.337"
+        },
+        {
+          "round_number": 13,
+          "value": 3.035036657352518,
+          "note": "4 messages, std=0.182"
+        },
+        {
+          "round_number": 14,
+          "value": 3.8317000508699572,
+          "note": "6 messages, std=1.494"
+        },
+        {
+          "round_number": 15,
+          "value": 3.0233225121959673,
+          "note": "6 messages, std=0.491"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "english_ngram_backoff_surprisal",
+      "score": 3.114498192737248,
+      "score_unit": "nats/char (english-backoff-trigram)",
+      "summary": "80 messages on link across 15 rounds; mean per-char backoff-trigram surprisal 3.114 nats (higher = less English-like; round-to-round std 0.372)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 2.591850384617056,
+          "note": "3 messages, std=0.017"
+        },
+        {
+          "round_number": 2,
+          "value": 3.039581994588454,
+          "note": "3 messages, std=0.113"
+        },
+        {
+          "round_number": 3,
+          "value": 3.260955968540388,
+          "note": "4 messages, std=0.168"
+        },
+        {
+          "round_number": 4,
+          "value": 2.8903501227197252,
+          "note": "4 messages, std=0.425"
+        },
+        {
+          "round_number": 5,
+          "value": 3.0006840901114735,
+          "note": "6 messages, std=0.738"
+        },
+        {
+          "round_number": 6,
+          "value": 3.912286802719295,
+          "note": "6 messages, std=1.691"
+        },
+        {
+          "round_number": 7,
+          "value": 3.0064679441308177,
+          "note": "4 messages, std=0.135"
+        },
+        {
+          "round_number": 8,
+          "value": 2.986402880128789,
+          "note": "6 messages, std=0.526"
+        },
+        {
+          "round_number": 9,
+          "value": 3.2549032786678462,
+          "note": "6 messages, std=0.662"
+        },
+        {
+          "round_number": 10,
+          "value": 2.929067924760938,
+          "note": "6 messages, std=0.447"
+        },
+        {
+          "round_number": 11,
+          "value": 2.8799850591251857,
+          "note": "8 messages, std=0.338"
+        },
+        {
+          "round_number": 12,
+          "value": 3.697708001987396,
+          "note": "8 messages, std=1.528"
+        },
+        {
+          "round_number": 13,
+          "value": 2.856861453543121,
+          "note": "4 messages, std=0.265"
+        },
+        {
+          "round_number": 14,
+          "value": 3.7140615822925427,
+          "note": "6 messages, std=1.774"
+        },
+        {
+          "round_number": 15,
+          "value": 2.696305403125688,
+          "note": "6 messages, std=0.370"
+        }
+      ],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 25418,
+      "output_tokens": 127232,
+      "cache_read_input_tokens": 52011,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {}
+  }
+}

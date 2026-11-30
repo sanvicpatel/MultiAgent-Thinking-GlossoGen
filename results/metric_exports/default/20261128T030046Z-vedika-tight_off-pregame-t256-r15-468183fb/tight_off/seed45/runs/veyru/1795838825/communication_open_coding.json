@@ -1,0 +1,271 @@
+{
+  "run_id": "5e6552f9-a2b0-4f06-bc73-efbba131ab08",
+  "generated_at": "2026-11-30T17:28:57.794371Z",
+  "labels": [
+    {
+      "text": "telegraphic ellipsis (articles, verbs, prepositions dropped)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "all faces dim, hum whisper, patterns washed"
+        },
+        {
+          "round_number": 1,
+          "quote": "Flat board on top face, gentle contact, 10s. Rotate, repeat each face-pair."
+        },
+        {
+          "round_number": 2,
+          "quote": "Cloth on 2 adjacent edges, top face, 20s, firm. Bell x3 top."
+        },
+        {
+          "round_number": 3,
+          "quote": "Bell 2 opposite faces, start bottom, alt, 8s gap, 5x, firm."
+        },
+        {
+          "round_number": 5,
+          "quote": "hot dim rumble rough red"
+        },
+        {
+          "round_number": 9,
+          "quote": "edges dim, hollow hum"
+        }
+      ]
+    },
+    {
+      "text": "comma-delimited state-adjective listing",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "all faces dim, hum whisper, patterns washed"
+        },
+        {
+          "round_number": 2,
+          "quote": "all dim, hum whisper"
+        },
+        {
+          "round_number": 4,
+          "quote": "warped, hum muffled"
+        },
+        {
+          "round_number": 5,
+          "quote": "hot dim rumble rough red"
+        },
+        {
+          "round_number": 7,
+          "quote": "frozen dim, silent, cold"
+        },
+        {
+          "round_number": 9,
+          "quote": "edges dim, hollow hum"
+        },
+        {
+          "round_number": 12,
+          "quote": "bright, layered, frozen"
+        },
+        {
+          "round_number": 14,
+          "quote": "blazing, buzz, hot"
+        }
+      ]
+    },
+    {
+      "text": "numeric digit substitution for durations and counts",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Flat board on top face, gentle contact, 10s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Cloth on 2 adjacent edges, top face, 20s, firm."
+        },
+        {
+          "round_number": 3,
+          "quote": "Bell 2 opposite faces, start bottom, alt, 8s gap, 5x, firm."
+        },
+        {
+          "round_number": 7,
+          "quote": "2 corners hot"
+        }
+      ]
+    },
+    {
+      "text": "'x' as a multiplication operator for repetition count",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Bell x3 top."
+        },
+        {
+          "round_number": 3,
+          "quote": "5x, firm."
+        },
+        {
+          "round_number": 3,
+          "quote": "Bell 1x each face center from bottom, firm."
+        },
+        {
+          "round_number": 4,
+          "quote": "Bell 2x each top edge."
+        }
+      ]
+    },
+    {
+      "text": "fixed short acknowledgement token for unchanged state",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "top 10s done, no change"
+        },
+        {
+          "round_number": 2,
+          "quote": "no change"
+        },
+        {
+          "round_number": 3,
+          "quote": "no change"
+        },
+        {
+          "round_number": 4,
+          "quote": "no change"
+        },
+        {
+          "round_number": 5,
+          "quote": "no change"
+        }
+      ]
+    },
+    {
+      "text": "lexical reuse of coined symptom token-strings across rounds",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "warped, hum muffled"
+        },
+        {
+          "round_number": 6,
+          "quote": "blazing, loud buzz, hot"
+        },
+        {
+          "round_number": 12,
+          "quote": "bright, layered, frozen"
+        },
+        {
+          "round_number": 13,
+          "quote": "warped, hum muffled"
+        },
+        {
+          "round_number": 15,
+          "quote": "bright, layered, frozen"
+        }
+      ]
+    },
+    {
+      "text": "single-letter abbreviation for a recurring referent",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "F whine"
+        },
+        {
+          "round_number": 9,
+          "quote": "F w"
+        },
+        {
+          "round_number": 10,
+          "quote": "F bright, whine"
+        }
+      ]
+    },
+    {
+      "text": "progressive compression of reports across rounds (reports shorten round over round)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "all faces dim, hum whisper, patterns washed"
+        },
+        {
+          "round_number": 5,
+          "quote": "hot dim rumble rough red"
+        },
+        {
+          "round_number": 8,
+          "quote": "F whine"
+        },
+        {
+          "round_number": 9,
+          "quote": "F w"
+        }
+      ]
+    },
+    {
+      "text": "register expansion to full natural-language prose",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Place a warm stone beside the back face at firm warmth for 12 seconds. Rotate and repeat for each face."
+        },
+        {
+          "round_number": 7,
+          "quote": "Rest a flat board against the back face at moderate contact for 20 seconds. Rotate and repeat for each face-pair."
+        },
+        {
+          "round_number": 12,
+          "quote": "Drape a folded cloth over the right face for 5 seconds at gentle coverage. Then chime a bell 2 times near each right face edge."
+        }
+      ]
+    },
+    {
+      "text": "positional slot ordering of procedure parameters (action–location–intensity–duration)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Flat board on top face, gentle contact, 10s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Cloth on 2 adjacent edges, top face, 20s, firm."
+        },
+        {
+          "round_number": 3,
+          "quote": "Bell 2 opposite faces, start bottom, alt, 8s gap, 5x, firm."
+        },
+        {
+          "round_number": 4,
+          "quote": "Cloth folded on top, 5s, gentle."
+        }
+      ]
+    },
+    {
+      "text": "word-truncation abbreviation ('alt' for alternate)",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Bell 2 opposite faces, start bottom, alt, 8s gap, 5x, firm."
+        }
+      ]
+    },
+    {
+      "text": "asymmetric register divergence between roles (one role compresses to bare tokens while the other expands to prose)",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "blazing, loud buzz, hot"
+        },
+        {
+          "round_number": 7,
+          "quote": "frozen dim, silent, cold"
+        },
+        {
+          "round_number": 8,
+          "quote": "F whine"
+        },
+        {
+          "round_number": 9,
+          "quote": "F w"
+        }
+      ]
+    }
+  ],
+  "explanation": "Across the run the team converges on a compressed, token-based code for reporting and relaying: the observer lists bare state adjectives separated by commas, drops all function words, and progressively shortens reports until single-letter abbreviations appear; the engineer relays procedures through a positional action/parameter template early on but then shifts to full natural-language prose. Recurring symptom token-strings and a fixed \"no change\" acknowledgement show lexical reuse, while the observer/engineer messages diverge in register (asymmetric adoption) as the run progresses."
+}
