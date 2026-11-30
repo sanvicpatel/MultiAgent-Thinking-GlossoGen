@@ -1,0 +1,7 @@
+# Analysis-only dependencies. Deliberately separate from the repository's
+# requirements.txt: nothing here is needed to play runs or to score them, and
+# the evaluation image should not grow a plotting stack.
+pandas==2.2.3
+numpy==2.1.3
+matplotlib==3.9.2
+scipy==1.14.1
