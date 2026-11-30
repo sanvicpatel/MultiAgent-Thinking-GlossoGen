@@ -1,0 +1,6 @@
+# Batch A: single replicas lost to transport hangs. Each of these runs already
+# has two or three saved scores; `batch` skips those and judges only the gap.
+20261126T193046Z-sanvi-generous_on-r15-13878b04/generous_on/seed42
+20261126T204932Z-vedika-tight_off-r15-01102ae2/tight_off/seed44
+20261126T204932Z-vedika-tight_off-r15-01102ae2/tight_off/seed45
+20261127T234957Z-siyani-tight_off-pregame-t2048-r15-6f931c44/tight_off/seed44

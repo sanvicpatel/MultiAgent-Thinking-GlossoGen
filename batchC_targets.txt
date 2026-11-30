@@ -1,0 +1,5 @@
+# Batch C: the 5.3 MB generous_on seed 45 transcript, run alone and last. It has
+# failed roughly seventeen times at 480s and 900s and once mid-flight at 1800s.
+# If a clear pass with the whole pool to itself does not judge it, it is reported
+# as unjudgeable rather than retried indefinitely.
+20261127T171953Z-siyani-generous_on-r15-4e1052ba/generous_on/seed45

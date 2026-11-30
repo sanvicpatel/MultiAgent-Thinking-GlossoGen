@@ -1,0 +1,6 @@
+# Sanvi's pregame_reflect run at the 2,048 thinking cap, pushed in 7544570 and
+# filed under results/metric_exports/default rather than results/private_thinking,
+# which is why it was missing from agreement_targets.txt. It completes the
+# thinking 2x2 (pregame/pregame_reflect x 256/2048) and is judged one seed at a
+# time so each seed can be watched on its own.
+20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed42

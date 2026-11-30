@@ -1,0 +1,2 @@
+# Batch B: Sanvi's pregame_reflect 2,048 arm, seed 42 only, three trials.
+20261128T194522Z-sanvi-tight_off-pregame_reflect-t2048-r15-0aced1bf/tight_off/seed42

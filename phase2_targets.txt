@@ -1,0 +1,45 @@
+# Phase two: the twenty runs owned by teammates, pulled from GitHub and
+# the glossogen-baseline-results volume (<batch>/<condition>/<seed>).
+#
+# Used by:  modal run protocol_agreement_eval.py::batch
+#
+# Duplicates resolved deliberately, not by accident:
+#   excluded 76eed862/tight_off/seed44 - Siddhi re-ran seed 44; b19b6c60 is the later batch
+#   excluded 9dd098cb/generous_on/seed45 - generous_on seed 45 was re-run as 4e1052ba
+#
+# Missing: sanvi tight_off pregame_reflect t2048, which is not pushed to
+# the repository or present on the volume. Add its four seeds here once
+# it lands, so the 2x2 is complete.
+
+
+# generous_on baseline (sanvi)
+20261126T193046Z-sanvi-generous_on-r15-13878b04/generous_on/seed42
+20261126T193046Z-sanvi-generous_on-r15-13878b04/generous_on/seed43
+20261126T204735Z-sanvi-generous_on-r15-9dd098cb/generous_on/seed44
+20261127T171953Z-siyani-generous_on-r15-4e1052ba/generous_on/seed45
+
+# tight_off baseline (vedika)
+20261126T190608Z-vedika-tight_off-r15-e0b70e16/tight_off/seed42
+20261126T190608Z-vedika-tight_off-r15-e0b70e16/tight_off/seed43
+20261126T204932Z-vedika-tight_off-r15-01102ae2/tight_off/seed44
+20261126T204932Z-vedika-tight_off-r15-01102ae2/tight_off/seed45
+
+# tight_off pregame t2048 (siyani)
+
+# tight_off pregame t256 (vedika)
+20261127T234746Z-vedika-tight_off-pregame-t256-r15-a9411d6c/tight_off/seed42
+20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed43
+20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed44
+20261128T030046Z-vedika-tight_off-pregame-t256-r15-468183fb/tight_off/seed45
+
+# tight_off pregame_reflect t256 (siddhi)
+20261128T203551Z-siddhi-tight_off-pregame_reflect-t256-r15-fd98fe1a/tight_off/seed42
+20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862/tight_off/seed43
+20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60/tight_off/seed44
+20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60/tight_off/seed45
+
+# tight_on baseline (siyani)
+20261126T172013Z-siyani-tight_on-r15-a0c12253/tight_on/seed42
+20261126T172013Z-siyani-tight_on-r15-a0c12253/tight_on/seed43
+20261126T204924Z-siyani-tight_on-r15-640df365/tight_on/seed44
+20261126T204924Z-siyani-tight_on-r15-640df365/tight_on/seed45
