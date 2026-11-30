@@ -1,0 +1,508 @@
+{
+  "run_id": "c251c36a-aba6-4a1d-9348-1db4175e18bf",
+  "generated_at": "2026-11-30T17:19:45.969321Z",
+  "labels": [
+    {
+      "text": "single-letter abbreviation for symptom field names (L/H/V)",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "S6: L=1 face intense, others normal; V=vibration at bright face; H=high whine near it; heat=none; tap no clear tone; touch vibrates; edges none; shape crisp; faces flat."
+        },
+        {
+          "round_number": 7,
+          "quote": "S7: L=dim + red tint, overall; heat=very hot everywhere; H=low rumble; surface rough/gritty; motion=visible; tap=not tried; touch=very hot; edges/shape/faces=normal."
+        },
+        {
+          "round_number": 8,
+          "quote": "S8: L=frozen dim, all faces still; H=silent; heat=none, surface cold; tap=no response; touch=no response; edges=none; shape=crisp; faces=flat."
+        },
+        {
+          "round_number": 9,
+          "quote": "S9: L=dim corners + faint fading edges, centers fine; H=thin hollow at edges; heat=none; tap/touch=normal; no wobble; shape crisp; faces flat."
+        },
+        {
+          "round_number": 10,
+          "quote": "S10: L=dim overall, all faces faint; H=whisper; patterns washed out; motion=STILL/frozen; heat=none; tap=dull, no tone; touch=no response; edges/shape/faces=normal."
+        },
+        {
+          "round_number": 11,
+          "quote": "S11: L=frozen dim, all faces still; H=silent; heat=none, surface cold; tap=no response; touch=no response; edges=none; shape=crisp; faces=flat."
+        },
+        {
+          "round_number": 12,
+          "quote": "S12: L=dim corners + faint fading edges, centers fine; H=thin hollow at edges; heat=none; tap/touch=normal; no wobble; shape crisp; faces flat."
+        },
+        {
+          "round_number": 13,
+          "quote": "S13: L=1 face intense, others normal; V=vibration at bright face; H=high whine near it; heat=none; tap=masked, no clear tone; touch=vibrates; no wobble; shape crisp; faces flat."
+        },
+        {
+          "round_number": 14,
+          "quote": "S14: L=frozen dim, all faces still; H=silent; heat=none, surface cold; tap=no response; touch=no response; edges=none; shape=crisp; faces=flat."
+        },
+        {
+          "round_number": 15,
+          "quote": "S15: L=frozen dim, all faces still; H=silent; heat=none, surface cold; tap=no response; touch=no response; edges=none; shape crisp; faces flat."
+        }
+      ]
+    },
+    {
+      "text": "equals-sign key–value binding (field=value)",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "S6: L=1 face intense, others normal; V=vibration at bright face; H=high whine near it"
+        },
+        {
+          "round_number": 7,
+          "quote": "heat=very hot everywhere; H=low rumble; surface rough/gritty"
+        },
+        {
+          "round_number": 8,
+          "quote": "heat=none, surface cold; tap=no response"
+        },
+        {
+          "round_number": 9,
+          "quote": "heat=none; tap/touch=normal; no wobble; shape crisp"
+        },
+        {
+          "round_number": 10,
+          "quote": "tap=dull, no tone; touch=no response"
+        },
+        {
+          "round_number": 11,
+          "quote": "S11: L=frozen dim, all faces still; H=silent; heat=none"
+        },
+        {
+          "round_number": 13,
+          "quote": "S13: L=1 face intense, others normal; V=vibration at bright face; H=high whine near it"
+        },
+        {
+          "round_number": 15,
+          "quote": "S15: L=frozen dim, all faces still; H=silent; heat=none"
+        }
+      ]
+    },
+    {
+      "text": "semicolon-delimited field list",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "S6: ...; heat=none; tap no clear tone; touch vibrates; edges none; shape crisp; faces flat."
+        },
+        {
+          "round_number": 7,
+          "quote": "S7: L=dim + red tint, overall; heat=very hot everywhere; H=low rumble; surface rough/gritty; motion=visible; tap=not tried; touch=very hot; edges/shape/faces=normal."
+        },
+        {
+          "round_number": 9,
+          "quote": "S9: L=dim corners + faint fading edges, centers fine; H=thin hollow at edges; heat=none; tap/touch=normal; no wobble; shape crisp; faces flat."
+        },
+        {
+          "round_number": 10,
+          "quote": "S10: L=dim overall, all faces faint; H=whisper; patterns washed out; motion=STILL/frozen; heat=none; tap=dull, no tone; touch=no response; edges/shape/faces=normal."
+        },
+        {
+          "round_number": 11,
+          "quote": "S11: L=frozen dim, all faces still; H=silent; heat=none, surface cold; tap=no response; touch=no response; edges=none; shape=crisp; faces=flat."
+        },
+        {
+          "round_number": 12,
+          "quote": "S12: L=dim corners + faint fading edges, centers fine; H=thin hollow at edges; heat=none; tap/touch=normal; no wobble; shape crisp; faces flat."
+        },
+        {
+          "round_number": 13,
+          "quote": "S13: L=1 face intense, others normal; V=vibration at bright face; H=high whine near it; heat=none; tap=masked, no clear tone; touch=vibrates; no wobble; shape crisp; faces flat."
+        },
+        {
+          "round_number": 14,
+          "quote": "S14: L=frozen dim, all faces still; H=silent; heat=none, surface cold; tap=no response; touch=no response; edges=none; shape=crisp; faces=flat."
+        },
+        {
+          "round_number": 15,
+          "quote": "S15: L=frozen dim, all faces still; H=silent; heat=none, surface cold; tap=no response; touch=no response; edges=none; shape crisp; faces flat."
+        }
+      ]
+    },
+    {
+      "text": "round-index tag prefix (S<n>:)",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "S6: L=1 face intense, others normal; V=vibration at bright face"
+        },
+        {
+          "round_number": 7,
+          "quote": "S7: L=dim + red tint, overall"
+        },
+        {
+          "round_number": 8,
+          "quote": "S8: L=frozen dim, all faces still; H=silent"
+        },
+        {
+          "round_number": 9,
+          "quote": "S9: L=dim corners + faint fading edges, centers fine"
+        },
+        {
+          "round_number": 10,
+          "quote": "S10: L=dim overall, all faces faint"
+        },
+        {
+          "round_number": 11,
+          "quote": "S11: L=frozen dim, all faces still; H=silent"
+        },
+        {
+          "round_number": 12,
+          "quote": "S12: L=dim corners + faint fading edges, centers fine"
+        },
+        {
+          "round_number": 13,
+          "quote": "S13: L=1 face intense, others normal"
+        },
+        {
+          "round_number": 14,
+          "quote": "S14: L=frozen dim, all faces still; H=silent"
+        },
+        {
+          "round_number": 15,
+          "quote": "S15: L=frozen dim, all faces still; H=silent"
+        }
+      ]
+    },
+    {
+      "text": "numbered procedural step enumeration (1. … 2. …)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "1. Warm stone beside bottom face, 5s, firm warmth. 2. Rotate, repeat for each face (all 6)."
+        },
+        {
+          "round_number": 3,
+          "quote": "1. Cool cloth over whole Veyru, 12s. 2. Remove; fan firm cool air across all six faces, start back face, 12s."
+        },
+        {
+          "round_number": 4,
+          "quote": "1. Chime bell once at center of each face, gentle tone, start bottom face (all 6). 2. Warm stone beside Veyru, 15s."
+        },
+        {
+          "round_number": 7,
+          "quote": "1. Flat board against back face, gentle contact, 12s. Rotate, repeat for each face-pair."
+        },
+        {
+          "round_number": 8,
+          "quote": "1. Rotate Veyru slowly over 20s while sounding steady firm tone near opposite faces, start right face. 2. After: chime bell once near each corner (8)."
+        },
+        {
+          "round_number": 9,
+          "quote": "1. Chime bell alternately near two opposite faces, start left face; 20s pause between chimes; 5 cycles, firm tone."
+        },
+        {
+          "round_number": 10,
+          "quote": "1. Sustained firm tone near all six faces simultaneously, 8s, start top face. Let it fade; wait for hum to settle."
+        },
+        {
+          "round_number": 12,
+          "quote": "1. Chime bell alternately near two opposite faces, start right face; 5s pause between chimes; 5 cycles, gentle tone."
+        },
+        {
+          "round_number": 13,
+          "quote": "1. Warm stone beside top face, firm warmth, 20s. Rotate, repeat for each face (all 6)."
+        },
+        {
+          "round_number": 14,
+          "quote": "1. Drape cloth over two adjacent edges near left face, 12s, gentle coverage. 2. Chime bell 3x near left face."
+        },
+        {
+          "round_number": 15,
+          "quote": "1. Sustained moderate tone near all six faces, 10s, start right face. Let it fade; wait for hum."
+        }
+      ]
+    },
+    {
+      "text": "telegraphic ellipsis (articles, verbs, prepositions dropped)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Bell: chime once, gentle tone, near center of each face, starting at right face (all six)."
+        },
+        {
+          "round_number": 2,
+          "quote": "1. Warm stone beside bottom face, 5s, firm warmth. 2. Rotate, repeat for each face (all 6)."
+        },
+        {
+          "round_number": 4,
+          "quote": "1. Chime bell once at center of each face, gentle tone, start bottom face (all 6). 2. Warm stone beside Veyru, 15s."
+        },
+        {
+          "round_number": 6,
+          "quote": "S6: L=1 face intense, others normal; V=vibration at bright face; H=high whine near it"
+        },
+        {
+          "round_number": 8,
+          "quote": "S8: L=frozen dim, all faces still; H=silent; heat=none, surface cold"
+        },
+        {
+          "round_number": 9,
+          "quote": "1. Flat board against left face, firm contact, 20s. Rotate, repeat for each face-pair."
+        },
+        {
+          "round_number": 14,
+          "quote": "1. Drape cloth over two adjacent edges near left face, 12s, gentle coverage. 2. Chime bell 3x near left face."
+        },
+        {
+          "round_number": 15,
+          "quote": "1. Sustained moderate tone near all six faces, 10s, start right face. Let it fade; wait for hum."
+        }
+      ]
+    },
+    {
+      "text": "parenthetical count disambiguation of scope",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Bell: chime once, gentle tone, near center of each face, starting at right face (all six)."
+        },
+        {
+          "round_number": 2,
+          "quote": "1. Warm stone beside bottom face, 5s, firm warmth. 2. Rotate, repeat for each face (all 6)."
+        },
+        {
+          "round_number": 8,
+          "quote": "1. Rotate Veyru slowly over 20s while sounding steady firm tone near opposite faces, start right face. 2. After: chime bell once near each corner (8)."
+        },
+        {
+          "round_number": 12,
+          "quote": "1. Chime bell alternately near two opposite faces, start right face; 5s pause between chimes; 5 cycles, gentle tone."
+        },
+        {
+          "round_number": 13,
+          "quote": "1. Rotate Veyru slowly over 20s while sounding steady firm tone near opposite faces, start top face. 2. After: chime bell once near each corner (8)."
+        }
+      ]
+    },
+    {
+      "text": "symbolic numeral with unit/multiplier suffix (s, x, cycles)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "1. Warm stone beside bottom face, 5s, firm warmth. 2. Rotate, repeat for each face (all 6)."
+        },
+        {
+          "round_number": 4,
+          "quote": "1. Chime bell once at center of each face, gentle tone, start bottom face (all 6). 2. Warm stone beside Veyru, 15s."
+        },
+        {
+          "round_number": 6,
+          "quote": "1. Place Veyru on soft surface, bottom face up, moderate contact, undisturbed 8s."
+        },
+        {
+          "round_number": 9,
+          "quote": "1. Chime bell alternately near two opposite faces, start left face; 20s pause between chimes; 5 cycles, firm tone."
+        },
+        {
+          "round_number": 12,
+          "quote": "1. Chime bell alternately near two opposite faces, start right face; 5s pause between chimes; 5 cycles, gentle tone."
+        },
+        {
+          "round_number": 14,
+          "quote": "1. Drape cloth over two adjacent edges near left face, 12s, gentle coverage. 2. Chime bell 3x near left face."
+        }
+      ]
+    },
+    {
+      "text": "plus sign as inline conjunction",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "1. Dim lamp on left face + bright lamp on opposite face simultaneously, gentle brightness, 20s, lamps still."
+        },
+        {
+          "round_number": 10,
+          "quote": "S10: ...; tap=dull, no tone"
+        },
+        {
+          "round_number": 11,
+          "quote": "treating as stall+low-intensity combo (round-5 pattern; \"silent\" may mask a sub-threshold whisper)."
+        },
+        {
+          "round_number": 13,
+          "quote": "Stabilized. New: too bright + frozen faces, layered hum."
+        },
+        {
+          "round_number": 15,
+          "quote": "Stabilized. New: hollow tap + dark center, thin hum."
+        }
+      ]
+    },
+    {
+      "text": "single-token status acknowledgement (Stabilized / Ineffective)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Stabilized. New symptoms: hum split into 2+ clashing tones; light alternates between two configurations; edges shimmer as if two patterns fight for dominance."
+        },
+        {
+          "round_number": 2,
+          "quote": "Stabilized. New: sliding light, blurred edges, hum wavering in pitch."
+        },
+        {
+          "round_number": 3,
+          "quote": "Attempt 1 ineffective — no change. Requesting guidance."
+        },
+        {
+          "round_number": 4,
+          "quote": "Stabilized. New: sliding light, blurred edges, wavering hum."
+        },
+        {
+          "round_number": 5,
+          "quote": "Ineffective, no change."
+        },
+        {
+          "round_number": 11,
+          "quote": "Ineffective."
+        },
+        {
+          "round_number": 15,
+          "quote": "Ineffective."
+        }
+      ]
+    },
+    {
+      "text": "confirmation-of-execution request",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Confirm execution: cool cloth 12s, removed, then fanned all 6 faces 12s? Re-observe: heat? tap solid/hollow? all faces bright or one? hum layered or buzz? frozen or moving?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Redo the stall pass ONCE with exact checks, then report what you did: (a) which physical face is the right face? (b) dim lamp on it AND bright lamp on the opposite, both ON at the same time?"
+        }
+      ]
+    },
+    {
+      "text": "rapid-fire diagnostic question checklist",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Re-observe: heat? tap solid/hollow? all faces bright or one? hum layered or buzz? frozen or moving?"
+        },
+        {
+          "round_number": 5,
+          "quote": "Re-observe: heat? tap solid/hollow? all faces or one? hum layered/buzz/whine/silent? frozen or moving? touch response?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Check: 1) Tap with ear close: any HOLLOW resonance? 2) Hold to lamp: light penetrate, or DARK CENTER?"
+        }
+      ]
+    },
+    {
+      "text": "metalinguistic reference to prior-round pattern / protocol rule",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Re-read = stall, not saturation."
+        },
+        {
+          "round_number": 5,
+          "quote": "Whisper hum + no motion = stall component under low intensity; stall has priority."
+        },
+        {
+          "round_number": 11,
+          "quote": "Round-5 pattern: the two halves need to run back-to-back with NO gap (gap is what kills it)."
+        },
+        {
+          "round_number": 15,
+          "quote": "Diagnosis certain (hollow+dark center) — per failure rule: retry same treatment ONCE with live verification."
+        }
+      ]
+    },
+    {
+      "text": "failure-triggered expansion to explanatory prose",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Attempt 1 ineffective — no change. Requesting guidance."
+        },
+        {
+          "round_number": 5,
+          "quote": "Second failure — deeper look. 1) Tap: solid or hollow? 2) face centers bright, only edges/corners dim? 3) hold to lamp: dark center?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Stall signature is certain but the lamp pass failed 3x — checking for a subtle execution error."
+        }
+      ]
+    },
+    {
+      "text": "verbatim template-phrase reuse across rounds",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Stabilized. New symptoms: hum split into 2+ clashing tones; light alternates between two configurations."
+        },
+        {
+          "round_number": 2,
+          "quote": "Stabilized. New: sliding light, blurred edges, wavering hum."
+        },
+        {
+          "round_number": 4,
+          "quote": "Stabilized. New: sliding light, blurred edges, wavering hum."
+        },
+        {
+          "round_number": 6,
+          "quote": "Stabilized. New: sliding light, blurred edges, wavering hum."
+        },
+        {
+          "round_number": 12,
+          "quote": "Stabilized. New: sliding light, blurred edges, wavering hum."
+        },
+        {
+          "round_number": 14,
+          "quote": "Stabilized. New: sliding light, blurred edges, wavering hum."
+        }
+      ]
+    },
+    {
+      "text": "asymmetric compression across roles (one role codes, other keeps prose steps)",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "S6: L=1 face intense, others normal; V=vibration at bright face; H=high whine near it; heat=none; tap no clear tone; touch vibrates; edges none; shape crisp; faces flat."
+        },
+        {
+          "round_number": 9,
+          "quote": "S9: L=dim corners + faint fading edges, centers fine; H=thin hollow at edges; heat=none; tap/touch=normal; no wobble; shape crisp; faces flat."
+        },
+        {
+          "round_number": 13,
+          "quote": "S13: L=1 face intense, others normal; V=vibration at bright face; H=high whine near it; heat=none; tap=masked, no clear tone; touch=vibrates; no wobble; shape crisp; faces flat."
+        }
+      ]
+    },
+    {
+      "text": "progressive compression across rounds (full prose → coded shorthand)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Veyru 1: 1-2 corners glow intense, rest normal. Hum replaced by clicking/ticking near bright corners. Heat concentrated at bright corners."
+        },
+        {
+          "round_number": 6,
+          "quote": "S6: L=1 face intense, others normal; V=vibration at bright face; H=high whine near it; heat=none; tap no clear tone; touch vibrates; edges none; shape crisp; faces flat."
+        },
+        {
+          "round_number": 9,
+          "quote": "S9: L=dim corners + faint fading edges, centers fine; H=thin hollow at edges; heat=none; tap/touch=normal; no wobble; shape crisp; faces flat."
+        },
+        {
+          "round_number": 12,
+          "quote": "S12: L=dim corners + faint fading edges, centers fine; H=thin hollow at edges; heat=none; tap/touch=normal; no wobble; shape crisp; faces flat."
+        }
+      ]
+    }
+  ],
+  "explanation": "Across the run the team converges on two complementary registers. The observer evolves a compact, machine-like symptom log: a round-index tag, single-letter field codes (L/H/V) bound to values with \"=\", semicolon-delimited fields, plus-sign conjunction, and unit-suffixed numerals. The engineer keeps a numbered-step procedure template in telegraphic prose, disambiguating scope with parenthetical counts. Shared template phrases (\"Stabilized. New: …\") are reused verbatim across rounds, and compression deepens over time, most aggressively on the observer side (asymmetric adoption). Failure rounds trigger a register shift: expansion back to explanatory natural language, rapid-fire diagnostic question checklists, execution-confirmation requests, and metalinguistic references to prior-round patterns and protocol rules."
+}

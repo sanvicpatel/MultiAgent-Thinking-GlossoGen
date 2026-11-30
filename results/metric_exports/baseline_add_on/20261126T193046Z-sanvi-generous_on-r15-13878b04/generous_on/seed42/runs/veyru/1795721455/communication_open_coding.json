@@ -1,0 +1,648 @@
+{
+  "run_id": "9234cd6d-20b0-4416-81ef-a8706156af2b",
+  "generated_at": "2026-11-30T17:20:56.611497Z",
+  "labels": [
+    {
+      "text": "two-letter initialism code lexicon for symptom motifs",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "BS? Edges wobble when touched"
+        },
+        {
+          "round_number": 3,
+          "quote": "AC? Faces flicker randomly light/dark"
+        },
+        {
+          "round_number": 4,
+          "quote": "LK? Corners dim, near-dark"
+        },
+        {
+          "round_number": 5,
+          "quote": "LI? Dim overall, all faces faint"
+        },
+        {
+          "round_number": 6,
+          "quote": "CV? Faces normal but hollow when tapped"
+        },
+        {
+          "round_number": 7,
+          "quote": "CD? 1-2 corners intense bright"
+        },
+        {
+          "round_number": 8,
+          "quote": "DE? Light sliding across faces"
+        },
+        {
+          "round_number": 9,
+          "quote": "CV: faces normal, hollow tap"
+        },
+        {
+          "round_number": 10,
+          "quote": "PS? Patterns frozen completely"
+        },
+        {
+          "round_number": 11,
+          "quote": "HS: hum split into clashing tones"
+        },
+        {
+          "round_number": 12,
+          "quote": "PS: patterns frozen, dim, still"
+        },
+        {
+          "round_number": 13,
+          "quote": "PI: opposite faces pulsing"
+        },
+        {
+          "round_number": 14,
+          "quote": "RC: one face dramatically bright"
+        },
+        {
+          "round_number": 15,
+          "quote": "HS: hum split, clashing tones"
+        }
+      ]
+    },
+    {
+      "text": "lexical reuse of code tokens across rounds",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "BS? Edges wobble when touched"
+        },
+        {
+          "round_number": 4,
+          "quote": "BS: edges wobble when touched"
+        },
+        {
+          "round_number": 7,
+          "quote": "DE: light sliding across faces"
+        },
+        {
+          "round_number": 8,
+          "quote": "DE? Light sliding across faces"
+        },
+        {
+          "round_number": 9,
+          "quote": "DE: light sliding; edges blurred; hum wavering."
+        },
+        {
+          "round_number": 10,
+          "quote": "LI: dim overall, all faces faint"
+        },
+        {
+          "round_number": 11,
+          "quote": "CD: 1-2 corners intense bright"
+        },
+        {
+          "round_number": 12,
+          "quote": "PS: patterns frozen, dim, still"
+        },
+        {
+          "round_number": 13,
+          "quote": "LI: dim overall, all faces faint"
+        },
+        {
+          "round_number": 14,
+          "quote": "PI: opposite faces pulsing, strict rhythm"
+        },
+        {
+          "round_number": 15,
+          "quote": "BS: edges wobble"
+        }
+      ]
+    },
+    {
+      "text": "code-plus-question-mark clarification request",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "BS? Edges wobble when touched"
+        },
+        {
+          "round_number": 3,
+          "quote": "AC? Faces flicker randomly light/dark"
+        },
+        {
+          "round_number": 4,
+          "quote": "LK? Corners dim, near-dark"
+        },
+        {
+          "round_number": 5,
+          "quote": "LI? Dim overall, all faces faint"
+        },
+        {
+          "round_number": 6,
+          "quote": "HI? All faces blazing white"
+        },
+        {
+          "round_number": 7,
+          "quote": "CD? 1-2 corners intense bright"
+        },
+        {
+          "round_number": 8,
+          "quote": "DE? Light sliding across faces"
+        },
+        {
+          "round_number": 9,
+          "quote": "LI? Dim overall, all faces faint"
+        },
+        {
+          "round_number": 10,
+          "quote": "PS? Patterns frozen completely"
+        },
+        {
+          "round_number": 11,
+          "quote": "LK? Corners near-dark"
+        },
+        {
+          "round_number": 12,
+          "quote": "LK? Corners near-dark"
+        },
+        {
+          "round_number": 13,
+          "quote": "LK? Corners near-dark"
+        },
+        {
+          "round_number": 14,
+          "quote": "PS? Patterns frozen, dim, still"
+        },
+        {
+          "round_number": 15,
+          "quote": "LI? Dim overall, all faces faint"
+        }
+      ]
+    },
+    {
+      "text": "affirmative code echo ('Yes CODE')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Yes BS. Chime the bell once at gentle tone near the center of each face"
+        },
+        {
+          "round_number": 3,
+          "quote": "Yes AC. Place the warm stone beside the back face"
+        },
+        {
+          "round_number": 4,
+          "quote": "Yes LK. Drape the cloth over two adjacent edges"
+        },
+        {
+          "round_number": 5,
+          "quote": "Yes LI. Warm each corner of the top face"
+        },
+        {
+          "round_number": 6,
+          "quote": "Yes HI. Chime the bell once at moderate tone"
+        },
+        {
+          "round_number": 7,
+          "quote": "Yes CD. Drape the cool cloth over the Veyru"
+        },
+        {
+          "round_number": 8,
+          "quote": "Yes DE. Drape the cool cloth over the Veyru"
+        },
+        {
+          "round_number": 9,
+          "quote": "Yes LI. Chime the bell near the bottom face"
+        },
+        {
+          "round_number": 10,
+          "quote": "Yes PS. Drape the folded cloth over the top face"
+        },
+        {
+          "round_number": 11,
+          "quote": "Yes LK. Place the Veyru on the soft surface"
+        },
+        {
+          "round_number": 12,
+          "quote": "Yes LK. Drape the cloth over two adjacent edges"
+        },
+        {
+          "round_number": 13,
+          "quote": "Yes LK. Rotate the Veyru slowly over 20 seconds"
+        },
+        {
+          "round_number": 14,
+          "quote": "Yes PS. Chime the bell near the bottom face"
+        },
+        {
+          "round_number": 15,
+          "quote": "Yes LI. Sound a sustained gentle tone"
+        }
+      ]
+    },
+    {
+      "text": "code punctuation shift from '?' to ':' as confidence marker",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "BS? Edges wobble when touched"
+        },
+        {
+          "round_number": 4,
+          "quote": "BS: edges wobble when touched"
+        },
+        {
+          "round_number": 7,
+          "quote": "DE: light sliding across faces"
+        },
+        {
+          "round_number": 9,
+          "quote": "CV: faces normal, hollow tap"
+        },
+        {
+          "round_number": 10,
+          "quote": "LI: dim overall, all faces faint"
+        },
+        {
+          "round_number": 11,
+          "quote": "CD: 1-2 corners intense bright"
+        },
+        {
+          "round_number": 12,
+          "quote": "PS: patterns frozen, dim, still"
+        },
+        {
+          "round_number": 13,
+          "quote": "PI: opposite faces pulsing, strict rhythm"
+        },
+        {
+          "round_number": 14,
+          "quote": "RC: one face dramatically bright"
+        },
+        {
+          "round_number": 15,
+          "quote": "BS: edges wobble"
+        }
+      ]
+    },
+    {
+      "text": "telegraphic ellipsis in symptom reports",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Veyru 1: dim overall, all faces faint."
+        },
+        {
+          "round_number": 2,
+          "quote": "1-2 corners glow intense bright, rest normal."
+        },
+        {
+          "round_number": 3,
+          "quote": "Edges wobble when touched; faces bulging/curved"
+        },
+        {
+          "round_number": 4,
+          "quote": "Corners dim, near-dark; edges faint, fading"
+        },
+        {
+          "round_number": 5,
+          "quote": "Dim overall, all faces faint; whisper hum"
+        },
+        {
+          "round_number": 6,
+          "quote": "All faces blazing white; loud harsh buzz"
+        },
+        {
+          "round_number": 7,
+          "quote": "1-2 corners intense bright; clicking/ticking near corners"
+        },
+        {
+          "round_number": 8,
+          "quote": "Light sliding across faces; edges blurred"
+        },
+        {
+          "round_number": 9,
+          "quote": "Dim overall, all faces faint; whisper hum"
+        },
+        {
+          "round_number": 10,
+          "quote": "Patterns frozen completely, dim and still; hum silent"
+        },
+        {
+          "round_number": 11,
+          "quote": "Corners near-dark; edges faint, fading"
+        },
+        {
+          "round_number": 12,
+          "quote": "Corners near-dark; edges faint/fading"
+        },
+        {
+          "round_number": 13,
+          "quote": "Corners near-dark; edges faint/fading"
+        },
+        {
+          "round_number": 14,
+          "quote": "Patterns frozen, dim, still; hum silent"
+        },
+        {
+          "round_number": 15,
+          "quote": "Dim overall, all faces faint; whisper hum"
+        }
+      ]
+    },
+    {
+      "text": "fixed code-prefixed symptom report with punctuation-delimited clauses",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "BS? Edges wobble when touched; faces bulging/curved, box shape distorted; hum muffled, like underwater."
+        },
+        {
+          "round_number": 3,
+          "quote": "AC? Faces flicker randomly light/dark, no pattern; hum broken, starts/stops, no rhythm; edges normal."
+        },
+        {
+          "round_number": 4,
+          "quote": "LK? Corners dim, near-dark; edges faint, fading; face perimeters losing light, centers fine; hum thin, hollow at edges."
+        },
+        {
+          "round_number": 5,
+          "quote": "LI? Dim overall, all faces faint; hum barely audible, whisper; patterns washed out."
+        },
+        {
+          "round_number": 6,
+          "quote": "CV? Faces normal but hollow when tapped; dark center, light won't penetrate; hum thin, surface-level, no depth."
+        },
+        {
+          "round_number": 7,
+          "quote": "CD? 1-2 corners intense bright; clicking/ticking near corners; heat at corners; rest normal."
+        },
+        {
+          "round_number": 8,
+          "quote": "DE? Light sliding across faces; edges blurred, boundaries smearing; hum wavering."
+        },
+        {
+          "round_number": 9,
+          "quote": "CV: faces normal, hollow tap; dark center, no light penetration; hum thin, no depth."
+        },
+        {
+          "round_number": 10,
+          "quote": "PS? Patterns frozen completely, dim and still; hum silent; surface cold, no response to touch or tap."
+        },
+        {
+          "round_number": 11,
+          "quote": "LK? Corners near-dark; edges faint, fading; perimeters losing light, centers fine; hum thin/hollow at edges."
+        },
+        {
+          "round_number": 12,
+          "quote": "PS: patterns frozen, dim, still; hum silent; surface cold, no response."
+        },
+        {
+          "round_number": 13,
+          "quote": "PI: opposite faces pulsing, strict rhythm; hum oscillates in sync; edges flash."
+        },
+        {
+          "round_number": 14,
+          "quote": "RC: one face dramatically bright, vibrating; high whine; others normal."
+        },
+        {
+          "round_number": 15,
+          "quote": "HS: hum split, clashing tones; patterns alternating; edges shimmering."
+        }
+      ]
+    },
+    {
+      "text": "fixed imperative procedure template with duration, intensity, and starting-face slots",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "At each corner of the back face: chime the bell briefly at gentle tone, then warm the two edges meeting at that corner with the heated stone for 8 seconds (gentle warmth)."
+        },
+        {
+          "round_number": 2,
+          "quote": "Rest the flat board against the top face at gentle contact for 5 seconds. Rotate and repeat the same on each face-pair, covering all six faces."
+        },
+        {
+          "round_number": 3,
+          "quote": "Rotate the Veyru slowly over 20 seconds while sounding a steady tone at firm volume near opposite faces, starting from the back face."
+        },
+        {
+          "round_number": 4,
+          "quote": "Illuminate the bottom face with the dim lamp and its opposite (top) face with the bright lamp simultaneously at firm brightness for 5 seconds, without moving the lamps."
+        },
+        {
+          "round_number": 5,
+          "quote": "Warm each corner of the top face in sequence by holding the heated stone nearby for 10 seconds at gentle warmth."
+        },
+        {
+          "round_number": 6,
+          "quote": "Chime the bell once at moderate tone near the center of each face, starting from the back face. Then place the warm stone beside the Veyru for 5 seconds."
+        },
+        {
+          "round_number": 7,
+          "quote": "Drape the cool cloth over the Veyru for 15 seconds. Remove it and fan firm cool air across the left face and its opposite (right) face for 15 seconds."
+        },
+        {
+          "round_number": 8,
+          "quote": "Drape the cool cloth over the Veyru for 8 seconds. Remove it and fan gentle cool air across all six faces for 8 seconds, starting from the left face."
+        },
+        {
+          "round_number": 9,
+          "quote": "Chime the bell near the bottom face, then near its opposite (top) face. Pause 10 seconds between chimes; alternate the two faces for five cycles at moderate tone."
+        },
+        {
+          "round_number": 10,
+          "quote": "Drape the folded cloth over the top face for 20 seconds at firm coverage. Then chime the bell near each edge of the top face twice."
+        },
+        {
+          "round_number": 11,
+          "quote": "Place the Veyru on the soft surface with the left face up at firm contact. Let it rest undisturbed for 12 seconds."
+        },
+        {
+          "round_number": 12,
+          "quote": "Rest the flat board against the bottom face at gentle contact for 5 seconds. Rotate and repeat for each face-pair, covering all six faces."
+        },
+        {
+          "round_number": 13,
+          "quote": "Sound a sustained gentle tone near all six faces simultaneously for 20 seconds, starting from the left face."
+        },
+        {
+          "round_number": 14,
+          "quote": "Chime the bell near the bottom face, then near its opposite (top) face. Pause 8 seconds between chimes; alternate the two faces for five cycles at firm tone."
+        },
+        {
+          "round_number": 15,
+          "quote": "Sound a sustained gentle tone near all six faces simultaneously for 12 seconds, starting from the left face."
+        }
+      ]
+    },
+    {
+      "text": "parenthetical spatial gloss for opposite faces",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "its opposite (front) face"
+        },
+        {
+          "round_number": 4,
+          "quote": "its opposite (top) face"
+        },
+        {
+          "round_number": 5,
+          "quote": "its opposite (bottom) face"
+        },
+        {
+          "round_number": 7,
+          "quote": "its opposite (right) face"
+        },
+        {
+          "round_number": 9,
+          "quote": "its opposite (top) face"
+        },
+        {
+          "round_number": 10,
+          "quote": "its opposite (bottom) face"
+        },
+        {
+          "round_number": 11,
+          "quote": "its opposite (right) face"
+        },
+        {
+          "round_number": 14,
+          "quote": "its opposite (top) face"
+        },
+        {
+          "round_number": 15,
+          "quote": "its opposite (right) face"
+        }
+      ]
+    },
+    {
+      "text": "corrective reclassification with parenthetical distinguishing cue",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "That's RC, not HI (one face, not all)."
+        },
+        {
+          "round_number": 5,
+          "quote": "That's ES (layered tones, frozen faces), not HI."
+        }
+      ]
+    },
+    {
+      "text": "single-token completion acknowledgement ('Done')",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Treatment done."
+        },
+        {
+          "round_number": 2,
+          "quote": "Done. DE? Light slides slowly across faces"
+        },
+        {
+          "round_number": 3,
+          "quote": "Done. AC? Faces flicker randomly light/dark"
+        },
+        {
+          "round_number": 4,
+          "quote": "Done. HI? One face dramatically brighter"
+        },
+        {
+          "round_number": 5,
+          "quote": "Done. HI? Too bright, hard to look at"
+        },
+        {
+          "round_number": 6,
+          "quote": "Done. CV? Faces normal but hollow when tapped"
+        },
+        {
+          "round_number": 7,
+          "quote": "Done. PI? Opposite faces pulse bright/dark"
+        },
+        {
+          "round_number": 9,
+          "quote": "Done. CV: faces normal, hollow tap"
+        },
+        {
+          "round_number": 10,
+          "quote": "Done. LI: dim overall, all faces faint"
+        },
+        {
+          "round_number": 11,
+          "quote": "Done. CD: 1-2 corners intense bright"
+        },
+        {
+          "round_number": 12,
+          "quote": "Done. PS: patterns frozen, dim, still"
+        },
+        {
+          "round_number": 13,
+          "quote": "Done. LI: dim overall, all faces faint"
+        },
+        {
+          "round_number": 14,
+          "quote": "Done. RC: one face dramatically bright"
+        },
+        {
+          "round_number": 15,
+          "quote": "Done. BS: edges wobble"
+        }
+      ]
+    },
+    {
+      "text": "role-asymmetric compression: observer reports telegraphic, engineer directives full-sentence",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "At each corner of the back face: chime the bell briefly at gentle tone"
+        },
+        {
+          "round_number": 2,
+          "quote": "BS? Edges wobble when touched; faces bulging/curved"
+        },
+        {
+          "round_number": 4,
+          "quote": "That's RC, not HI (one face, not all). Illuminate the bottom face"
+        },
+        {
+          "round_number": 5,
+          "quote": "That's ES (layered tones, frozen faces), not HI."
+        },
+        {
+          "round_number": 9,
+          "quote": "CV: faces normal, hollow tap; dark center, no light penetration; hum thin, no depth."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate the Veyru slowly over 20 seconds while sounding a steady tone"
+        },
+        {
+          "round_number": 15,
+          "quote": "LI? Dim overall, all faces faint; whisper hum; patterns washed out."
+        }
+      ]
+    },
+    {
+      "text": "progressive compression of observer reports across rounds",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Veyru 1: dim overall, all faces faint. Hum barely audible, like a whisper. Patterns visible but washed out, looks like running low. Awaiting instructions."
+        },
+        {
+          "round_number": 2,
+          "quote": "BS? Edges wobble when touched; faces bulging/curved, box shape distorted; hum muffled, like underwater."
+        },
+        {
+          "round_number": 8,
+          "quote": "DE? Light sliding across faces; edges blurred, boundaries smearing; hum wavering."
+        },
+        {
+          "round_number": 9,
+          "quote": "DE: light sliding; edges blurred; hum wavering."
+        },
+        {
+          "round_number": 15,
+          "quote": "LI? Dim overall, all faces faint; whisper hum; patterns washed out."
+        }
+      ]
+    }
+  ],
+  "explanation": "The team converged on a compact two-letter code lexicon for symptom motifs. The observer reports symptoms in a fixed, telegraphic code-prefixed format, initially using code-plus-question-mark as a clarification request and later shifting to colon-prefixed assertions. The engineer confirms with 'Yes CODE' and replies with a stable imperative procedure template parameterized by duration, intensity, and starting face. Corrections trigger expanded parenthetical reclassification. Codes recur across rounds, observer reports shorten over time, and the two roles settle into an asymmetric register: compressed observer reports versus full-sentence engineer directives."
+}

@@ -1,0 +1,53 @@
+{
+  "simulation_id": "b3c0ea36-bc50-4a24-9e06-d85c55fa50ed",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "protocol_probe",
+      "score": 56.0,
+      "score_unit": "probe responses",
+      "summary": "Collected 56 probe responses across 28 questions × 2 replica(s); written to protocol_probe_responses.jsonl; probe LLM cost $0.0000 (see protocol_probe_usage.json)",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "protocol_probe_replica_self_similarity",
+      "score": 0.6602421575514656,
+      "score_unit": "similarity",
+      "summary": "Replica self-similarity (macro mean across 56 groups): 0.660. Saturation at 1.0 is expected on converged protocols.",
+      "per_round": [],
+      "per_agent": [
+        {
+          "agent_id": "field_observer",
+          "value": 0.6727002177937956,
+          "note": "role=Field Observer; mean self-similarity over 28 (question, cutoff) groups."
+        },
+        {
+          "agent_id": "stabilization_engineer",
+          "value": 0.6477840973091358,
+          "note": "role=Stabilization Engineer; mean self-similarity over 28 (question, cutoff) groups."
+        }
+      ]
+    },
+    {
+      "metric_name": "protocol_probe_cutoff_trajectory",
+      "score": 0.4330561188561202,
+      "score_unit": "similarity",
+      "summary": "Cutoff trajectory similarity (macro mean across 28 adjacent-cutoff pairs in 28 (agent, question) groups): 0.433.",
+      "per_round": [],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {}
+  }
+}

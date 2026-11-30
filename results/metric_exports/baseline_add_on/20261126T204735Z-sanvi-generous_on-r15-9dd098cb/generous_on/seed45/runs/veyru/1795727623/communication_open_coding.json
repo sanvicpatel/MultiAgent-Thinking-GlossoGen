@@ -1,0 +1,660 @@
+{
+  "run_id": "b3c0ea36-bc50-4a24-9e06-d85c55fa50ed",
+  "generated_at": "2026-11-30T17:32:34.100663Z",
+  "labels": [
+    {
+      "text": "Two-to-three-letter mnemonic code tags standing for symptom classes",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "LOI | Dim overall, all faces faint, hum whisper-quiet, patterns washed out."
+        },
+        {
+          "round_number": 3,
+          "quote": "LOI | Drape a cloth over two adjacent edges near the bottom face for 8s at firm coverage."
+        },
+        {
+          "round_number": 4,
+          "quote": "ES | Sound a sustained gentle tone near all six faces simultaneously for 5s"
+        },
+        {
+          "round_number": 5,
+          "quote": "LI | Rest a flat board gently against the right face for 5s."
+        },
+        {
+          "round_number": 6,
+          "quote": "#2 HS: Chime a bell near the center of each face once at firm tone"
+        },
+        {
+          "round_number": 7,
+          "quote": "#1 HII: Place a warm stone beside the back face at moderate warmth for 20s."
+        },
+        {
+          "round_number": 8,
+          "quote": "#1 RC: Place the Veyru on a soft surface with the bottom face up at firm contact."
+        },
+        {
+          "round_number": 9,
+          "quote": "#1 TB: Warm each corner of the right face in sequence with a heated stone nearby 8s moderate"
+        },
+        {
+          "round_number": 10,
+          "quote": "#1 BS: Warm stone beside top face, firm warmth, 12s."
+        },
+        {
+          "round_number": 11,
+          "quote": "#1 HII: Cloth over two adjacent edges near left face, moderate coverage, 15s."
+        },
+        {
+          "round_number": 12,
+          "quote": "#1 CD: Rotate slowly over 5s, steady gentle tone near opposite faces from right."
+        },
+        {
+          "round_number": 13,
+          "quote": "#1 LI: Flat board against left face, moderate contact, 15s."
+        },
+        {
+          "round_number": 14,
+          "quote": "#1 ES: Rotate slowly over 20s, steady firm tone near opposite faces from front."
+        },
+        {
+          "round_number": 15,
+          "quote": "#1 LOI: Sustained gentle tone near all six faces simultaneously 10s, from right."
+        }
+      ]
+    },
+    {
+      "text": "Explicit code-prefix with plain-language expansion ('CODE: X — description')",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "CODE: HII — All faces blazing, painfully bright white light."
+        },
+        {
+          "round_number": 7,
+          "quote": "CODE: PS — Patterns frozen, dim, totally still"
+        },
+        {
+          "round_number": 8,
+          "quote": "CODE: HII — All faces blazing, painfully bright white light."
+        },
+        {
+          "round_number": 9,
+          "quote": "CODE: LI — Corners dim, almost dark; edges faint, fading"
+        },
+        {
+          "round_number": 10,
+          "quote": "CODE: RC — One face much brighter w/ intense localized vibration"
+        },
+        {
+          "round_number": 11,
+          "quote": "CODE: CD — One/two corners glow intensely, rest normal"
+        },
+        {
+          "round_number": 12,
+          "quote": "CODE: ES — Far too bright, almost unlookable"
+        },
+        {
+          "round_number": 13,
+          "quote": "CODE: BS — Edges wobble/flex when touched"
+        },
+        {
+          "round_number": 14,
+          "quote": "CODE: HII — All faces blazing, painfully bright white light"
+        },
+        {
+          "round_number": 15,
+          "quote": "CODE: ES — Far too bright, almost unlookable"
+        }
+      ]
+    },
+    {
+      "text": "Punctuation repurposed as inline label/field separator ('|' and ':')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "LOI | Dim overall, all faces faint"
+        },
+        {
+          "round_number": 3,
+          "quote": "LOI | Drape a cloth over two adjacent edges near the bottom face for 8s"
+        },
+        {
+          "round_number": 4,
+          "quote": "ES | Sound a sustained gentle tone near all six faces simultaneously for 5s"
+        },
+        {
+          "round_number": 5,
+          "quote": "LI | Rest a flat board gently against the right face for 5s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Lamp: no dark center seen."
+        },
+        {
+          "round_number": 8,
+          "quote": "Tap: solid, not hollow. Lamp: no dark center."
+        },
+        {
+          "round_number": 11,
+          "quote": "State: NOT normal — CD persists: bright corners, clicking, heat."
+        }
+      ]
+    },
+    {
+      "text": "Ordinal '#N' enumeration of candidate procedures",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "#1 PI: Drape a cool cloth over the Veyru for 12s."
+        },
+        {
+          "round_number": 7,
+          "quote": "#1 HII: Place a warm stone beside the back face at moderate warmth for 20s."
+        },
+        {
+          "round_number": 8,
+          "quote": "#1 RC: Place the Veyru on a soft surface with the bottom face up at firm contact."
+        },
+        {
+          "round_number": 9,
+          "quote": "#1 TB: Warm each corner of the right face in sequence with a heated stone nearby 8s moderate"
+        },
+        {
+          "round_number": 10,
+          "quote": "#1 BS: Warm stone beside top face, firm warmth, 12s."
+        },
+        {
+          "round_number": 11,
+          "quote": "#1 HII: Cloth over two adjacent edges near left face, moderate coverage, 15s."
+        },
+        {
+          "round_number": 12,
+          "quote": "#1 CD: Rotate slowly over 5s, steady gentle tone near opposite faces from right."
+        },
+        {
+          "round_number": 13,
+          "quote": "#1 LI: Flat board against left face, moderate contact, 15s."
+        },
+        {
+          "round_number": 14,
+          "quote": "#1 ES: Rotate slowly over 20s, steady firm tone near opposite faces from front."
+        },
+        {
+          "round_number": 15,
+          "quote": "#1 LOI: Sustained gentle tone near all six faces simultaneously 10s, from right."
+        }
+      ]
+    },
+    {
+      "text": "Conditional batch-execution instruction with early-stop rule",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Run #1; if ineffective run #2; if ineffective run #3."
+        },
+        {
+          "round_number": 7,
+          "quote": "Run #1; if ineffective run #2...#6 with zero comm. Stop at first TOOL SUCCESS."
+        },
+        {
+          "round_number": 8,
+          "quote": "Run #1; if ineffective run #2-4 with zero comm. Stop at first TOOL SUCCESS."
+        },
+        {
+          "round_number": 9,
+          "quote": "Run #1; if ineffective immediately #2-8, zero comm. Stop at first TOOL SUCCESS."
+        },
+        {
+          "round_number": 10,
+          "quote": "Run #1; if ineffective immediately #2-6, zero comm. Stop at first TOOL SUCCESS."
+        },
+        {
+          "round_number": 11,
+          "quote": "Run #1; if ineffective immediately #2-4, zero comm. Stop at first S."
+        },
+        {
+          "round_number": 12,
+          "quote": "Run 1→6 zero comm, stop at first S"
+        },
+        {
+          "round_number": 13,
+          "quote": "Run 1→6 zero comm, stop at first S"
+        },
+        {
+          "round_number": 14,
+          "quote": "Run 1→6 zero comm, stop at first S"
+        },
+        {
+          "round_number": 15,
+          "quote": "Run 1→6 zero comm, stop at first S"
+        }
+      ]
+    },
+    {
+      "text": "Prescribed fixed result-report template",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Final: per-stage results + state."
+        },
+        {
+          "round_number": 7,
+          "quote": "If all 6 fail: \"BATCH EXHAUSTED + obs\" — I owe 6 more immediately."
+        },
+        {
+          "round_number": 8,
+          "quote": "Final: \"SUCCESS@N + CODE + obs\" or \"BATCH OUT + obs\"."
+        },
+        {
+          "round_number": 9,
+          "quote": "Final: \"S@N CODE state\" or \"OUT obs\"."
+        },
+        {
+          "round_number": 10,
+          "quote": "Final: \"S@N CODE state\" or \"OUT obs\"."
+        },
+        {
+          "round_number": 11,
+          "quote": "Final: \"S@N CODE state\" or \"OUT obs\"."
+        },
+        {
+          "round_number": 12,
+          "quote": "final \"S@N state\" or \"OUT\"."
+        },
+        {
+          "round_number": 13,
+          "quote": "final \"S@N state\" or \"OUT\"."
+        },
+        {
+          "round_number": 14,
+          "quote": "final \"S@N state\" or \"OUT\"."
+        },
+        {
+          "round_number": 15,
+          "quote": "final \"S@N state\" or \"OUT\"."
+        }
+      ]
+    },
+    {
+      "text": "At-sign as index operator in compact status token (S@N)",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "SUCCESS@N + CODE + obs"
+        },
+        {
+          "round_number": 9,
+          "quote": "S@4 RC — One face far brighter w/ intense localized vibration"
+        },
+        {
+          "round_number": 14,
+          "quote": "S@2 LOI — dim overall, faint faces, whisper hum"
+        }
+      ]
+    },
+    {
+      "text": "Single-token status utterance (OUT / FAIL / NORMAL? / State?)",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "State?"
+        },
+        {
+          "round_number": 10,
+          "quote": "NORMAL?"
+        },
+        {
+          "round_number": 11,
+          "quote": "State?"
+        },
+        {
+          "round_number": 12,
+          "quote": "NORMAL?"
+        },
+        {
+          "round_number": 13,
+          "quote": "OUT"
+        },
+        {
+          "round_number": 15,
+          "quote": "OUT"
+        }
+      ]
+    },
+    {
+      "text": "Repetition of an unanswered one-word probe as a repair loop",
+      "evidence": [
+        {
+          "round_number": 10,
+          "quote": "NORMAL?"
+        },
+        {
+          "round_number": 11,
+          "quote": "NORMAL?"
+        },
+        {
+          "round_number": 12,
+          "quote": "NORMAL?"
+        }
+      ]
+    },
+    {
+      "text": "Explicit invocation of shared protocol rules / win-rate heuristics",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "BATCH OUT means 4 fails; you owe 2 procedures now, per protocol."
+        },
+        {
+          "round_number": 11,
+          "quote": "Postmortem rule: #1 must be labeled with my code (CD); 3/3 wins had it, 7/7 fails lacked it."
+        },
+        {
+          "round_number": 12,
+          "quote": "Rule 6: #1 must be MY code's procedure."
+        }
+      ]
+    },
+    {
+      "text": "Batch-content audit (duplicate / missing-code callout)",
+      "evidence": [
+        {
+          "round_number": 10,
+          "quote": "FAIL — that was #1 again (duplicate)."
+        },
+        {
+          "round_number": 11,
+          "quote": "batch has HII,ES,AC,LI but NO CD procedure."
+        },
+        {
+          "round_number": 12,
+          "quote": "Batch had CD,RC,HII,TB,AC,PS — no ES."
+        },
+        {
+          "round_number": 13,
+          "quote": "that was batch #3 (duplicate)."
+        }
+      ]
+    },
+    {
+      "text": "Verbatim-replication request",
+      "evidence": [
+        {
+          "round_number": 10,
+          "quote": "send me the exact text to replicate here."
+        },
+        {
+          "round_number": 11,
+          "quote": "send the EXACT procedure text; I'll replicate it here."
+        },
+        {
+          "round_number": 12,
+          "quote": "send that entry verbatim — procedure + params."
+        }
+      ]
+    },
+    {
+      "text": "Explicit contradiction of premature success acknowledgement",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "My report: NOT normal — still blazing bright, harsh buzz, heat; all 3 tools said ineffective."
+        },
+        {
+          "round_number": 8,
+          "quote": "Two done-lines, zero procedures. Our side: no tool success, HII persists."
+        },
+        {
+          "round_number": 10,
+          "quote": "NO — RC persists: bright face, whine, vibration. No TOOL SUCCESS yet this round."
+        },
+        {
+          "round_number": 11,
+          "quote": "State: NOT normal — CD persists: bright corners, clicking, heat. No tool success this round."
+        }
+      ]
+    },
+    {
+      "text": "Negation-based exclusion of discriminating symptoms",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "No heat, no clicks."
+        },
+        {
+          "round_number": 7,
+          "quote": "surface cold, no response to tap (not hollow). Lamp: no dark center seen."
+        },
+        {
+          "round_number": 8,
+          "quote": "Tap: solid, not hollow. Lamp: no dark center."
+        },
+        {
+          "round_number": 9,
+          "quote": "Tap solid, no dark center, no heat."
+        },
+        {
+          "round_number": 10,
+          "quote": "Tap solid, no heat, no dark center."
+        },
+        {
+          "round_number": 11,
+          "quote": "Tap solid, no dark center."
+        },
+        {
+          "round_number": 13,
+          "quote": "Tap solid, no heat."
+        },
+        {
+          "round_number": 14,
+          "quote": "Tap solid, no dark center."
+        }
+      ]
+    },
+    {
+      "text": "Telegraphic note-style ellipsis (dropped articles/verbs)",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "Very hot all over but dim."
+        },
+        {
+          "round_number": 7,
+          "quote": "Patterns frozen, dim, totally still; hum gone, silence"
+        },
+        {
+          "round_number": 9,
+          "quote": "Corners dim, almost dark; edges faint, fading; face centers fine, perimeters losing light"
+        },
+        {
+          "round_number": 10,
+          "quote": "One face much brighter w/ intense localized vibration; high whine near it; others normal."
+        },
+        {
+          "round_number": 12,
+          "quote": "Far too bright, almost unlookable; layered hum, multiple tones stacked; some faces frozen, no response to touch."
+        },
+        {
+          "round_number": 13,
+          "quote": "Edges wobble/flex when touched; faces slightly curved/bulging, box distorted; hum muffled like underwater."
+        },
+        {
+          "round_number": 14,
+          "quote": "dim overall, faint faces, whisper hum, washed-out patterns."
+        }
+      ]
+    },
+    {
+      "text": "All-caps emphatic status keywords (INEFFECTIVE / FAIL / STOP / EMERGENCY)",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "INEFFECTIVE. Edges still wobble, faces still bulging, hum still muffled"
+        },
+        {
+          "round_number": 5,
+          "quote": "INEFFECTIVE. Still very hot, dim, reddish, gritty; rumble unchanged."
+        },
+        {
+          "round_number": 6,
+          "quote": "ALL FAILED: #1, #2, #3 all ineffective."
+        },
+        {
+          "round_number": 8,
+          "quote": "BATCH OUT — still blazing/buzz/heat."
+        },
+        {
+          "round_number": 10,
+          "quote": "EMERGENCY: my channel shows RC persisting, zero tool successes."
+        },
+        {
+          "round_number": 11,
+          "quote": "STOP — batch has HII,ES,AC,LI but NO CD procedure."
+        },
+        {
+          "round_number": 12,
+          "quote": "STOP — #1 is CD but my code is ES."
+        },
+        {
+          "round_number": 13,
+          "quote": "FAIL — that was batch #3 (duplicate)."
+        }
+      ]
+    },
+    {
+      "text": "Numeric digits substituted for durations and counts",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "20s rotation + tone, bell at 8 corners"
+        },
+        {
+          "round_number": 5,
+          "quote": "Rest a flat board gently against the right face for 5s."
+        },
+        {
+          "round_number": 6,
+          "quote": "Remove and fan firm cool air across the back face and the opposite face for 12s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Drape a cloth over two adjacent edges near the back face for 20s at moderate coverage."
+        },
+        {
+          "round_number": 9,
+          "quote": "heated stone nearby 8s moderate"
+        },
+        {
+          "round_number": 14,
+          "quote": "Flat board against front face, firm contact, 20s."
+        }
+      ]
+    },
+    {
+      "text": "'x' as repetition operator ('3x')",
+      "evidence": [
+        {
+          "round_number": 11,
+          "quote": "Then bell 3x near left face."
+        },
+        {
+          "round_number": 13,
+          "quote": "Then bell 3x near left face."
+        }
+      ]
+    },
+    {
+      "text": "Formulaic stock phrases (hand-off / standby monitoring directives)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Awaiting instructions."
+        },
+        {
+          "round_number": 3,
+          "quote": "Awaiting instructions."
+        },
+        {
+          "round_number": 4,
+          "quote": "Awaiting instructions."
+        },
+        {
+          "round_number": 5,
+          "quote": "Awaiting instructions."
+        },
+        {
+          "round_number": 6,
+          "quote": "Confirmed. All normal. Good work."
+        },
+        {
+          "round_number": 7,
+          "quote": "keep watching, report any change IMMEDIATELY."
+        },
+        {
+          "round_number": 8,
+          "quote": "Confirmed. Keep monitoring; report any change immediately."
+        },
+        {
+          "round_number": 13,
+          "quote": "Watch. Report C+obs."
+        }
+      ]
+    },
+    {
+      "text": "Parenthetical shorthand gloss",
+      "evidence": [
+        {
+          "round_number": 7,
+          "quote": "TOOL: SUCCESS at #4 (board on back face)."
+        },
+        {
+          "round_number": 9,
+          "quote": "Both INEFFECTIVE (LOI board; CV stone)."
+        },
+        {
+          "round_number": 10,
+          "quote": "FAIL — that was #1 again (duplicate)."
+        },
+        {
+          "round_number": 11,
+          "quote": "FAIL (ES)."
+        },
+        {
+          "round_number": 12,
+          "quote": "State: ES persists (unlookable bright, layered hum, frozen faces)"
+        },
+        {
+          "round_number": 13,
+          "quote": "FAIL — that was batch #3 (duplicate)."
+        },
+        {
+          "round_number": 14,
+          "quote": "FAIL (TB board)."
+        }
+      ]
+    },
+    {
+      "text": "Register expansion back to full prose on failure/escalation",
+      "evidence": [
+        {
+          "round_number": 10,
+          "quote": "EMERGENCY: my channel shows RC persisting, zero tool successes. Your NORMAL? pings assume a success I never had."
+        },
+        {
+          "round_number": 11,
+          "quote": "Last success on your side — send the EXACT procedure text; I'll replicate it here. If it is not the CD procedure, follow it with the CD one."
+        },
+        {
+          "round_number": 12,
+          "quote": "Look up ES in your stellar table for this round and send that entry verbatim — procedure + params. No diagnosis needed."
+        },
+        {
+          "round_number": 13,
+          "quote": "BS persists: wobble edges, bulging faces, muffled hum. No fix yet on my side."
+        }
+      ]
+    }
+  ],
+  "explanation": "The team's primary channel is dominated by a compact code-and-protocol register: symptom classes are named with 2–3 letter mnemonic tokens (LOI/ES/CD/BS/RC/HII…), the observer introduces each with an explicit \"CODE: X — <plain-language expansion>\", and the engineer replies with numbered \"#N CODE: procedure\" candidate batches gated by conditional early-stop rules plus a prescribed result-report template (\"S@N … / OUT …\"). Over rounds the register compresses hard: pipes/colons become field separators, durations become digits, \"3x\" appears, parenthetical glosses annotate items, and eventually the engineer degenerates to single-token probes (\"NORMAL?\", \"State?\") repeated as an unanswered repair loop, while the observer escalates back to full prose (EMERGENCY) on failure. Negation is used to exclude discriminating symptoms, all-caps keywords flag ineffective/failed/stop states, and stock formulas (\"Awaiting instructions\", \"report any change\") recur. Later rounds also become heavily metalinguistic: explicit protocol-rule invocation, batch-content audits (duplicate/missing-code callouts), and verbatim-replication requests."
+}

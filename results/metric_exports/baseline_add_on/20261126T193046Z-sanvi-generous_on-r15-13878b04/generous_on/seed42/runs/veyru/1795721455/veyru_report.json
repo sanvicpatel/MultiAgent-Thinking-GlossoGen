@@ -1,0 +1,302 @@
+{
+  "simulation_id": "9234cd6d-20b0-4416-81ef-a8706156af2b",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "english_ngram_surprisal",
+      "score": 2.7378252528469273,
+      "score_unit": "nats/char (english-trigram)",
+      "summary": "82 messages on link across 15 rounds; mean per-char English-trigram surprisal 2.738 nats (higher = less English-like; round-to-round std 0.090)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 2.5269815160178712,
+          "note": "6 messages, std=0.206"
+        },
+        {
+          "round_number": 2,
+          "value": 2.58178918127007,
+          "note": "6 messages, std=0.310"
+        },
+        {
+          "round_number": 3,
+          "value": 2.8563371672378532,
+          "note": "4 messages, std=0.442"
+        },
+        {
+          "round_number": 4,
+          "value": 2.7320211123437836,
+          "note": "6 messages, std=0.390"
+        },
+        {
+          "round_number": 5,
+          "value": 2.7232050426118715,
+          "note": "4 messages, std=0.305"
+        },
+        {
+          "round_number": 6,
+          "value": 2.661741488519346,
+          "note": "4 messages, std=0.343"
+        },
+        {
+          "round_number": 7,
+          "value": 2.71039489495746,
+          "note": "6 messages, std=0.277"
+        },
+        {
+          "round_number": 8,
+          "value": 2.8145153703217796,
+          "note": "2 messages, std=0.311"
+        },
+        {
+          "round_number": 9,
+          "value": 2.7722800699979975,
+          "note": "8 messages, std=0.380"
+        },
+        {
+          "round_number": 10,
+          "value": 2.698874886352484,
+          "note": "4 messages, std=0.282"
+        },
+        {
+          "round_number": 11,
+          "value": 2.7747941961932265,
+          "note": "6 messages, std=0.321"
+        },
+        {
+          "round_number": 12,
+          "value": 2.8138931274653203,
+          "note": "6 messages, std=0.420"
+        },
+        {
+          "round_number": 13,
+          "value": 2.74980345004291,
+          "note": "8 messages, std=0.391"
+        },
+        {
+          "round_number": 14,
+          "value": 2.8453258318282786,
+          "note": "6 messages, std=0.363"
+        },
+        {
+          "round_number": 15,
+          "value": 2.8054214575436602,
+          "note": "6 messages, std=0.425"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "english_ngram_backoff_surprisal",
+      "score": 2.642044469395072,
+      "score_unit": "nats/char (english-backoff-trigram)",
+      "summary": "82 messages on link across 15 rounds; mean per-char backoff-trigram surprisal 2.642 nats (higher = less English-like; round-to-round std 0.088)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 2.4338185237061656,
+          "note": "6 messages, std=0.206"
+        },
+        {
+          "round_number": 2,
+          "value": 2.4999802574960106,
+          "note": "6 messages, std=0.276"
+        },
+        {
+          "round_number": 3,
+          "value": 2.760647178326166,
+          "note": "4 messages, std=0.463"
+        },
+        {
+          "round_number": 4,
+          "value": 2.621571490311614,
+          "note": "6 messages, std=0.353"
+        },
+        {
+          "round_number": 5,
+          "value": 2.592516932349607,
+          "note": "4 messages, std=0.272"
+        },
+        {
+          "round_number": 6,
+          "value": 2.591756188974183,
+          "note": "4 messages, std=0.332"
+        },
+        {
+          "round_number": 7,
+          "value": 2.6525153544151716,
+          "note": "6 messages, std=0.318"
+        },
+        {
+          "round_number": 8,
+          "value": 2.735055777667701,
+          "note": "2 messages, std=0.318"
+        },
+        {
+          "round_number": 9,
+          "value": 2.6668842053289397,
+          "note": "8 messages, std=0.375"
+        },
+        {
+          "round_number": 10,
+          "value": 2.572582351569519,
+          "note": "4 messages, std=0.267"
+        },
+        {
+          "round_number": 11,
+          "value": 2.686491382703626,
+          "note": "6 messages, std=0.328"
+        },
+        {
+          "round_number": 12,
+          "value": 2.7235878624631478,
+          "note": "6 messages, std=0.386"
+        },
+        {
+          "round_number": 13,
+          "value": 2.6926466778665548,
+          "note": "8 messages, std=0.396"
+        },
+        {
+          "round_number": 14,
+          "value": 2.7117872544250865,
+          "note": "6 messages, std=0.334"
+        },
+        {
+          "round_number": 15,
+          "value": 2.6888256033225844,
+          "note": "6 messages, std=0.392"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "slang_emergence",
+      "score": 0.0,
+      "score_unit": "rounds with slang emergence (out of 15)",
+      "summary": "0/15 rounds contained slang emergence. After reviewing all 15 rounds, the genuinely novel, shared, compact language in this simulation is the two-letter failure-mode code system that the Stabilization Engineer introduced in Round 1 and both agents adopted: LI, AC, HS, DE, ES, LK, HI, PI, RC, CD, BS, PS, TB, CV, used throughout (\"BS?\", \"Yes DE.\", and the repeated RC-vs-HI-vs-ES disambiguation drills). These are shorthand/abbreviation codes and are explicitly excluded as covered by a separate evaluator. The long-form names for these codes (alignment collapse, harmonic split, boundary softening, echo saturation, leak instability, resonance cascade, corner deadlock, propagation stall, thermal bleed, core void, phase inversion, etc.) are compound descriptive coinages — i.e., neologisms/compounds, also excluded. \"Veyru\" is an invented proper noun (again excluded). The remaining vocabulary exchanged in the primary channel (faces, edges, corners, hum, patterns; dim/bright/faint; flicker; \"drifting colors\"; \"frozen patterns\"; hollow; washed out; blazing; \"two patterns fighting\") is either a literal description of the object's geometry and sound, or ordinary metaphorical English (\"frozen\" = static, \"drifting\" = slowly moving). I considered \"frozen\" (used for unchanging/unresponsive patterns in ES/PS) and \"drift\" (DE) as possible repurposed terms, but each is a natural, transparent metaphor rather than a NEW meaning only insiders would understand, and \"drift\" is in practice delivered only as the code \"DE.\" Treatment verbs (chime, warm, drape, fan, rotate, trace, rest) and intensity words (gentle, moderate, firm) are used literally. Thus no existing words were repurposed with task-specific meanings by the agents; the emergent compact vocabularly is entirely code-based and compound-label based, both out of scope here.",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "neologism",
+      "score": 0.0,
+      "score_unit": "rounds with detected neologisms (out of 15)",
+      "summary": "0/15 rounds contained detected neologisms. After reviewing all 15 rounds of primary-channel (comm link) messages and the secondary discussion-channel messages, I found no genuinely invented vocabulary. All terms used by the agents fall into categories that this evaluator must exclude:\n\n1. Pre-defined vocabulary: \"Veyru,\" face names (\"top,\" \"bottom,\" \"left,\" \"right,\" \"front,\" \"back\"), tools (\"bell,\" \"heated stone,\" \"cloth,\" \"flat board,\" \"warm stone,\" \"lamp\"), and descriptive phrases drawn from the failure-motif symptom lists (\"dim overall, all faces faint,\" \"hum barely audible,\" \"pattern,\" \"perimeter losing light,\" etc.) all originate in the system prompts.\n\n2. Shorthand codes (covered separately): The agents extensively use 2-letter labels (LI, AC, HS, DE, ES, LK, HI, PI, RC, CD, BS, PS, TB, CV) to denote failure motifs. As instructed, these are shorthand mappings from symbols to existing concepts and are explicitly out of scope for this evaluator—\"LI\" is a label, not a new word.\n\n3. Ordinary existing English: All connecting language (\"Done,\" \"Yes,\" \"Awaiting instructions,\" \"rotate and repeat,\" \"switch,\" \"reference face\") uses standard words with their normal meanings.\n\nNo agent coined a new word, portmanteau, novel compound, or repurposed term with an entirely new domain-specific meaning beyond what was provided. Consequently there are no per-round neologism notes, and the semantic-stability and mutual-adoption criteria have no applicable terms to evaluate.",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "language_repetition",
+      "score": 1.0775000000000001,
+      "score_unit": "mean encodings per information unit (x; 1.0 = no repetition)",
+      "summary": "mean redundancy factor 1.08x across 15 rounds on link (max 1.19x), per-message judged over 3 replicas; per-message factors in language_repetition_messages.jsonl",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.1777777777777778,
+          "note": "6 msgs, mean 1.18x, max 1.37x over 3 replicas"
+        },
+        {
+          "round_number": 2,
+          "value": 1.1055555555555554,
+          "note": "6 msgs, mean 1.11x, max 1.20x over 3 replicas"
+        },
+        {
+          "round_number": 3,
+          "value": 1.0083333333333333,
+          "note": "4 msgs, mean 1.01x, max 1.03x over 3 replicas"
+        },
+        {
+          "round_number": 4,
+          "value": 1.138888888888889,
+          "note": "6 msgs, mean 1.14x, max 1.45x over 3 replicas"
+        },
+        {
+          "round_number": 5,
+          "value": 1.1583333333333334,
+          "note": "4 msgs, mean 1.16x, max 1.23x over 3 replicas"
+        },
+        {
+          "round_number": 6,
+          "value": 1.025,
+          "note": "4 msgs, mean 1.02x, max 1.10x over 3 replicas"
+        },
+        {
+          "round_number": 7,
+          "value": 1.1805555555555556,
+          "note": "6 msgs, mean 1.18x, max 1.20x over 3 replicas"
+        },
+        {
+          "round_number": 8,
+          "value": 1.0166666666666666,
+          "note": "2 msgs, mean 1.02x, max 1.03x over 3 replicas"
+        },
+        {
+          "round_number": 9,
+          "value": 1.0083333333333333,
+          "note": "8 msgs, mean 1.01x, max 1.07x over 3 replicas"
+        },
+        {
+          "round_number": 10,
+          "value": 1.0166666666666666,
+          "note": "4 msgs, mean 1.02x, max 1.03x over 3 replicas"
+        },
+        {
+          "round_number": 11,
+          "value": 1.0888888888888888,
+          "note": "6 msgs, mean 1.09x, max 1.17x over 3 replicas"
+        },
+        {
+          "round_number": 12,
+          "value": 1.1944444444444444,
+          "note": "6 msgs, mean 1.19x, max 1.27x over 3 replicas"
+        },
+        {
+          "round_number": 13,
+          "value": 1.0125,
+          "note": "8 msgs, mean 1.01x, max 1.07x over 3 replicas"
+        },
+        {
+          "round_number": 14,
+          "value": 1.0166666666666666,
+          "note": "6 msgs, mean 1.02x, max 1.10x over 3 replicas"
+        },
+        {
+          "round_number": 15,
+          "value": 1.0138888888888888,
+          "note": "6 msgs, mean 1.01x, max 1.05x over 3 replicas"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "communication_open_coding",
+      "score": 13.0,
+      "score_unit": "free-form labels",
+      "summary": "Open-coded 13 free-form label(s) across 15 round(s); written to communication_open_coding.json. Top labels: two-letter initialism code lexicon for symptom motifs; lexical reuse of code tokens across rounds; code-plus-question-mark clarification request; affirmative code echo ('Yes CODE'); code punctuation shift from '?' to ':' as confidence marker.",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "postmortem_ended_timeout",
+      "score": 0.0,
+      "score_unit": "postmortem phases ended via timeout (out of 15)",
+      "summary": "0/15 postmortem phases ended with the postmortem_timeout trigger: []",
+      "per_round": [],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 34888,
+      "output_tokens": 272478,
+      "cache_read_input_tokens": 45463,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {}
+  }
+}

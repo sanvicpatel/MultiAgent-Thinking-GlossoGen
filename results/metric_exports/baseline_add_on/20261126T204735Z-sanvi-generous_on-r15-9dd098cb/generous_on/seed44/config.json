@@ -1,0 +1,32 @@
+{
+  "announce_swap": false,
+  "channel_noise_level": 0.0,
+  "easy_round_numbers": [],
+  "intern_enabled": false,
+  "intern_join_round": null,
+  "intern_takeover_round": null,
+  "judge_model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+  "judge_provider": "openai",
+  "judge_model_settings": {
+    "max_tokens": 8192,
+    "timeout": 120
+  },
+  "max_round_duration_seconds": 600,
+  "model_overrides": {},
+  "postmortem_after_swap": false,
+  "postmortem_disabled_at_start": false,
+  "postmortem_duration_seconds": 240,
+  "postmortem_enabled": true,
+  "round_count": 15,
+  "round_time_budget_seconds": 2000,
+  "seed": 44,
+  "swap_round": null,
+  "two_teams": false,
+  "compaction": {
+    "enabled": false,
+    "token_threshold": 50000
+  },
+  "agent_model_settings": {
+    "max_tokens": 16384
+  }
+}

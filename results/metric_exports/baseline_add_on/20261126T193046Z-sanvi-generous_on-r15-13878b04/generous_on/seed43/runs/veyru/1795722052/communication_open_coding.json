@@ -1,0 +1,802 @@
+{
+  "run_id": "ae0990f2-2999-4784-b48e-66601f5d8558",
+  "generated_at": "2026-11-30T17:16:29.059796Z",
+  "labels": [
+    {
+      "text": "fixed multi-field report template (LIGHT / SOUND / HEAT / EC slots in constant order)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "LIGHT: 1 face much brighter"
+        },
+        {
+          "round_number": 3,
+          "quote": "LIGHT: K bright 1-2 corners / SOUND: clicking-ticking near those corners"
+        },
+        {
+          "round_number": 4,
+          "quote": "LIGHT: overall very bright, near-glare / SOUND: layered, tones stacked"
+        },
+        {
+          "round_number": 5,
+          "quote": "LIGHT: overall dim D, all faces faint / SOUND: hum barely audible, whisper"
+        },
+        {
+          "round_number": 6,
+          "quote": "LIGHT: surface normal, dark center, no penetration / SOUND: O thin, surface-level, no depth"
+        },
+        {
+          "round_number": 7,
+          "quote": "LIGHT: 1 face much brighter / SOUND: high whine, same face"
+        },
+        {
+          "round_number": 8,
+          "quote": "LIGHT: very bright, near-glare / SOUND: layered, tones stacked"
+        },
+        {
+          "round_number": 9,
+          "quote": "LIGHT: very bright, near-glare / SOUND: layered, tones stacked"
+        },
+        {
+          "round_number": 10,
+          "quote": "LIGHT: 1 face much brighter / SOUND: high whine, same face"
+        },
+        {
+          "round_number": 11,
+          "quote": "LIGHT: 1 face much brighter / SOUND: high whine, same face"
+        },
+        {
+          "round_number": 12,
+          "quote": "LIGHT: S+D frozen, dim, totally still / SOUND: silent, no hum"
+        },
+        {
+          "round_number": 13,
+          "quote": "LIGHT: 1 face much brighter / SOUND: high whine, same face"
+        },
+        {
+          "round_number": 14,
+          "quote": "LIGHT: D dim + C reddish tint / SOUND: low rumble, not a tone"
+        },
+        {
+          "round_number": 15,
+          "quote": "LIGHT: C white, blazing, all faces / SOUND: V loud harsh buzz, vibrates surface"
+        }
+      ]
+    },
+    {
+      "text": "two-letter abbreviation of a multi-word field label (EDGES-CORNERS → EC)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "EDGES-CORNERS: strong vibration M, same face"
+        },
+        {
+          "round_number": 3,
+          "quote": "EC: edges wobble"
+        },
+        {
+          "round_number": 4,
+          "quote": "EC: S frozen patterns on some faces"
+        },
+        {
+          "round_number": 5,
+          "quote": "EC: edges blurred, smearing"
+        },
+        {
+          "round_number": 6,
+          "quote": "EC: edges blurred, smearing"
+        },
+        {
+          "round_number": 7,
+          "quote": "EC: edges shimmering"
+        },
+        {
+          "round_number": 8,
+          "quote": "EC: edges shimmering"
+        },
+        {
+          "round_number": 10,
+          "quote": "EC: strong vibration M, same face"
+        },
+        {
+          "round_number": 11,
+          "quote": "EC: edges flash in time"
+        },
+        {
+          "round_number": 12,
+          "quote": "EC: unresponsive to touch/tap"
+        },
+        {
+          "round_number": 13,
+          "quote": "EC: edges normal, surfaces shift chaotically"
+        },
+        {
+          "round_number": 14,
+          "quote": "EC: G rough, gritty surfaces"
+        },
+        {
+          "round_number": 15,
+          "quote": "EC: -"
+        }
+      ]
+    },
+    {
+      "text": "single-letter symptom codes standing in for qualitative descriptors (K, H, S, D, C, V, O, G, W, M)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "EDGES-CORNERS: strong vibration M, same face"
+        },
+        {
+          "round_number": 3,
+          "quote": "LIGHT: K bright 1-2 corners / SOUND: clicking-ticking near those corners / HEAT: H at same corners"
+        },
+        {
+          "round_number": 4,
+          "quote": "EC: S frozen patterns on some faces"
+        },
+        {
+          "round_number": 5,
+          "quote": "LIGHT: overall dim D, all faces faint"
+        },
+        {
+          "round_number": 6,
+          "quote": "SOUND: O thin, surface-level, no depth"
+        },
+        {
+          "round_number": 7,
+          "quote": "EC: strong vibration M, same face"
+        },
+        {
+          "round_number": 8,
+          "quote": "EC: S frozen patterns, some faces"
+        },
+        {
+          "round_number": 9,
+          "quote": "EC: S frozen patterns, some faces"
+        },
+        {
+          "round_number": 10,
+          "quote": "EC: strong vibration M, same face"
+        },
+        {
+          "round_number": 11,
+          "quote": "EC: strong vibration M, same face"
+        },
+        {
+          "round_number": 12,
+          "quote": "LIGHT: S+D frozen, dim, totally still / SOUND: silent, no hum / HEAT: W cold surface"
+        },
+        {
+          "round_number": 13,
+          "quote": "EC: strong vibration M, same face"
+        },
+        {
+          "round_number": 14,
+          "quote": "LIGHT: D dim + C reddish tint / SOUND: low rumble, not a tone / HEAT: H hot all over / EC: G rough, gritty surfaces"
+        },
+        {
+          "round_number": 15,
+          "quote": "LIGHT: C white, blazing, all faces / SOUND: V loud harsh buzz, vibrates surface / HEAT: H radiating"
+        }
+      ]
+    },
+    {
+      "text": "slash used as inline field separator",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "LIGHT: K bright 1-2 corners / SOUND: clicking-ticking near those corners / HEAT: H at same corners / EC: -"
+        },
+        {
+          "round_number": 4,
+          "quote": "LIGHT: overall very bright, near-glare / SOUND: layered, tones stacked / HEAT: - / EC: S frozen patterns on some faces"
+        },
+        {
+          "round_number": 5,
+          "quote": "LIGHT: overall dim D, all faces faint / SOUND: hum barely audible, whisper / HEAT: - / EC: -"
+        },
+        {
+          "round_number": 7,
+          "quote": "LIGHT: 1 face much brighter / SOUND: high whine, same face / HEAT: - / EC: strong vibration M, same face"
+        },
+        {
+          "round_number": 9,
+          "quote": "LIGHT: very bright, near-glare / SOUND: layered, tones stacked / HEAT: - / EC: S frozen patterns, some faces"
+        },
+        {
+          "round_number": 10,
+          "quote": "LIGHT: 1 face much brighter / SOUND: high whine, same face / HEAT: - / EC: strong vibration M, same face"
+        },
+        {
+          "round_number": 12,
+          "quote": "LIGHT: S+D frozen, dim, totally still / SOUND: silent, no hum / HEAT: W cold surface / EC: unresponsive to touch/tap"
+        },
+        {
+          "round_number": 15,
+          "quote": "LIGHT: C white, blazing, all faces / SOUND: V loud harsh buzz, vibrates surface / HEAT: H radiating / EC: -"
+        }
+      ]
+    },
+    {
+      "text": "dash as null / absent-value placeholder",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "HEAT: -"
+        },
+        {
+          "round_number": 3,
+          "quote": "EC: -"
+        },
+        {
+          "round_number": 4,
+          "quote": "HEAT: - / EC: S frozen patterns on some faces"
+        },
+        {
+          "round_number": 5,
+          "quote": "HEAT: - / EC: -"
+        },
+        {
+          "round_number": 6,
+          "quote": "HEAT: - / EC: -"
+        },
+        {
+          "round_number": 10,
+          "quote": "HEAT: - / EC: strong vibration M, same face"
+        },
+        {
+          "round_number": 12,
+          "quote": "HEAT: - / EC: unresponsive to touch/tap"
+        },
+        {
+          "round_number": 14,
+          "quote": "HEAT: - / EC: edges blurred, smearing"
+        },
+        {
+          "round_number": 15,
+          "quote": "HEAT: - / EC: -"
+        }
+      ]
+    },
+    {
+      "text": "telegraphic ellipsis of articles and copulas in status reports",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "LIGHT: K bright 1-2 corners"
+        },
+        {
+          "round_number": 4,
+          "quote": "EC: S frozen patterns on some faces"
+        },
+        {
+          "round_number": 4,
+          "quote": "LIGHT: overall very bright, near-glare"
+        },
+        {
+          "round_number": 6,
+          "quote": "LIGHT: surface normal, dark center, no penetration"
+        },
+        {
+          "round_number": 7,
+          "quote": "LIGHT: 1 face much brighter"
+        },
+        {
+          "round_number": 9,
+          "quote": "SOUND: split clashing tones"
+        },
+        {
+          "round_number": 12,
+          "quote": "LIGHT: S+D frozen, dim, totally still"
+        },
+        {
+          "round_number": 14,
+          "quote": "SOUND: low rumble, not a tone"
+        }
+      ]
+    },
+    {
+      "text": "numeric digit notation for quantities with clipped second-unit ('5s', '1-2 corners')",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Hum split into 2+ clashing tones. Light alternates between 2 different configs"
+        },
+        {
+          "round_number": 2,
+          "quote": "HOW LONG: 5s per corner."
+        },
+        {
+          "round_number": 3,
+          "quote": "LIGHT: K bright 1-2 corners"
+        },
+        {
+          "round_number": 4,
+          "quote": "Then place a warm stone beside the Veyru for 8s."
+        },
+        {
+          "round_number": 6,
+          "quote": "at firm brightness for 15s, without moving the lamps."
+        },
+        {
+          "round_number": 7,
+          "quote": "at moderate warmth for 20s. Rotate and repeat for each face."
+        },
+        {
+          "round_number": 12,
+          "quote": "Drape a folded cloth over the top face for 10s at firm coverage."
+        },
+        {
+          "round_number": 14,
+          "quote": "Drape a folded cloth over the left face for 12s at firm coverage."
+        }
+      ]
+    },
+    {
+      "text": "semicolon-chained imperative steps in place of conjunctions",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Drape cloth over whole Veyru 5s; remove; fan moderate cool air across the front face and the back face for 5s."
+        },
+        {
+          "round_number": 3,
+          "quote": "Drape cool cloth over whole Veyru 5s; remove; fan gentle cool air across all six faces for 5s, starting from the top face."
+        },
+        {
+          "round_number": 5,
+          "quote": "Drape cool cloth over the Veyru 5s; remove; fan gentle cool air across all six faces for 5s, starting from the bottom face."
+        },
+        {
+          "round_number": 7,
+          "quote": "Drape cool cloth over the Veyru 20s; remove; fan moderate cool air across all six faces for 20s, starting from the left face."
+        },
+        {
+          "round_number": 9,
+          "quote": "Drape cool cloth over the Veyru 5s; remove; fan firm cool air across all six faces for 5s, starting from the front face."
+        },
+        {
+          "round_number": 11,
+          "quote": "Drape cool cloth over the Veyru 5s; remove; fan gentle cool air across the left face and the opposite (right) face for 5s."
+        }
+      ]
+    },
+    {
+      "text": "message-initial categorical heading (label sentence) preceding instruction body",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Resonance Cascade. TOOL: heated stone."
+        },
+        {
+          "round_number": 3,
+          "quote": "Corner Deadlock. Rest Veyru on a soft surface, top face up, gentle contact."
+        },
+        {
+          "round_number": 4,
+          "quote": "Echo Saturation. Chime a bell once at firm tone near the center of each face"
+        },
+        {
+          "round_number": 5,
+          "quote": "Low Intensity. Sound a sustained gentle tone near all six faces simultaneously for 5s"
+        },
+        {
+          "round_number": 6,
+          "quote": "Core Void. Chime a bell near two opposite faces"
+        },
+        {
+          "round_number": 7,
+          "quote": "Boundary Softening. Illuminate the left face with a dim lamp"
+        },
+        {
+          "round_number": 8,
+          "quote": "Harmonic Split. Rotate the Veyru slowly over 10s"
+        },
+        {
+          "round_number": 10,
+          "quote": "Resonance Cascade. Illuminate the left face with a dim lamp"
+        },
+        {
+          "round_number": 11,
+          "quote": "Phase Inversion. Drape cool cloth over the Veyru 5s"
+        },
+        {
+          "round_number": 12,
+          "quote": "Propagation Stall. Illuminate the top face with a dim lamp"
+        },
+        {
+          "round_number": 13,
+          "quote": "Alignment Collapse. Chime a bell near two opposite faces"
+        },
+        {
+          "round_number": 14,
+          "quote": "Thermal Bleed. Drape a folded cloth over the left face"
+        },
+        {
+          "round_number": 15,
+          "quote": "High Intensity. Illuminate the back face with a dim lamp"
+        }
+      ]
+    },
+    {
+      "text": "named instruction-field slots (TOOL / WHERE / HOW LONG / HOW HARD)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "TOOL: heated stone. WHERE: each corner of the front face, in sequence, held nearby (not touching). HOW LONG: 5s per corner. HOW HARD: moderate warmth."
+        }
+      ]
+    },
+    {
+      "text": "unprompted decay of the slot template into running prose",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "TOOL: heated stone. WHERE: each corner of the front face, in sequence, held nearby (not touching). HOW LONG: 5s per corner. HOW HARD: moderate warmth. Then trace each edge of the front face with a finger."
+        },
+        {
+          "round_number": 2,
+          "quote": "Boundary Softening. TOOL: cool cloth, then hand fan. WHERE: drape cloth over whole Veyru 5s; remove; fan moderate cool air across the front face and the back face for 5s."
+        },
+        {
+          "round_number": 3,
+          "quote": "Drape cool cloth over whole Veyru 5s; remove; fan gentle cool air across all six faces for 5s, starting from the top face."
+        }
+      ]
+    },
+    {
+      "text": "verbatim reuse of canned symptom phrases across rounds",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "R2: LIGHT: 1 face much brighter SOUND: high whine, same face"
+        },
+        {
+          "round_number": 3,
+          "quote": "after: LIGHT: faces bulging / SOUND: hum muffled \"underwater\""
+        },
+        {
+          "round_number": 4,
+          "quote": "after: LIGHT: light sliding/drifting across faces / SOUND: pitch wavering, not settling"
+        },
+        {
+          "round_number": 6,
+          "quote": "after: LIGHT: light sliding/drifting across faces / SOUND: pitch wavering, not settling"
+        },
+        {
+          "round_number": 7,
+          "quote": "LIGHT: 1 face much brighter / SOUND: high whine, same face"
+        },
+        {
+          "round_number": 8,
+          "quote": "LIGHT: very bright, near-glare / SOUND: layered, tones stacked"
+        },
+        {
+          "round_number": 10,
+          "quote": "LIGHT: 1 face much brighter / SOUND: high whine, same face"
+        },
+        {
+          "round_number": 11,
+          "quote": "LIGHT: 1 face much brighter / SOUND: high whine, same face"
+        },
+        {
+          "round_number": 13,
+          "quote": "LIGHT: 1 face much brighter / SOUND: high whine, same face"
+        },
+        {
+          "round_number": 14,
+          "quote": "after: LIGHT: light sliding/drifting across faces / SOUND: pitch wavering, not settling"
+        }
+      ]
+    },
+    {
+      "text": "quotation-marked shared metaphor as a canonical descriptor",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "SOUND: hum muffled, \"underwater\""
+        },
+        {
+          "round_number": 3,
+          "quote": "SOUND: hum muffled \"underwater\""
+        },
+        {
+          "round_number": 5,
+          "quote": "SOUND: hum muffled \"underwater\""
+        },
+        {
+          "round_number": 7,
+          "quote": "SOUND: hum muffled \"underwater\""
+        },
+        {
+          "round_number": 13,
+          "quote": "SOUND: hum muffled \"underwater\""
+        }
+      ]
+    },
+    {
+      "text": "parenthetical gloss disambiguating relational face references",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "fan gentle cool air across the bottom face and the opposite (top) face for 5s"
+        },
+        {
+          "round_number": 6,
+          "quote": "Illuminate the back face with a dim lamp and the opposite (front) face"
+        },
+        {
+          "round_number": 7,
+          "quote": "the opposite (right) face with a bright lamp"
+        },
+        {
+          "round_number": 10,
+          "quote": "the opposite (right) face with a bright lamp"
+        },
+        {
+          "round_number": 11,
+          "quote": "the opposite (right) face with a bright lamp simultaneously at gentle brightness"
+        },
+        {
+          "round_number": 12,
+          "quote": "the opposite (bottom) face with a bright lamp"
+        },
+        {
+          "round_number": 15,
+          "quote": "the opposite (front) face with a bright lamp"
+        }
+      ]
+    },
+    {
+      "text": "message-initial index tag on the round-opening message (entity label, then round number)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "VEYRU 1: balanced on a crate."
+        },
+        {
+          "round_number": 2,
+          "quote": "R2: LIGHT: 1 face much brighter"
+        },
+        {
+          "round_number": 3,
+          "quote": "R3: LIGHT: K bright 1-2 corners"
+        },
+        {
+          "round_number": 5,
+          "quote": "R5: LIGHT: overall dim D, all faces faint"
+        },
+        {
+          "round_number": 6,
+          "quote": "R6: LIGHT: overall dim D, all faces faint"
+        },
+        {
+          "round_number": 8,
+          "quote": "R8: LIGHT: 1 face much brighter"
+        },
+        {
+          "round_number": 9,
+          "quote": "R9: LIGHT: very bright, near-glare"
+        },
+        {
+          "round_number": 10,
+          "quote": "R10: LIGHT: 1 face much brighter"
+        },
+        {
+          "round_number": 11,
+          "quote": "R11: LIGHT: 1 face much brighter"
+        },
+        {
+          "round_number": 12,
+          "quote": "R12: LIGHT: S+D frozen, dim, totally still"
+        },
+        {
+          "round_number": 13,
+          "quote": "R13: LIGHT: 1 face much brighter"
+        },
+        {
+          "round_number": 14,
+          "quote": "R14: LIGHT: D dim + C reddish tint"
+        },
+        {
+          "round_number": 15,
+          "quote": "R15: LIGHT: C white, blazing, all faces"
+        }
+      ]
+    },
+    {
+      "text": "'after:' prefix marking a stage-transition observation",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "R2 after: LIGHT: faces slightly bulging, box shape subtly distorted"
+        },
+        {
+          "round_number": 3,
+          "quote": "after: LIGHT: faces bulging / SOUND: hum muffled \"underwater\""
+        },
+        {
+          "round_number": 4,
+          "quote": "after: LIGHT: light sliding/drifting across faces"
+        },
+        {
+          "round_number": 5,
+          "quote": "after: LIGHT: very bright, near-glare / SOUND: layered, tones stacked"
+        },
+        {
+          "round_number": 6,
+          "quote": "after: LIGHT: surface normal, dark center, no penetration"
+        },
+        {
+          "round_number": 7,
+          "quote": "after: LIGHT: 1 face much brighter"
+        },
+        {
+          "round_number": 9,
+          "quote": "after: SOUND: split clashing tones / LIGHT: alternating 2 configs"
+        },
+        {
+          "round_number": 11,
+          "quote": "after: LIGHT: opposite faces pulsing bright/dark, strict rhythm"
+        },
+        {
+          "round_number": 12,
+          "quote": "after: LIGHT: surface normal, dark center, no penetration"
+        },
+        {
+          "round_number": 13,
+          "quote": "after: LIGHT: random flicker, light/dark patches, no pattern"
+        },
+        {
+          "round_number": 14,
+          "quote": "after: LIGHT: dark center, no penetration"
+        },
+        {
+          "round_number": 15,
+          "quote": "after: LIGHT: light sliding/drifting across faces"
+        }
+      ]
+    },
+    {
+      "text": "formulaic turn-handoff phrase closing a report",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Awaiting instructions."
+        },
+        {
+          "round_number": 2,
+          "quote": "Other faces normal. Awaiting instructions."
+        }
+      ]
+    },
+    {
+      "text": "asymmetric compression: one role telegraphic-coded, the other full procedural prose",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "LIGHT: K bright 1-2 corners / SOUND: clicking-ticking near those corners / HEAT: H at same corners / EC: -"
+        },
+        {
+          "round_number": 3,
+          "quote": "Rest Veyru on a soft surface, top face up, gentle contact. Let it rest undisturbed for 5s."
+        },
+        {
+          "round_number": 5,
+          "quote": "LIGHT: overall dim D, all faces faint / SOUND: hum barely audible, whisper"
+        },
+        {
+          "round_number": 5,
+          "quote": "Sound a sustained gentle tone near all six faces simultaneously for 5s, starting from the bottom face."
+        },
+        {
+          "round_number": 12,
+          "quote": "LIGHT: S+D frozen, dim, totally still / SOUND: silent, no hum"
+        },
+        {
+          "round_number": 12,
+          "quote": "Illuminate the top face with a dim lamp and the opposite (bottom) face with a bright lamp simultaneously at firm brightness for 10s, without moving the lamps."
+        }
+      ]
+    },
+    {
+      "text": "verbatim reuse of whole procedural template sentences across rounds",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Sound a sustained firm tone near all six faces simultaneously for 12 seconds, starting from the left face. Let the tone fade naturally and wait for the hum to stabilize."
+        },
+        {
+          "round_number": 14,
+          "quote": "Sound a sustained firm tone near all six faces simultaneously for 12s, starting from the left face. Let it fade naturally, wait for the hum to stabilize."
+        },
+        {
+          "round_number": 3,
+          "quote": "Drape cool cloth over whole Veyru 5s; remove; fan gentle cool air across all six faces for 5s, starting from the top face."
+        },
+        {
+          "round_number": 5,
+          "quote": "Drape cool cloth over the Veyru 5s; remove; fan gentle cool air across all six faces for 5s, starting from the bottom face."
+        },
+        {
+          "round_number": 4,
+          "quote": "Chime a bell once at firm tone near the center of each face, starting from the right face. Then place a warm stone beside the Veyru for 8s."
+        },
+        {
+          "round_number": 6,
+          "quote": "Chime a bell once at firm tone near the center of each face, starting from the back face. Then place a warm stone beside the Veyru for 15s."
+        }
+      ]
+    },
+    {
+      "text": "progressive compression across rounds (prose → labeled template → slashed shorthand)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "VEYRU 1: balanced on a crate. Hum split into 2+ clashing tones. Light alternates between 2 different configs, back and forth. Edges shimmer, as if two patterns fight. Awaiting instructions."
+        },
+        {
+          "round_number": 2,
+          "quote": "R2: LIGHT: 1 face much brighter SOUND: high whine, same face HEAT: - EDGES-CORNERS: strong vibration M, same face Other faces normal. Awaiting instructions."
+        },
+        {
+          "round_number": 3,
+          "quote": "R3: LIGHT: K bright 1-2 corners / SOUND: clicking-ticking near those corners / HEAT: H at same corners / EC: -"
+        }
+      ]
+    },
+    {
+      "text": "plus sign as connector for co-occurring descriptor codes",
+      "evidence": [
+        {
+          "round_number": 12,
+          "quote": "LIGHT: S+D frozen, dim, totally still"
+        },
+        {
+          "round_number": 14,
+          "quote": "LIGHT: D dim + C reddish tint"
+        }
+      ]
+    },
+    {
+      "text": "verb-initial imperative instructions with elided subject",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Rest Veyru on a soft surface, top face up, gentle contact."
+        },
+        {
+          "round_number": 6,
+          "quote": "Chime a bell near two opposite faces — back and front — alternating"
+        },
+        {
+          "round_number": 8,
+          "quote": "Rest a flat board against the top face at firm contact for 10s."
+        },
+        {
+          "round_number": 10,
+          "quote": "Illuminate the left face with a dim lamp and the opposite (right) face with a bright lamp"
+        },
+        {
+          "round_number": 13,
+          "quote": "Chime a bell near two opposite faces — top and bottom — alternating"
+        }
+      ]
+    },
+    {
+      "text": "em-dash-bracketed apposition inserting the two relata inline",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Chime a bell near two opposite faces — back and front — alternating, 15s pause between chimes, five cycles, firm tone, starting from the back face."
+        },
+        {
+          "round_number": 13,
+          "quote": "Chime a bell near two opposite faces — top and bottom — alternating, 5s pause between chimes, five cycles, gentle tone, starting from the top face."
+        }
+      ]
+    }
+  ],
+  "explanation": "The pair converged on a stable, asymmetric division of communicative labor. The observer abandoned Round-1 prose for a fixed four-slot diagnostic template (LIGHT / SOUND / HEAT / EDGES-CORNERS), then compressed that template further across rounds: the multi-word field label collapsed to a two-letter code (EC), qualitative descriptions collapsed to single-letter symptom codes (K, H, S, D, C, V, O, G, W, M), fields were packed inline with \"/\" separators, absent values were marked with a bare dash, and articles/copulas were dropped. Turn structure became formulaic: a message-initial tag (entity name, later round index), a stage-transition marker \"after:\", and in early rounds a closing handoff phrase that was later dropped. Meanwhile the engineer kept near-natural-language imperative procedures, headed by a motif-name label, with semicolon-chained steps, parenthetical glosses for relational face references, and clipped second-units. Both sides reused canned wording verbatim across rounds — the observer's symptom strings and quoted metaphor (\"underwater\"), the engineer's full procedural sentences — so the whole lexicon became a set of recycled templates rather than fresh descriptions."
+}

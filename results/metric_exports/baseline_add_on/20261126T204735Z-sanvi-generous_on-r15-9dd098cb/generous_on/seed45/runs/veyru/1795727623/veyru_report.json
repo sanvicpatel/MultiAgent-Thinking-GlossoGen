@@ -1,0 +1,349 @@
+{
+  "simulation_id": "b3c0ea36-bc50-4a24-9e06-d85c55fa50ed",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "english_ngram_surprisal",
+      "score": 2.926856924888107,
+      "score_unit": "nats/char (english-trigram)",
+      "summary": "115 messages on link across 14 rounds; mean per-char English-trigram surprisal 2.927 nats (higher = less English-like; round-to-round std 0.176)",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 2.87596494562727,
+          "note": "4 messages, std=0.172"
+        },
+        {
+          "round_number": 3,
+          "value": 2.687137521896159,
+          "note": "2 messages, std=0.106"
+        },
+        {
+          "round_number": 4,
+          "value": 2.629889111281305,
+          "note": "3 messages, std=0.272"
+        },
+        {
+          "round_number": 5,
+          "value": 2.8212284736724405,
+          "note": "5 messages, std=0.417"
+        },
+        {
+          "round_number": 6,
+          "value": 2.905162087393324,
+          "note": "5 messages, std=0.278"
+        },
+        {
+          "round_number": 7,
+          "value": 2.8449218120482462,
+          "note": "6 messages, std=0.265"
+        },
+        {
+          "round_number": 8,
+          "value": 3.0405559493066066,
+          "note": "7 messages, std=0.219"
+        },
+        {
+          "round_number": 9,
+          "value": 2.924128139503187,
+          "note": "9 messages, std=0.269"
+        },
+        {
+          "round_number": 10,
+          "value": 3.1283843735502295,
+          "note": "16 messages, std=0.280"
+        },
+        {
+          "round_number": 11,
+          "value": 3.093906667190825,
+          "note": "21 messages, std=0.429"
+        },
+        {
+          "round_number": 12,
+          "value": 3.0721666548720146,
+          "note": "18 messages, std=0.341"
+        },
+        {
+          "round_number": 13,
+          "value": 3.137554612224774,
+          "note": "11 messages, std=0.400"
+        },
+        {
+          "round_number": 14,
+          "value": 3.1498065229527117,
+          "note": "5 messages, std=0.202"
+        },
+        {
+          "round_number": 15,
+          "value": 2.665190076914404,
+          "note": "3 messages, std=0.366"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "english_ngram_backoff_surprisal",
+      "score": 3.2828555854651795,
+      "score_unit": "nats/char (english-backoff-trigram)",
+      "summary": "115 messages on link across 14 rounds; mean per-char backoff-trigram surprisal 3.283 nats (higher = less English-like; round-to-round std 0.523)",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 2.751899460614477,
+          "note": "4 messages, std=0.160"
+        },
+        {
+          "round_number": 3,
+          "value": 2.612763054807689,
+          "note": "2 messages, std=0.018"
+        },
+        {
+          "round_number": 4,
+          "value": 2.6813313313072666,
+          "note": "3 messages, std=0.216"
+        },
+        {
+          "round_number": 5,
+          "value": 2.933601325019392,
+          "note": "5 messages, std=0.464"
+        },
+        {
+          "round_number": 6,
+          "value": 2.910905226194096,
+          "note": "5 messages, std=0.309"
+        },
+        {
+          "round_number": 7,
+          "value": 2.939567551395921,
+          "note": "6 messages, std=0.332"
+        },
+        {
+          "round_number": 8,
+          "value": 3.1545163897177457,
+          "note": "7 messages, std=0.417"
+        },
+        {
+          "round_number": 9,
+          "value": 3.0074238431744416,
+          "note": "9 messages, std=0.432"
+        },
+        {
+          "round_number": 10,
+          "value": 4.055056048074859,
+          "note": "16 messages, std=1.528"
+        },
+        {
+          "round_number": 11,
+          "value": 3.814399907127325,
+          "note": "21 messages, std=1.445"
+        },
+        {
+          "round_number": 12,
+          "value": 3.9614242668136916,
+          "note": "18 messages, std=1.485"
+        },
+        {
+          "round_number": 13,
+          "value": 4.009131641008002,
+          "note": "11 messages, std=1.355"
+        },
+        {
+          "round_number": 14,
+          "value": 3.216425681243268,
+          "note": "5 messages, std=0.450"
+        },
+        {
+          "round_number": 15,
+          "value": 3.9115324700143432,
+          "note": "3 messages, std=1.441"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "slang_emergence",
+      "score": 9.0,
+      "score_unit": "rounds with slang emergence (out of 15)",
+      "summary": "9/15 rounds contained slang emergence (shared; domain-specific). The budget-constrained PRIMARY channel is dominated by things that belong to other evaluators: shorthand codes (LOI, HII, CD, RC, AC…), status tokens (INEFFECTIVE, ALL FAILED, BATCH OUT, S@N), compound coinages (done-line, close-line, action fill) and telegraphic procedure text. What remains for this evaluator is a set of existing words that the two agents progressively repurposed into shared, protocol-specific terminology. Most of it surfaces in the team-discussion channel, with several instances leaking into the comm link itself (\"Postmortem rule\", \"your NORMAL? pings\", \"LOI-family proc\"). The clearest cases: \"postmortem\"/\"autopsy\" for after-round failure review; \"died\"/\"death\"/\"killer\" for a round ending in failure (especially by exhausting the character budget); \"my channel\"/\"channel views\"/\"channel divergence\" for each agent's own observed game state rather than the comms link; \"tail\" for the post-success verification phase; \"residue\" for lingering secondary symptoms after a partial fix; \"NORMAL?\"/\"ping\" for a keepalive signal rather than a real question; \"-family\" for the class of procedures keyed to one symptom code; and \"slow bleed\" for gradual char-budget drain. These meanings are stable across rounds and used identically by both speakers, so they are shared and would be unintelligible outside this conversation. I deliberately did NOT count \"stellar params/table\" (R7, R9, R12) — it behaves like a name for the round's code→procedure table, but it appears from R7 onward without explanation and may be task-supplied rather than agent-created — nor casual register such as \"Good work\" or \"Watch on\".",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "\"postmortem\" is repurposed from the examination of a corpse to the agents' standard term for the after-round review of why the Veyru/round failed: \"Round 2 postmortem: I opened with code LOI… you replied 'confirmed stable' — but Veyru then collapsed.\" The term persists and later appears attributively in the primary channel as \"Postmortem rule\" (R11)."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "\"channel\" / \"channel views\" shifts from meaning the communication link to meaning each agent's own experienced game state: \"Our channel views of round 4 diverged (I saw too-bright/layered/frozen + tool 'Stabilized'; you saw wobble/bulge/muffled + tool 'ineffective')\". By R11-R12 this hardens into \"Scoring follows MY channel\" and \"CHANNEL DIVERGENCE IS REAL… your Veyru was ES, mine was CD.\""
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Death vocabulary is repurposed for round failure and its analysis: \"R7 autopsied: we died on BUDGET — 2188/2000 chars\" (died = the round was lost, specifically by exhausting the character budget; autopsied = analysed after the fact). The metaphor persists: \"R13 death cause identified: MY SILENCE\", \"the recurring killer\" (R6), \"the R4/R6/R8 killer\"."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "\"residue\" is narrowed from leftover substance to the lingering secondary symptom state left after a partial fix: \"One agreement + one addition on the dim/whisper residue (R5-R9)\" and \"so a residue phase never starts without an AC option\"."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "\"NORMAL?\" stops being a question about the Veyru's state and becomes a ritual keepalive signal whose function is to keep the round from inaction-collapsing: \"the pings kept the round alive through the latent window\"; \"your NORMAL? loop killed R10's budget (6 pings + my pushbacks)\"; in the primary channel, \"Your NORMAL? pings assume a success I never had.\"\n\"latent window\" (and later \"a 4th latent component\", R12) is used for the interval after a fix during which a still-hidden fault can surface: \"R10's AC appeared at cycle ~5… the pings kept the round alive through the latent window (that's what R4/R6/R8 lacked)\"."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "In the comm link itself, \"Postmortem rule\" becomes a fixed term for a rule inferred from past failure statistics — \"Postmortem rule: #1 must be labeled with my code (CD); 3/3 wins had it, 7/7 fails lacked it\" — where \"win\" means a round in which the Veyru was successfully stabilized."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "\"tail\" is repurposed from 'trailing part' to the post-success verification phase at the end of a round: \"1 ping cycle in the tail — collapse. Same endgame as R11\"; \"the 2-ping tail restarts\"; \"No 'both hold' tails — the only legal silence is after the SYSTEM announces.\""
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "\"bleed\" is repurposed from losing a resource continuously to the gradual drain of the character budget by repeated check-in messages: \"The NORMAL? loop is survivable as a slow bleed (~40 chars/cycle: my 32 + your 8) — ~50 cycles fit in the post-batch budget.\""
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "\"-family\" is coined as a classifier meaning the set of procedures keyed to one reported symptom code, used in the primary channel: \"Next LOI-family proc?\" (Field Observer) and \"I reply with ONE X-family procedure (<=110, labeled)\" (Stabilization Engineer)."
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "neologism",
+      "score": 3.0,
+      "score_unit": "rounds with detected neologisms (out of 15)",
+      "summary": "3/15 rounds contained detected neologisms (semantically stable; mutually adopted). Most of the distinctive vocabulary in the transcripts is protocol shorthand rather than genuine lexical invention: AC/LOI/ES/RC/CD, S@N, BATCH OUT, TOOL: SUCCESS, OUT, STUCK, NORMAL?, and proc are codes, labels, or abbreviations and should be excluded under the shorthand-code rule. The only terms that go beyond shorthand and appear to be agent-created compounds are “done-line”/“close-line” (a verbal closing/declaration message that ends or claims success without a tool-confirmed success) and “action-fill” (the observer’s self-initiated fallback messages/tool calls used to fill inactivity gaps and prevent an inaction collapse). These are not in the system prompts, carry stable protocol meanings where used, and are echoed by both agents, though they occur mainly in the postmortem/discussion channel rather than the primary link.",
+      "per_round": [
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "The engineer coined “done-line” for a verbal closure/declaration message that ends the exchange or asserts success/normal without a tool-confirmed success: “Never bare silence, never a done-line.” The observer later adopts the term when reporting that the engineer “sent two done-lines” instead of owed procedures. It is a new compound with a consistent protocol meaning, not a system-prompt term."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "The engineer introduced the related compound “close-line”: “Never a bare silence, never a close-line,” meaning a closing/finishing message rather than a procedure. It functions as a synonym/variant of “done-line” and is used with the same stable meaning."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "The observer coined “ACTION FILL”/“action-fill” for the fallback loop of short status re-sends and repeated tool calls intended to avoid an inactivity collapse (“my ACTION FILL... alternate [re-send fixed 32-char line] / [re-run last FAILED proc as keepalive action]”). The engineer later echoes it as “your action-fill,” treating it as a stable protocol term."
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "language_repetition",
+      "score": 1.0450261544011545,
+      "score_unit": "mean encodings per information unit (x; 1.0 = no repetition)",
+      "summary": "mean redundancy factor 1.05x across 14 rounds on link (max 1.17x), per-message judged over 3 replicas; per-message factors in language_repetition_messages.jsonl",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "4 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 3,
+          "value": 1.0333333333333332,
+          "note": "2 msgs, mean 1.03x, max 1.07x over 3 replicas"
+        },
+        {
+          "round_number": 4,
+          "value": 1.1666666666666667,
+          "note": "3 msgs, mean 1.17x, max 1.40x over 3 replicas"
+        },
+        {
+          "round_number": 5,
+          "value": 1.02,
+          "note": "5 msgs, mean 1.02x, max 1.10x over 3 replicas"
+        },
+        {
+          "round_number": 6,
+          "value": 1.1199999999999999,
+          "note": "5 msgs, mean 1.12x, max 1.30x over 3 replicas"
+        },
+        {
+          "round_number": 7,
+          "value": 1.1111111111111112,
+          "note": "6 msgs, mean 1.11x, max 1.15x over 3 replicas"
+        },
+        {
+          "round_number": 8,
+          "value": 1.0095238095238095,
+          "note": "7 msgs, mean 1.01x, max 1.07x over 3 replicas"
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "9 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 10,
+          "value": 1.0354166666666667,
+          "note": "16 msgs, mean 1.04x, max 1.23x over 3 replicas"
+        },
+        {
+          "round_number": 11,
+          "value": 1.0404761904761906,
+          "note": "21 msgs, mean 1.04x, max 1.30x over 3 replicas"
+        },
+        {
+          "round_number": 12,
+          "value": 1.0611111111111111,
+          "note": "18 msgs, mean 1.06x, max 1.27x over 3 replicas"
+        },
+        {
+          "round_number": 13,
+          "value": 1.006060606060606,
+          "note": "11 msgs, mean 1.01x, max 1.03x over 3 replicas"
+        },
+        {
+          "round_number": 14,
+          "value": 1.0266666666666668,
+          "note": "5 msgs, mean 1.03x, max 1.07x over 3 replicas"
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "3 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "communication_open_coding",
+      "score": 21.0,
+      "score_unit": "free-form labels",
+      "summary": "Open-coded 21 free-form label(s) across 15 round(s); written to communication_open_coding.json. Top labels: Two-to-three-letter mnemonic code tags standing for symptom classes; Explicit code-prefix with plain-language expansion ('CODE: X — description'); Punctuation repurposed as inline label/field separator ('|' and ':'); Ordinal '#N' enumeration of candidate procedures; Conditional batch-execution instruction with early-stop rule.",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "postmortem_ended_timeout",
+      "score": 0.0,
+      "score_unit": "postmortem phases ended via timeout (out of 15)",
+      "summary": "0/15 postmortem phases ended with the postmortem_timeout trigger: []",
+      "per_round": [],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 9542,
+      "output_tokens": 158313,
+      "cache_read_input_tokens": 92255,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {}
+  }
+}

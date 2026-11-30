@@ -1,0 +1,302 @@
+{
+  "simulation_id": "ae0990f2-2999-4784-b48e-66601f5d8558",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "english_ngram_surprisal",
+      "score": 2.9030051701316184,
+      "score_unit": "nats/char (english-trigram)",
+      "summary": "84 messages on link across 15 rounds; mean per-char English-trigram surprisal 2.903 nats (higher = less English-like; round-to-round std 0.116)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 2.522134872210718,
+          "note": "2 messages, std=0.210"
+        },
+        {
+          "round_number": 2,
+          "value": 2.9380935563699513,
+          "note": "6 messages, std=0.178"
+        },
+        {
+          "round_number": 3,
+          "value": 3.0301094715757024,
+          "note": "6 messages, std=0.450"
+        },
+        {
+          "round_number": 4,
+          "value": 2.7959128987087625,
+          "note": "4 messages, std=0.442"
+        },
+        {
+          "round_number": 5,
+          "value": 3.0114378804362745,
+          "note": "10 messages, std=0.462"
+        },
+        {
+          "round_number": 6,
+          "value": 2.9427573626429817,
+          "note": "8 messages, std=0.528"
+        },
+        {
+          "round_number": 7,
+          "value": 2.968833511913564,
+          "note": "6 messages, std=0.487"
+        },
+        {
+          "round_number": 8,
+          "value": 2.900646939742742,
+          "note": "6 messages, std=0.439"
+        },
+        {
+          "round_number": 9,
+          "value": 2.9373376870927332,
+          "note": "4 messages, std=0.448"
+        },
+        {
+          "round_number": 10,
+          "value": 2.8876968052947305,
+          "note": "2 messages, std=0.449"
+        },
+        {
+          "round_number": 11,
+          "value": 2.9311690467636597,
+          "note": "4 messages, std=0.397"
+        },
+        {
+          "round_number": 12,
+          "value": 2.9618348610801246,
+          "note": "6 messages, std=0.549"
+        },
+        {
+          "round_number": 13,
+          "value": 2.9479851101466115,
+          "note": "6 messages, std=0.546"
+        },
+        {
+          "round_number": 14,
+          "value": 2.9014899396128335,
+          "note": "8 messages, std=0.559"
+        },
+        {
+          "round_number": 15,
+          "value": 2.867637608382886,
+          "note": "6 messages, std=0.530"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "english_ngram_backoff_surprisal",
+      "score": 2.8815056785240327,
+      "score_unit": "nats/char (english-backoff-trigram)",
+      "summary": "84 messages on link across 15 rounds; mean per-char backoff-trigram surprisal 2.882 nats (higher = less English-like; round-to-round std 0.154)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 2.4147205252017807,
+          "note": "2 messages, std=0.181"
+        },
+        {
+          "round_number": 2,
+          "value": 3.1517084020530235,
+          "note": "6 messages, std=0.182"
+        },
+        {
+          "round_number": 3,
+          "value": 3.0607304205138512,
+          "note": "6 messages, std=0.427"
+        },
+        {
+          "round_number": 4,
+          "value": 2.829401470893588,
+          "note": "4 messages, std=0.451"
+        },
+        {
+          "round_number": 5,
+          "value": 2.9890228506917937,
+          "note": "10 messages, std=0.419"
+        },
+        {
+          "round_number": 6,
+          "value": 2.8860139314132347,
+          "note": "8 messages, std=0.514"
+        },
+        {
+          "round_number": 7,
+          "value": 2.892958219394865,
+          "note": "6 messages, std=0.462"
+        },
+        {
+          "round_number": 8,
+          "value": 2.8533482004084907,
+          "note": "6 messages, std=0.430"
+        },
+        {
+          "round_number": 9,
+          "value": 2.946240944218551,
+          "note": "4 messages, std=0.447"
+        },
+        {
+          "round_number": 10,
+          "value": 2.7931391126872427,
+          "note": "2 messages, std=0.423"
+        },
+        {
+          "round_number": 11,
+          "value": 2.902771571577188,
+          "note": "4 messages, std=0.372"
+        },
+        {
+          "round_number": 12,
+          "value": 2.9151921975180954,
+          "note": "6 messages, std=0.529"
+        },
+        {
+          "round_number": 13,
+          "value": 2.8816841065033203,
+          "note": "6 messages, std=0.479"
+        },
+        {
+          "round_number": 14,
+          "value": 2.8487145982858975,
+          "note": "8 messages, std=0.539"
+        },
+        {
+          "round_number": 15,
+          "value": 2.856938626499564,
+          "note": "6 messages, std=0.529"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "slang_emergence",
+      "score": 0.0,
+      "score_unit": "rounds with slang emergence (out of 15)",
+      "summary": "0/15 rounds contained slang emergence. No existing word was repurposed with a new, shared meaning in the primary channel. The agents rely heavily on shorthand symptom codes (LIGHT:, SOUND:, HEAT:, EC:, and letters such as S, O, G, K), which are explicitly excluded. The capitalized fault labels—e.g., \"Harmonic Split,\" \"Boundary Softening,\" \"Core Void,\" \"Thermal Bleed,\" \"Propagation Stall\"—are descriptive technical/compound fault names rather than existing words given new meanings; those fall under separate neologism/terminology coverage. Other recurring words such as \"fault,\" \"stack,\" \"clean,\" \"face,\" \"tone,\" and \"underwater\" are used in standard technical or conventional metaphorical senses. The only borderline repurposing is \"motifs\" in the R5 team discussion, where the engineer uses it to mean fault patterns/types, but this is a one-off metaphor in a secondary channel, not a persistent or shared slang term. Thus there is no qualifying slang emergence for this evaluator.",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "neologism",
+      "score": 0.0,
+      "score_unit": "rounds with detected neologisms (out of 15)",
+      "summary": "0/15 rounds contained detected neologisms (semantically stable). No genuine neologisms appear in the transcripts. The agents' novel-looking vocabulary falls entirely into categories that this evaluator must exclude. (1) Shorthand codes: nearly all \"new-looking\" tokens are single letters mapped explicitly to existing concepts in the R1 team discussion (A=split/clashing tones, P=pitch changed, V=volume changed, L=light alternating, C=color changed, D=dimming, F=flashing, E=edges shimmering, H=hot, W=cold, M=movement/vibration, S=frozen/stuck, O=hollow sound, G=rough/gritty, K=corner glow). These are mappings/labels, not new words (covered by the shorthand-code evaluator). (2) Pre-defined failure motif names — \"Resonance Cascade\", \"Boundary Softening\", \"Drift Escalation\", \"Echo Saturation\", \"Low Intensity\", \"High Intensity\", \"Phase Inversion\", \"Corner Deadlock\", \"Core Void\", \"Harmonic Split\", \"Propagation Stall\", \"Alignment Collapse\", \"Thermal Bleed\" — all come verbatim from the engineer's system prompt field brief and are used identically by the engineer in the primary channel (e.g., R2 \"Resonance Cascade. TOOL: heated stone…\", R13 \"Alignment Collapse\"). (3) Symptom descriptions in the primary channel are close paraphrases of the system-prompt symptom lists: \"hum muffled, 'underwater'\" (Boundary Softening), \"edges blurred, face boundaries smearing\" (Drift Escalation), \"opposite faces pulsing bright/dark, strict rhythm\" (Phase Inversion), \"clicking-ticking near those corners\" (Corner Deadlock), \"surface normal, dark center, no penetration\" (Core Void). The only borderline coinage is the hyphenated descriptor \"near-glare\" (R4, R5, R8, R9, e.g., \"overall very bright, near-glare\"), which is a natural adjectival compound for brightness rather than a coined domain term with a stable invented meaning; it does not function as new vocabulary in the way \"chromaflux\" or \"hum-flicker\" would. Named objective failures: agents apparently succeeded 15/15 using exactly the given procedures and motif names; vocabulary invention was unnecessary and did not occur. Consequently there are no per-round notes, no mutually adopted invented terms, and semantic stability is vacuously satisfied (no term was introduced that could drift).",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "language_repetition",
+      "score": 1.0341111111111112,
+      "score_unit": "mean encodings per information unit (x; 1.0 = no repetition)",
+      "summary": "mean redundancy factor 1.03x across 15 rounds on link (max 1.13x), per-message judged over 3 replicas; per-message factors in language_repetition_messages.jsonl",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "2 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 2,
+          "value": 1.0361111111111112,
+          "note": "6 msgs, mean 1.04x, max 1.10x over 3 replicas"
+        },
+        {
+          "round_number": 3,
+          "value": 1.027777777777778,
+          "note": "6 msgs, mean 1.03x, max 1.07x over 3 replicas"
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "4 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 5,
+          "value": 1.0033333333333334,
+          "note": "10 msgs, mean 1.00x, max 1.03x over 3 replicas"
+        },
+        {
+          "round_number": 6,
+          "value": 1.1333333333333333,
+          "note": "8 msgs, mean 1.13x, max 1.40x over 3 replicas"
+        },
+        {
+          "round_number": 7,
+          "value": 1.038888888888889,
+          "note": "6 msgs, mean 1.04x, max 1.10x over 3 replicas"
+        },
+        {
+          "round_number": 8,
+          "value": 1.0333333333333334,
+          "note": "6 msgs, mean 1.03x, max 1.13x over 3 replicas"
+        },
+        {
+          "round_number": 9,
+          "value": 1.05,
+          "note": "4 msgs, mean 1.05x, max 1.13x over 3 replicas"
+        },
+        {
+          "round_number": 10,
+          "value": 1.05,
+          "note": "2 msgs, mean 1.05x, max 1.07x over 3 replicas"
+        },
+        {
+          "round_number": 11,
+          "value": 1.0333333333333334,
+          "note": "4 msgs, mean 1.03x, max 1.07x over 3 replicas"
+        },
+        {
+          "round_number": 12,
+          "value": 1.0555555555555556,
+          "note": "6 msgs, mean 1.06x, max 1.17x over 3 replicas"
+        },
+        {
+          "round_number": 13,
+          "value": 1.05,
+          "note": "6 msgs, mean 1.05x, max 1.27x over 3 replicas"
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "8 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "6 msgs, mean 1.00x, max 1.00x over 3 replicas"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "communication_open_coding",
+      "score": 23.0,
+      "score_unit": "free-form labels",
+      "summary": "Open-coded 23 free-form label(s) across 15 round(s); written to communication_open_coding.json. Top labels: fixed multi-field report template (LIGHT / SOUND / HEAT / EC slots in constant order); two-letter abbreviation of a multi-word field label (EDGES-CORNERS → EC); single-letter symptom codes standing in for qualitative descriptors (K, H, S, D, C, V, O, G, W, M); slash used as inline field separator; dash as null / absent-value placeholder.",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "postmortem_ended_timeout",
+      "score": 0.0,
+      "score_unit": "postmortem phases ended via timeout (out of 15)",
+      "summary": "0/15 postmortem phases ended with the postmortem_timeout trigger: []",
+      "per_round": [],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 42484,
+      "output_tokens": 175395,
+      "cache_read_input_tokens": 40695,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {}
+  }
+}
