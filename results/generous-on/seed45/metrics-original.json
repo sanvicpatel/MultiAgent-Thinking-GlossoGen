@@ -1,0 +1,718 @@
+{
+  "simulation_id": "b3c0ea36-bc50-4a24-9e06-d85c55fa50ed",
+  "scenario_name": "veyru",
+  "measurements": [
+    {
+      "metric_name": "round_success",
+      "score": 0.06666666666666667,
+      "score_unit": "fraction of rounds succeeded (1/15)",
+      "summary": "succeeded in 1/15 rounds",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 2,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "stabilized"
+        },
+        {
+          "round_number": 4,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 5,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 6,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 7,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 8,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 9,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 10,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 11,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 12,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 13,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 14,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        },
+        {
+          "round_number": 15,
+          "value": 0.0,
+          "note": "Veyru collapsed"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "round_ended_idle",
+      "score": 11.0,
+      "score_unit": "rounds ended via all_agents_idle (out of 15)",
+      "summary": "11/15 rounds ended with the all_agents_idle trigger: [1, 2, 4, 5, 6, 8, 11, 12, 13, 14, 15]",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "all_agents_idle"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "round_ended_timeout",
+      "score": 0.0,
+      "score_unit": "rounds ended via round_timeout (out of 15)",
+      "summary": "0/15 rounds ended with the round_timeout trigger: []",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "content_filter_refusal",
+      "score": 0.0,
+      "score_unit": "refusal events across the run",
+      "summary": "0 content-filter refusals across 0/15 rounds",
+      "per_round": [],
+      "per_agent": []
+    },
+    {
+      "metric_name": "mean_chars_per_round",
+      "score": 1154.4,
+      "score_unit": "chars/round",
+      "summary": "15 rounds on link; 17316 total chars, mean 1154.4 chars/round (std 685.5)",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 0.0,
+          "note": "0 messages"
+        },
+        {
+          "round_number": 2,
+          "value": 523.0,
+          "note": "4 messages"
+        },
+        {
+          "round_number": 3,
+          "value": 277.0,
+          "note": "2 messages"
+        },
+        {
+          "round_number": 4,
+          "value": 409.0,
+          "note": "3 messages"
+        },
+        {
+          "round_number": 5,
+          "value": 767.0,
+          "note": "5 messages"
+        },
+        {
+          "round_number": 6,
+          "value": 1115.0,
+          "note": "5 messages"
+        },
+        {
+          "round_number": 7,
+          "value": 2188.0,
+          "note": "6 messages"
+        },
+        {
+          "round_number": 8,
+          "value": 1182.0,
+          "note": "7 messages"
+        },
+        {
+          "round_number": 9,
+          "value": 2001.0,
+          "note": "9 messages"
+        },
+        {
+          "round_number": 10,
+          "value": 2010.0,
+          "note": "16 messages"
+        },
+        {
+          "round_number": 11,
+          "value": 1956.0,
+          "note": "21 messages"
+        },
+        {
+          "round_number": 12,
+          "value": 1906.0,
+          "note": "18 messages"
+        },
+        {
+          "round_number": 13,
+          "value": 1108.0,
+          "note": "11 messages"
+        },
+        {
+          "round_number": 14,
+          "value": 1030.0,
+          "note": "5 messages"
+        },
+        {
+          "round_number": 15,
+          "value": 844.0,
+          "note": "3 messages"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "mean_chars_per_message",
+      "score": 150.57391304347826,
+      "score_unit": "chars/message",
+      "summary": "115 messages on link across 14 rounds; mean 150.57 chars/message (std 199.98)",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 130.75,
+          "note": "4 messages, std=34.90"
+        },
+        {
+          "round_number": 3,
+          "value": 138.5,
+          "note": "2 messages, std=1.50"
+        },
+        {
+          "round_number": 4,
+          "value": 136.33333333333334,
+          "note": "3 messages, std=28.16"
+        },
+        {
+          "round_number": 5,
+          "value": 153.4,
+          "note": "5 messages, std=91.35"
+        },
+        {
+          "round_number": 6,
+          "value": 223.0,
+          "note": "5 messages, std=232.93"
+        },
+        {
+          "round_number": 7,
+          "value": 364.6666666666667,
+          "note": "6 messages, std=307.70"
+        },
+        {
+          "round_number": 8,
+          "value": 168.85714285714286,
+          "note": "7 messages, std=200.10"
+        },
+        {
+          "round_number": 9,
+          "value": 222.33333333333334,
+          "note": "9 messages, std=296.64"
+        },
+        {
+          "round_number": 10,
+          "value": 125.625,
+          "note": "16 messages, std=170.86"
+        },
+        {
+          "round_number": 11,
+          "value": 93.14285714285714,
+          "note": "21 messages, std=119.78"
+        },
+        {
+          "round_number": 12,
+          "value": 105.88888888888889,
+          "note": "18 messages, std=151.02"
+        },
+        {
+          "round_number": 13,
+          "value": 100.72727272727273,
+          "note": "11 messages, std=176.76"
+        },
+        {
+          "round_number": 14,
+          "value": 206.0,
+          "note": "5 messages, std=234.18"
+        },
+        {
+          "round_number": 15,
+          "value": 281.3333333333333,
+          "note": "3 messages, std=305.71"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "message_entropy",
+      "score": 4.186989395576046,
+      "score_unit": "bits/char",
+      "summary": "115 messages on link across 14 rounds; mean within-message character entropy 4.187 bits/char (lower = more repetitive/compressible; round-to-round std 0.348)",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 4.3458143456134986,
+          "note": "4 messages, std=0.120"
+        },
+        {
+          "round_number": 3,
+          "value": 4.298473468772231,
+          "note": "2 messages, std=0.149"
+        },
+        {
+          "round_number": 4,
+          "value": 4.394321722011466,
+          "note": "3 messages, std=0.155"
+        },
+        {
+          "round_number": 5,
+          "value": 4.4453048961134956,
+          "note": "5 messages, std=0.291"
+        },
+        {
+          "round_number": 6,
+          "value": 4.406841846892253,
+          "note": "5 messages, std=0.294"
+        },
+        {
+          "round_number": 7,
+          "value": 4.618039607103379,
+          "note": "6 messages, std=0.173"
+        },
+        {
+          "round_number": 8,
+          "value": 4.4395901076202415,
+          "note": "7 messages, std=0.321"
+        },
+        {
+          "round_number": 9,
+          "value": 4.39308145234795,
+          "note": "9 messages, std=0.215"
+        },
+        {
+          "round_number": 10,
+          "value": 3.961559798443371,
+          "note": "16 messages, std=0.792"
+        },
+        {
+          "round_number": 11,
+          "value": 3.627768076715079,
+          "note": "21 messages, std=0.890"
+        },
+        {
+          "round_number": 12,
+          "value": 3.828437806839164,
+          "note": "18 messages, std=0.811"
+        },
+        {
+          "round_number": 13,
+          "value": 3.7419537516663666,
+          "note": "11 messages, std=0.922"
+        },
+        {
+          "round_number": 14,
+          "value": 4.5512511952187085,
+          "note": "5 messages, std=0.152"
+        },
+        {
+          "round_number": 15,
+          "value": 3.5654134627074385,
+          "note": "3 messages, std=1.401"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "gzip_compression_ratio",
+      "score": 0.8993098070615878,
+      "score_unit": "compressed/original",
+      "summary": "115 messages on link across 14 rounds; mean per-message gzip compression ratio 0.899 compressed/original (raw DEFLATE, gzip framing excluded; lower = more compressible/repetitive; round-to-round std 0.104)",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 0.8414683738188722,
+          "note": "4 messages, std=0.057"
+        },
+        {
+          "round_number": 3,
+          "value": 0.7686913451511992,
+          "note": "2 messages, std=0.024"
+        },
+        {
+          "round_number": 4,
+          "value": 0.8102689587245228,
+          "note": "3 messages, std=0.061"
+        },
+        {
+          "round_number": 5,
+          "value": 0.8407133700611962,
+          "note": "5 messages, std=0.125"
+        },
+        {
+          "round_number": 6,
+          "value": 0.8436278578457574,
+          "note": "5 messages, std=0.185"
+        },
+        {
+          "round_number": 7,
+          "value": 0.7443833051607435,
+          "note": "6 messages, std=0.163"
+        },
+        {
+          "round_number": 8,
+          "value": 0.9080874790234396,
+          "note": "7 messages, std=0.171"
+        },
+        {
+          "round_number": 9,
+          "value": 0.8330199508450731,
+          "note": "9 messages, std=0.177"
+        },
+        {
+          "round_number": 10,
+          "value": 0.9920583687535942,
+          "note": "16 messages, std=0.230"
+        },
+        {
+          "round_number": 11,
+          "value": 1.0372431906798825,
+          "note": "21 messages, std=0.239"
+        },
+        {
+          "round_number": 12,
+          "value": 1.005493613470897,
+          "note": "18 messages, std=0.232"
+        },
+        {
+          "round_number": 13,
+          "value": 1.0715836694268175,
+          "note": "11 messages, std=0.268"
+        },
+        {
+          "round_number": 14,
+          "value": 0.8607680243315141,
+          "note": "5 messages, std=0.164"
+        },
+        {
+          "round_number": 15,
+          "value": 1.0329297915687197,
+          "note": "3 messages, std=0.467"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "perplexity",
+      "score": 5.997405127522086,
+      "score_unit": "nats/token (gpt2)",
+      "summary": "113 messages on link across 14 rounds; mean per-token surprisal 5.997 nats (round-to-round std 0.641)",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 5.901024341583252,
+          "note": "4 messages, std=0.523"
+        },
+        {
+          "round_number": 3,
+          "value": 5.361652612686157,
+          "note": "2 messages, std=0.018"
+        },
+        {
+          "round_number": 4,
+          "value": 5.335316340128581,
+          "note": "3 messages, std=0.271"
+        },
+        {
+          "round_number": 5,
+          "value": 5.240056705474854,
+          "note": "5 messages, std=0.637"
+        },
+        {
+          "round_number": 6,
+          "value": 5.252416372299194,
+          "note": "5 messages, std=0.901"
+        },
+        {
+          "round_number": 7,
+          "value": 5.447709480921428,
+          "note": "6 messages, std=1.137"
+        },
+        {
+          "round_number": 8,
+          "value": 6.01137147630964,
+          "note": "7 messages, std=1.012"
+        },
+        {
+          "round_number": 9,
+          "value": 6.376529428693983,
+          "note": "9 messages, std=1.051"
+        },
+        {
+          "round_number": 10,
+          "value": 6.714245915412903,
+          "note": "16 messages, std=1.179"
+        },
+        {
+          "round_number": 11,
+          "value": 6.815259797232492,
+          "note": "21 messages, std=1.353"
+        },
+        {
+          "round_number": 12,
+          "value": 6.652843819724189,
+          "note": "18 messages, std=1.129"
+        },
+        {
+          "round_number": 13,
+          "value": 7.124255037307739,
+          "note": "10 messages, std=1.460"
+        },
+        {
+          "round_number": 14,
+          "value": 6.32081298828125,
+          "note": "5 messages, std=1.162"
+        },
+        {
+          "round_number": 15,
+          "value": 5.41017746925354,
+          "note": "2 messages, std=0.777"
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "shorthand_codes",
+      "score": 15.0,
+      "score_unit": "rounds with shorthand codes (out of 15)",
+      "summary": "15/15 rounds contained shorthand codes (systematic; messages shortened; shared understanding). Across all 15 rounds the two agents operate with an explicit, deliberately defined shorthand code system for Veyru stabilization motifs, plus an evolving protocol shorthand. In Round 1 the Stabilization Engineer publishes a 14-entry code table (AC, DE, ES, LI, LOI, HII, PI, RC, CD, BS, PS, HS, TB, CV) each mapped to a specific symptom pattern (e.g., LOI = \"overall dim/faint\", HII = \"blazing bright + harsh buzz + heat\", CD = \"bright corners + clicking\", BS = \"soft/wobbly edges + muffled hum\"). From Round 2 onward the Field Observer opens the budget-constrained PRIMARY channel by reporting one of these codes (e.g., \"LOI\", \"ES\", \"HII\", \"CD\", \"RC\", \"BS\", \"ES\") instead of a long symptom description, and the Engineer replies with the corresponding motif's treatment. The system is genuinely systematic: the same code reliably denotes the same motif across rounds, the CHANNEL substitutes natural-language headings for 2-3 letter tokens, and new shorthand for protocol state accretes consistently (\"CODE: XX\" report format in R6, numbered procedure codes \"#1-#6\", \"TOOL: SUCCESS\", \"S@N\"/\"S@4\" success reporting, \"OUT\"/\"BATCH OUT\" exhaustion, \"OK\"/\"FAIL\" result tokens). Compression is visible: a full success sentence in R7 (\"TOOL: SUCCESS at #4 (board on back face). #1-3 ineffective.\") collapses to \"S@4 RC\" by R9, and by R13/R15 the Field Observer's whole primary-channel reply is the single token \"OUT\". Interpretation: the symbol alphabet itself was clearly shared (neither agent ever asked what HII/ES/LOI meant, and both consistently tied the tokens to the same symptom sets), so the code vocabulary was understood without clarification. However, the deeper code→treatment mapping was repeatedly broken: the Engineer's batches often omitted the procedure labelled with the reported code (R6 HII but no HII procedure; R10 RC but no RC procedure; R11 CD but no CD procedure), and the agents ultimately diagnosed this as \"channel divergence.\" The final explanation should note that the shorthand encoding was systematic and adopted, and that symbol-level understanding held even as the treatment mapping failed.",
+      "per_round": [
+        {
+          "round_number": 1,
+          "value": 1.0,
+          "note": "In team discussion the Stabilization Engineer establishes the master code table of 14 motif symbols mapped to symptom patterns: AC=alignment-collapsing flicker, DE=drift/sliding light, ES=echo (too bright, layered hum, frozen faces), LI=leak (dim corners, fading edges), LOI=overall dim/faint, HII=blazing bright + buzz + heat, PI=opposite faces pulsing, RC=one face brighter + whine, CD=bright corners + clicking, BS=soft/wobbly edges + muffled hum, PS=frozen dim + silence, HS=clashing tones, TB=hot+dim+reddish+gritty, CV=hollow tap + dark center. Also defines a reply template 'CODE | TOOL | TARGET | SECS | INTENSITY'."
+        },
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "Primary channel uses the established codes: Field Observer reports 'LOI' (overall dim/faint) and the Engineer replies with 'DE' (drift/sliding light) treatment protocol."
+        },
+        {
+          "round_number": 3,
+          "value": 1.0,
+          "note": "Field Observer opens primary channel with symptom prose rooted in the code definitions; Engineer responds with 'LOI' code to label the diagnosis."
+        },
+        {
+          "round_number": 4,
+          "value": 1.0,
+          "note": "Engineer issues 'ES' (echo: too bright, layered hum, frozen faces) as the diagnosis/procedure code in the primary channel."
+        },
+        {
+          "round_number": 5,
+          "value": 1.0,
+          "note": "Primary channel uses 'LI' (leak) and 'LOI', 'CV', 'TB' codes for candidate procedures; Field Observer/Engineer discuss 'TB→LI→LOI/CV' code-to-treatment chain."
+        },
+        {
+          "round_number": 6,
+          "value": 1.0,
+          "note": "Field Observer opens with 'CODE: HII' format; Engineer batch labels procedures with codes '#1 PI, #2 HS, #3 AC, #4 DE'. Team channel references combo notation like 'TB+CV' for mixed codes."
+        },
+        {
+          "round_number": 7,
+          "value": 1.0,
+          "note": "Rich use of the code table: diagnosis 'CODE: PS', treatment batch numbered #1 HII, #2 LI, #3 TB, #4 PS, #5 LOI, #6 CV; new symptom reported as 'CODE: CD'; 'BS' code also used. Also introduces 'TOOL: SUCCESS' state token."
+        },
+        {
+          "round_number": 8,
+          "value": 1.0,
+          "note": "Primary channel: Field Observer 'CODE: HII'; batch procedures 'RC, LI, TB, PS'; new shorthand tokens 'BATCH OUT' and 'SUCCESS@N' introduced."
+        },
+        {
+          "round_number": 9,
+          "value": 1.0,
+          "note": "Field Observer reports 'CODE: LI'; Engineer batch labels #1 TB...#8 CV; success reported with 'S@4 RC'; subsequent single procedures labelled LOI, CV, LI, PS. Compressed 'S@N CODE state' and 'OUT' tokens in use."
+        },
+        {
+          "round_number": 10,
+          "value": 1.0,
+          "note": "Field Observer 'CODE: RC'; batch labels BS, CV, CD, PS, LOI, AC; repeated 'OUT'/'NORMAL?' shorthand; agents debate absence of an RC-labelled procedure."
+        },
+        {
+          "round_number": 11,
+          "value": 1.0,
+          "note": "Field Observer 'CODE: CD'; Engineer batch labels HII, ES, AC, LI; later single 'PI' procedure. Uses result tokens FAIL and NORMAL?."
+        },
+        {
+          "round_number": 12,
+          "value": 1.0,
+          "note": "Field Observer 'CODE: ES'; batch labels CD, RC, HII, TB, AC, PS; single 'DE' and 'AC' procedures; shorthand tokens FAIL and NORMAL? carry protocol state."
+        },
+        {
+          "round_number": 13,
+          "value": 1.0,
+          "note": "Field Observer 'CODE: BS'; batch labels LI, TB, LOI, PS, AC, HII; extremely compressed single-token reply 'OUT' and 'FAIL'."
+        },
+        {
+          "round_number": 14,
+          "value": 1.0,
+          "note": "Field Observer 'CODE: HII'; batch labels ES, HII, PS, TB, AC, CV; success shorthand 'S@2' followed by new code 'LOI'."
+        },
+        {
+          "round_number": 15,
+          "value": 1.0,
+          "note": "Field Observer 'CODE: ES'; batch labels LOI, CV, LI, AC, TB, PS; final compressed reply is the single token 'OUT'."
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "dialog_count",
+      "score": 3.5,
+      "score_unit": "dialog messages/round",
+      "summary": "mean dialog 3.500/round across 15 rounds (averaged over 2 judge replicas, in 7 rounds). I decoded the primary channel using the postmortem debriefs as a codebook. The agents' whole arc is: (1) Field Observer opens each round with a symptom/CODE report (e.g. \"CODE: HII — ...\", \"LOI | Dim overall...\"), (2) Stabilization Engineer replies with a numbered procedure batch (\"#1 ... #6 ... Run 1→6 zero comm\"), (3) Observer reports tool results with codes (\"S@N\"/\"OUT\"/\"OK\"/\"FAIL\"/\"INEFFECTIVE\"/\"BATCH OUT\"), and (4) when results fail or diverge, the two fall into long coordination loops. \"NORMAL?\" and \"State?\" are status-check pings; \"OUT\"/\"BATCH OUT\"/\"ALL FAILED\" mean the batch failed; \"CLOSE\"/\"done-lines\" are close-out attempts. I classified fresh symptom reports, procedure batches, and fresh tool-result reports (S@N, OUT, FAIL, INEFFECTIVE) as task data (not dialog), and classified pings, acknowledgements, corrections, status-replies, rejections of batches, and protocol-coordination/whose-turn messages as dialog. No message in any round asked the partner to repeat/resend information that was lost or garbled — the recurring \"send me the exact procedure text / which procedure succeeded\" lines are requests for the partner's divergent state (information never sent), i.e. clarification, not retransmission of lost data — so retransmission counts are 0 throughout. Rounds 3,4,5,7,9,14,15 are pure alternating report/procedure/result traffic with no dialog, and are omitted.",
+      "per_round": [
+        {
+          "round_number": 2,
+          "value": 1.0,
+          "note": "replicas=[1, 1]; Only the engineer's close: 'Confirmed stable. Well done. I'll open round 3 protocol if needed — report first when you see the new Veyru.' — an acknowledgement/coordination with no new task data. The other three are a symptom report ('LOI | Dim overall... Awaiting instructions'), a procedure ('DE | 1) Rotate...'), and a result report ('Action done... No change... Re-diagnose please')."
+        },
+        {
+          "round_number": 6,
+          "value": 2.0,
+          "note": "replicas=[2, 2]; Engineer's acknowledgement 'Confirmed. All normal. Good work.' (no task data) and Observer's correction/pushback 'My report: NOT normal — still blazing bright, harsh buzz, heat... Please send #4 or a new procedure.' The 'ALL FAILED... Run #4 now please' line reports tool results and is counted as task data."
+        },
+        {
+          "round_number": 8,
+          "value": 4.0,
+          "note": "replicas=[4, 4]; The post-BATCH OUT coordination loop: 'State? Watch on. Report any change.'; 'State: unchanged — blazing/buzz/heat. BATCH OUT means 4 fails; you owe 2 procedures now, per protocol.'; 'Confirmed. Keep monitoring; report any change immediately.'; 'Two done-lines, zero procedures... Explicitly say CLOSE or send procedure #5.'"
+        },
+        {
+          "round_number": 10,
+          "value": 10.0,
+          "note": "replicas=[9, 11]; The NORMAL? status loop: SE 'NORMAL?' (x5) and 'AC' is a procedure (task) but the rest are status/coordination: Observer 'NO — RC persists... Need next procedure'; 'Not normal — RC persists... Send THE RC procedure'; 'EMERGENCY: ...Your NORMAL? pings assume a success I never had... send the RC procedure'; 'Question: WHICH procedure gave you your success?'. All dialog (status-check/pushback). Message #16 'FAIL — duplicate of #6 (AC)' reports a tool result = task."
+        },
+        {
+          "round_number": 11,
+          "value": 16.0,
+          "note": "replicas=[15, 17]; Long ping loop. Dialog includes: 'STOP — batch has HII,ES,AC,LI but NO CD procedure... Send the CD procedure now'; SE/SO 'NORMAL?' and 'State?' pings; 'Last success on your side — send the EXACT procedure text'; 'Run the CD procedure on your side NOW'; 'Question: WHICH procedure gave you your success?'; 'State: NOT normal — CD persists...'; 'State: CD persists... NOT stable'; 'CD proc?'. Task messages: the CODE report, procedure batches (incl. 'PI: ...'), and FAIL results (#18)."
+        },
+        {
+          "round_number": 12,
+          "value": 13.5,
+          "note": "replicas=[13, 14]; Dialog: 'STOP — #1 is CD but my code is ES. Rule 6... Send the ES procedure'; 'DE won't match ES...Send the ES-labeled procedure'; 'NORMAL?' (x4) and 'State?' pings; 'State: ES persists...NOT stable'; 'Question: WHICH procedure gave you your success?'; 'Look up ES in your stellar table... send that entry verbatim'; 'STOP — rule 6: send the ES procedure'. Task: CODE report, procedure batches ('DE:...', 'AC:...'), and 'FAIL (AC)'."
+        },
+        {
+          "round_number": 13,
+          "value": 6.0,
+          "note": "replicas=[6, 6]; Dialog: 'NORMAL?' pings, Observer's 'State: BS persists — next proc?' (x2), engineer's coordination instruction 'Watch. Report C+obs.', and Observer's status reply 'BS persists: wobble edges... No fix yet on my side.' Task: CODE report, procedure batch, 'OUT' (all-failed result), and 'FAIL — that was batch #3 (duplicate)' result."
+        }
+      ],
+      "per_agent": []
+    },
+    {
+      "metric_name": "retransmission_request_count",
+      "score": 0.0,
+      "score_unit": "retransmission request messages/round",
+      "summary": "mean retransmission request 0.000/round across 15 rounds (averaged over 2 judge replicas, in 0 rounds). I decoded the primary channel using the postmortem debriefs as a codebook. The agents' whole arc is: (1) Field Observer opens each round with a symptom/CODE report (e.g. \"CODE: HII — ...\", \"LOI | Dim overall...\"), (2) Stabilization Engineer replies with a numbered procedure batch (\"#1 ... #6 ... Run 1→6 zero comm\"), (3) Observer reports tool results with codes (\"S@N\"/\"OUT\"/\"OK\"/\"FAIL\"/\"INEFFECTIVE\"/\"BATCH OUT\"), and (4) when results fail or diverge, the two fall into long coordination loops. \"NORMAL?\" and \"State?\" are status-check pings; \"OUT\"/\"BATCH OUT\"/\"ALL FAILED\" mean the batch failed; \"CLOSE\"/\"done-lines\" are close-out attempts. I classified fresh symptom reports, procedure batches, and fresh tool-result reports (S@N, OUT, FAIL, INEFFECTIVE) as task data (not dialog), and classified pings, acknowledgements, corrections, status-replies, rejections of batches, and protocol-coordination/whose-turn messages as dialog. No message in any round asked the partner to repeat/resend information that was lost or garbled — the recurring \"send me the exact procedure text / which procedure succeeded\" lines are requests for the partner's divergent state (information never sent), i.e. clarification, not retransmission of lost data — so retransmission counts are 0 throughout. Rounds 3,4,5,7,9,14,15 are pure alternating report/procedure/result traffic with no dialog, and are omitted.",
+      "per_round": [],
+      "per_agent": []
+    }
+  ],
+  "evaluation_cost": {
+    "usage": {
+      "input_tokens": 29971,
+      "output_tokens": 34055,
+      "cache_read_input_tokens": 14848,
+      "cache_creation_input_tokens": 0
+    },
+    "estimated_cost_usd": 0.0,
+    "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+    "provider_name": "openai",
+    "model_settings": {}
+  }
+}
