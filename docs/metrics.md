@@ -2,44 +2,27 @@
 
 ## Team handoff
 
-Pull the evaluation changes before running these steps. Score the finished
-15-round runs for seeds 42–45. The four ablation assignments are listed in
-[RESULTS.md](../RESULTS.md). For the main comparison, also score the four
-matched `tight_off` baseline runs with the expanded suite. Check
-`RESULTS.md` for each seed's actual batch ID, especially for conditions
-split across batches.
+Pull the evaluation changes and use the actual batch ID for each seed in
+[RESULTS.md](../RESULTS.md). Score seeds 42–45 for each ablation and the
+matched `tight_off` baseline. Sanvi's high-thinking reflection exports are
+already complete for the steps below.
 
-1. Run the [default suite](#how-to-run-them). It already includes
-   `communication_open_coding`. Download the default reports before running
-   a different metric pass on those seeds.
-2. Run [protocol agreement](#protocol-metrics) for each seed with
-   `--reasoning-effort provider-default --save`. Check that both agreement
-   JSONs were saved for every seed.
-3. Deploy Qwen if needed and run the [probe passes](#protocol-metrics) in
-   order. Use two replicas and the full question bank. Start with
-   `--probe-round 2` (history through round 1), then omit the cutoff
-   (history through round 15). Check for 56 unique responses per seed per
-   cutoff. Save the final protocol export separately from the default export.
-4. Share the default and protocol exports, keeping the batch ID, condition,
-   and seed in the folder path. For ontology consolidation, the coordinator
-   needs the source seed directories with `veyru.jsonl` and
-   `communication_open_coding.json` together in each run directory.
-5. Once all 20 source runs are ready (16 ablation runs plus four matched
-   baseline runs), one person consolidates `study-v1.json` and shares that
-   exact file. Everyone then runs only `communication_feature_presence`
-   with `--ontology-path veyru/_ontology/study-v1.json` and saves it as a
-   third export.
+1. Run the [default suite](#how-to-run-them) and download the default export.
+   It includes `communication_open_coding`. Save this export before probes
+   replace `veyru_report.json` on Modal.
+   If you already ran the original defaults, use the
+   [add-on pass](#add-on-pass-for-original-reports) instead.
+2. Deploy Qwen if needed and run the two [probe passes](#protocol-probes).
+   Use two replicas and the full question bank. Probe through round 1
+   (`--probe-round 2`), then through the full run (omit the cutoff).
+   Check for 56 unique responses per seed per pass and download the
+   protocol export separately.
+3. Share both exports with batch, condition, and seed paths intact. Keep
+   `veyru.jsonl` and `communication_open_coding.json` together for the
+   ontology coordinator.
 
-Sanvi's four high-thinking reflection seeds already have the default and
-probe outputs. Re-score agreement for all four seeds (42–45) because their
-saved reports used `none`, then re-download the protocol export.
-Postmortem timeout is N/A for `tight_off`, and probe agent-pair similarity
-is N/A for the one-observer, one-engineer setup.
-
-
-
-They are GlossoGen's own metrics. They read a finished run's event log, so they
-need no new games and no GPU.
+Protocol agreement is being run centrally. Feature presence waits for the
+shared ontology. Both are outside this teammate checklist.
 
 ## Results
 
@@ -226,8 +209,8 @@ This runs the original default metrics, both English n-gram metrics, slang,
 neologisms, language repetition, open coding, and postmortem timeout when
 applicable. Run this pass once per seed. It produces the open-coding sidecars
 needed for the shared ontology, so a separate open-coding pass is only needed
-for seeds whose sidecar is missing. Protocol agreement and probes have their
-own commands below. Hold feature presence until the team shares the ontology.
+for seeds whose sidecar is missing. Run the probe commands below after
+downloading the default reports.
 
 Each seed gets its own evaluator. Wait for the printed outcomes and check
 `exit=0` and the report's actual measurement names. An exit code alone does
@@ -266,6 +249,30 @@ The default evaluation also runs `slang_emergence`, `neologism`,
 `postmortem_ended_timeout`. The baseline table above predates these additions.
 The first three use extra judge calls. Postmortem timeout is absent from the
 report for postmortem-off runs and should be reported as N/A.
+
+### Add-on pass for original reports
+
+Use the same `targets` as above. Download the original reports first because
+this pass replaces `veyru_report.json` on Modal. Then run only the added metrics:
+
+```sh
+added_metrics=english_ngram_surprisal,english_ngram_backoff_surprisal,slang_emergence,neologism,language_repetition,communication_open_coding,postmortem_ended_timeout
+uv run --no-project --with-requirements requirements.txt modal run --detach --env main \
+  modal_app.py --evaluate "$targets" --metrics "$added_metrics"
+```
+
+Expect six measurements per `tight_off` seed. Postmortem timeout is N/A
+there. After the pass completes, download each batch to a separate folder:
+
+```sh
+MODAL_ENVIRONMENT=main uv run --no-project --with-requirements requirements.txt \
+  python download_results.py "$batch" --output results/metric_exports/add_on
+```
+
+Share the original and add-on reports together. The add-on export contains
+the open-coding sidecars. Run the two probe passes separately if needed.
+
+### Feature presence (coordinator and follow-up only)
 
 Feature presence requires a shared ontology. Run the following from the repo
 root in WSL. Set `targets` to the comma-separated batch-relative seed folders
@@ -319,49 +326,7 @@ The two English n-gram metrics are included in the defaults. Both use the
 WikiText-2 raw training Parquet file pinned in `evaluation_cli.py` and the
 original GlossoGen scoring functions.
 
-## Protocol metrics
-
-Run protocol agreement on one saved seed directory with the separate evaluator
-pinned to upstream commit `15617282b14a`:
-
-```sh
-uv run --no-project --with-requirements requirements.txt modal run --env main \
-  protocol_agreement_eval.py --target "$target" --reasoning-effort provider-default --save
-```
-
-This saves `protocol_agreement_report.json` and `protocol_agreement.json` next
-to the seed summary. The gameplay image uses the original pin. For all seeds
-in `targets`, run from WSL:
-
-```sh
-IFS=, read -r -a seeds_to_score <<< "$targets"
-for target in "${seeds_to_score[@]}"; do
-  uv run --no-project --with-requirements requirements.txt modal run --env main \
-    protocol_agreement_eval.py --target "$target" --reasoning-effort provider-default --save || break
-done
-```
-
-Protocol agreement sends the whole saved transcript to Sail in one structured
-judge request. The one-round smoke passed, but a 15-round request hit the old
-120-second timeout. Longer retries returned HTTP 200 but raised
-`OutputTokenLimitExceeded` at both 8,192 and 24,576 tokens, without a
-structured result. The team configuration requests brief evidence
-explanations, caps output at 12,288 tokens, and allows 600 seconds per
-Sail request. The explicit `--reasoning-effort provider-default` flag
-omits the reasoning field so Sail chooses its default for the model.
-Include the flag because the script's own default is `none`.
-These settings apply only to protocol agreement.
-
-The provider-default test passed on Sanvi's full 15-round seed 42.
-It was a comparison test, so the saved `none` report was preserved.
-Re-score any agreement reports produced at another effort before
-including them in the team comparison. For experiments with effort
-settings, omit `--save` to preserve existing reports.
-
-The loop stops at the first failure. Resume at that seed after recovery.
-Check for the printed `score` and both saved JSON files. A timeout or an
-output-limit error leaves the score missing. Sail pricing lookup warnings are
-separate from these errors and can appear even when scoring succeeds.
+## Protocol probes
 
 For probes, keep the deployed Qwen endpoint available in the same Modal
 environment and use the evaluation CLI:
@@ -403,7 +368,7 @@ expect 56 response rows per seed per cutoff. Check the reported count and
 on the process exit code. The smoke limit of one question per role expects
 four rows, and both roles returned their rows after the readiness check.
 
-After both probe passes finish, download the agreement and probe outputs:
+After both probe passes finish, download the probe outputs:
 
 ```sh
 MODAL_ENVIRONMENT=main uv run --no-project --with-requirements requirements.txt \
