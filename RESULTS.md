@@ -162,7 +162,7 @@ unjudgeable.
 | Siddhi | `pregame_reflect` | 256 | 45 | 3 | 6 / 6 / 5 | 6 | 5–6 | 1 |
 | Sanvi | `pregame_reflect` | 2,048 | 42 | 3 | 5 / 11 / 5 | 5 | 5–11 | 6 |
 | Sanvi | `pregame_reflect` | 2,048 | 43 | 3 | 2 / 2 / 4 | 2 | 2–4 | 2 |
-| Sanvi | `pregame_reflect` | 2,048 | 44 | 3 | 10 / 13 / 10 | 10 | 10–13 | 3 |
+| Sanvi | `pregame_reflect` | 2,048 | 44 | 3 | 10 / 13 / 7 | 10 | 7–13 | 6 |
 | Sanvi | `pregame_reflect` | 2,048 | 45 | 3 | 3 / 3 / 0 | 3 | 0–3 | 3 |
 
 Pooled over each arm's four seeds. Six of the seven arms now rest on all twelve
@@ -177,7 +177,7 @@ rests on nine and is the exception:
 | Vedika | `pregame` | 256 | 12 | 5.6 | 4 | 1–19 |
 | Siyani | `pregame` | 2,048 | 12 | 6.4 | 7 | 1–11 |
 | Siddhi | `pregame_reflect` | 256 | 12 | 6.8 | 6 | 5–10 |
-| Sanvi | `pregame_reflect` | 2,048 | 12 | 5.7 | 4.5 | 0–13 |
+| Sanvi | `pregame_reflect` | 2,048 | 12 | 5.4 | 4.5 | 0–13 |
 
 The `Owner` column names who owns the condition, as in the tables above. The
 `generous_on` seed 45 row is judged from Siyani's re-run, not Sanvi's original,
@@ -211,8 +211,8 @@ all, so the request never returns bytes rather than returning them too slowly.
 Repeated trials on an unchanged transcript disagree sharply. `tight_off` seed 44
 returned 1, 13 and 3; `pregame` 256 seed 44 returned 11, 9 and 19; `tight_on`
 seed 44 returned 11, 14 and 5. Of the 27 runs with all three trials in, exactly
-one came back identical each time. The median spread is 3 points, but the mean
-is 4.0 and 7 of the 27 runs spread 6 points or more, so the tail matters more
+one came back identical each time. The median spread is 4 points, the mean is
+4.2, and 8 of the 27 runs spread 6 points or more, so the tail matters more
 than the middle.
 
 That within-run spread is comparable to the differences between arms. The pooled
@@ -229,7 +229,10 @@ not enough to average it away.
 
 Seed-level disagreement within an arm is also large enough to swamp the arm
 means. Sanvi's `pregame_reflect` 2,048 arm runs from a median of 2 on seed 43 to
-10 on seed 44, a wider span than separates most pairs of arms. Its seed 45 trial
+10 on seed 44, a wider span than separates most pairs of arms. Its seed 44
+replica 3 was judged twice by a duplicate spawn and returned 10 the first time
+and 7 the second: the same replica of the same transcript at the same settings,
+three points apart. The table carries the later write. Its seed 45 trial
 of 0 is the only zero in the study: the judge found no convention that every
 agent had adopted.
 
