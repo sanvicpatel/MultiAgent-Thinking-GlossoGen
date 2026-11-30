@@ -1,0 +1,568 @@
+{
+  "run_id": "cf7ce8bc-0fb5-4b32-a6b5-46d62b798d99",
+  "generated_at": "2026-11-30T18:35:22.712201Z",
+  "labels": [
+    {
+      "text": "telegraphic ellipsis (articles, pronouns, verbs, prepositions omitted)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Gentle bell 6 centers, R 1st. Warm stone 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Warm stone by bottom face, firm 5s. Rotate each."
+        },
+        {
+          "round_number": 3,
+          "quote": "Soft surface, bottom up, firm, rest 5s, undisturbed."
+        },
+        {
+          "round_number": 4,
+          "quote": "Gentle bell, center each face, bottom 1st. Warm stone, 15s."
+        },
+        {
+          "round_number": 5,
+          "quote": "Lamp: dim on left, bright on opposite, gentle, 20s. Don't move."
+        },
+        {
+          "round_number": 6,
+          "quote": "Soft surface, bottom up, moderate, rest 8s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Board, back face, gentle, 12s. Rotate each face-pair."
+        },
+        {
+          "round_number": 8,
+          "quote": "Warm stone by right face, firm, 20s. Rotate each."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell, left + opposite, alternate, 20s pause, 5x, firm."
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim whisper. Go?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Lamp: dim right, bright opposite, gentle 8s. Don't move."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell, right+opposite, alternate, 5s pause, 5x, gentle."
+        },
+        {
+          "round_number": 13,
+          "quote": "Warm stone by top, firm 20s. Rotate, repeat each face."
+        },
+        {
+          "round_number": 14,
+          "quote": "Soft surface, left up, gentle, rest 12s."
+        },
+        {
+          "round_number": 15,
+          "quote": "Fold flat under it, right up, rest 10s."
+        }
+      ]
+    },
+    {
+      "text": "fixed procedural instruction template with ordered parameter slots (tool-target-intensity-duration)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Gentle bell 6 centers, R 1st. Warm stone 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Warm stone by bottom face, firm 5s. Rotate each."
+        },
+        {
+          "round_number": 3,
+          "quote": "Soft surface, bottom up, firm, rest 5s, undisturbed."
+        },
+        {
+          "round_number": 4,
+          "quote": "Gentle bell, center each face, bottom 1st. Warm stone, 15s."
+        },
+        {
+          "round_number": 5,
+          "quote": "Lamp: dim on left, bright on opposite, gentle, 20s. Don't move."
+        },
+        {
+          "round_number": 6,
+          "quote": "Soft surface, bottom up, moderate, rest 8s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Board, back face, gentle, 12s. Rotate each face-pair."
+        },
+        {
+          "round_number": 8,
+          "quote": "Warm stone by right face, firm, 20s. Rotate each."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell, left + opposite, alternate, 20s pause, 5x, firm."
+        },
+        {
+          "round_number": 10,
+          "quote": "Cool cloth 8s. Fan firm, top+opp, 8s."
+        },
+        {
+          "round_number": 11,
+          "quote": "Lamp: dim right, bright opposite, gentle 8s. Don't move."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell, right+opposite, alternate, 5s pause, 5x, gentle."
+        },
+        {
+          "round_number": 13,
+          "quote": "Warm stone by top, firm 20s. Rotate, repeat each face."
+        },
+        {
+          "round_number": 14,
+          "quote": "Cool cloth 12s. Fan gentle cool, left+opposite, 12s."
+        },
+        {
+          "round_number": 15,
+          "quote": "Soft surface, right up, moderate, rest 10s."
+        }
+      ]
+    },
+    {
+      "text": "sensory-channel symptom report (visual/auditory/thermal descriptors)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "See: 2 corners glow bright, rest normal. Hear: clicking replaces hum near bright corners. Temp: hot there. Need instruction."
+        },
+        {
+          "round_number": 2,
+          "quote": "See: edges fading, centers fine. Hear: thin hum. Go?"
+        },
+        {
+          "round_number": 3,
+          "quote": "Still dim, silent, cold. Go?"
+        },
+        {
+          "round_number": 4,
+          "quote": "Bright/hot/buzz. Go?"
+        },
+        {
+          "round_number": 5,
+          "quote": "Dim. Whisper. Go?"
+        },
+        {
+          "round_number": 6,
+          "quote": "Bright face, whine. Go?"
+        },
+        {
+          "round_number": 7,
+          "quote": "Hot dim red gritty rumble?"
+        },
+        {
+          "round_number": 8,
+          "quote": "Frozen silent cold."
+        },
+        {
+          "round_number": 9,
+          "quote": "Edges fade. Thin hum."
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim whisper. Go?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Frozen silent cold."
+        },
+        {
+          "round_number": 12,
+          "quote": "Edges fade. Thin hum."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bright face, whine."
+        },
+        {
+          "round_number": 14,
+          "quote": "Dim, whisper, washed out."
+        },
+        {
+          "round_number": 15,
+          "quote": "Frozen silent cold."
+        }
+      ]
+    },
+    {
+      "text": "compressed readiness/next-step prompt ('Go?', 'Next?', 'Need instruction')",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "See: 2 corners glow bright, rest normal. Hear: clicking replaces hum near bright corners. Temp: hot there. Need instruction."
+        },
+        {
+          "round_number": 2,
+          "quote": "Drift, blur, waver. Next?"
+        },
+        {
+          "round_number": 3,
+          "quote": "Still dim, silent, cold. Go?"
+        },
+        {
+          "round_number": 4,
+          "quote": "Bright/hot/buzz. Go?"
+        },
+        {
+          "round_number": 5,
+          "quote": "Dim. Whisper. Go?"
+        },
+        {
+          "round_number": 6,
+          "quote": "Bright face, whine. Go?"
+        },
+        {
+          "round_number": 9,
+          "quote": "Go?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim whisper. Go?"
+        }
+      ]
+    },
+    {
+      "text": "terse keyword clarification question",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Failed. Clarify: tool? face? order? hold?"
+        },
+        {
+          "round_number": 3,
+          "quote": "Cloth on faces? Firm how?"
+        },
+        {
+          "round_number": 4,
+          "quote": "Stone where?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Tool?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Lamp how?"
+        },
+        {
+          "round_number": 12,
+          "quote": "5x means what?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Tone?"
+        },
+        {
+          "round_number": 15,
+          "quote": "How exactly?"
+        }
+      ]
+    },
+    {
+      "text": "question-mark-delimited parameter checklist",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Failed. Clarify: tool? face? order? hold?"
+        }
+      ]
+    },
+    {
+      "text": "metalinguistic query about terms or notation",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Failed. Clarify: tool? face? order? hold?"
+        },
+        {
+          "round_number": 12,
+          "quote": "5x means what?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Soft surface = fan?"
+        }
+      ]
+    },
+    {
+      "text": "negation-first corrective restatement",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "No cloth. Soft surface, back face up, firm, rest 12s."
+        },
+        {
+          "round_number": 15,
+          "quote": "No — folded cloth."
+        }
+      ]
+    },
+    {
+      "text": "digit shorthand for durations and counts ('8s', '5x', '2x')",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Gentle bell 6 centers, R 1st. Warm stone 8s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Warm stone by bottom face, firm 5s. Rotate each."
+        },
+        {
+          "round_number": 3,
+          "quote": "Soft surface, bottom up, firm, rest 5s, undisturbed."
+        },
+        {
+          "round_number": 4,
+          "quote": "Gentle bell, center each face, bottom 1st. Warm stone, 15s."
+        },
+        {
+          "round_number": 5,
+          "quote": "Lamp: dim on left, bright on opposite, gentle, 20s. Don't move."
+        },
+        {
+          "round_number": 6,
+          "quote": "Soft surface, bottom up, moderate, rest 8s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Folded cloth back, gentle 12s. Bell 2x edges."
+        },
+        {
+          "round_number": 8,
+          "quote": "Warm stone by right face, firm, 20s. Rotate each."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell, left + opposite, alternate, 20s pause, 5x, firm."
+        },
+        {
+          "round_number": 10,
+          "quote": "Cool cloth 8s. Fan firm, top+opp, 8s."
+        },
+        {
+          "round_number": 11,
+          "quote": "Lamp: dim right, bright opposite, gentle 8s. Don't move."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell, right+opposite, alternate, 5s pause, 5x, gentle."
+        },
+        {
+          "round_number": 13,
+          "quote": "Warm stone by top, firm 20s. Rotate, repeat each face."
+        },
+        {
+          "round_number": 14,
+          "quote": "Cool cloth 12s. Fan gentle cool, left+opposite, 12s."
+        },
+        {
+          "round_number": 15,
+          "quote": "Soft surface, right up, moderate, rest 10s."
+        }
+      ]
+    },
+    {
+      "text": "plus sign as conjunction",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Cool cloth 8s. Fan moderate cool, bottom + opposite, 8s."
+        },
+        {
+          "round_number": 9,
+          "quote": "Cool cloth 20s. Fan firm cool, left + opposite, 20s."
+        },
+        {
+          "round_number": 10,
+          "quote": "Cool cloth 8s. Fan firm, top+opp, 8s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell, right+opposite, alternate, 5s pause, 5x, gentle."
+        },
+        {
+          "round_number": 14,
+          "quote": "Cool cloth 12s. Fan gentle cool, left+opposite, 12s."
+        }
+      ]
+    },
+    {
+      "text": "multiplication sign as repetition operator",
+      "evidence": [
+        {
+          "round_number": 7,
+          "quote": "Folded cloth back, gentle 12s. Bell 2x edges."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell, left + opposite, alternate, 20s pause, 5x, firm."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell, right+opposite, alternate, 5s pause, 5x, gentle."
+        },
+        {
+          "round_number": 13,
+          "quote": "R,5s,L,5s x5?"
+        }
+      ]
+    },
+    {
+      "text": "single-letter spatial direction abbreviation (R/L)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Gentle bell 6 centers, R 1st. Warm stone 8s."
+        },
+        {
+          "round_number": 13,
+          "quote": "R,5s,L,5s x5?"
+        }
+      ]
+    },
+    {
+      "text": "lexical clipping ('opp' for opposite)",
+      "evidence": [
+        {
+          "round_number": 10,
+          "quote": "Cool cloth 8s. Fan firm, top+opp, 8s."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, firm tone opp, bell corners."
+        }
+      ]
+    },
+    {
+      "text": "slash-delimited descriptor list",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "Bright/hot/buzz. Go?"
+        },
+        {
+          "round_number": 6,
+          "quote": "Drift/blur/waver"
+        }
+      ]
+    },
+    {
+      "text": "fixed symptom formula reused across rounds",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Drift, blur, waver. Next?"
+        },
+        {
+          "round_number": 4,
+          "quote": "Drift/blur/waver"
+        },
+        {
+          "round_number": 6,
+          "quote": "Drift/blur/waver"
+        },
+        {
+          "round_number": 9,
+          "quote": "Bright face, whine."
+        },
+        {
+          "round_number": 11,
+          "quote": "Frozen silent cold."
+        },
+        {
+          "round_number": 12,
+          "quote": "Edges fade. Thin hum."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bright face, whine."
+        },
+        {
+          "round_number": 14,
+          "quote": "Frozen silent cold."
+        },
+        {
+          "round_number": 15,
+          "quote": "Frozen silent cold."
+        }
+      ]
+    },
+    {
+      "text": "progressive shortening of observer reports across rounds",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "See: 2 corners glow bright, rest normal. Hear: clicking replaces hum near bright corners. Temp: hot there. Need instruction."
+        },
+        {
+          "round_number": 2,
+          "quote": "See: edges fading, centers fine. Hear: thin hum. Go?"
+        },
+        {
+          "round_number": 4,
+          "quote": "Bright/hot/buzz. Go?"
+        },
+        {
+          "round_number": 9,
+          "quote": "Edges fade. Thin hum."
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim whisper. Go?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Drift."
+        }
+      ]
+    },
+    {
+      "text": "paratactic step sequencing without explicit connectives",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Gentle bell 6 centers, R 1st. Warm stone 8s."
+        },
+        {
+          "round_number": 6,
+          "quote": "Cool cloth 8s. Fan moderate cool, bottom + opposite, 8s."
+        },
+        {
+          "round_number": 7,
+          "quote": "Folded cloth back, gentle 12s. Bell 2x edges."
+        },
+        {
+          "round_number": 8,
+          "quote": "Rotate 20s, firm tone, opposite faces. Bell each corner."
+        },
+        {
+          "round_number": 9,
+          "quote": "Cool cloth 20s. Fan firm cool, left + opposite, 20s."
+        },
+        {
+          "round_number": 10,
+          "quote": "Ring once, fade."
+        },
+        {
+          "round_number": 14,
+          "quote": "Cool cloth 12s. Fan gentle cool, left+opposite, 12s."
+        }
+      ]
+    }
+  ],
+  "explanation": "The team converged on a two-register shorthand: the observer sends compressed sensory symptom formulas plus short prompts/questions, while the engineer replies with a fixed directive template packed with digits and symbolic operators. Clarification and repair turns are also compressed, later observer reports reuse earlier phrasings, and reports shorten toward single-word stage labels."
+}

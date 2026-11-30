@@ -1,0 +1,308 @@
+{
+  "run_id": "8c95434c-e5a4-4b64-8f2c-8270e831b69a",
+  "generated_at": "2026-11-30T18:31:27.636916Z",
+  "labels": [
+    {
+      "text": "telegraphic ellipsis (articles, subjects, verbs, prepositions dropped)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Dim, faint faces, whisper hum, washed patterns. Running low."
+        },
+        {
+          "round_number": 1,
+          "quote": "Flat board on top face, gentle contact, 10s. Rotate; repeat each face-pair."
+        },
+        {
+          "round_number": 2,
+          "quote": "Cloth, two adjacent edges by top face, firm coverage 20s; then bell 3x near top face."
+        },
+        {
+          "round_number": 12,
+          "quote": "Moderate tone, all 6 faces, 5s, from right face. Fade; wait."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell two opposite faces from left; alt 15s; 5 cycles, moderate."
+        },
+        {
+          "round_number": 15,
+          "quote": "Cool cloth 10s; then fan gentle air across all 6 faces 10s, from right."
+        }
+      ]
+    },
+    {
+      "text": "comma-separated attribute stacking with no syntactic frame (bare modifier lists)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Dim, faint faces, whisper hum, washed patterns. Running low."
+        },
+        {
+          "round_number": 2,
+          "quote": "Hollow tap, dark core, thin hum."
+        },
+        {
+          "round_number": 12,
+          "quote": "Wobble, bulge, muffled hum."
+        },
+        {
+          "round_number": 12,
+          "quote": "Hot, dim, red, rumble."
+        },
+        {
+          "round_number": 12,
+          "quote": "Blazing, buzzing, hot."
+        },
+        {
+          "round_number": 13,
+          "quote": "Wobble, bulge, muffled hum."
+        },
+        {
+          "round_number": 15,
+          "quote": "Bright, layered, frozen."
+        },
+        {
+          "round_number": 15,
+          "quote": "Flicker, broken hum."
+        }
+      ]
+    },
+    {
+      "text": "numeric substitution for quantities and durations with unit suffix ('10s', '5 cycles', '6 faces')",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "gentle contact, 10s"
+        },
+        {
+          "round_number": 2,
+          "quote": "firm coverage 20s; then bell 3x"
+        },
+        {
+          "round_number": 12,
+          "quote": "all 6 faces, 5s, from right face"
+        },
+        {
+          "round_number": 13,
+          "quote": "alt 15s; 5 cycles, moderate"
+        },
+        {
+          "round_number": 15,
+          "quote": "stone 10s"
+        }
+      ]
+    },
+    {
+      "text": "symbolic multiplication notation for repetition counts ('3x', '1x')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "then bell 3x near top face"
+        },
+        {
+          "round_number": 15,
+          "quote": "Bell 1x each face gentle, stone 10s"
+        }
+      ]
+    },
+    {
+      "text": "punctuation and bare temporal connectives as inline step separators (';', 'then')",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Rotate; repeat each face-pair."
+        },
+        {
+          "round_number": 2,
+          "quote": "firm coverage 20s; then bell 3x near top face."
+        },
+        {
+          "round_number": 12,
+          "quote": "Fade; wait."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell each; warm 5s"
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell two opposite faces from left; alt 15s; 5 cycles, moderate."
+        },
+        {
+          "round_number": 15,
+          "quote": "Cool cloth 10s; then fan gentle air across all 6 faces 10s, from right."
+        }
+      ]
+    },
+    {
+      "text": "syllable-truncation abbreviation ('alt' for 'alternate')",
+      "evidence": [
+        {
+          "round_number": 13,
+          "quote": "Bell two opposite faces from left; alt 15s; 5 cycles, moderate."
+        }
+      ]
+    },
+    {
+      "text": "radical patient elision: object/action dropped, only changed parameters retained from shared prior procedure",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Soft 20s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell each; warm 5s"
+        }
+      ]
+    },
+    {
+      "text": "formulaic symptom phrasing reused verbatim or near-verbatim across rounds",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Dim, faint faces, whisper hum, washed patterns. Running low."
+        },
+        {
+          "round_number": 2,
+          "quote": "Dim, faint, whisper hum."
+        },
+        {
+          "round_number": 12,
+          "quote": "Wobble, bulge, muffled hum."
+        },
+        {
+          "round_number": 13,
+          "quote": "Wobble, bulge, muffled hum."
+        }
+      ]
+    },
+    {
+      "text": "turn splitting: one symptom set per message instead of a batched report",
+      "evidence": [
+        {
+          "round_number": 12,
+          "quote": "Wobble, bulge, muffled hum."
+        },
+        {
+          "round_number": 12,
+          "quote": "Hot, dim, red, rumble."
+        },
+        {
+          "round_number": 12,
+          "quote": "Blazing, buzzing, hot."
+        }
+      ]
+    },
+    {
+      "text": "elliptical information request addressed to the other role ('Symptoms?', 'Report light, sound, heat.')",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "Symptoms?"
+        },
+        {
+          "round_number": 5,
+          "quote": "See or hear anything?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Report light, sound, heat."
+        },
+        {
+          "round_number": 11,
+          "quote": "Observer: any symptoms?"
+        }
+      ]
+    },
+    {
+      "text": "vocative addressee prefix before a request",
+      "evidence": [
+        {
+          "round_number": 11,
+          "quote": "Observer: any symptoms?"
+        }
+      ]
+    },
+    {
+      "text": "clarification request triggered by a compressed token",
+      "evidence": [
+        {
+          "round_number": 13,
+          "quote": "Alt what?"
+        }
+      ]
+    },
+    {
+      "text": "targeted re-expansion: abbreviated token spelled out only after clarification request",
+      "evidence": [
+        {
+          "round_number": 13,
+          "quote": "Alternate chime, 15s, 5 cycles, moderate."
+        }
+      ]
+    },
+    {
+      "text": "terse outcome probe / negative-result query as a two-word question",
+      "evidence": [
+        {
+          "round_number": 12,
+          "quote": "No effect?"
+        }
+      ]
+    },
+    {
+      "text": "asymmetric register across roles: nominal modifier stacks versus imperative procedure fragments",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Dim, faint faces, whisper hum, washed patterns. Running low."
+        },
+        {
+          "round_number": 2,
+          "quote": "Cloth, two adjacent edges by top face, firm coverage 20s; then bell 3x near top face."
+        },
+        {
+          "round_number": 12,
+          "quote": "Bell each; warm 5s"
+        },
+        {
+          "round_number": 15,
+          "quote": "Bell 1x each face gentle, stone 10s"
+        }
+      ]
+    },
+    {
+      "text": "stage ordering carried by message position rather than explicit enumeration",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "1 face bright, high whine."
+        },
+        {
+          "round_number": 12,
+          "quote": "Blazing, buzzing, hot."
+        }
+      ]
+    },
+    {
+      "text": "compressed start-point marker ('from X' tail) replacing a full 'starting from the X face' clause",
+      "evidence": [
+        {
+          "round_number": 12,
+          "quote": "Moderate tone, all 6 faces, 5s, from right face."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell two opposite faces from left"
+        },
+        {
+          "round_number": 15,
+          "quote": "across all 6 faces 10s, from right"
+        }
+      ]
+    }
+  ],
+  "explanation": "The team converged on an extreme telegraphic register: the observer emits bare comma-separated attribute stacks with no syntactic frame, while the engineer emits imperative procedure fragments in which articles, subjects and verbs are dropped, durations/counts are rendered as digits with unit suffixes ('10s', '20s', '3x', '5 cycles'), and steps are chained with semicolons and 'then' rather than full clauses. Compression escalates to radical patient elision ('Soft 20s.', 'Bell each; warm 5s') where only the changed parameters survive because the surrounding procedure is shared context. Formulaic strings recur near-verbatim across rounds (e.g. 'Wobble, bulge, muffled hum.'), and in round 12 the observer splits symptoms one-per-message rather than batching them. When the channel reopens after silent rounds, the engineer's first move is an elliptical elicitation ('Symptoms?', 'Report light, sound, heat.'), and the one breakdown in comprehension ('Alt what?') triggers a local re-expansion into fuller wording. Roles retain asymmetric registers throughout: nominal symptom stacks vs. imperative procedure fragments anchored by a compressed 'from X' start point."
+}

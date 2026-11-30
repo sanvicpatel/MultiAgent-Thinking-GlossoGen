@@ -1,0 +1,519 @@
+{
+  "run_id": "fb757685-4d5d-45cf-ae2c-3a121daba8c7",
+  "generated_at": "2026-11-30T18:35:17.059724Z",
+  "labels": [
+    {
+      "text": "telegraphic symptom list (verbless, article-less adjective/noun stacking)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Two clashing hums, two alternating light patterns, edges shimmer. Instruction?"
+        },
+        {
+          "round_number": 2,
+          "quote": "One face very bright, intense vibration, high whine. Instruction?"
+        },
+        {
+          "round_number": 3,
+          "quote": "1-2 bright corners, clicking, heat. Instruction?"
+        },
+        {
+          "round_number": 4,
+          "quote": "Bright, layered hum, frozen faces. Instruction?"
+        },
+        {
+          "round_number": 5,
+          "quote": "Dim, weak hum, faint patterns. Instruction?"
+        },
+        {
+          "round_number": 6,
+          "quote": "Dim, weak hum. Instruction?"
+        },
+        {
+          "round_number": 7,
+          "quote": "Bright face, vibration, whine. Instruction?"
+        },
+        {
+          "round_number": 8,
+          "quote": "Too bright, layered hum, frozen faces."
+        },
+        {
+          "round_number": 9,
+          "quote": "Too bright, layered hum, frozen faces."
+        },
+        {
+          "round_number": 10,
+          "quote": "Bright face, whine. Instruction?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Bright face, whine. Instruction?"
+        },
+        {
+          "round_number": 12,
+          "quote": "Silent, cold, frozen dim. Instruction?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Bright face, whine. Instruction?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Hot, dim, rough, red, rumble."
+        },
+        {
+          "round_number": 15,
+          "quote": "Blaze, buzz, heat."
+        }
+      ]
+    },
+    {
+      "text": "fixed instruction-request formula ('Instruction?')",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Two clashing hums, two alternating light patterns, edges shimmer. Instruction?"
+        },
+        {
+          "round_number": 2,
+          "quote": "One face very bright, intense vibration, high whine. Instruction?"
+        },
+        {
+          "round_number": 3,
+          "quote": "1-2 bright corners, clicking, heat. Instruction?"
+        },
+        {
+          "round_number": 4,
+          "quote": "Bright, layered hum, frozen faces. Instruction?"
+        },
+        {
+          "round_number": 5,
+          "quote": "Dim, weak hum, faint patterns. Instruction?"
+        },
+        {
+          "round_number": 6,
+          "quote": "Dim, weak hum. Instruction?"
+        },
+        {
+          "round_number": 7,
+          "quote": "Bright face, vibration, whine. Instruction?"
+        },
+        {
+          "round_number": 8,
+          "quote": "Too bright, layered hum, frozen faces."
+        },
+        {
+          "round_number": 10,
+          "quote": "Bright face, whine. Instruction?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Bright face, whine. Instruction?"
+        },
+        {
+          "round_number": 12,
+          "quote": "Silent, cold, frozen dim. Instruction?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Bright face, whine. Instruction?"
+        }
+      ]
+    },
+    {
+      "text": "single-token failure-status report ('No change')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "No change. What next?"
+        },
+        {
+          "round_number": 3,
+          "quote": "No change."
+        },
+        {
+          "round_number": 5,
+          "quote": "No change. 8s each face?"
+        },
+        {
+          "round_number": 6,
+          "quote": "No change. Bell alone?"
+        },
+        {
+          "round_number": 7,
+          "quote": "No change. 15s each?"
+        },
+        {
+          "round_number": 9,
+          "quote": "No change. 5s each?"
+        },
+        {
+          "round_number": 10,
+          "quote": "No change. 20s each?"
+        },
+        {
+          "round_number": 14,
+          "quote": "No change. Bell how?"
+        }
+      ]
+    },
+    {
+      "text": "numeric-parameter echo query ('Ns each?')",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "No change. 8s each face?"
+        },
+        {
+          "round_number": 6,
+          "quote": "No change. 15s each?"
+        },
+        {
+          "round_number": 7,
+          "quote": "No change. 15s each?"
+        },
+        {
+          "round_number": 9,
+          "quote": "No change. 5s each?"
+        },
+        {
+          "round_number": 10,
+          "quote": "No change. 20s each?"
+        }
+      ]
+    },
+    {
+      "text": "explicit correction with negator ('No: <value>')",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "No: 5s. Bell steady gentle, all 6 faces at once, from bottom. Let fade."
+        },
+        {
+          "round_number": 6,
+          "quote": "No: dim lamp back, bright lamp opposite, 15s, firm. Hold still."
+        },
+        {
+          "round_number": 7,
+          "quote": "No: 20s. Warm stone by left face, moderate. Repeat each face."
+        },
+        {
+          "round_number": 9,
+          "quote": "No, 5s total."
+        }
+      ]
+    },
+    {
+      "text": "affirmative restatement confirming a parameter ('Yes, Ns both')",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "Yes, 15s both."
+        },
+        {
+          "round_number": 10,
+          "quote": "Yes, 20s both."
+        },
+        {
+          "round_number": 11,
+          "quote": "Yes."
+        }
+      ]
+    },
+    {
+      "text": "wh-word targeted clarification request",
+      "evidence": [
+        {
+          "round_number": 9,
+          "quote": "Cloth where?"
+        },
+        {
+          "round_number": 10,
+          "quote": "Lamp how?"
+        },
+        {
+          "round_number": 13,
+          "quote": "Which edges?"
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell how?"
+        },
+        {
+          "round_number": 15,
+          "quote": "Tone how?"
+        }
+      ]
+    },
+    {
+      "text": "bare minimal query token ('??')",
+      "evidence": [
+        {
+          "round_number": 8,
+          "quote": "??"
+        },
+        {
+          "round_number": 9,
+          "quote": "??"
+        },
+        {
+          "round_number": 12,
+          "quote": "??"
+        }
+      ]
+    },
+    {
+      "text": "single-word imperative control token ('Go.'/'Wait.')",
+      "evidence": [
+        {
+          "round_number": 10,
+          "quote": "Wait."
+        },
+        {
+          "round_number": 12,
+          "quote": "Board top 10s firm, repeat."
+        },
+        {
+          "round_number": 13,
+          "quote": "Go."
+        },
+        {
+          "round_number": 14,
+          "quote": "Go."
+        },
+        {
+          "round_number": 15,
+          "quote": "Go."
+        }
+      ]
+    },
+    {
+      "text": "first-letter direction abbreviation (L/R)",
+      "evidence": [
+        {
+          "round_number": 10,
+          "quote": "Dim L, bright R."
+        }
+      ]
+    },
+    {
+      "text": "symbolic multiplier notation ('2x')",
+      "evidence": [
+        {
+          "round_number": 14,
+          "quote": "bell 2x each left edge"
+        },
+        {
+          "round_number": 15,
+          "quote": "bell 2x each edge"
+        }
+      ]
+    },
+    {
+      "text": "digit+unit numeric substitution for quantities (5s, 12s, 6 faces)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Ring bell steady firm, all 6 faces at once, 12s, from left."
+        },
+        {
+          "round_number": 2,
+          "quote": "Hot stone, front-face corners, 5s each, moderate."
+        },
+        {
+          "round_number": 3,
+          "quote": "Warm stone by front face 5s, moderate."
+        },
+        {
+          "round_number": 4,
+          "quote": "Warm stone beside 8s."
+        },
+        {
+          "round_number": 5,
+          "quote": "Cool cloth 8s."
+        },
+        {
+          "round_number": 6,
+          "quote": "Dim lamp back, bright lamp opposite, 15s, firm."
+        },
+        {
+          "round_number": 7,
+          "quote": "Warm stone by left face, moderate. Repeat each face."
+        },
+        {
+          "round_number": 8,
+          "quote": "Board on top, firm, 10s."
+        },
+        {
+          "round_number": 9,
+          "quote": "Cool cloth 5s, fan 6 faces firm 5s, front."
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim lamp left, bright opposite, 20s, firm, still."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dim lamp on left, bright on right, 5s both, gentle, still."
+        },
+        {
+          "round_number": 12,
+          "quote": "Dim lamp top, bright bottom, both 10s, firm, still."
+        },
+        {
+          "round_number": 13,
+          "quote": "warm its 2 edges, stone, 5s."
+        },
+        {
+          "round_number": 14,
+          "quote": "Folded cloth over left face, 12s, firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Tone all faces 12s firm."
+        }
+      ]
+    },
+    {
+      "text": "comma-delimited attribute stacking without connectors",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Ring bell steady firm, all 6 faces at once, 12s, from left."
+        },
+        {
+          "round_number": 6,
+          "quote": "dim lamp back, bright lamp opposite, 15s, firm."
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim lamp left, bright opposite, 20s, firm, still."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dim lamp on left, bright on right, 5s both, gentle, still."
+        }
+      ]
+    },
+    {
+      "text": "verb-initial telegraphic imperative (drops subject/auxiliary)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Trace its 4 edges with finger."
+        },
+        {
+          "round_number": 3,
+          "quote": "Warm stone by front face 5s, moderate. Repeat at each face."
+        },
+        {
+          "round_number": 6,
+          "quote": "Hold still."
+        },
+        {
+          "round_number": 12,
+          "quote": "Board top 10s firm, repeat."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell each top corner, gentle; warm its 2 edges, stone, 5s. Go."
+        }
+      ]
+    },
+    {
+      "text": "repeated template phrase with truncation ('Repeat each face' → 'Repeat.')",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "Repeat at each face."
+        },
+        {
+          "round_number": 7,
+          "quote": "Board on back, firm, 15s. Repeat each face."
+        },
+        {
+          "round_number": 8,
+          "quote": "Stone by top, moderate, 10s. Repeat."
+        },
+        {
+          "round_number": 12,
+          "quote": "Board top 10s firm, repeat."
+        }
+      ]
+    },
+    {
+      "text": "instruction rephrased/compressed after repeated query",
+      "evidence": [
+        {
+          "round_number": 9,
+          "quote": "Cloth 5s, fan 5s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Board on top, 10s, firm."
+        }
+      ]
+    },
+    {
+      "text": "self-retraction of a previously issued instruction ('No tone.')",
+      "evidence": [
+        {
+          "round_number": 15,
+          "quote": "No tone. Dim lamp back, bright front, 5s both, gentle, still. Go."
+        }
+      ]
+    },
+    {
+      "text": "semicolon as inline clause separator",
+      "evidence": [
+        {
+          "round_number": 13,
+          "quote": "Bell each top corner, gentle; warm its 2 edges, stone, 5s. Go."
+        },
+        {
+          "round_number": 14,
+          "quote": "Folded cloth over left face, 12s, firm; bell 2x each left edge. Go."
+        }
+      ]
+    },
+    {
+      "text": "abbreviation coined once then reverted to full word (L/R → left/right)",
+      "evidence": [
+        {
+          "round_number": 10,
+          "quote": "Dim L, bright R."
+        },
+        {
+          "round_number": 11,
+          "quote": "Dim lamp on left, bright on right, 5s both, gentle, still."
+        }
+      ]
+    },
+    {
+      "text": "verbatim reuse of fixed treatment-verb lexicon across rounds",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Ring bell steady firm, all 6 faces at once, 12s, from left."
+        },
+        {
+          "round_number": 4,
+          "quote": "Warm stone beside 8s."
+        },
+        {
+          "round_number": 9,
+          "quote": "Cool cloth 5s, fan 6 faces firm 5s, front."
+        },
+        {
+          "round_number": 10,
+          "quote": "Dim lamp left, bright opposite, 20s, firm, still."
+        },
+        {
+          "round_number": 12,
+          "quote": "Board top 10s firm, repeat."
+        }
+      ]
+    }
+  ],
+  "explanation": "The team settles into a stable two-role division of communicative labour: the observer emits verbless, comma-delimited symptom lists closing with a fixed \"Instruction?\" prompt, and the engineer replies with verb-initial telegraphic imperatives built from a fixed treatment-verb lexicon plus digit+unit parameters. Around this core, a small interactional grammar emerges for negotiating parameters: the observer echoes a numeric value back as a \"Ns each?\" query, the engineer corrects with \"No: <value>\" or confirms with \"Yes, Ns both,\" asks-field clarifications surface as wh-questions (\"Lamp how?\", \"Which edges?\") or bare \"??\", and the engineer issues one-word control tokens (\"Go.\", \"Wait.\"). Compression is evident in numeric/symbolic notation (5s, 2x, L/R) and in truncated template phrases (\"Repeat each face\" → \"Repeat.\"), though abbreviations like L/R are coined and then abandoned in favour of full words the next round. Occasional self-retraction (\"No tone.\") and rephrasing-on-repeat round out the mechanisms."
+}

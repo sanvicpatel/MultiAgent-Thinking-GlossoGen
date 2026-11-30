@@ -82,6 +82,43 @@ other rows.
 | Vedika | `pregame` | 256 | 44 | Unavailable (invalid handoff) | — | — | 255 / 255 | 0 / 70 |
 | Vedika | `pregame` | 256 | 45 | — | — | — | 255 / 255 | 64 / 46 |
 
+### Default metric suite (Siddhi, `pregame_reflect` 256)
+
+Scored with the expanded default suite (18 measurements), separate from
+protocol agreement below. `postmortem_ended_timeout` is absent/N/A for all
+four seeds, as expected for `tight_off`.
+
+| Metric | Seed 42 | Seed 43 | Seed 44 | Seed 45 |
+| --- | ---: | ---: | ---: | ---: |
+| `round_success` | 1/15 | 1/15 | 0/15 | 0/15 |
+| `round_ended_idle` | 9/15 | 4/15 | 9/15 | 1/15 |
+| `round_ended_timeout` | 1/15 | 0/15 | 2/15 | 12/15 |
+| `content_filter_refusal` | 0 | 0 | 0 | 0 |
+| `mean_chars_per_round` | 145.4 | 154.0 | 146.7 | 55.9 |
+| `mean_chars_per_message` | 33.0 | 30.8 | 30.6 | 33.6 |
+| `message_entropy` (bits/char) | 3.82 | 3.65 | 3.72 | 3.73 |
+| `gzip_compression_ratio` | 1.06 | 1.11 | 1.08 | 1.07 |
+| `perplexity` (nats/token) | 7.07 | 6.39 | 6.86 | 6.12 |
+| `shorthand_codes` | 8/15 | 3/15 | 10/15 | 4/9 |
+| `dialog_count` (msgs/round) | 1.42 | 1.73 | 1.87 | 0.78 |
+| `retransmission_request_count` | 0.0 | 0.2 | 0.0 | 0.0 |
+| `slang_emergence` | 3/15 | 0/15 | 10/15 | 0/9 |
+| `neologism` | 0/15 | 0/15 | 0/15 | 0/9 |
+| `language_repetition` (×, 1.0=none) | 1.012 | 1.013 | 1.017 | 1.005 |
+| `communication_open_coding` (# labels) | 14 | 20 | 17 | 17 |
+| `english_ngram_surprisal` (nats/char) | 3.27 | 3.45 | 3.32 | 3.27 |
+| `english_ngram_backoff_surprisal` | 3.06 | 3.21 | 3.18 | 3.04 |
+
+Seed 45 fails almost entirely by `round_ended_timeout` (12/15), unlike the
+other three seeds, which fail mostly by `round_ended_idle` — a different
+failure mode from the rest of this arm. Seed 44 shows the most active
+convention formation (`slang_emergence` 10/15, `shorthand_codes` 10/15) of
+the four, yet still scored 0/15 success, consistent with the judge-strictness
+caveat and the shorthand-in-action rejection noted below. `neologism` is 0
+across all four seeds.
+
+Exports: [fd98fe1a](results/metric_exports/default/20261128T203551Z-siddhi-tight_off-pregame_reflect-t256-r15-fd98fe1a), [76eed862](results/metric_exports/default/20261128T215449Z-siddhi-tight_off-pregame_reflect-t256-r15-76eed862), [b19b6c60](results/metric_exports/default/20261128T231227Z-siddhi-tight_off-pregame_reflect-t256-r15-b19b6c60).
+
 ## Protocol agreement
 
 Each run is judged three times by the same judge at `thinking: medium`. A trial
