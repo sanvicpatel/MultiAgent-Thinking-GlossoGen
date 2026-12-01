@@ -1,0 +1,719 @@
+{
+  "run_id": "c83ed717-86f5-48d4-9fae-f9153fc97047",
+  "generated_at": "2026-11-30T22:14:47.527379Z",
+  "labels": [
+    {
+      "text": "telegraphic ellipsis (function words, verbs, prepositions dropped)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Back: each corner chime; 2 edges hot stone 8s soft."
+        },
+        {
+          "round_number": 2,
+          "quote": "bell 6; stone 5s"
+        },
+        {
+          "round_number": 3,
+          "quote": "Stone B 20s firm; 6 faces"
+        },
+        {
+          "round_number": 4,
+          "quote": "Cloth 2 adj edges at D corner 5s firm; bell D 3x."
+        },
+        {
+          "round_number": 5,
+          "quote": "Stone near 4 T corners 10s; finger T edges."
+        },
+        {
+          "round_number": 6,
+          "quote": "bell 6c from B mod; sb 5 mod."
+        },
+        {
+          "round_number": 7,
+          "quote": "Cool cloth 15s; fan L+R 15s firm."
+        },
+        {
+          "round_number": 8,
+          "quote": "Cool cloth 6f 8s; fan 6f 8s from L."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell D+T alt gap 10s, 5c mod."
+        },
+        {
+          "round_number": 10,
+          "quote": "Folded cloth T 20s firm; bell 4e T 2x firm."
+        },
+        {
+          "round_number": 11,
+          "quote": "cloth 2e L 12 f; b L 3x f"
+        },
+        {
+          "round_number": 12,
+          "quote": "Cloth 2e D 5s; bell D 3x, ks."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, tone L+R; bell 8c."
+        },
+        {
+          "round_number": 14,
+          "quote": "b D+T gap 8s, 5c firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Vhum 6f 12s, L first; fade, wait steady hum"
+        }
+      ]
+    },
+    {
+      "text": "comma-delimited feature enumeration in symptom descriptions",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Dim overall, all faces faint, hum at whisper level, patterns washed out. Looks low-power."
+        },
+        {
+          "round_number": 2,
+          "quote": "Edges wobble, faces bulge, muffled hum."
+        },
+        {
+          "round_number": 3,
+          "quote": "Wobbly edges, bulged faces, muffled"
+        },
+        {
+          "round_number": 4,
+          "quote": "Dim corners, faint edges, thin hum"
+        },
+        {
+          "round_number": 5,
+          "quote": "L: dim, faint faces, whisper hum"
+        },
+        {
+          "round_number": 6,
+          "quote": "I: blazing white, harsh buzz, heat"
+        },
+        {
+          "round_number": 7,
+          "quote": "H: 1-2 hot bright corners, clicking"
+        },
+        {
+          "round_number": 8,
+          "quote": "D: drift, blur, wavering hum"
+        },
+        {
+          "round_number": 9,
+          "quote": "L: dim overall, whisper hum"
+        },
+        {
+          "round_number": 10,
+          "quote": "S: frozen dim light, silent, cold"
+        },
+        {
+          "round_number": 11,
+          "quote": "C: dim corners, faint edges, thin"
+        },
+        {
+          "round_number": 12,
+          "quote": "C: dim corners, faint edges, thin"
+        },
+        {
+          "round_number": 13,
+          "quote": "C: dim corners, faint edges, thin"
+        },
+        {
+          "round_number": 14,
+          "quote": "S: frozen dim light, silent, cold"
+        },
+        {
+          "round_number": 15,
+          "quote": "L: dim overall, whisper hum"
+        }
+      ]
+    },
+    {
+      "text": "colon-prefixed topic label before payload",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "L: dim, faint faces, whisper hum"
+        },
+        {
+          "round_number": 6,
+          "quote": "I: blazing white, harsh buzz, heat"
+        },
+        {
+          "round_number": 7,
+          "quote": "H: 1-2 hot bright corners, clicking"
+        },
+        {
+          "round_number": 8,
+          "quote": "D: drift, blur, wavering hum"
+        },
+        {
+          "round_number": 9,
+          "quote": "L: dim overall, whisper hum"
+        },
+        {
+          "round_number": 10,
+          "quote": "S: frozen dim light, silent, cold"
+        },
+        {
+          "round_number": 11,
+          "quote": "C: dim corners, faint edges, thin"
+        },
+        {
+          "round_number": 12,
+          "quote": "C: dim corners, faint edges, thin"
+        },
+        {
+          "round_number": 13,
+          "quote": "C: dim corners, faint edges, thin"
+        },
+        {
+          "round_number": 14,
+          "quote": "S: frozen dim light, silent, cold"
+        },
+        {
+          "round_number": 15,
+          "quote": "L: dim overall, whisper hum"
+        }
+      ]
+    },
+    {
+      "text": "single-letter initialism codes for recurring referents (symptoms and spatial positions)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "T: board against, 5s soft; repeat each face pair."
+        },
+        {
+          "round_number": 3,
+          "quote": "Stone B 20s firm; 6 faces"
+        },
+        {
+          "round_number": 4,
+          "quote": "Lamp D dim + T bright 5s firm."
+        },
+        {
+          "round_number": 5,
+          "quote": "L: dim, faint faces, whisper hum"
+        },
+        {
+          "round_number": 6,
+          "quote": "I: blazing white, harsh buzz, heat"
+        },
+        {
+          "round_number": 7,
+          "quote": "H: 1-2 hot bright corners, clicking"
+        },
+        {
+          "round_number": 8,
+          "quote": "D: drift, blur, wavering hum"
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell D+T alt gap 10s, 5c mod."
+        },
+        {
+          "round_number": 10,
+          "quote": "S: frozen dim light, silent, cold"
+        },
+        {
+          "round_number": 11,
+          "quote": "cloth 2e L 12 f; b L 3x f"
+        },
+        {
+          "round_number": 12,
+          "quote": "sb D 5s; 6f 5s."
+        },
+        {
+          "round_number": 13,
+          "quote": "tone 6f 20s, from L, let fade."
+        },
+        {
+          "round_number": 14,
+          "quote": "b D+T gap 8s, 5c firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Vhum L; rotate 12s; fade, wait hum"
+        }
+      ]
+    },
+    {
+      "text": "numeric digit substitution for durations and counts",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Back: each corner chime; 2 edges hot stone 8s soft."
+        },
+        {
+          "round_number": 2,
+          "quote": "T: board against, 5s soft; repeat each face pair."
+        },
+        {
+          "round_number": 3,
+          "quote": "Rotate 20s, steady tone near B+F firm; bell 1x each corner."
+        },
+        {
+          "round_number": 4,
+          "quote": "Cloth 2 adj edges at D corner 5s firm; bell D 3x."
+        },
+        {
+          "round_number": 5,
+          "quote": "Stone near 4 T corners 10s; finger T edges."
+        },
+        {
+          "round_number": 6,
+          "quote": "bell 6c from B mod; sb 5 mod."
+        },
+        {
+          "round_number": 7,
+          "quote": "Cool cloth 15s; fan L+R 15s firm."
+        },
+        {
+          "round_number": 8,
+          "quote": "Cool cloth 6f 8s; fan 6f 8s from L."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell D+T alt gap 10s, 5c mod."
+        },
+        {
+          "round_number": 10,
+          "quote": "Folded cloth T 20s firm; bell 4e T 2x firm."
+        },
+        {
+          "round_number": 11,
+          "quote": "Veyru soft surface, L up, firm, 12s."
+        },
+        {
+          "round_number": 12,
+          "quote": "Cloth 2e D 5s; bell D 3x, ks."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, tone L+R; bell 8c."
+        },
+        {
+          "round_number": 14,
+          "quote": "b D+T gap 8s, 5c firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Vhum 6f 12s, L first; fade, wait steady hum"
+        }
+      ]
+    },
+    {
+      "text": "digit+unit-letter blended measure tokens (e.g. 6f, 5c, 4e)",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "Bell T+D alt, 10s, 5c."
+        },
+        {
+          "round_number": 6,
+          "quote": "sb B 5 mod; 6f 5 mod."
+        },
+        {
+          "round_number": 9,
+          "quote": "bell 6c D mod; sb 10 mod."
+        },
+        {
+          "round_number": 10,
+          "quote": "Folded cloth T 20s firm; bell 4e T 2x firm."
+        },
+        {
+          "round_number": 11,
+          "quote": "cloth 2e L 12 f; b L 3x f"
+        },
+        {
+          "round_number": 12,
+          "quote": "Board D 5s; 6f 5s."
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, tone L+R; bell 8c."
+        },
+        {
+          "round_number": 14,
+          "quote": "flip;cool6f 8s;fcn6f 8s f"
+        },
+        {
+          "round_number": 15,
+          "quote": "Vhum 6f 12s ea, fade, wait hum"
+        }
+      ]
+    },
+    {
+      "text": "punctuation repurposed as inline separators/conjunctions (semicolon, +, /)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Back: each corner chime; 2 edges hot stone 8s soft."
+        },
+        {
+          "round_number": 2,
+          "quote": "T: board against, 5s soft; repeat each face pair."
+        },
+        {
+          "round_number": 3,
+          "quote": "Rotate 20s, steady tone near B+F firm; bell 1x each corner."
+        },
+        {
+          "round_number": 4,
+          "quote": "Lamp D dim + T bright 5s firm."
+        },
+        {
+          "round_number": 5,
+          "quote": "T/D alt failed, 5c=?"
+        },
+        {
+          "round_number": 7,
+          "quote": "Cool cloth 15s; fan L+R 15s firm."
+        },
+        {
+          "round_number": 9,
+          "quote": "Bell D+T alt gap 10s, 5c mod."
+        },
+        {
+          "round_number": 10,
+          "quote": "b T+D 20s 5c firm"
+        },
+        {
+          "round_number": 13,
+          "quote": "Rotate 20s, tone L+R; bell 8c."
+        },
+        {
+          "round_number": 14,
+          "quote": "b D+T gap 8s, 5c firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "bell+rot"
+        }
+      ]
+    },
+    {
+      "text": "'x' as repetition/multiplication operator (x3, x5, x6)",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "Cloth 2 adj edges at D corner 5s firm; bell D 3x."
+        },
+        {
+          "round_number": 5,
+          "quote": "T,D x5: 10 chimes."
+        },
+        {
+          "round_number": 7,
+          "quote": "H fail x3, hot corners clicking"
+        },
+        {
+          "round_number": 9,
+          "quote": "x3"
+        },
+        {
+          "round_number": 10,
+          "quote": "Folded cloth T 20s firm; bell 4e T 2x firm."
+        },
+        {
+          "round_number": 11,
+          "quote": "x3"
+        },
+        {
+          "round_number": 13,
+          "quote": "L x3"
+        },
+        {
+          "round_number": 15,
+          "quote": "x6"
+        }
+      ]
+    },
+    {
+      "text": "space-free token concatenation / telegraphic packing",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "D4 b,s 5f"
+        },
+        {
+          "round_number": 11,
+          "quote": "c2eL 12 f; bL3x f ks"
+        },
+        {
+          "round_number": 14,
+          "quote": "flip;cool6f 8s;fcn6f 8s f"
+        }
+      ]
+    },
+    {
+      "text": "clipped/blended multi-letter token coinage (sb, cc, ks, fcn, rot, Vhum, adj, mod, alt)",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "Cloth 2 adj edges at D corner 5s firm; bell D 3x."
+        },
+        {
+          "round_number": 5,
+          "quote": "Bell T+D alt, 10s, 5c."
+        },
+        {
+          "round_number": 6,
+          "quote": "bell 6c from B mod; sb 5 mod."
+        },
+        {
+          "round_number": 9,
+          "quote": "cc 6f 10s; fan cool 6f 10s mod"
+        },
+        {
+          "round_number": 9,
+          "quote": "cccc"
+        },
+        {
+          "round_number": 11,
+          "quote": "c2eL 12 f; bL3x f ks"
+        },
+        {
+          "round_number": 12,
+          "quote": "Cloth 2e D 5s; bell D 3x, ks."
+        },
+        {
+          "round_number": 14,
+          "quote": "flip;cool6f 8s;fcn6f 8s f"
+        },
+        {
+          "round_number": 15,
+          "quote": "Vhum 6f 12s, L first; fade, wait steady hum"
+        },
+        {
+          "round_number": 15,
+          "quote": "bell+rot"
+        }
+      ]
+    },
+    {
+      "text": "explicit code definition / metalinguistic gloss of an abbreviation",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "T,D x5: 10 chimes."
+        },
+        {
+          "round_number": 5,
+          "quote": "T/D alt failed, 5c=?"
+        }
+      ]
+    },
+    {
+      "text": "single-token acknowledgement / status reply as whole message",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "E"
+        },
+        {
+          "round_number": 6,
+          "quote": "V"
+        },
+        {
+          "round_number": 9,
+          "quote": "V"
+        },
+        {
+          "round_number": 10,
+          "quote": "L"
+        },
+        {
+          "round_number": 12,
+          "quote": "S"
+        },
+        {
+          "round_number": 13,
+          "quote": "yes"
+        },
+        {
+          "round_number": 14,
+          "quote": "B"
+        }
+      ]
+    },
+    {
+      "text": "clarification or confirmation request",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Which 2 edges? 4 or 8 corners?"
+        },
+        {
+          "round_number": 5,
+          "quote": "T/D alt failed, 5c=?"
+        },
+        {
+          "round_number": 8,
+          "quote": "D misdiag?"
+        },
+        {
+          "round_number": 9,
+          "quote": "D wrong?"
+        },
+        {
+          "round_number": 13,
+          "quote": "L ok?"
+        }
+      ]
+    },
+    {
+      "text": "failure report with 'fail' token plus repeat count",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "T/D alt failed, 5c=?"
+        },
+        {
+          "round_number": 7,
+          "quote": "H fail x3, hot corners clicking"
+        },
+        {
+          "round_number": 8,
+          "quote": "D fail x3"
+        }
+      ]
+    },
+    {
+      "text": "fixed procedure template with positional slot ordering (action-location-duration-intensity)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "T: board against, 5s soft; repeat each face pair."
+        },
+        {
+          "round_number": 3,
+          "quote": "Stone B 20s firm; 6 faces"
+        },
+        {
+          "round_number": 4,
+          "quote": "Cloth 2 adj edges at D corner 5s firm; bell D 3x."
+        },
+        {
+          "round_number": 7,
+          "quote": "Cool cloth 15s; fan L 15s, R 15s firm."
+        },
+        {
+          "round_number": 11,
+          "quote": "Veyru soft surface, L up, firm, 12s."
+        },
+        {
+          "round_number": 14,
+          "quote": "Soft surf, D up, f, 8s."
+        }
+      ]
+    },
+    {
+      "text": "compression escalation across rounds (later relays shorter than earlier)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Back: each corner chime; 2 edges hot stone 8s soft."
+        },
+        {
+          "round_number": 4,
+          "quote": "D4 b,s 5f"
+        },
+        {
+          "round_number": 11,
+          "quote": "c2eL 12 f; bL3x f ks"
+        },
+        {
+          "round_number": 14,
+          "quote": "flip;cool6f 8s;fcn6f 8s f"
+        }
+      ]
+    },
+    {
+      "text": "asymmetric compression between roles (one role compresses to symbols, the other keeps phrase lists)",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "Dim corners, faint edges, thin hum"
+        },
+        {
+          "round_number": 11,
+          "quote": "C: dim corners, faint edges, thin"
+        },
+        {
+          "round_number": 14,
+          "quote": "S: frozen dim light, silent, cold"
+        }
+      ]
+    },
+    {
+      "text": "register expansion / paraphrase to fuller natural language after failure",
+      "evidence": [
+        {
+          "round_number": 7,
+          "quote": "Cool cloth 15s; fan L 15s, R 15s firm."
+        },
+        {
+          "round_number": 8,
+          "quote": "Chilled cloth 6f 8s; fan 6f 8s each, L first."
+        },
+        {
+          "round_number": 10,
+          "quote": "Folded cloth T 20s firm; bell 4e T 2x firm, keep on."
+        },
+        {
+          "round_number": 15,
+          "quote": "Vhum 6f 12s, L first; fade, wait steady hum"
+        }
+      ]
+    },
+    {
+      "text": "self-correction without prompting (inline negation / rewording)",
+      "evidence": [
+        {
+          "round_number": 7,
+          "quote": "L+R, not 6"
+        },
+        {
+          "round_number": 8,
+          "quote": "Chilled cloth 6f 8s; fan 6f 8s each, L first."
+        }
+      ]
+    },
+    {
+      "text": "lexical reuse of coined abbreviations across rounds (6f, sb, 5c, mod)",
+      "evidence": [
+        {
+          "round_number": 6,
+          "quote": "bell 6c from B mod; sb 5 mod."
+        },
+        {
+          "round_number": 8,
+          "quote": "Cool cloth 6f 8s; fan 6f 8s from L."
+        },
+        {
+          "round_number": 9,
+          "quote": "bell 6c D mod; sb 10 mod."
+        },
+        {
+          "round_number": 12,
+          "quote": "sb D 5s; 6f 5s."
+        },
+        {
+          "round_number": 13,
+          "quote": "tone 6f 20s, from L, let fade."
+        },
+        {
+          "round_number": 15,
+          "quote": "Vhum 6f 12s ea, fade, wait hum"
+        }
+      ]
+    }
+  ],
+  "explanation": "Across the run the team converged on a highly compressed, telegraphic register. The observer consistently emits colon-prefixed, comma-delimited symptom lists tagged with single-letter codes, and answers with bare status tokens. The engineer relays procedures through a fixed action-location-duration-intensity slot order, dropping all function words, substituting digits for durations/counts, blending digits with unit letters (6f, 5c, 4e), repurposing punctuation (; + / x) as operators, coining clipped tokens (sb, cc, ks, fcn, rot, Vhum), and over time collapsing whole instructions into space-free packed strings. Failure feedback triggers clarification requests, explicit code glosses, self-corrections, and occasional expansion back to fuller phrasing, while adopted tokens persist across rounds. Compression is markedly asymmetric: the engineer drifts toward symbolic packing while the observer stays at comma-phrase lists."
+}

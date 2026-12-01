@@ -1,0 +1,565 @@
+{
+  "run_id": "fc52db92-2334-48e2-8ecd-621d715ad392",
+  "generated_at": "2026-11-30T22:13:49.448524Z",
+  "labels": [
+    {
+      "text": "Telegraphic ellipsis (articles/verbs/prepositions dropped, keyword-only strings)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "C DK, E DK, TONE thin, Fc NM."
+        },
+        {
+          "round_number": 3,
+          "quote": "ALL DK,FRZ,CL. SILENT. DEAD."
+        },
+        {
+          "round_number": 4,
+          "quote": "ALL BR,HT. BUZZ harsh."
+        },
+        {
+          "round_number": 5,
+          "quote": "ALL DK. TONE low. WO."
+        },
+        {
+          "round_number": 7,
+          "quote": "HT,DK,GRIT,RED"
+        },
+        {
+          "round_number": 8,
+          "quote": "DK,FR,CL"
+        },
+        {
+          "round_number": 9,
+          "quote": "C,DKE"
+        },
+        {
+          "round_number": 11,
+          "quote": "DK,FR,CL"
+        },
+        {
+          "round_number": 12,
+          "quote": "C,DKE"
+        },
+        {
+          "round_number": 10,
+          "quote": "DK,WO"
+        },
+        {
+          "round_number": 15,
+          "quote": "DK,FR,CL"
+        }
+      ]
+    },
+    {
+      "text": "Two-letter mnemonic codes for symptom classes (DK, BR, HT, WO, HW, FR, WV)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "C DK, E DK, TONE thin, Fc NM."
+        },
+        {
+          "round_number": 3,
+          "quote": "ALL DK,FRZ,CL"
+        },
+        {
+          "round_number": 4,
+          "quote": "BUZZ harsh."
+        },
+        {
+          "round_number": 4,
+          "quote": "TONE WAV"
+        },
+        {
+          "round_number": 5,
+          "quote": "TONE low. WO."
+        },
+        {
+          "round_number": 7,
+          "quote": "HT,DK,GRIT,RED"
+        },
+        {
+          "round_number": 8,
+          "quote": "HW,DKc"
+        },
+        {
+          "round_number": 10,
+          "quote": "HW,DKc"
+        },
+        {
+          "round_number": 13,
+          "quote": "BR+,LP,FR"
+        },
+        {
+          "round_number": 14,
+          "quote": "DK,WO"
+        },
+        {
+          "round_number": 15,
+          "quote": "C,DKE"
+        }
+      ]
+    },
+    {
+      "text": "Single-letter initial codes for spatial referents (B/F/T/L/R/DB, faces, edges, corners)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "STONE W M beside B 5s."
+        },
+        {
+          "round_number": 3,
+          "quote": "LAMP dim B + bright F at once"
+        },
+        {
+          "round_number": 4,
+          "quote": "LAMP dim DB + bright T"
+        },
+        {
+          "round_number": 5,
+          "quote": "LAMP dim L + bright R at once"
+        },
+        {
+          "round_number": 7,
+          "quote": "BOARD GENTLE on B 12s."
+        },
+        {
+          "round_number": 8,
+          "quote": "STONE W FIRM beside R 20s, ROT 6F."
+        },
+        {
+          "round_number": 9,
+          "quote": "BELL near L, 20s, near R"
+        },
+        {
+          "round_number": 11,
+          "quote": "LAMP dim R + bright L at once"
+        },
+        {
+          "round_number": 12,
+          "quote": "TONE GENTLE R&L"
+        },
+        {
+          "round_number": 13,
+          "quote": "STONE W FIRM beside T 20s"
+        }
+      ]
+    },
+    {
+      "text": "Single-token probe token (NE) used to elicit incremental clarification",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "NE"
+        },
+        {
+          "round_number": 3,
+          "quote": "NE"
+        },
+        {
+          "round_number": 4,
+          "quote": "NE"
+        },
+        {
+          "round_number": 6,
+          "quote": "NE"
+        },
+        {
+          "round_number": 9,
+          "quote": "NE"
+        },
+        {
+          "round_number": 10,
+          "quote": "NE"
+        },
+        {
+          "round_number": 11,
+          "quote": "NE"
+        },
+        {
+          "round_number": 13,
+          "quote": "NE"
+        },
+        {
+          "round_number": 15,
+          "quote": "NE"
+        }
+      ]
+    },
+    {
+      "text": "Single-word/minimal-token reply answering a probe",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "M."
+        },
+        {
+          "round_number": 2,
+          "quote": "S."
+        },
+        {
+          "round_number": 3,
+          "quote": "SUSTAINED."
+        },
+        {
+          "round_number": 4,
+          "quote": "AT ONCE."
+        },
+        {
+          "round_number": 6,
+          "quote": "REMOVE."
+        },
+        {
+          "round_number": 6,
+          "quote": "SWEEP."
+        },
+        {
+          "round_number": 9,
+          "quote": "PAUSE."
+        },
+        {
+          "round_number": 9,
+          "quote": "FROM L."
+        },
+        {
+          "round_number": 10,
+          "quote": "ONCE."
+        },
+        {
+          "round_number": 10,
+          "quote": "FROM T."
+        },
+        {
+          "round_number": 11,
+          "quote": "HEATED."
+        },
+        {
+          "round_number": 13,
+          "quote": "DRAPED."
+        }
+      ]
+    },
+    {
+      "text": "Punctuation repurposed as inline separator/operator (, + & x : ?)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "C DK, E DK, TONE thin, Fc NM."
+        },
+        {
+          "round_number": 3,
+          "quote": "LAMP dim B + bright F at once, M, 12s"
+        },
+        {
+          "round_number": 4,
+          "quote": "ALL BR,HT. BUZZ harsh."
+        },
+        {
+          "round_number": 6,
+          "quote": "FAN MODERATE DB & T 8s."
+        },
+        {
+          "round_number": 8,
+          "quote": "TONE FIRM R&L, BELLx1 8C."
+        },
+        {
+          "round_number": 9,
+          "quote": "BELL 5c alt L&R 20s FIRM."
+        },
+        {
+          "round_number": 10,
+          "quote": "top & bottom face"
+        },
+        {
+          "round_number": 12,
+          "quote": "BELL RLRRL GENTLE, 5s PAUSE EACH."
+        },
+        {
+          "round_number": 13,
+          "quote": "COOL CLOTH 20s, RM, FAN COOL AIR 6F FIRM 20s"
+        }
+      ]
+    },
+    {
+      "text": "Numeric digits substituting for quantities, durations, and repetition multipliers",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "beside B 5s"
+        },
+        {
+          "round_number": 3,
+          "quote": "at firm brightness for 12 seconds, without moving the lamps"
+        },
+        {
+          "round_number": 4,
+          "quote": "BELLx1 GENTLE center 6F from DB, STONE W 15s."
+        },
+        {
+          "round_number": 6,
+          "quote": "MODERATE, 8s, undisturbed."
+        },
+        {
+          "round_number": 7,
+          "quote": "BELLx2 each E B"
+        },
+        {
+          "round_number": 8,
+          "quote": "BELLx1 8C"
+        },
+        {
+          "round_number": 9,
+          "quote": "x5 alt, FIRM."
+        },
+        {
+          "round_number": 11,
+          "quote": "STONE W 2E 8s."
+        },
+        {
+          "round_number": 12,
+          "quote": "BELL RLRRL GENTLE, 5s PAUSE EACH."
+        },
+        {
+          "round_number": 13,
+          "quote": "TONE FIRM T&DB, BELLx1 8C."
+        }
+      ]
+    },
+    {
+      "text": "Numeral-prefixed collective code (numeral+initial for 'all N of X': 6F, 8C, 2E)",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "TONE FIRM 12s all 6F from B"
+        },
+        {
+          "round_number": 4,
+          "quote": "center 6F from DB"
+        },
+        {
+          "round_number": 8,
+          "quote": "ROT 6F, ... BELLx1 8C."
+        },
+        {
+          "round_number": 11,
+          "quote": "STONE W 2E 8s."
+        },
+        {
+          "round_number": 12,
+          "quote": "BELLx1 8C."
+        },
+        {
+          "round_number": 13,
+          "quote": "FAN COOL AIR 6F FIRM 20s"
+        }
+      ]
+    },
+    {
+      "text": "Fixed positional slot template (action–intensity–location–duration)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "STONE W M beside B 5s."
+        },
+        {
+          "round_number": 3,
+          "quote": "LAMP dim B + bright F at once, M, 12s, lamps fixed."
+        },
+        {
+          "round_number": 4,
+          "quote": "BELLx1 GENTLE center 6F from DB, STONE W 15s."
+        },
+        {
+          "round_number": 5,
+          "quote": "LAMP dim L + bright R at once, GENTLE, 20s, fixed."
+        },
+        {
+          "round_number": 7,
+          "quote": "BOARD GENTLE on B 12s. ROT, repeat pairs."
+        },
+        {
+          "round_number": 8,
+          "quote": "STONE W FIRM beside R 20s, ROT 6F."
+        },
+        {
+          "round_number": 11,
+          "quote": "LAMP dim R + bright L at once, GENTLE, 8s, fixed."
+        },
+        {
+          "round_number": 14,
+          "quote": "REST soft, L up, GENTLE, 12s, undisturbed."
+        },
+        {
+          "round_number": 15,
+          "quote": "REST soft, R up, MODERATE, 10s, undisturbed."
+        }
+      ]
+    },
+    {
+      "text": "Letter-string sequence encoding of alternation order (LRLRL, RLRRL)",
+      "evidence": [
+        {
+          "round_number": 9,
+          "quote": "5 CHIMES LRLRL."
+        },
+        {
+          "round_number": 12,
+          "quote": "BELL RLRRL GENTLE, 5s PAUSE EACH."
+        }
+      ]
+    },
+    {
+      "text": "Restatement in expanded full natural-language sentence following a probe",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Warm stone beside B, firm warmth 5s. Rotate, repeat ECH F."
+        },
+        {
+          "round_number": 9,
+          "quote": "BELL near L, 20s, near R, 20s, x5 alt, FIRM."
+        },
+        {
+          "round_number": 10,
+          "quote": "Drape cool cloth over Veyru 8s. Remove, fan firm cool air across top & bottom face, 8s."
+        },
+        {
+          "round_number": 14,
+          "quote": "Drape cool cloth over Veyru 12s. Remove, fan gentle cool air across L & R face, 12s TOTAL."
+        },
+        {
+          "round_number": 15,
+          "quote": "Place Veyru on soft surface, right face up, MODERATE contact, rest undisturbed 10s."
+        }
+      ]
+    },
+    {
+      "text": "Self-correction of a code value (X not Y)",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "FIRM not M."
+        }
+      ]
+    },
+    {
+      "text": "Metalinguistic paraphrase re-expressing a compressed instruction in words",
+      "evidence": [
+        {
+          "round_number": 9,
+          "quote": "10 CHIMES, 5 L + 5 R."
+        },
+        {
+          "round_number": 11,
+          "quote": "8s TOTAL."
+        }
+      ]
+    },
+    {
+      "text": "Lexical reuse of coined collocations across rounds",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "LAMP dim B + bright F at once, M, 12s"
+        },
+        {
+          "round_number": 4,
+          "quote": "LAMP dim DB + bright T, GENTLE, 15s, fixed."
+        },
+        {
+          "round_number": 5,
+          "quote": "LAMP dim L + bright R at once, GENTLE, 20s, fixed."
+        },
+        {
+          "round_number": 8,
+          "quote": "STONE W FIRM beside R 20s, ROT 6F."
+        },
+        {
+          "round_number": 10,
+          "quote": "BELL FIRM c6F T, STONE W 8s."
+        },
+        {
+          "round_number": 13,
+          "quote": "STONE W FIRM beside T 20s, ROT 6F."
+        },
+        {
+          "round_number": 14,
+          "quote": "REST soft, L up, GENTLE, 12s, undisturbed."
+        }
+      ]
+    },
+    {
+      "text": "Compression escalates across rounds (natural-language baseline → pure code)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "1-2 corners bright, clicking, hot. Rest normal."
+        },
+        {
+          "round_number": 2,
+          "quote": "C DK, E DK, TONE thin, Fc NM."
+        },
+        {
+          "round_number": 8,
+          "quote": "DK,FR,CL"
+        },
+        {
+          "round_number": 12,
+          "quote": "C,DKE"
+        },
+        {
+          "round_number": 13,
+          "quote": "STONE W FIRM beside T 20s, ROT 6F."
+        }
+      ]
+    },
+    {
+      "text": "Implicit conjunction (sequential steps listed with no connector)",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "BELLx1 GENTLE center 6F from DB, STONE W 15s."
+        },
+        {
+          "round_number": 7,
+          "quote": "CLOTH GENTLE folded on B 12s. BELLx2 each E B."
+        },
+        {
+          "round_number": 8,
+          "quote": "ROT 20s TONE FIRM R&L, BELLx1 8C."
+        },
+        {
+          "round_number": 11,
+          "quote": "Each C of R: BELLx1 GENTLE brief, STONE W 2E 8s."
+        },
+        {
+          "round_number": 13,
+          "quote": "COOL CLOTH 20s, RM, FAN COOL AIR 6F FIRM 20s, from T."
+        }
+      ]
+    },
+    {
+      "text": "Question-mark suffix as embedded clarification/confirmation request",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "NE. M or S?"
+        },
+        {
+          "round_number": 5,
+          "quote": "DRIFT, R4?"
+        }
+      ]
+    },
+    {
+      "text": "Single-letter acknowledgement token",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "K"
+        }
+      ]
+    }
+  ],
+  "explanation": "The team converges on a compact machine-like register: the observer fires telegraphic keyword bursts (dark/bright/hot/whine codes) while the engineer relays procedures through a stable positional slot template (action–intensity–location–duration). Compression is built from initial-letter spatial codes (B/F/T/L/R), two-letter symptom mnemonics (DK/BR/HT/WO/HW), numeric durations and multipliers, and punctuation repurposed as inline separators/operators. A distinctive repair loop emerges: the observer's single-token \"NE\" probe repeatedly elicits one increment of detail or a full-language restatement from the engineer, who also self-corrects code values and re-expresses counts. Long-lived collocations (LAMP dim…+bright, STONE W…, REST soft, ROT 6F) recur across rounds, and overall message length tightens sharply from round 1's natural-language baseline to later pure-code rounds."
+}

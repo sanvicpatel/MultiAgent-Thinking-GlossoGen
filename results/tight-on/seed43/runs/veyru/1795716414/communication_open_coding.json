@@ -1,0 +1,592 @@
+{
+  "run_id": "67be6ae3-7b2a-408f-a929-86f6ecffced0",
+  "generated_at": "2026-11-30T22:03:35.705530Z",
+  "labels": [
+    {
+      "text": "first-letter abbreviation (one capital letter standing for a full referent name)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "sym: R"
+        },
+        {
+          "round_number": 3,
+          "quote": "sym: C"
+        },
+        {
+          "round_number": 4,
+          "quote": "sym: E"
+        },
+        {
+          "round_number": 5,
+          "quote": "sym: l"
+        },
+        {
+          "round_number": 6,
+          "quote": "sym: V"
+        },
+        {
+          "round_number": 8,
+          "quote": "sym: X"
+        },
+        {
+          "round_number": 12,
+          "quote": "sym: S"
+        },
+        {
+          "round_number": 13,
+          "quote": "sym: A"
+        },
+        {
+          "round_number": 14,
+          "quote": "sym: H"
+        },
+        {
+          "round_number": 15,
+          "quote": "sym: D"
+        }
+      ]
+    },
+    {
+      "text": "'sym:' prefix as a symbol-announcement tag",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "sym: R"
+        },
+        {
+          "round_number": 3,
+          "quote": "sym: C"
+        },
+        {
+          "round_number": 9,
+          "quote": "sym: E"
+        },
+        {
+          "round_number": 10,
+          "quote": "sym: R"
+        },
+        {
+          "round_number": 12,
+          "quote": "sym: S"
+        },
+        {
+          "round_number": 14,
+          "quote": "sym: T"
+        }
+      ]
+    },
+    {
+      "text": "'new:' prefix as an explicit new-item marker separating items in a multi-item round",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "new: B"
+        },
+        {
+          "round_number": 4,
+          "quote": "new: D"
+        },
+        {
+          "round_number": 5,
+          "quote": "new: E"
+        },
+        {
+          "round_number": 6,
+          "quote": "new: C"
+        },
+        {
+          "round_number": 8,
+          "quote": "new: X"
+        },
+        {
+          "round_number": 11,
+          "quote": "new: P"
+        },
+        {
+          "round_number": 12,
+          "quote": "new: V"
+        },
+        {
+          "round_number": 13,
+          "quote": "new: A"
+        },
+        {
+          "round_number": 14,
+          "quote": "new: H"
+        }
+      ]
+    },
+    {
+      "text": "colon used as a label-value field separator",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "R: heated stone at each of 4 front face corners, 5s, mod warmth; trace front face edges."
+        },
+        {
+          "round_number": 3,
+          "quote": "C: P12 5s gentle top"
+        },
+        {
+          "round_number": 4,
+          "quote": "E: 11 8f R"
+        },
+        {
+          "round_number": 5,
+          "quote": "l: 1 5g B"
+        },
+        {
+          "round_number": 7,
+          "quote": "B: 7 20m L"
+        },
+        {
+          "round_number": 14,
+          "quote": "T: 8 12f L"
+        }
+      ]
+    },
+    {
+      "text": "positional slot ordering (procedure number, then duration, then face) with no field names",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "C: P12 5s gentle top"
+        },
+        {
+          "round_number": 4,
+          "quote": "E: 11 8f R"
+        },
+        {
+          "round_number": 5,
+          "quote": "E: 13 5g B"
+        },
+        {
+          "round_number": 6,
+          "quote": "V: 2 15f X"
+        },
+        {
+          "round_number": 8,
+          "quote": "R: 10 10f T"
+        },
+        {
+          "round_number": 9,
+          "quote": "E: 13 5f F"
+        },
+        {
+          "round_number": 10,
+          "quote": "R: 7 20f L"
+        },
+        {
+          "round_number": 13,
+          "quote": "B: 11 5g T"
+        },
+        {
+          "round_number": 15,
+          "quote": "P: 8 5g X"
+        }
+      ]
+    },
+    {
+      "text": "fused numeral-plus-letter attribute token (digit glued to a one-letter grade, e.g. '5s', '8f', '20m')",
+      "evidence": [
+        {
+          "round_number": 3,
+          "quote": "C: P12 5s gentle top"
+        },
+        {
+          "round_number": 4,
+          "quote": "E: 11 8f R"
+        },
+        {
+          "round_number": 5,
+          "quote": "l: 1 5g B"
+        },
+        {
+          "round_number": 6,
+          "quote": "l: 7 15f X"
+        },
+        {
+          "round_number": 7,
+          "quote": "R: 5 20m L"
+        },
+        {
+          "round_number": 9,
+          "quote": "E: 13 5f F"
+        },
+        {
+          "round_number": 12,
+          "quote": "S: 7 10f T"
+        },
+        {
+          "round_number": 14,
+          "quote": "T: 8 12f L"
+        }
+      ]
+    },
+    {
+      "text": "single-letter initial replacing a graded attribute adjective (g/m/f for the intensity words)",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "E: 11 8f R"
+        },
+        {
+          "round_number": 5,
+          "quote": "l: 1 5g B"
+        },
+        {
+          "round_number": 6,
+          "quote": "l: 7 15f X"
+        },
+        {
+          "round_number": 7,
+          "quote": "R: 5 20m L"
+        },
+        {
+          "round_number": 8,
+          "quote": "R: 10 10f T"
+        },
+        {
+          "round_number": 10,
+          "quote": "R: 7 20f L"
+        },
+        {
+          "round_number": 11,
+          "quote": "R: 7 5g L"
+        },
+        {
+          "round_number": 13,
+          "quote": "R: 9 5g T"
+        }
+      ]
+    },
+    {
+      "text": "single-letter positional/orientation code replacing a direction word",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "E: 11 8f R"
+        },
+        {
+          "round_number": 5,
+          "quote": "l: 1 5g B"
+        },
+        {
+          "round_number": 6,
+          "quote": "l: 7 15f X"
+        },
+        {
+          "round_number": 8,
+          "quote": "R: 10 10f T"
+        },
+        {
+          "round_number": 9,
+          "quote": "E: 13 5f F"
+        },
+        {
+          "round_number": 10,
+          "quote": "R: 7 20f L"
+        },
+        {
+          "round_number": 14,
+          "quote": "D: 11 12f L"
+        }
+      ]
+    },
+    {
+      "text": "progressive token deletion across rounds (procedure-code prefix and spelled-out modifiers dropped successively)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "R: heated stone at each of 4 front face corners, 5s, mod warmth; trace front face edges."
+        },
+        {
+          "round_number": 3,
+          "quote": "C: P12 5s gentle top"
+        },
+        {
+          "round_number": 4,
+          "quote": "E: 11 8f R"
+        },
+        {
+          "round_number": 5,
+          "quote": "l: 1 5g B"
+        }
+      ]
+    },
+    {
+      "text": "compression accelerates across rounds (later round encodings shorter than earlier ones for the same message type)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "R: heated stone at each of 4 front face corners, 5s, mod warmth; trace front face edges."
+        },
+        {
+          "round_number": 3,
+          "quote": "C: P12 5s gentle top"
+        },
+        {
+          "round_number": 4,
+          "quote": "E: 11 8f R"
+        }
+      ]
+    },
+    {
+      "text": "single-token status report ('fail') standing in for a full outcome sentence",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "fail. R persists"
+        },
+        {
+          "round_number": 7,
+          "quote": "fail"
+        },
+        {
+          "round_number": 10,
+          "quote": "fail"
+        },
+        {
+          "round_number": 11,
+          "quote": "fail"
+        },
+        {
+          "round_number": 14,
+          "quote": "fail"
+        },
+        {
+          "round_number": 15,
+          "quote": "fail"
+        }
+      ]
+    },
+    {
+      "text": "repetition-count notation attached to a status token ('x3')",
+      "evidence": [
+        {
+          "round_number": 12,
+          "quote": "fail x3"
+        }
+      ]
+    },
+    {
+      "text": "verbatim whole-message retransmission after a reported failure",
+      "evidence": [
+        {
+          "round_number": 10,
+          "quote": "R: 7 20f L"
+        },
+        {
+          "round_number": 11,
+          "quote": "P: 6 5g L"
+        },
+        {
+          "round_number": 12,
+          "quote": "S: 7 10f T"
+        },
+        {
+          "round_number": 14,
+          "quote": "T: 8 12f L"
+        },
+        {
+          "round_number": 15,
+          "quote": "H: 7 5g X"
+        }
+      ]
+    },
+    {
+      "text": "telegraphic yes/no diagnostic exchange (word-stack questions answered by minimal polarity tokens)",
+      "evidence": [
+        {
+          "round_number": 7,
+          "quote": "corners dark? dim? hot?"
+        },
+        {
+          "round_number": 7,
+          "quote": "bright corner? click? hollow tap?"
+        },
+        {
+          "round_number": 7,
+          "quote": "no, normal"
+        }
+      ]
+    },
+    {
+      "text": "register shift to natural-language clause when a case deviates from the protocol",
+      "evidence": [
+        {
+          "round_number": 12,
+          "quote": "lift off crate, free bottom, P7"
+        },
+        {
+          "round_number": 13,
+          "quote": "A: 2 5g T, lift free bottom"
+        }
+      ]
+    },
+    {
+      "text": "hybrid message mixing code string and prose clause, joined by comma/semicolon",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "R: heated stone at each of 4 front face corners, 5s, mod warmth; trace front face edges."
+        },
+        {
+          "round_number": 12,
+          "quote": "lift off crate, free bottom, P7"
+        },
+        {
+          "round_number": 13,
+          "quote": "A: 2 5g T, lift free bottom"
+        }
+      ]
+    },
+    {
+      "text": "symbol overloading (the same single letter serves both as a motif code and as a face/direction code)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "sym: R"
+        },
+        {
+          "round_number": 4,
+          "quote": "E: 11 8f R"
+        },
+        {
+          "round_number": 5,
+          "quote": "B: 6 5g B"
+        }
+      ]
+    },
+    {
+      "text": "code echo: the reply opens by repeating the code just sent by the partner",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "R: heated stone at each of 4 front face corners, 5s, mod warmth; trace front face edges."
+        },
+        {
+          "round_number": 3,
+          "quote": "C: P12 5s gentle top"
+        },
+        {
+          "round_number": 4,
+          "quote": "E: 11 8f R"
+        },
+        {
+          "round_number": 8,
+          "quote": "X: 14 10f T"
+        },
+        {
+          "round_number": 14,
+          "quote": "H: 1 12f L"
+        }
+      ]
+    },
+    {
+      "text": "digit substitution for counts, durations and item indices",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Veyru 1. On a crate."
+        },
+        {
+          "round_number": 2,
+          "quote": "R: heated stone at each of 4 front face corners, 5s, mod warmth"
+        },
+        {
+          "round_number": 3,
+          "quote": "C: P12 5s gentle top"
+        },
+        {
+          "round_number": 12,
+          "quote": "lift off crate, free bottom, P7"
+        }
+      ]
+    },
+    {
+      "text": "operator glyphs repurposed for quantity/repetition ('+', 'x')",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Hum split into two+ clashing tones."
+        },
+        {
+          "round_number": 12,
+          "quote": "fail x3"
+        }
+      ]
+    },
+    {
+      "text": "sentence-fragment prose relay (short verbless/elliptical clauses) in the opening description",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Veyru 1. On a crate. Hum split into two+ clashing tones."
+        }
+      ]
+    },
+    {
+      "text": "syllable-truncation abbreviation ('mod' for the full adjective)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "5s, mod warmth"
+        }
+      ]
+    },
+    {
+      "text": "quantifier-numeral fusion into a single token ('all6') plus verb-initial telegraphic imperative",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "tone all6 5s mod from front; fade, wait"
+        }
+      ]
+    },
+    {
+      "text": "split definition: one role coins the bare label, the other supplies its expansion in the adjacent reply",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "sym: R"
+        },
+        {
+          "round_number": 2,
+          "quote": "R: heated stone at each of 4 front face corners, 5s, mod warmth; trace front face edges."
+        }
+      ]
+    },
+    {
+      "text": "stable code persistence / lexical reuse across rounds",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "sym: R"
+        },
+        {
+          "round_number": 7,
+          "quote": "sym: R"
+        },
+        {
+          "round_number": 4,
+          "quote": "new: D"
+        },
+        {
+          "round_number": 15,
+          "quote": "new: D"
+        },
+        {
+          "round_number": 3,
+          "quote": "new: B"
+        },
+        {
+          "round_number": 7,
+          "quote": "new: B"
+        }
+      ]
+    }
+  ],
+  "explanation": "The team converged on a two-part protocol: the observer emits a single tagged symbol (\"sym: R\", then \"new: X\" for each additional case) and the engineer replies with a colon-prefixed, positionally ordered parameter string (procedure number, fused duration+intensity token, one-letter face). Compression ratchets down sharply between rounds 2–4 — full-sentence procedural descriptions become a bare \"P12 5s gentle top\" and then \"11 8f R\" — with the \"P\" prefix and spelled-out adjectives dropped and replaced by first-letter initials. Failures are signalled with a one-word token (\"fail\", later \"fail x3\"), answered either by verbatim retransmission of the identical string or by a brief telegraphic yes/no diagnostic exchange that reverts to natural language. Natural-language clauses reappear only as short legible addenda appended to code strings (\"lift free bottom\"), and the same symbols persist and are reused across rounds even where a symbol is overloaded across referent classes (B = a motif code and the bottom face)."
+}

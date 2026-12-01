@@ -1,0 +1,422 @@
+{
+  "run_id": "abc6d8bc-dd25-44d3-94e1-7e7af4ad4492",
+  "generated_at": "2026-11-30T22:06:41.265338Z",
+  "labels": [
+    {
+      "text": "telegraphic ellipsis (articles/verbs/prepositions dropped)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Flat board, gentle contact, top face, 10s."
+        },
+        {
+          "round_number": 2,
+          "quote": "dim all, whisper, washed, low"
+        },
+        {
+          "round_number": 5,
+          "quote": "hot, dim, red, rumble"
+        },
+        {
+          "round_number": 6,
+          "quote": "Warm stone beside each face 12s firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Cool cloth Veyru 10s, fan 6 faces 10s total gentle."
+        }
+      ]
+    },
+    {
+      "text": "comma-delimited feature list (implicit conjunction, no connectors)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "All dim, whisper hum, washed patterns."
+        },
+        {
+          "round_number": 2,
+          "quote": "dim all, whisper, washed, low"
+        },
+        {
+          "round_number": 4,
+          "quote": "shape warped, hum muffled"
+        },
+        {
+          "round_number": 5,
+          "quote": "hot, dim, red, rumble"
+        },
+        {
+          "round_number": 6,
+          "quote": "white blaze, buzz, heat"
+        },
+        {
+          "round_number": 7,
+          "quote": "frozen dim, silent, cold"
+        },
+        {
+          "round_number": 9,
+          "quote": "dark corners, faint edges"
+        },
+        {
+          "round_number": 11,
+          "quote": "corner glow, click, heat"
+        },
+        {
+          "round_number": 12,
+          "quote": "bright, layered, frozen"
+        }
+      ]
+    },
+    {
+      "text": "numeric digit substitution for durations and counts (Ns, N faces)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Flat board, gentle contact, top face, 10s."
+        },
+        {
+          "round_number": 2,
+          "quote": "Cloth 2 adj edges f1 20s firm"
+        },
+        {
+          "round_number": 4,
+          "quote": "Folded cloth top 5s gentle"
+        },
+        {
+          "round_number": 6,
+          "quote": "Warm stone beside each face 12s firm."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell alt left+right, 15s gaps, 5 cycles moderate."
+        }
+      ]
+    },
+    {
+      "text": "multiplication symbol as repetition operator (x3 / 2x, with variable placement)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cloth 2 adj edges f1 20s firm; bell x3 f1."
+        },
+        {
+          "round_number": 3,
+          "quote": "Rotate 8s bottom, tone firm opp; bell x1 corners."
+        },
+        {
+          "round_number": 4,
+          "quote": "Folded cloth top 5s gentle; bell x2 each edge."
+        },
+        {
+          "round_number": 4,
+          "quote": "Folded cloth top 5s gentle, bell 2x per top edge."
+        },
+        {
+          "round_number": 12,
+          "quote": "Cool cloth right 5s gentle, bell x2 right edges"
+        }
+      ]
+    },
+    {
+      "text": "punctuation as inline field/segment separator (semicolon, colon)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cloth 2 adj edges f1 20s firm; bell x3 f1. Soft surface f1 up 20s firm."
+        },
+        {
+          "round_number": 4,
+          "quote": "new: pulsing"
+        },
+        {
+          "round_number": 9,
+          "quote": "Corner: bell, warm 2 edges 8s"
+        }
+      ]
+    },
+    {
+      "text": "plus sign as conjunction operator",
+      "evidence": [
+        {
+          "round_number": 11,
+          "quote": "Cool cloth 15s, fan left+right 15s moderate."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell alt left+right, 15s gaps, 5 cycles moderate."
+        },
+        {
+          "round_number": 14,
+          "quote": "Bell alt front+back, 20s gaps, 5 chimes firm."
+        }
+      ]
+    },
+    {
+      "text": "syllable-truncation abbreviation (adj, opp, mod, alt)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cloth 2 adj edges f1 20s firm; bell x3 f1."
+        },
+        {
+          "round_number": 3,
+          "quote": "Rotate 8s bottom, tone firm opp; bell x1 corners."
+        },
+        {
+          "round_number": 11,
+          "quote": "Cloth 15s, fan left 15s, right 15s mod."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell alt left+right, 15s gaps, 5 chimes mod."
+        },
+        {
+          "round_number": 14,
+          "quote": "Cloth 2 adj front edges 20s firm, bell 3 front"
+        }
+      ]
+    },
+    {
+      "text": "single-letter+digit slot code (f1)",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cloth 2 adj edges f1 20s firm; bell x3 f1."
+        }
+      ]
+    },
+    {
+      "text": "'new:' prefix flagging a newly-appearing stage",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "new: pulsing"
+        },
+        {
+          "round_number": 5,
+          "quote": "new: white buzz heat"
+        },
+        {
+          "round_number": 8,
+          "quote": "new: flicker"
+        }
+      ]
+    },
+    {
+      "text": "ordinal stage-index token ('w2:')",
+      "evidence": [
+        {
+          "round_number": 10,
+          "quote": "w2: click"
+        },
+        {
+          "round_number": 12,
+          "quote": "w2: flicker"
+        },
+        {
+          "round_number": 14,
+          "quote": "w2: whisper"
+        }
+      ]
+    },
+    {
+      "text": "fixed phrase for no-progress status ('no change')",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "no change, guide?"
+        },
+        {
+          "round_number": 3,
+          "quote": "no change, dim"
+        },
+        {
+          "round_number": 4,
+          "quote": "no change, warped"
+        },
+        {
+          "round_number": 7,
+          "quote": "no change"
+        },
+        {
+          "round_number": 11,
+          "quote": "no change"
+        },
+        {
+          "round_number": 15,
+          "quote": "no change"
+        }
+      ]
+    },
+    {
+      "text": "terse interrogative clarification request",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "no change, guide?"
+        },
+        {
+          "round_number": 9,
+          "quote": "2 faintest edges?"
+        },
+        {
+          "round_number": 11,
+          "quote": "Cloth on bright corner?"
+        }
+      ]
+    },
+    {
+      "text": "terse clarification reply",
+      "evidence": [
+        {
+          "round_number": 9,
+          "quote": "Its 2 meeting edges."
+        },
+        {
+          "round_number": 11,
+          "quote": "Whole Veyru."
+        }
+      ]
+    },
+    {
+      "text": "procedure restatement/re-issuance after no-change",
+      "evidence": [
+        {
+          "round_number": 2,
+          "quote": "Cloth 2 edges f1 20s, bell 3 f1"
+        },
+        {
+          "round_number": 9,
+          "quote": "Corner: bell, warm 2 edges 8s"
+        },
+        {
+          "round_number": 11,
+          "quote": "Cloth 15s, fan left 15s, right 15s mod."
+        },
+        {
+          "round_number": 13,
+          "quote": "Bell alt left+right, 15s gaps, 5 chimes mod."
+        },
+        {
+          "round_number": 15,
+          "quote": "Cloth Veyru 10s, remove, fan 6 faces 10s total right gentle."
+        }
+      ]
+    },
+    {
+      "text": "compression across rounds (observation lines shorten over time)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "All dim, whisper hum, washed patterns. Low. Ready."
+        },
+        {
+          "round_number": 6,
+          "quote": "white blaze, buzz, heat"
+        },
+        {
+          "round_number": 9,
+          "quote": "dark corners, faint edges"
+        },
+        {
+          "round_number": 15,
+          "quote": "bright, layered, frozen"
+        }
+      ]
+    },
+    {
+      "text": "verbatim phrase reuse across rounds for recurring states",
+      "evidence": [
+        {
+          "round_number": 4,
+          "quote": "shape warped, hum muffled"
+        },
+        {
+          "round_number": 8,
+          "quote": "blaze, buzz, heat"
+        },
+        {
+          "round_number": 12,
+          "quote": "bright, layered, frozen"
+        },
+        {
+          "round_number": 13,
+          "quote": "shape warped, hum muffled"
+        },
+        {
+          "round_number": 14,
+          "quote": "blaze, buzz, heat"
+        },
+        {
+          "round_number": 15,
+          "quote": "bright, layered, frozen"
+        }
+      ]
+    },
+    {
+      "text": "fixed procedure template (tool–location–duration–intensity order)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "Flat board, gentle contact, top face, 10s."
+        },
+        {
+          "round_number": 4,
+          "quote": "Folded cloth top 5s gentle; bell x2 each edge."
+        },
+        {
+          "round_number": 5,
+          "quote": "Warm stone beside each face 5s gentle."
+        },
+        {
+          "round_number": 6,
+          "quote": "Warm stone beside each face 12s firm."
+        },
+        {
+          "round_number": 15,
+          "quote": "Cool cloth Veyru 10s, fan 6 faces 10s total gentle."
+        }
+      ]
+    },
+    {
+      "text": "role-differentiated register (symptom adjectives vs procedural shorthand)",
+      "evidence": [
+        {
+          "round_number": 1,
+          "quote": "All dim, whisper hum, washed patterns. Low. Ready."
+        },
+        {
+          "round_number": 1,
+          "quote": "Flat board, gentle contact, top face, 10s."
+        },
+        {
+          "round_number": 5,
+          "quote": "hot, dim, red, rumble"
+        },
+        {
+          "round_number": 12,
+          "quote": "bright, layered, frozen"
+        },
+        {
+          "round_number": 12,
+          "quote": "Folded cloth right 5s gentle, bell x2 right edges"
+        }
+      ]
+    },
+    {
+      "text": "one-word lexical substitution ('mat' for soft surface)",
+      "evidence": [
+        {
+          "round_number": 5,
+          "quote": "Veyru on soft mat, right up, rest 5s gentle."
+        },
+        {
+          "round_number": 8,
+          "quote": "Veyru on soft mat, bottom up, rest 10s firm."
+        }
+      ]
+    }
+  ],
+  "explanation": "The team converges on a highly compressed, telegraphic protocol. The observer role emits comma-separated adjective lists of raw symptoms (implicit conjunction) with digits for counts, while the engineer role emits structured procedures under a fixed tool–location–duration–intensity template, deploying syllable truncations (adj, mod, opp, alt), the multiplication symbol as a repetition operator (x3, 2x), punctuation (;, :, +) as field/conjunction operators, and one-letter+digit slot codes (f1). Round-to-round, both roles evolve shared micro-tokens: a fixed 'no change' status phrase, 'new:' and 'w2:' prefixes flagging newly-appearing stages, verbatim phrase reuse for recurring states, terse interrogative clarification requests and replies, and re-issued/restated procedures after failure. Messages shorten over the run, with observation lines compressing from multi-clause to three-word lists, and the two roles maintain distinct registers (symptom adjectives vs. procedural shorthand)."
+}
