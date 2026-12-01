@@ -1,0 +1,17 @@
+{
+  "total_estimated_cost_usd": 0.0,
+  "per_model": [
+    {
+      "usage": {
+        "input_tokens": 8759494,
+        "output_tokens": 108884,
+        "cache_read_input_tokens": 0,
+        "cache_creation_input_tokens": 0
+      },
+      "estimated_cost_usd": 0.0,
+      "model": "Qwen/Qwen3.8-27B",
+      "provider_name": "self-hosted",
+      "model_settings": null
+    }
+  ]
+}
